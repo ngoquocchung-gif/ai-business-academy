@@ -19,7 +19,7 @@ object PromptLibrary {
     }
 
     fun pick(all: List<PromptItem>, group: String, industry: String, favorites: Set<String>, query: String): List<PromptItem> {
-        val q = fold(query.trim())
+        val q = fold(query).split(" ").filter { it.isNotEmpty() }
         return all.filter { p ->
             val fits = p.industry.isEmpty() || p.industry == industry
             val inGroup = when (group) {
@@ -29,7 +29,7 @@ object PromptLibrary {
                 OTHER -> !fits
                 else -> fits && p.group == group
             }
-            inGroup && (q.isEmpty() || q in folded.getOrPut(p.id) { fold("${p.title} ${p.channel} ${p.group} ${p.template}") })
+            inGroup && (q.isEmpty() || folded.getOrPut(p.id) { fold("${p.title} ${p.channel} ${p.group} ${p.template}") }.let { text -> q.all { it in text } })
         }
     }
 }

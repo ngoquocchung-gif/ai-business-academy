@@ -110,7 +110,7 @@ object Functions {
 
     /** Prompt dựng sẵn, dùng khi chưa nối Gemini. Không biết trong ảnh có gì nên chỉ dựa vào tên món. */
     fun ready(f: Fn, o: Options, vars: Map<String, String>): String = when (f.kind) {
-        Kind.TEXT -> "${f.idea} cho sản phẩm trong ảnh tôi đính kèm.\n\n${facts(vars)}\nGiọng: ${o.tone.lowercase()}.${o.wish()}\n\nChỉ dùng điều thấy trong ảnh và thông tin trên, không bịa số liệu. Thiếu gì thì hỏi lại tôi."
+        Kind.TEXT -> "Cho sản phẩm trong ảnh tôi đính kèm: ${f.idea.replaceFirstChar { it.lowercase() }}.\n\n${facts(vars)}\nGiọng: ${o.tone.lowercase()}.${o.wish()}\n\nChỉ dùng điều thấy trong ảnh và thông tin trên, không bịa số liệu. Thiếu gì thì hỏi lại tôi."
         else -> frame(f.kind, o) + ": ${f.idea}.${o.scene()} ${f.cast?.rule.orEmpty()} $KEEP $SAFE${o.wish()}"
     }
     private fun frame(kind: Kind, o: Options) =
@@ -140,13 +140,19 @@ object Blanks {
     /** Mỗi ô kèm vài chữ đứng trước để người dùng hiểu cần ghi gì. */
     data class Slot(val at: Int, val label: String, val hint: String)
 
-    fun slots(template: String): List<Slot> = hole.findAll(template).mapIndexed { i, m ->
-        val name = m.groupValues[1].lowercase().replaceFirstChar { it.uppercase() }
+    /** Chỗ "[điền giá bán]" lặp lại nhiều lần trong mẫu thì chỉ hỏi một lần. */
+    private fun same(name: String) = name.takeIf { it.startsWith("điền ") }
+
+    fun slots(template: String): List<Slot> = hole.findAll(template).toList().distinctBy { same(it.groupValues[1]) ?: it.range.first }.mapIndexed { i, m ->
+        val name = m.groupValues[1].lowercase().removePrefix("điền ").replaceFirstChar { it.uppercase() }
         val before = template.substring(0, m.range.first).substringAfterLast('\n').substringAfterLast(']').trim(' ', ',', ':', '.', ';', '(', '“').split(Regex("[.;:!?,] ")).last()
             .replace(Regex("[{}]"), "").trim().takeLast(46).let { s -> if (s.length == 46) s.substringAfter(' ') else s }
         Slot(i, if (name in listOf("Ghi", "Dán", "Số", "Liệt kê", "Tả")) (before.ifEmpty { "Nội dung" }).replaceFirstChar { it.uppercase() } else name, if (name == "Dán") "Dán nội dung vào đây" else name)
-    }.toList()
+    }
 
     /** Ô bỏ trống thì giữ nguyên ngoặc vuông, để AI biết mà hỏi lại. */
-    fun fill(template: String, values: List<String>): String { var i = 0; return hole.replace(template) { m -> values.getOrNull(i++)?.trim()?.ifEmpty { null } ?: m.value } }
+    fun fill(template: String, values: List<String>): String {
+        var i = 0; val asked = HashMap<String, Int>()
+        return hole.replace(template) { m -> val at = same(m.groupValues[1])?.let { asked.getOrPut(it) { i++ } } ?: i++; values.getOrNull(at)?.trim()?.ifEmpty { null } ?: m.value }
+    }
 }

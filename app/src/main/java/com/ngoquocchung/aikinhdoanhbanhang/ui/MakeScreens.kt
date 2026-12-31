@@ -34,7 +34,9 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableLongStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -62,6 +64,7 @@ fun MakeScreen(u: Ui, vm: MainViewModel, go: Go) {
     val m by vm.making.collectAsStateWithLifecycle()
     val key by vm.box.vault.key.collectAsStateWithLifecycle()
     val o = m.options
+    var more by rememberSaveable { mutableStateOf(false) }
     LazyColumn(Modifier.fillMaxSize().imePadding()) {
         item { Head("Tạo nội dung bán hàng", "Đưa ảnh lên, bấm một kiểu là ra kết quả") { if (u.grant == null) ProPill(go) } }
         item { Box(Modifier.padding(horizontal = 20.dp)) { PhotoBox(vm, m.photo, u.fill("{san_pham}"), u.industry.id) } }
@@ -71,18 +74,24 @@ fun MakeScreen(u: Ui, vm: MainViewModel, go: Go) {
                 H2("Bạn muốn làm gì?")
                 Chips(Kind.entries.map { it.label }, m.kind.ordinal) { vm.choose { copy(kind = Kind.entries[it]) } }
                 if (m.kind != Kind.TEXT) Choice("Trong hình có") { Chips(Cast.entries.map { it.label }, m.cast.ordinal) { vm.choose { copy(cast = Cast.entries[it]) } } }
-                when (m.kind) {
-                    Kind.IMAGE -> {
-                        Choice("Khung ảnh") { Chips(Functions.ratios, Functions.ratios.indexOf(o.ratio)) { vm.choose { copy(options = o.copy(ratio = Functions.ratios[it])) } } }
-                        Choice("Bối cảnh") { Chips(Functions.backdrops, Functions.backdrops.indexOf(o.backdrop).coerceAtLeast(0)) { vm.choose { copy(options = o.copy(backdrop = if (it == 0) "" else Functions.backdrops[it])) } } }
-                    }
-                    Kind.VIDEO -> {
-                        Choice("Thời lượng") { Chips(Functions.seconds.map { "$it giây" }, Functions.seconds.indexOf(o.seconds)) { vm.choose { copy(options = o.copy(seconds = Functions.seconds[it])) } } }
-                        Choice("Khung video") { Chips(listOf("Dọc 9:16", "Ngang 16:9"), Functions.videoRatios.indexOf(o.videoRatio)) { vm.choose { copy(options = o.copy(videoRatio = Functions.videoRatios[it])) } } }
-                    }
-                    Kind.TEXT -> Choice("Giọng viết") { Chips(Functions.tones, Functions.tones.indexOf(o.tone)) { vm.choose { copy(options = o.copy(tone = Functions.tones[it])) } } }
+                Row(Modifier.fillMaxWidth().clip(R14).background(hue.card).border(1.dp, hue.line, R14).clickable(role = Role.Button) { more = !more }.padding(16.dp, 13.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) { T("Tùy chọn thêm", style = type.labelMedium); T(when (m.kind) { Kind.IMAGE -> "Khung ${o.ratio}, bối cảnh ${o.backdrop.ifEmpty { "tự chọn" }.lowercase()}"; Kind.VIDEO -> "${o.seconds} giây, khung ${o.videoRatio}"; Kind.TEXT -> "Giọng ${o.tone.lowercase()}" }, style = type.bodySmall, color = hue.muted) }
+                    T(if (more) "Thu gọn" else "Đổi", style = type.labelMedium, color = hue.accent)
                 }
-                Field("Ý muốn thêm (không bắt buộc)", o.note, "ví dụ: tông màu pastel, đang giảm 10%") { vm.choose { copy(options = o.copy(note = it)) } }
+                if (more) {
+                    when (m.kind) {
+                        Kind.IMAGE -> {
+                            Choice("Khung ảnh") { Chips(Functions.ratios, Functions.ratios.indexOf(o.ratio)) { vm.choose { copy(options = o.copy(ratio = Functions.ratios[it])) } } }
+                            Choice("Bối cảnh") { Chips(Functions.backdrops, Functions.backdrops.indexOf(o.backdrop).coerceAtLeast(0)) { vm.choose { copy(options = o.copy(backdrop = if (it == 0) "" else Functions.backdrops[it])) } } }
+                        }
+                        Kind.VIDEO -> {
+                            Choice("Thời lượng") { Chips(Functions.seconds.map { "$it giây" }, Functions.seconds.indexOf(o.seconds)) { vm.choose { copy(options = o.copy(seconds = Functions.seconds[it])) } } }
+                            Choice("Khung video") { Chips(listOf("Dọc 9:16", "Ngang 16:9"), Functions.videoRatios.indexOf(o.videoRatio)) { vm.choose { copy(options = o.copy(videoRatio = Functions.videoRatios[it])) } } }
+                        }
+                        Kind.TEXT -> Choice("Giọng viết") { Chips(Functions.tones, Functions.tones.indexOf(o.tone)) { vm.choose { copy(options = o.copy(tone = Functions.tones[it])) } } }
+                    }
+                    Field("Ý muốn thêm (không bắt buộc)", o.note, "ví dụ: tông màu pastel, đang giảm 10%") { vm.choose { copy(options = o.copy(note = it)) } }
+                }
                 H2("Bấm một kiểu để ra kết quả")
             }
         }

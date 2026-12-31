@@ -35,7 +35,7 @@ class CoreTest {
         assertTrue(Functions.of(Kind.TEXT, null).size >= 12)
         for (f in Functions.all) {
             val o = Options(ratio = "1:1", seconds = 10, backdrop = "Quán cà phê", note = "màu be"); val ready = Functions.ready(f, o, v)
-            assertTrue(f.id, f.idea in ready && "màu be" in ready)
+            assertTrue(f.id, f.idea.drop(1) in ready && "màu be" in ready)
             when (f.kind) {
                 Kind.TEXT -> assertTrue(f.id, "Mũ len" in ready && "Nhìn kỹ ảnh" in Functions.writeRequest(f, o, v, true) && "ảnh" !in Functions.writeRequest(f, o, v, false).substringBefore(f.idea))
                 Kind.VIDEO -> { assertTrue(f.id, "dài 10 giây" in ready && "Không có trẻ em" in ready && f.cast!!.rule in ready); assertTrue(f.id, "10-second video, 9:16." in Functions.promptRequest(f, o, "Mũ len")) }
@@ -52,6 +52,9 @@ class CoreTest {
         val t = "Bán {san_pham}. Giá bán: [SỐ]. Lý do trễ [GHI], bình luận [DÁN]."; val s = Blanks.slots(t)
         assertEquals(listOf("Giá bán", "Lý do trễ", "Bình luận"), s.map { it.label.trimEnd(':', ' ') })
         assertEquals("Bán {san_pham}. Giá bán: 5\$. Lý do trễ [GHI], bình luận hay.", Blanks.fill(t, listOf("5\$", " ", "hay")))
+        // Giá hỏi một lần dù mẫu nhắc hai lần.
+        val twice = "Giá [điền giá bán]. Khách: [GHI]. “[điền giá bán] đắt thế?”"
+        assertEquals(listOf("Giá bán", "Khách"), Blanks.slots(twice).map { it.label }); assertEquals("Giá 5k. Khách: An. “5k đắt thế?”", Blanks.fill(twice, listOf("5k", "An")))
         for (p in pro) { val n = Blanks.slots(p.template); assertTrue(p.id, n.all { it.label.isNotBlank() }); assertEquals(p.id, p.template, Blanks.fill(p.template, List(n.size) { "" })) }
     }
     @Test fun `thong tin nguoi dung thay cho vi du`() {

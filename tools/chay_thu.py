@@ -51,12 +51,12 @@ def start():
 def pro():
     # Bản .thu mở sẵn PRO như APK dùng thử.
     start(); tap('Nắng sớm trên bàn gỗ', True); find('Gửi sang ChatGPT', True, 0); find('dùng đúng sản phẩm'); shot('pro_ket_qua_anh'); back()
-    top(); tap('Có người mẫu', True); tap('9:16', True); tap('Dạo phố', True); find('Gửi sang ChatGPT', True, 0); find('tỷ lệ 9:16'); shot('pro_nguoi_mau'); back()
+    top(); tap('Có người mẫu', True); shot('pro_chon_kieu'); tap('Tùy chọn thêm', True); tap('9:16', True); tap('Dạo phố', True); find('Gửi sang ChatGPT', True, 0); find('tỷ lệ 9:16'); shot('pro_nguoi_mau'); back()
     top(); tap('Làm video', True); tap('Chỉ bàn tay', True); tap('10 giây', True); tap('Vuốt chất liệu', True); find('Chép và mở Google Flow', True, 0); find('dài 10 giây'); shot('pro_video'); back()
     top(); tap('Viết bài', True); tap('Khách chê đắt', True); find('Gửi sang ChatGPT', True, 0); shot('pro_viet_bai'); tap('Lưu lại', True); back()
     tap('Công cụ', True, 0); time.sleep(3); shot('pro_cong_cu')
     box = [x for x in nodes() if 'EditText' in x[2]][0][1]; adb('shell', 'input', 'tap', str(sum(box[::2]) // 2), str(sum(box[1::2]) // 2)); time.sleep(1)
-    adb('shell', 'input', 'text', 'giao%stre%sva%scach'); back(); time.sleep(2); tap('Giao hàng trễ và cách báo trước', True); shot('pro_o_dien'); find('Lý do đã xác minh'); tap('Tạo câu lệnh', True, 0); find('Gửi sang ChatGPT', True, 0); shot('pro_cong_cu_xong'); back(2)
+    adb('shell', 'input', 'text', 'giao%shang%sbao%struoc'); back(); time.sleep(2); tap('Giao hàng trễ và cách báo trước', True); shot('pro_o_dien'); find('Lý do đã xác minh'); tap('Tạo câu lệnh', True, 0); find('Gửi sang ChatGPT', True, 0); shot('pro_cong_cu_xong'); back(2)
     tap('Lịch đăng', True, 0); shot('pro_lich'); find('Khách chê đắt'); tap('Cá nhân', True, 0); find('bản dùng thử mở sẵn PRO'); shot('pro_ca_nhan')
     print('ĐẠT PRO', n, 'ảnh')
 
