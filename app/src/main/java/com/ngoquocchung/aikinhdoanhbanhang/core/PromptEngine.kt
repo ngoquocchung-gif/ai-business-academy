@@ -1,4 +1,4 @@
-package com.ngoquocchung.aibusinessacademy.core
+package com.ngoquocchung.aikinhdoanhbanhang.core
 
 /** Ghép thông tin của người dùng vào mẫu. Chạy trên máy, không gọi mạng. */
 object PromptEngine {

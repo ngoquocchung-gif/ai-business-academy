@@ -26,7 +26,7 @@ C: Rõ người xem // Có 20 ý // Quay được với đồ sẵn có
 M: Người vừa ghé kênh hiểu ngay lý do theo dõi
 V: “Mỗi ngày một mẹo chọn {san_pham} cho {khach}”, bên dưới là cách liên hệ.
 B: Nói kênh giúp ai. // Thêm nhịp đăng nếu giữ được. // Ghim ba video đại diện.
-P: Viết 8 dòng giới thiệu kênh TikTok dưới 80 ký tự cho chủ đề: [CHỦ ĐỀ]. Mỗi dòng nói người xem nhận được gì, không dùng “uy tín”, “chất lượng”. Đề xuất tên hiển thị dễ đọc. Chọn 3 loại video nên ghim: giới thiệu, hữu ích nhất, trả lời câu hỏi {hoi_tu_van}. Kiểm tra dòng nào hứa nhịp đăng khó giữ.
+P: Viết 8 dòng giới thiệu kênh TikTok dưới 80 ký tự cho chủ đề: [CHỦ ĐỀ]. Mỗi dòng nói người xem nhận được gì, không dùng “uy tín”, “chất lượng”. Đề xuất tên hiển thị dễ đọc. Chọn 3 loại video nên ghim: giới thiệu, hữu ích nhất, trả lời câu hỏi “{hoi_tu_van}”. Kiểm tra dòng nào hứa nhịp đăng khó giữ.
 H: Tên kênh khó đọc, nhiều số. Có sao không?
 + Khách khó tìm lại và giới thiệu cho người khác => Tên nên nói miệng được.
 - Không sao vì có ảnh => Người ta tìm bằng tên.
@@ -326,7 +326,7 @@ C: Có mốc thời gian // Có đơn trên giờ // Một thay đổi cho buổ
 
 # Xây niềm tin cho kênh mới chưa có đơn
 M: Tạo bằng chứng thật khi chưa có đánh giá
-V: Shop mới cho xem {quay_can}, chính sách đổi, và nói thẳng mình mới mở.
+V: Shop mới cho xem chi tiết thật của {san_pham}, chính sách đổi, và nói thẳng mình mới mở.
 B: Cho thấy hàng thật và người thật đứng sau. // Công khai chính sách. // Nhờ khách đầu tiên góp ý thật.
 P: Shop bán {san_pham} mới mở, chưa có đánh giá. Đề xuất 8 cách tạo tin cậy không dùng đánh giá giả: nội dung, chính sách, cách trả lời, hình ảnh. Mỗi cách ghi việc làm trong 1 ngày, bằng chứng khách thấy được. Viết video 20 giây nói thẳng là shop mới và cam kết cụ thể làm được. Soạn tin xin góp ý khách đầu tiên.
 H: Nhờ người quen đặt đơn và viết 5 sao cho nhanh?

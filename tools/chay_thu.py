@@ -1,6 +1,6 @@
 """Chạy thử app trên máy ảo: chào mừng, học bài 1, các tab, khóa bài 6, giao diện tối. Dừng với lỗi nếu app văng."""
 import os, re, subprocess, sys, time, xml.etree.ElementTree as ET
-BASE = 'com.ngoquocchung.aibusinessacademy'; PKG = BASE + os.environ.get('DUOI', '')
+BASE = 'com.ngoquocchung.aikinhdoanhbanhang'; PKG = BASE + os.environ.get('DUOI', '')
 OUT = 'anh'; os.makedirs(OUT, exist_ok=True); n = 0
 
 def adb(*a, raw=False):
@@ -36,7 +36,7 @@ def find(text, exact=False, scroll=5):
 def tap(text, exact=False, scroll=5):
     b = find(text, exact, scroll)[1]
     adb('shell', 'input', 'tap', str((b[0] + b[2]) // 2), str((b[1] + b[3]) // 2)); time.sleep(1.2); alive()
-def link(id): adb('shell', 'am', 'start', '-W', '-a', 'android.intent.action.VIEW', '-d', f'aibusinessacademy://lesson/{id}', PKG); time.sleep(2.5); alive()
+def link(id): adb('shell', 'am', 'start', '-W', '-a', 'android.intent.action.VIEW', '-d', f'aikinhdoanhbanhang://lesson/{id}', PKG); time.sleep(2.5); alive()
 
 def pro():
     # Bản .thu mở sẵn PRO: đi hết các bước của vài bài để xem bằng mắt.

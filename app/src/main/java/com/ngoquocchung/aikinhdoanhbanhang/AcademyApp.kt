@@ -1,12 +1,12 @@
-package com.ngoquocchung.aibusinessacademy
+package com.ngoquocchung.aikinhdoanhbanhang
 
 import android.app.Application
-import com.ngoquocchung.aibusinessacademy.ads.AdsManager
-import com.ngoquocchung.aibusinessacademy.billing.BillingManager
-import com.ngoquocchung.aibusinessacademy.core.PurchaseCheck
-import com.ngoquocchung.aibusinessacademy.data.AcademyDb
-import com.ngoquocchung.aibusinessacademy.data.ContentRepository
-import com.ngoquocchung.aibusinessacademy.data.Prefs
+import com.ngoquocchung.aikinhdoanhbanhang.ads.AdsManager
+import com.ngoquocchung.aikinhdoanhbanhang.billing.BillingManager
+import com.ngoquocchung.aikinhdoanhbanhang.core.PurchaseCheck
+import com.ngoquocchung.aikinhdoanhbanhang.data.AcademyDb
+import com.ngoquocchung.aikinhdoanhbanhang.data.ContentRepository
+import com.ngoquocchung.aikinhdoanhbanhang.data.Prefs
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob

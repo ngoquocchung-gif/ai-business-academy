@@ -1,4 +1,4 @@
-package com.ngoquocchung.aibusinessacademy.core
+package com.ngoquocchung.aikinhdoanhbanhang.core
 
 data class DayStat(val day: Long, val minutes: Int, val xp: Int)
 data class Badge(val name: String, val how: String, val icon: String, val earned: Boolean)

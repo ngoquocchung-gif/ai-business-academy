@@ -1,4 +1,4 @@
-package com.ngoquocchung.aibusinessacademy
+package com.ngoquocchung.aikinhdoanhbanhang
 
 import android.Manifest
 import android.content.Intent
@@ -51,30 +51,30 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navDeepLink
-import com.ngoquocchung.aibusinessacademy.core.AccessPolicy
-import com.ngoquocchung.aibusinessacademy.ui.AcademyScreen
-import com.ngoquocchung.aibusinessacademy.ui.AcademyTheme
-import com.ngoquocchung.aibusinessacademy.ui.BuilderScreen
-import com.ngoquocchung.aibusinessacademy.ui.CourseScreen
-import com.ngoquocchung.aibusinessacademy.ui.DoneScreen
-import com.ngoquocchung.aibusinessacademy.ui.HomeScreen
-import com.ngoquocchung.aibusinessacademy.ui.Ico
-import com.ngoquocchung.aibusinessacademy.ui.JournalScreen
-import com.ngoquocchung.aibusinessacademy.ui.LegalScreen
-import com.ngoquocchung.aibusinessacademy.ui.LessonScreen
-import com.ngoquocchung.aibusinessacademy.ui.MainViewModel
-import com.ngoquocchung.aibusinessacademy.ui.PracticeScreen
-import com.ngoquocchung.aibusinessacademy.ui.ProScreen
-import com.ngoquocchung.aibusinessacademy.ui.ProfileScreen
-import com.ngoquocchung.aibusinessacademy.ui.PromptDetail
-import com.ngoquocchung.aibusinessacademy.ui.PromptScreen
-import com.ngoquocchung.aibusinessacademy.ui.RestoreScreen
-import com.ngoquocchung.aibusinessacademy.ui.Rule
-import com.ngoquocchung.aibusinessacademy.ui.SetupScreen
-import com.ngoquocchung.aibusinessacademy.ui.Ui
-import com.ngoquocchung.aibusinessacademy.ui.hue
-import com.ngoquocchung.aibusinessacademy.ui.type
-import com.ngoquocchung.aibusinessacademy.work.Reminder
+import com.ngoquocchung.aikinhdoanhbanhang.core.AccessPolicy
+import com.ngoquocchung.aikinhdoanhbanhang.ui.AcademyScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.AcademyTheme
+import com.ngoquocchung.aikinhdoanhbanhang.ui.BuilderScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.CourseScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.DoneScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.HomeScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.Ico
+import com.ngoquocchung.aikinhdoanhbanhang.ui.JournalScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.LegalScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.LessonScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.MainViewModel
+import com.ngoquocchung.aikinhdoanhbanhang.ui.PracticeScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.ProScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.ProfileScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.PromptDetail
+import com.ngoquocchung.aikinhdoanhbanhang.ui.PromptScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.RestoreScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.Rule
+import com.ngoquocchung.aikinhdoanhbanhang.ui.SetupScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.Ui
+import com.ngoquocchung.aikinhdoanhbanhang.ui.hue
+import com.ngoquocchung.aikinhdoanhbanhang.ui.type
+import com.ngoquocchung.aikinhdoanhbanhang.work.Reminder
 
 class MainActivity : ComponentActivity() {
     private val vm: MainViewModel by viewModels()
@@ -141,7 +141,7 @@ class MainActivity : ComponentActivity() {
                 }
                 composable("course/{id}") { CourseScreen(u, it.arguments?.getString("id").orEmpty(), go, back) }
                 // Mở bằng deep link vẫn đi qua openLesson, nơi kiểm tra quyền.
-                composable("lesson/{id}", deepLinks = listOf(navDeepLink { uriPattern = "aibusinessacademy://lesson/{id}" })) { e ->
+                composable("lesson/{id}", deepLinks = listOf(navDeepLink { uriPattern = "aikinhdoanhbanhang://lesson/{id}" })) { e ->
                     val id = e.arguments?.getString("id").orEmpty()
                     LaunchedEffect(id) { if (AccessPolicy.showAds(u.grant)) box.ads.prepare(this@MainActivity) }
                     LessonScreen(u, vm, id, load, go, back) { l ->

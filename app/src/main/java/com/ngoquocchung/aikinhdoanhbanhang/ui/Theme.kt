@@ -1,4 +1,4 @@
-package com.ngoquocchung.aibusinessacademy.ui
+package com.ngoquocchung.aikinhdoanhbanhang.ui
 
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
@@ -15,7 +15,7 @@ import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
-import com.ngoquocchung.aibusinessacademy.R
+import com.ngoquocchung.aikinhdoanhbanhang.R
 
 /** Xanh lá đậm là màu chính, vàng xoài cho tiến bộ và PRO, hồng chỉ dùng ở mái hiên và dấu nhắc. */
 @Immutable

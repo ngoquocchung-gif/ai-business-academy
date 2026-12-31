@@ -1,4 +1,4 @@
-package com.ngoquocchung.aibusinessacademy.core
+package com.ngoquocchung.aikinhdoanhbanhang.core
 
 /** Lọc kho mẫu. Mẫu của ngành khác chỉ hiện trong nhãn riêng để danh sách chính luôn hợp với người dùng. */
 object PromptLibrary {

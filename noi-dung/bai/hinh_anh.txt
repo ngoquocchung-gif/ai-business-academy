@@ -134,7 +134,7 @@ C: Vật so sánh ai cũng biết // Không méo góc // Số đo đúng
 
 # Làm ảnh cận cảnh chi tiết
 M: Cho khách thấy chất lượng ở chỗ họ hay soi
-V: Shop {quay_can} rồi đặt ảnh này ở vị trí thứ hai trong bài.
+V: Shop chụp cận chi tiết khách hay soi nhất trên {san_pham} rồi đặt ảnh này ở vị trí thứ hai trong bài.
 B: Hỏi khách hay kiểm tra chỗ nào khi cầm hàng. // Lại gần hoặc cắt từ ảnh nét, hạn chế zoom số. // Không dùng AI để thêm chi tiết.
 P: Khách mua {san_pham} thường soi kỹ những chi tiết nào? Đề xuất 5 ảnh cận, mỗi ảnh gồm: chi tiết, lý do khách quan tâm, hướng sáng, khoảng cách, chú thích dưới 12 chữ. Chỉ ra chi tiết nào nên chụp cả khi chưa hoàn hảo để khách biết trước. Không đề xuất chỉnh sửa làm thay đổi bề mặt thật.
 H: Ảnh cận lộ một vết nhỏ là đặc điểm tự nhiên của chất liệu. Làm gì?
@@ -320,7 +320,7 @@ M: Kể một ý qua nhiều ảnh theo thứ tự
 V: Bộ 5 ảnh về {san_pham}: câu hỏi, ba điều cần xem, lời mời. Ảnh đầu khiến khách muốn lướt tiếp.
 B: Ảnh một nêu câu hỏi hoặc vấn đề. // Mỗi ảnh sau một ý. // Ảnh cuối có một hành động.
 K: canva
-P: Lên nội dung bộ 5 đến 6 ảnh lướt ngang giúp {khach} [MỤC TIÊU] về {san_pham}. Mỗi ảnh gồm: chữ chính dưới 10 chữ, chữ phụ dưới 18 chữ, hình cần dùng. Ảnh 1 tạo lý do lướt tiếp mà không giật tít. Mỗi ảnh hiểu được khi đứng riêng. Ảnh cuối: {loi_moi}. Kiểm tra xem có ảnh nào thừa.
+P: Lên nội dung bộ 5 đến 6 ảnh lướt ngang giúp {khach} [MỤC TIÊU] về {san_pham}. Mỗi ảnh gồm: chữ chính dưới 10 chữ, chữ phụ dưới 18 chữ, hình cần dùng. Ảnh 1 tạo lý do lướt tiếp mà không giật tít. Mỗi ảnh hiểu được khi đứng riêng. Ảnh cuối ghi “{loi_moi}”. Kiểm tra xem có ảnh nào thừa.
 H: Ảnh thứ ba lặp ý ảnh thứ hai. Nên làm gì?
 + Bỏ hoặc gộp lại => Bộ ngắn mà đủ ý giữ người xem tốt hơn.
 - Giữ cho đủ số ảnh => Không ai đếm số ảnh.

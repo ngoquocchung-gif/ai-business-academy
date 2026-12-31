@@ -1,6 +1,6 @@
-package com.ngoquocchung.aibusinessacademy
+package com.ngoquocchung.aikinhdoanhbanhang
 
-import com.ngoquocchung.aibusinessacademy.core.*
+import com.ngoquocchung.aikinhdoanhbanhang.core.*
 import java.io.File
 import java.security.KeyPairGenerator
 import java.security.Signature
@@ -88,6 +88,7 @@ class CoreTest {
         val day = 86_400_000L; val g = Grant(100 * day, true)
         assertEquals(g, AccessPolicy.remembered(g, 106 * day)); assertNull(AccessPolicy.remembered(g, 107 * day))
         assertNull(AccessPolicy.remembered(g, 99 * day)); assertNull(AccessPolicy.remembered(null, day))
+        val f = Grant(100 * day, false, true); assertEquals(f, AccessPolicy.remembered(f, 900 * day))
     }
     @Test fun `giao dich gia chu ky thi khong mo PRO`() {
         val kp = KeyPairGenerator.getInstance("RSA").apply { initialize(2048) }.generateKeyPair()

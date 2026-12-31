@@ -1,4 +1,4 @@
-package com.ngoquocchung.aibusinessacademy.data
+package com.ngoquocchung.aikinhdoanhbanhang.data
 
 import android.content.Context
 import androidx.datastore.core.DataStore
@@ -9,8 +9,8 @@ import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.core.stringSetPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
-import com.ngoquocchung.aibusinessacademy.core.Grant
-import com.ngoquocchung.aibusinessacademy.core.Profile
+import com.ngoquocchung.aikinhdoanhbanhang.core.Grant
+import com.ngoquocchung.aikinhdoanhbanhang.core.Profile
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 
@@ -25,7 +25,7 @@ class Prefs(private val context: Context) {
         val customer = stringPreferencesKey("customer"); val advantage = stringPreferencesKey("advantage")
         val channels = stringSetPreferencesKey("channels"); val level = stringPreferencesKey("level"); val goal = stringPreferencesKey("goal")
         val theme = stringPreferencesKey("theme"); val reminder = booleanPreferencesKey("reminder")
-        val proChecked = longPreferencesKey("pro_checked"); val proRenews = booleanPreferencesKey("pro_renews")
+        val proChecked = longPreferencesKey("pro_checked"); val proRenews = booleanPreferencesKey("pro_renews"); val proForever = booleanPreferencesKey("pro_forever")
     }
 
     val profile: Flow<Profile> = context.store.data.map { p ->
@@ -38,7 +38,7 @@ class Prefs(private val context: Context) {
     val settings: Flow<Settings> = context.store.data.map {
         Settings(it[K.theme] ?: "system", it[K.reminder] ?: false)
     }
-    val grant: Flow<Grant?> = context.store.data.map { p -> p[K.proChecked]?.let { Grant(it, p[K.proRenews] ?: false) } }
+    val grant: Flow<Grant?> = context.store.data.map { p -> p[K.proChecked]?.let { Grant(it, p[K.proRenews] ?: false, p[K.proForever] ?: false) } }
 
     suspend fun saveProfile(v: Profile) {
         context.store.edit {
@@ -50,6 +50,6 @@ class Prefs(private val context: Context) {
         context.store.edit { it[K.theme] = v.theme; it[K.reminder] = v.reminder }
     }
     suspend fun saveGrant(g: Grant?) {
-        context.store.edit { if (g == null) { it.remove(K.proChecked); it.remove(K.proRenews) } else { it[K.proChecked] = g.checkedAt; it[K.proRenews] = g.renews } }
+        context.store.edit { if (g == null) { it.remove(K.proChecked); it.remove(K.proRenews); it.remove(K.proForever) } else { it[K.proChecked] = g.checkedAt; it[K.proRenews] = g.renews; it[K.proForever] = g.forever } }
     }
 }

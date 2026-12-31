@@ -1,4 +1,4 @@
-package com.ngoquocchung.aibusinessacademy.ads
+package com.ngoquocchung.aikinhdoanhbanhang.ads
 
 import android.app.Activity
 import android.content.Context

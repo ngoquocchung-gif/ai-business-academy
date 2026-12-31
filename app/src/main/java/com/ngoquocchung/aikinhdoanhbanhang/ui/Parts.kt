@@ -1,4 +1,4 @@
-package com.ngoquocchung.aibusinessacademy.ui
+package com.ngoquocchung.aikinhdoanhbanhang.ui
 
 import android.content.ActivityNotFoundException
 import android.content.ClipData
@@ -61,7 +61,7 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.ngoquocchung.aibusinessacademy.core.PromptEngine
+import com.ngoquocchung.aikinhdoanhbanhang.core.PromptEngine
 
 val type: Typography @Composable get() = MaterialTheme.typography
 val R12 = RoundedCornerShape(12.dp)
@@ -130,7 +130,7 @@ fun Steps(now: Int, all: Int, modifier: Modifier = Modifier) = Row(modifier.sema
 
 @Composable
 fun Head(title: String, sub: String = "", side: @Composable () -> Unit = {}) = Row(Modifier.fillMaxWidth().statusBarsPadding().padding(20.dp, 20.dp, 20.dp, 16.dp), verticalAlignment = Alignment.CenterVertically) {
-    Column(Modifier.weight(1f), Arrangement.spacedBy(2.dp)) { T(title, Modifier.semantics { heading() }, type.displaySmall.copy(fontSize = 28.sp, lineHeight = 35.sp)); if (sub.isNotEmpty()) T(sub, color = hue.muted) }
+    Column(Modifier.weight(1f), Arrangement.spacedBy(2.dp)) { T(title, Modifier.semantics { heading() }, type.displaySmall.copy(fontSize = 27.sp, lineHeight = 34.sp)); if (sub.isNotEmpty()) T(sub, color = hue.muted) }
     side()
 }
 

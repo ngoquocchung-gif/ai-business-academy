@@ -1,4 +1,4 @@
-package com.ngoquocchung.aibusinessacademy.core
+package com.ngoquocchung.aikinhdoanhbanhang.core
 
 import kotlinx.serialization.Serializable
 

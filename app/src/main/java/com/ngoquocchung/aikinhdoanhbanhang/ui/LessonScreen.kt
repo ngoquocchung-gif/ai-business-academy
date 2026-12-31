@@ -1,4 +1,4 @@
-package com.ngoquocchung.aibusinessacademy.ui
+package com.ngoquocchung.aikinhdoanhbanhang.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -52,10 +52,10 @@ import androidx.compose.ui.semantics.semantics
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
-import com.ngoquocchung.aibusinessacademy.core.Lesson
-import com.ngoquocchung.aibusinessacademy.core.PromptEngine
-import com.ngoquocchung.aibusinessacademy.core.Step
-import com.ngoquocchung.aibusinessacademy.data.JournalRow
+import com.ngoquocchung.aikinhdoanhbanhang.core.Lesson
+import com.ngoquocchung.aikinhdoanhbanhang.core.PromptEngine
+import com.ngoquocchung.aikinhdoanhbanhang.core.Step
+import com.ngoquocchung.aikinhdoanhbanhang.data.JournalRow
 import kotlinx.coroutines.delay
 
 @Composable
@@ -157,13 +157,13 @@ private fun chatVar(l: Lesson, s: Step, i: Int, u: Ui): Map<String, String> {
 
 @Composable
 private fun Intro(u: Ui, l: Lesson, s: Step) {
-    ProductArt(u.industry.id, u.fill("{san_pham}"), Modifier.fillMaxWidth().height(168.dp).clip(R20))
-    Group {
-        Fact("star", "Mục tiêu", l.goal); Fact("doc", "Bạn nhận được", l.outcome); Fact("calendar", "Thời gian và công cụ", "Khoảng ${l.minutes} phút, dùng ${toolOf(l.tool).name}", true)
-    }
+    ProductArt(u.industry.id, u.fill("{san_pham}"), Modifier.fillMaxWidth().height(150.dp).clip(R20))
     if (s.example.isNotEmpty()) Group {
         Row(Modifier.fillMaxWidth().background(hue.good).padding(18.dp, 10.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) { Ico("spark", hue.accent, box = 18.dp); T("Kết quả mẫu", style = type.labelSmall) }
         T(u.fill(s.example), Modifier.padding(18.dp), type.bodyLarge)
+    }
+    Group {
+        Fact("star", "Mục tiêu", l.goal); Fact("doc", "Bạn nhận được", l.outcome); Fact("calendar", "Thời gian và công cụ", "Khoảng ${l.minutes} phút, dùng ${toolOf(l.tool).name}", true)
     }
 }
 

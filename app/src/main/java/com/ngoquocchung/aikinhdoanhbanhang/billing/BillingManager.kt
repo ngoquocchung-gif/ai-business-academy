@@ -1,4 +1,4 @@
-package com.ngoquocchung.aibusinessacademy.billing
+package com.ngoquocchung.aikinhdoanhbanhang.billing
 
 import android.app.Activity
 import android.content.Context
@@ -14,20 +14,21 @@ import com.android.billingclient.api.Purchase
 import com.android.billingclient.api.PurchasesUpdatedListener
 import com.android.billingclient.api.QueryProductDetailsParams
 import com.android.billingclient.api.QueryPurchasesParams
-import com.ngoquocchung.aibusinessacademy.core.AccessPolicy
-import com.ngoquocchung.aibusinessacademy.core.Grant
-import com.ngoquocchung.aibusinessacademy.core.PurchaseCheck
-import com.ngoquocchung.aibusinessacademy.data.Prefs
+import com.ngoquocchung.aikinhdoanhbanhang.core.AccessPolicy
+import com.ngoquocchung.aikinhdoanhbanhang.core.Grant
+import com.ngoquocchung.aikinhdoanhbanhang.core.PurchaseCheck
+import com.ngoquocchung.aikinhdoanhbanhang.data.Prefs
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 
 /** Giá lấy từ Google Play, không ghi cứng trong app. */
-data class PlanOffer(val planId: String, val price: String, val micros: Long, val currency: String, internal val token: String, internal val product: ProductDetails)
+data class PlanOffer(val planId: String, val price: String, val micros: Long, val currency: String, internal val token: String?, internal val product: ProductDetails)
 
 enum class BuyState { IDLE, WORKING, PENDING, ACTIVE, FAILED, NOTHING_TO_RESTORE }
 
@@ -35,7 +36,7 @@ enum class BuyState { IDLE, WORKING, PENDING, ACTIVE, FAILED, NOTHING_TO_RESTORE
 class BillingManager(
     context: Context, private val prefs: Prefs, private val check: PurchaseCheck, private val open: Boolean, private val scope: CoroutineScope,
 ) : PurchasesUpdatedListener {
-    companion object { const val PRODUCT = "pro"; const val MONTHLY = "pro-thang"; const val YEARLY = "pro-nam" }
+    companion object { const val PRODUCT = "pro"; const val FOREVER = "pro_tron_doi"; const val MONTHLY = "pro-thang"; const val YEARLY = "pro-nam" }
 
     private val _offers = MutableStateFlow<List<PlanOffer>>(emptyList())
     private val _grant = MutableStateFlow<Grant?>(null)
@@ -44,6 +45,7 @@ class BillingManager(
     val grant: StateFlow<Grant?> = _grant
     val state: StateFlow<BuyState> = _state
     private val lock = Mutex()
+    private val kinds = listOf(BillingClient.ProductType.SUBS, BillingClient.ProductType.INAPP)
 
     private val client = BillingClient.newBuilder(context.applicationContext).setListener(this)
         .enablePendingPurchases(PendingPurchasesParams.newBuilder().enableOneTimeProducts().build())
@@ -64,22 +66,27 @@ class BillingManager(
     }
 
     fun queryOffers() {
-        val q = QueryProductDetailsParams.newBuilder().setProductList(
-            listOf(QueryProductDetailsParams.Product.newBuilder().setProductId(PRODUCT).setProductType(BillingClient.ProductType.SUBS).build()),
-        ).build()
-        client.queryProductDetailsAsync(q) { result, found ->
-            if (result.responseCode != BillingResponseCode.OK) return@queryProductDetailsAsync
-            val product = found.productDetailsList.firstOrNull() ?: return@queryProductDetailsAsync
-            _offers.value = product.subscriptionOfferDetails.orEmpty().filter { it.offerId == null }.mapNotNull { o ->
-                val phase = o.pricingPhases.pricingPhaseList.lastOrNull() ?: return@mapNotNull null
-                PlanOffer(o.basePlanId, phase.formattedPrice, phase.priceAmountMicros, phase.priceCurrencyCode, o.offerToken, product)
-            }.sortedByDescending { it.micros }
+        for ((id, kind) in listOf(PRODUCT to BillingClient.ProductType.SUBS, FOREVER to BillingClient.ProductType.INAPP)) {
+            val q = QueryProductDetailsParams.newBuilder().setProductList(
+                listOf(QueryProductDetailsParams.Product.newBuilder().setProductId(id).setProductType(kind).build()),
+            ).build()
+            client.queryProductDetailsAsync(q) { result, found ->
+                if (result.responseCode != BillingResponseCode.OK) return@queryProductDetailsAsync
+                val product = found.productDetailsList.firstOrNull() ?: return@queryProductDetailsAsync
+                val once = product.oneTimePurchaseOfferDetails
+                val list = if (id == FOREVER) listOfNotNull(once?.let { PlanOffer(FOREVER, it.formattedPrice, it.priceAmountMicros, it.priceCurrencyCode, it.offerToken, product) })
+                else product.subscriptionOfferDetails.orEmpty().filter { it.offerId == null }.mapNotNull { o ->
+                    val phase = o.pricingPhases.pricingPhaseList.lastOrNull() ?: return@mapNotNull null
+                    PlanOffer(o.basePlanId, phase.formattedPrice, phase.priceAmountMicros, phase.priceCurrencyCode, o.offerToken, product)
+                }
+                _offers.update { old -> (old.filter { (it.planId == FOREVER) != (id == FOREVER) } + list).sortedBy { it.micros } }
+            }
         }
     }
 
     fun buy(activity: Activity, offer: PlanOffer) {
         val params = BillingFlowParams.newBuilder().setProductDetailsParamsList(
-            listOf(BillingFlowParams.ProductDetailsParams.newBuilder().setProductDetails(offer.product).setOfferToken(offer.token).build()),
+            listOf(BillingFlowParams.ProductDetailsParams.newBuilder().setProductDetails(offer.product).apply { offer.token?.let { setOfferToken(it) } }.build()),
         ).build()
         val r = client.launchBillingFlow(activity, params)
         _state.value = if (r.responseCode == BillingResponseCode.OK) BuyState.WORKING else BuyState.FAILED
@@ -98,20 +105,25 @@ class BillingManager(
     fun refresh(byUser: Boolean) {
         if (open) return
         if (byUser) _state.value = BuyState.WORKING
-        val p = QueryPurchasesParams.newBuilder().setProductType(BillingClient.ProductType.SUBS).build()
-        client.queryPurchasesAsync(p) { result, list ->
-            if (result.responseCode == BillingResponseCode.OK) scope.launch { handle(list, byUser) }
+        ask(kinds, emptyList(), byUser)
+    }
+    /** Thuê bao và gói trọn đời phải hỏi riêng. Chỉ kết luận khi cả hai câu đều có trả lời. */
+    private fun ask(left: List<String>, got: List<Purchase>, byUser: Boolean) {
+        if (left.isEmpty()) { scope.launch { handle(got, byUser) }; return }
+        client.queryPurchasesAsync(QueryPurchasesParams.newBuilder().setProductType(left.first()).build()) { result, list ->
+            if (result.responseCode == BillingResponseCode.OK) ask(left.drop(1), got + list, byUser)
             else if (byUser) _state.value = BuyState.FAILED
         }
     }
     fun clearState() { _state.value = BuyState.IDLE }
 
     private suspend fun handle(purchases: List<Purchase>, byUser: Boolean) = lock.withLock {
-        val paid = purchases.firstOrNull { it.purchaseState == Purchase.PurchaseState.PURCHASED && PRODUCT in it.products && check.genuine(it.originalJson, it.signature) }
-        val now = paid?.let { Grant(System.currentTimeMillis(), it.isAutoRenewing) }
+        val good = purchases.filter { it.purchaseState == Purchase.PurchaseState.PURCHASED && (PRODUCT in it.products || FOREVER in it.products) && check.genuine(it.originalJson, it.signature) }
+        val paid = good.firstOrNull { FOREVER in it.products } ?: good.firstOrNull()
+        val now = paid?.let { Grant(System.currentTimeMillis(), it.isAutoRenewing, FOREVER in it.products) }
         prefs.saveGrant(now); _grant.value = now
         // Google hoàn tiền sau 3 ngày nếu app không xác nhận đã nhận giao dịch; chưa được thì lần mở app sau làm lại.
-        if (paid != null && !paid.isAcknowledged) client.acknowledgePurchase(AcknowledgePurchaseParams.newBuilder().setPurchaseToken(paid.purchaseToken).build()) { }
+        good.filter { !it.isAcknowledged }.forEach { client.acknowledgePurchase(AcknowledgePurchaseParams.newBuilder().setPurchaseToken(it.purchaseToken).build()) { } }
         when {
             paid != null -> if (byUser) _state.value = BuyState.ACTIVE
             purchases.any { it.purchaseState == Purchase.PurchaseState.PENDING } -> _state.value = BuyState.PENDING

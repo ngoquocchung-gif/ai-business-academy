@@ -1,3 +1,3 @@
 -keepattributes *Annotation*, InnerClasses
--keepclassmembers class com.ngoquocchung.aibusinessacademy.core.** { *** Companion; }
--keepclasseswithmembers class com.ngoquocchung.aibusinessacademy.core.** { kotlinx.serialization.KSerializer serializer(...); }
+-keepclassmembers class com.ngoquocchung.aikinhdoanhbanhang.core.** { *** Companion; }
+-keepclasseswithmembers class com.ngoquocchung.aikinhdoanhbanhang.core.** { kotlinx.serialization.KSerializer serializer(...); }

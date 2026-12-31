@@ -1,4 +1,4 @@
-package com.ngoquocchung.aibusinessacademy.ui
+package com.ngoquocchung.aikinhdoanhbanhang.ui
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -46,14 +46,14 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.material3.AlertDialog
-import com.ngoquocchung.aibusinessacademy.BuildConfig
-import com.ngoquocchung.aibusinessacademy.core.AccessPolicy
-import com.ngoquocchung.aibusinessacademy.core.Habit
-import com.ngoquocchung.aibusinessacademy.core.LessonMeta
-import com.ngoquocchung.aibusinessacademy.core.PromptEngine
-import com.ngoquocchung.aibusinessacademy.core.PromptLibrary
-import com.ngoquocchung.aibusinessacademy.data.JournalRow
-import com.ngoquocchung.aibusinessacademy.data.ScheduleRow
+import com.ngoquocchung.aikinhdoanhbanhang.BuildConfig
+import com.ngoquocchung.aikinhdoanhbanhang.core.AccessPolicy
+import com.ngoquocchung.aikinhdoanhbanhang.core.Habit
+import com.ngoquocchung.aikinhdoanhbanhang.core.LessonMeta
+import com.ngoquocchung.aikinhdoanhbanhang.core.PromptEngine
+import com.ngoquocchung.aikinhdoanhbanhang.core.PromptLibrary
+import com.ngoquocchung.aikinhdoanhbanhang.data.JournalRow
+import com.ngoquocchung.aikinhdoanhbanhang.data.ScheduleRow
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 
@@ -66,7 +66,7 @@ fun HomeScreen(u: Ui, vm: MainViewModel, go: Go) = LazyColumn(Modifier.fillMaxSi
     item {
         val d = LocalDate.ofEpochDay(u.today)
         Head("Hôm nay của shop", "${weekday[d.dayOfWeek.value - 1]} ${dayText(u.today)}, ngành ${u.industry.name.lowercase()}") {
-            Row(Modifier.clip(Pill).background(hue.tip).padding(horizontal = 12.dp, vertical = 7.dp), Arrangement.spacedBy(5.dp), Alignment.CenterVertically) {
+            if (u.streak > 0) Row(Modifier.padding(start = 10.dp).clip(Pill).background(hue.tip).padding(horizontal = 12.dp, vertical = 7.dp), Arrangement.spacedBy(5.dp), Alignment.CenterVertically) {
                 Ico("flame", hue.tones[2].second, box = 18.dp); T("${u.streak} ngày", style = type.labelMedium)
             }
         }
@@ -296,7 +296,7 @@ fun PromptButtons(text: String, tool: String) {
 fun ProductFields(u: Ui, vm: MainViewModel) {
     // Giữ chữ đang gõ tại chỗ, lưu xuống máy sau mỗi thay đổi.
     var p by remember(u.profile.industry) { mutableStateOf(u.profile) }
-    fun set(n: com.ngoquocchung.aibusinessacademy.core.Profile) { p = n; vm.saveProfile(n) }
+    fun set(n: com.ngoquocchung.aikinhdoanhbanhang.core.Profile) { p = n; vm.saveProfile(n) }
     val i = u.industry
     Field("Sản phẩm", p.product, i.products.first()) { set(p.copy(product = it)) }
     Field("Giá bán", p.price, i.price) { set(p.copy(price = it)) }
@@ -438,15 +438,15 @@ fun ProfileScreen(u: Ui, vm: MainViewModel, go: Go, askNotify: (() -> Unit) -> U
         }
         item {
             Column(Modifier.padding(horizontal = 20.dp), Arrangement.spacedBy(28.dp)) {
-                Card { Row { listOf("${u.xp}" to "điểm kinh nghiệm", "${u.streak}" to "ngày học liền", "${u.done.size}" to "bài đã xong").forEach { (a, b) -> Column(Modifier.weight(1f)) { T(a, style = type.headlineMedium); T(b, style = type.bodySmall, color = hue.muted) } } } }
-                if (u.grant == null) Banner("Bạn đang dùng gói miễn phí", "Xem PRO có gì cho ngành ${u.industry.name.lowercase()}", "star") { go("pro") }
-                else Card(color = hue.good) { T("PRO đang mở", style = type.titleMedium); T(if (u.grant.renews) "Google Play tự gia hạn cho đến khi bạn hủy." else "Bạn đã hủy gia hạn. PRO vẫn mở đến hết kỳ đã trả.") }
+                Card { Row { listOf("${u.xp}" to "điểm", "${u.streak}" to "ngày học liền", "${u.done.size}" to "bài đã xong").forEach { (a, b) -> Column(Modifier.weight(1f)) { T(a, style = type.headlineMedium); T(b, style = type.bodySmall, color = hue.muted) } } } }
+                if (u.grant == null) Banner("Gói miễn phí", "Xem PRO có gì cho ngành ${u.industry.name.lowercase()}", "star") { go("pro") }
+                else Card(color = hue.good) { T("PRO đang mở", style = type.titleMedium); T(if (u.grant.forever) "Gói trọn đời, không cần gia hạn." else if (u.grant.renews) "Google Play tự gia hạn cho đến khi bạn hủy." else "Bạn đã hủy gia hạn. PRO vẫn mở đến hết kỳ đã trả.") }
                 Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                     val badges = Habit.badges(u.done, u.days.map { it.day }, u.journal.size)
                     H2("Biển hiệu"); T("Đã treo ${badges.count { it.earned }}/${badges.size}", color = hue.muted)
                     Row(Modifier.horizontalScroll(rememberScrollState()), Arrangement.spacedBy(10.dp)) {
                         badges.sortedByDescending { it.earned }.forEach { b ->
-                            Column(Modifier.width(118.dp).heightIn(min = 138.dp).clip(R20).background(if (b.earned) hue.hero else hue.card).border(1.dp, if (b.earned) hue.hero else hue.line, R20).padding(14.dp), Arrangement.spacedBy(4.dp)) {
+                            Column(Modifier.width(136.dp).heightIn(min = 138.dp).clip(R20).background(if (b.earned) hue.hero else hue.card).border(1.dp, if (b.earned) hue.hero else hue.line, R20).padding(14.dp), Arrangement.spacedBy(4.dp)) {
                                 Ico(b.icon, if (b.earned) Mango else hue.shade, Modifier.padding(bottom = 10.dp), 30.dp)
                                 T(b.name, style = type.titleMedium, color = if (b.earned) Color.White else hue.ink); T(if (b.earned) "Đã treo" else b.how, style = type.labelSmall, color = if (b.earned) OnHero else hue.muted)
                             }

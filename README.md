@@ -1,6 +1,6 @@
 # AI Kinh Doanh Bán Hàng
 
-App Android dạy người Việt dùng AI để kinh doanh: 5 bài miễn phí, 395 bài PRO, 2.000 mẫu prompt, thuê bao qua Google Play.
+App Android dạy người Việt dùng AI để kinh doanh: 5 bài miễn phí, 395 bài PRO, 2.000 mẫu prompt, bán gói tháng, năm và trọn đời qua Google Play.
 
 - Tải APK dùng thử: tab **Actions**, mở lần build mới nhất, mục **Artifacts**.
 - Kiến trúc và tiến độ: [docs/KIEN_TRUC.md](docs/KIEN_TRUC.md), [docs/TIEN_DO.md](docs/TIEN_DO.md)

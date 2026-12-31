@@ -8,7 +8,11 @@ Khi chưa làm các bước này, app vẫn chạy 5 bài miễn phí. Màn hìn
 GitHub > Settings > Secrets and variables > Actions, thêm: `KEYSTORE_BASE64` (`base64 -w0 release.jks`), `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD`. Giữ bản sao `release.jks` ở nơi an toàn.
 
 ## 2. Google Play Billing
-Play Console > Kiếm tiền > Gói thuê bao: tạo sản phẩm mã `pro`, hai gói cơ bản tự gia hạn `pro-thang` (đề xuất 69.000đ) và `pro-nam` (đề xuất 399.000đ).
+Play Console > Kiếm tiền > Gói thuê bao: tạo sản phẩm mã `pro`, hai gói cơ bản tự gia hạn `pro-thang` (199.000đ) và `pro-nam` (999.000đ).
+
+Play Console > Kiếm tiền > Sản phẩm mua một lần: tạo sản phẩm mã `pro_tron_doi` (1.990.000đ).
+
+Đây là giá khách trả, đã gồm thuế. Kiểm tra lại giá hiển thị cho Việt Nam trong Play Console trước khi bật bán. App tự lấy giá từ Google Play, đổi giá không cần sửa app.
 
 Nên làm thêm: Play Console > Kiếm tiền > Thiết lập kiếm tiền, chép khóa giấy phép (khóa công khai) vào `academy.playLicenseKey` trong `gradle.properties`. App sẽ từ chối giao dịch giả chữ ký.
 

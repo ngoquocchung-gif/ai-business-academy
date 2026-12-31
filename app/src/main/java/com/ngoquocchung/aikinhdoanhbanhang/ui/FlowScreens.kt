@@ -1,4 +1,4 @@
-package com.ngoquocchung.aibusinessacademy.ui
+package com.ngoquocchung.aikinhdoanhbanhang.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -45,18 +45,18 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.foundation.layout.navigationBarsPadding
-import com.ngoquocchung.aibusinessacademy.billing.BillingManager
-import com.ngoquocchung.aibusinessacademy.billing.BuyState
-import com.ngoquocchung.aibusinessacademy.billing.PlanOffer
-import com.ngoquocchung.aibusinessacademy.core.AccessPolicy
-import com.ngoquocchung.aibusinessacademy.core.Lesson
+import com.ngoquocchung.aikinhdoanhbanhang.billing.BillingManager
+import com.ngoquocchung.aikinhdoanhbanhang.billing.BuyState
+import com.ngoquocchung.aikinhdoanhbanhang.billing.PlanOffer
+import com.ngoquocchung.aikinhdoanhbanhang.core.AccessPolicy
+import com.ngoquocchung.aikinhdoanhbanhang.core.Lesson
 
 private val platforms = listOf("Facebook", "TikTok Shop", "Shopee", "Zalo", "Tiếp thị liên kết", "Cửa hàng tại chỗ")
 private val levels = listOf("Chưa dùng bao giờ", "Có thử vài lần", "Dùng hằng tuần", "Dùng hằng ngày")
 private val goals = listOf("Viết bài nhanh hơn", "Có đơn đều hơn", "Ảnh, video đẹp hơn", "Trả lời khách nhanh", "Bớt việc lặp lại", "Bắt đầu kinh doanh")
 
 @Composable
-fun SetupScreen(u: Ui, first: Boolean, save: (com.ngoquocchung.aibusinessacademy.core.Profile) -> Unit, close: () -> Unit) {
+fun SetupScreen(u: Ui, first: Boolean, save: (com.ngoquocchung.aikinhdoanhbanhang.core.Profile) -> Unit, close: () -> Unit) {
     var n by rememberSaveable { mutableIntStateOf(0) }
     var p by remember { mutableStateOf(u.profile) }
     val ind = u.industries.firstOrNull { it.id == p.industry } ?: u.industries.last()
@@ -184,7 +184,7 @@ fun LockedScreen(u: Ui, id: String, go: Go, close: () -> Unit) {
 @Composable
 fun ProScreen(u: Ui, offers: List<PlanOffer>, state: BuyState, buy: (PlanOffer) -> Unit, go: Go, close: () -> Unit, clear: () -> Unit) {
     if (state == BuyState.PENDING) { Notice("wait", "Đang chờ Google Play xác nhận", "PRO sẽ tự mở khi thanh toán xong. Bạn có thể học tiếp bài miễn phí.", "Nếu bạn trả tiền tại cửa hàng hoặc qua ngân hàng, việc xác nhận có thể mất thêm thời gian. Đừng đăng ký lần hai.", "Học tiếp trong lúc chờ", { clear(); close() }, "Kiểm tra lại", { go("restore") }); return }
-    if (u.grant != null) { Notice("open", "PRO đã mở trên máy này", "Bạn học được cả 400 bài, dùng đủ 2.000 mẫu prompt và không thấy quảng cáo.", "Quản lý hoặc hủy thuê bao trong Google Play lúc nào cũng được.", "Vào học viện", { clear(); go("academy") }, "Đóng", { clear(); close() }); return }
+    if (u.grant != null) { Notice("open", "PRO đã mở trên máy này", "Bạn học được cả 400 bài, dùng đủ 2.000 mẫu prompt và không thấy quảng cáo.", if (u.grant.forever) "Gói trọn đời: bạn đã trả một lần, không gia hạn." else "Quản lý hoặc hủy thuê bao trong Google Play lúc nào cũng được.", "Vào học viện", { clear(); go("academy") }, "Đóng", { clear(); close() }); return }
     var pick by rememberSaveable { mutableStateOf(BillingManager.YEARLY) }
     val chosen = offers.firstOrNull { it.planId == pick } ?: offers.firstOrNull()
     Column(Modifier.fillMaxSize().background(hue.bg)) {
@@ -209,7 +209,7 @@ fun ProScreen(u: Ui, offers: List<PlanOffer>, state: BuyState, buy: (PlanOffer) 
                         val less = if (year && monthly != null && monthly.currency == o.currency) (monthly.micros * 12 - o.micros) / 1_000_000 else 0
                         Row(Modifier.fillMaxWidth().clip(R20).background(if (on) hue.good else hue.card).border(if (on) 2.dp else 1.dp, if (on) hue.accent else hue.line, R20).selectable(on, role = Role.RadioButton) { pick = o.planId }.padding(18.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
                             Box(Modifier.size(24.dp).clip(Pill).background(if (on) hue.accent else Color.Transparent).border(1.5.dp, if (on) hue.accent else hue.muted, Pill), contentAlignment = Alignment.Center) { if (on) Ico("tick", hue.onAccent, box = 13.dp) }
-                            Column(Modifier.weight(1f)) { T(if (year) "Gói năm" else "Gói tháng", style = type.titleMedium); T(if (less > 0) "Ít hơn ${"%,d".format(java.util.Locale.GERMANY, less)} ${if (o.currency == "VND") "đ" else o.currency} so với trả 12 tháng" else if (year) "Trả một lần mỗi năm" else "Trả từng tháng", style = type.bodySmall, color = hue.muted) }
+                            Column(Modifier.weight(1f)) { T(planName(o), style = type.titleMedium); T(if (o.planId == BillingManager.FOREVER) "Trả một lần, dùng mãi" else if (less > 0) "Ít hơn ${"%,d".format(java.util.Locale.GERMANY, less)} ${if (o.currency == "VND") "đ" else o.currency} so với trả 12 tháng" else if (year) "Trả một lần mỗi năm" else "Trả từng tháng", style = type.bodySmall, color = hue.muted) }
                             T(o.price, style = type.titleLarge)
                         }
                     }
@@ -228,7 +228,8 @@ fun ProScreen(u: Ui, offers: List<PlanOffer>, state: BuyState, buy: (PlanOffer) 
                     T("Tên của cả 400 bài nằm sẵn trong Học viện. Xem trước rồi hãy quyết định.", style = type.bodySmall, color = hue.muted)
                 }
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    if (chosen != null) {
+                    if (chosen?.planId == BillingManager.FOREVER) T("Trả một lần ${chosen.price}, không tự gia hạn. Dùng được trên các máy đăng nhập cùng tài khoản Google Play.", style = type.bodySmall, color = hue.muted)
+                    else if (chosen != null) {
                         T("Google Play tự động gia hạn ${chosen.price} mỗi ${if (chosen.planId == BillingManager.YEARLY) "năm" else "tháng"} cho đến khi bạn hủy.", style = type.bodySmall, color = hue.muted)
                         T("Hủy lúc nào cũng được trong Google Play, mục Thanh toán và gói thuê bao. Hủy rồi vẫn học PRO đến hết kỳ đã trả.", style = type.bodySmall, color = hue.muted)
                     }
@@ -237,11 +238,13 @@ fun ProScreen(u: Ui, offers: List<PlanOffer>, state: BuyState, buy: (PlanOffer) 
             }
         }
         Foot {
-            if (chosen != null) Main(if (state == BuyState.WORKING) "Đang xử lý..." else "Đăng ký ${if (chosen.planId == BillingManager.YEARLY) "gói năm" else "gói tháng"} ${chosen.price}", enabled = state != BuyState.WORKING) { buy(chosen) }
+            if (chosen != null) Main(if (state == BuyState.WORKING) "Đang xử lý..." else "${if (chosen.planId == BillingManager.FOREVER) "Mua" else "Đăng ký"} ${planName(chosen).lowercase()} ${chosen.price}", enabled = state != BuyState.WORKING) { buy(chosen) }
             Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween) { Quiet("Khôi phục gói đã mua") { go("restore") }; Quiet("Để sau", onClick = close) }
         }
     }
 }
+
+private fun planName(o: PlanOffer) = when (o.planId) { BillingManager.YEARLY -> "Gói năm"; BillingManager.FOREVER -> "Gói trọn đời"; else -> "Gói tháng" }
 
 @Composable
 private fun Compare(what: String, free: String, pro: String, head: Boolean = false, last: Boolean = false) = Column {
@@ -256,7 +259,7 @@ fun RestoreScreen(u: Ui, state: BuyState, retry: () -> Unit, go: Go, close: () -
     LaunchedEffect(Unit) { if (u.grant == null) retry() }
     when {
         u.grant == null && (state == BuyState.WORKING || state == BuyState.IDLE) -> Box(Modifier.fillMaxSize().background(hue.bg), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
-        u.grant != null -> Notice("open", "PRO đã mở trên máy này", "Tiến độ và nhật ký trên máy vẫn giữ nguyên.", "Quản lý hoặc hủy thuê bao trong Google Play.", "Vào học viện", { go("academy") }, "Đóng", close)
+        u.grant != null -> Notice("open", "PRO đã mở trên máy này", "Tiến độ và nhật ký trên máy vẫn giữ nguyên.", if (u.grant.forever) "Gói trọn đời: bạn đã trả một lần, không gia hạn." else "Quản lý hoặc hủy thuê bao trong Google Play.", "Vào học viện", { go("academy") }, "Đóng", close)
         state == BuyState.PENDING -> Notice("wait", "Google Play vẫn đang chờ thanh toán", "PRO sẽ tự mở khi thanh toán xong.", "Đừng đăng ký lần hai.", "Đóng", close, "Kiểm tra lại", retry)
         state == BuyState.FAILED -> Notice("wifi", "Chưa kiểm tra được gói đã mua", "Kiểm tra mạng và tài khoản Google Play trên máy.", "Gói của bạn không mất. App chỉ cần hỏi lại Google Play.", "Thử lại", retry, "Đóng", close)
         else -> Notice("shut", "Không thấy gói PRO đang hoạt động", "Kiểm tra Google Play có đang dùng đúng tài khoản đã mua không.", "Nếu gói đã hết hạn, tiến độ và nhật ký của bạn vẫn còn nguyên.", "Xem gói PRO", { go("pro") }, "Đóng", close)
@@ -290,7 +293,7 @@ val privacy = listOf(
 val terms = listOf(
     "App dùng để học" to "Nội dung giúp bạn học cách dùng AI trong bán hàng. Kết quả tùy sản phẩm và cách bạn áp dụng. App không cam kết doanh thu.",
     "Bạn kiểm tra trước khi đăng" to "AI có thể viết sai. Bạn chịu trách nhiệm về giá, thông tin sản phẩm và quảng cáo của mình, nhất là mỹ phẩm, thực phẩm và bất động sản.",
-    "Gói PRO" to "Thuê bao tự gia hạn qua Google Play cho đến khi bạn hủy. Hủy rồi vẫn dùng đến hết kỳ đã trả. Hoàn tiền theo chính sách của Google Play.",
+    "Gói PRO" to "Gói tháng và gói năm tự gia hạn qua Google Play cho đến khi bạn hủy. Hủy rồi vẫn dùng đến hết kỳ đã trả. Gói trọn đời trả một lần, không gia hạn, dùng được chừng nào app còn hoạt động. Hoàn tiền theo chính sách của Google Play.",
     "Nội dung" to "Bạn dùng các mẫu prompt cho việc kinh doanh của mình. Không sao chép bài học để bán lại hoặc phát tán.",
     "Công cụ bên ngoài" to "ChatGPT, Claude, Gemini, Canva và CapCut thuộc các công ty khác, có điều khoản và phí riêng. App không liên kết với họ.",
 )

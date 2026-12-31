@@ -14,11 +14,11 @@ val testAppId = "ca-app-pub-3940256099942544~3347511713"
 val testInterstitial = "ca-app-pub-3940256099942544/1033173712"
 
 android {
-    namespace = "com.ngoquocchung.aibusinessacademy"
+    namespace = "com.ngoquocchung.aikinhdoanhbanhang"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.ngoquocchung.aibusinessacademy"
+        applicationId = "com.ngoquocchung.aikinhdoanhbanhang"
         minSdk = 26
         targetSdk = 36
         versionCode = (System.getenv("VERSION_CODE") ?: "1").toInt()

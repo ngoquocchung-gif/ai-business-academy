@@ -1,4 +1,4 @@
-package com.ngoquocchung.aibusinessacademy.data
+package com.ngoquocchung.aikinhdoanhbanhang.data
 
 import android.content.Context
 import androidx.room.Dao
@@ -11,8 +11,6 @@ import androidx.room.Query
 import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.Transaction
-import androidx.room.migration.Migration
-import androidx.sqlite.db.SupportSQLiteDatabase
 import kotlinx.coroutines.flow.Flow
 
 @Entity(tableName = "progress")
@@ -66,13 +64,11 @@ interface AcademyDao {
 
 @Database(
     entities = [ProgressRow::class, JournalRow::class, ScheduleRow::class, FavoriteRow::class, DayRow::class, TaskRow::class],
-    version = 2, exportSchema = true,
+    version = 1, exportSchema = true,
 )
 abstract class AcademyDb : RoomDatabase() {
     abstract fun dao(): AcademyDao
     companion object {
-        fun open(context: Context): AcademyDb = Room.databaseBuilder(context, AcademyDb::class.java, "academy.db").addMigrations(noEvents).build()
-        /** Bản đầu có bảng số liệu gửi máy chủ; nay không còn máy chủ. */
-        private val noEvents = object : Migration(1, 2) { override fun migrate(db: SupportSQLiteDatabase) = db.execSQL("DROP TABLE IF EXISTS event") }
+        fun open(context: Context): AcademyDb = Room.databaseBuilder(context, AcademyDb::class.java, "academy.db").build()
     }
 }

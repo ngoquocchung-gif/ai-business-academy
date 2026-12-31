@@ -1,4 +1,4 @@
-package com.ngoquocchung.aibusinessacademy.core
+package com.ngoquocchung.aikinhdoanhbanhang.core
 
 import java.security.KeyFactory
 import java.security.PublicKey
@@ -7,7 +7,7 @@ import java.security.spec.X509EncodedKeySpec
 import java.util.Base64
 
 /** Quyền PRO trên máy này. [checkedAt] là lúc gần nhất Google Play xác nhận, tính bằng mili giây. */
-data class Grant(val checkedAt: Long, val renews: Boolean)
+data class Grant(val checkedAt: Long, val renews: Boolean, val forever: Boolean = false)
 
 object AccessPolicy {
     const val FREE_LESSONS = 5
@@ -18,8 +18,8 @@ object AccessPolicy {
     fun canOpen(lessonId: String, grant: Grant?): Boolean = lessonId in freeIds || grant != null
     fun showAds(grant: Grant?): Boolean = grant == null
 
-    /** Không hỏi được Google Play thì lần xác nhận cũ còn giá trị 7 ngày. Chỉnh đồng hồ lùi lại thì phải hỏi lại. */
-    fun remembered(grant: Grant?, now: Long): Grant? = grant?.takeIf { now >= it.checkedAt && now - it.checkedAt < OFFLINE_MS }
+    /** Không hỏi được Google Play thì lần xác nhận cũ còn giá trị 7 ngày; gói trọn đời thì không hết. Chỉnh đồng hồ lùi lại thì phải hỏi lại. */
+    fun remembered(grant: Grant?, now: Long): Grant? = grant?.takeIf { it.forever || (now >= it.checkedAt && now - it.checkedAt < OFFLINE_MS) }
 }
 
 /** Kiểm tra chữ ký của Google trên giao dịch. Chưa điền khóa giấy phép trong Play Console thì bỏ qua bước này. */

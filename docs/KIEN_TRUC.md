@@ -14,10 +14,10 @@ Kotlin, Jetpack Compose, Material 3, MVVM, một module `app`. Không có máy c
 
 ## Khóa bài PRO
 1. Mã 5 bài miễn phí ghi cố định trong `AccessPolicy`.
-2. App hỏi Google Play Billing ngay trên máy xem tài khoản có thuê bao `pro` không, mỗi lần mở app và khi bấm Khôi phục.
+2. App hỏi Google Play Billing ngay trên máy xem tài khoản có thuê bao `pro` hoặc gói trọn đời `pro_tron_doi` không, mỗi lần mở app và khi bấm Khôi phục.
 3. Có khóa giấy phép (`academy.playLicenseKey`) thì app kiểm tra thêm chữ ký của Google trên giao dịch.
-4. Không hỏi được Google Play (mất mạng) thì lần xác nhận gần nhất còn giá trị 7 ngày.
-5. Deep link `aibusinessacademy://lesson/{id}` vẫn đi qua bước kiểm tra này.
+4. Không hỏi được Google Play (mất mạng) thì lần xác nhận gần nhất còn giá trị 7 ngày; gói trọn đời không hết hạn.
+5. Deep link `aikinhdoanhbanhang://lesson/{id}` vẫn đi qua bước kiểm tra này.
 
 Giới hạn đã chấp nhận: người rành kỹ thuật có thể bẻ khóa app hoặc lấy bài PRO ra khỏi APK, vì không có máy chủ xác minh.
 

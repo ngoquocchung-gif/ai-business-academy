@@ -1,4 +1,4 @@
-package com.ngoquocchung.aibusinessacademy.work
+package com.ngoquocchung.aikinhdoanhbanhang.work
 
 import android.Manifest
 import android.app.NotificationChannel
@@ -16,9 +16,9 @@ import androidx.work.ExistingPeriodicWorkPolicy
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
 import androidx.work.WorkerParameters
-import com.ngoquocchung.aibusinessacademy.AcademyApp
-import com.ngoquocchung.aibusinessacademy.MainActivity
-import com.ngoquocchung.aibusinessacademy.R
+import com.ngoquocchung.aikinhdoanhbanhang.AcademyApp
+import com.ngoquocchung.aikinhdoanhbanhang.MainActivity
+import com.ngoquocchung.aikinhdoanhbanhang.R
 import java.time.Duration
 import java.time.LocalDate
 import java.time.LocalDateTime

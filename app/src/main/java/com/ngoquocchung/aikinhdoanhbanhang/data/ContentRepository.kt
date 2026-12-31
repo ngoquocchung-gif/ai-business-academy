@@ -1,12 +1,12 @@
-package com.ngoquocchung.aibusinessacademy.data
+package com.ngoquocchung.aikinhdoanhbanhang.data
 
 import android.content.Context
-import com.ngoquocchung.aibusinessacademy.core.AccessPolicy
-import com.ngoquocchung.aibusinessacademy.core.Catalog
-import com.ngoquocchung.aibusinessacademy.core.Grant
-import com.ngoquocchung.aibusinessacademy.core.Industry
-import com.ngoquocchung.aibusinessacademy.core.Lesson
-import com.ngoquocchung.aibusinessacademy.core.PromptPack
+import com.ngoquocchung.aikinhdoanhbanhang.core.AccessPolicy
+import com.ngoquocchung.aikinhdoanhbanhang.core.Catalog
+import com.ngoquocchung.aikinhdoanhbanhang.core.Grant
+import com.ngoquocchung.aikinhdoanhbanhang.core.Industry
+import com.ngoquocchung.aikinhdoanhbanhang.core.Lesson
+import com.ngoquocchung.aikinhdoanhbanhang.core.PromptPack
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.builtins.ListSerializer
