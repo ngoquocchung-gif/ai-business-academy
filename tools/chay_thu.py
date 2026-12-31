@@ -19,6 +19,10 @@ def nodes():
     return []
 def shot(name):
     global n; n += 1; time.sleep(.8)
+    import base64
+    b = base64.b64encode(adb('exec-out', 'screencap', '-p', raw=True)).decode(); t = f"{'b' if os.environ.get('DUOI') else 'a'}{n:02d}_{name}"
+    for i in range(0, len(b), 6000): print('ANH', t, b[i:i+6000], flush=True)
+    return
     open(f"{OUT}/{'b' if os.environ.get('DUOI') else 'a'}{n:02d}_{name}.png", 'wb').write(adb('exec-out', 'screencap', '-p', raw=True))
 def alive():
     log = adb('logcat', '-d', '-b', 'crash')
