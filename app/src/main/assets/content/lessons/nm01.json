@@ -1,0 +1,103 @@
+{
+ "id": "nm01",
+ "version": 1,
+ "courseId": "nhap_mon",
+ "order": 1,
+ "title": "Tạo bài bán hàng Facebook bằng AI",
+ "goal": "Viết được một bài đăng cho đúng món hàng của bạn",
+ "outcome": "Bài đăng Facebook",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": true,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết bài bán hàng Facebook trong 10 phút",
+   "body": "Học xong bạn có một bài đăng dùng được ngay. Đây là một kết quả mẫu:",
+   "example": "{cau_mo_dau}\n\n{san_pham}, {uu_diem}. Giá {gia}.\n\n{loi_moi}"
+  },
+  {
+   "type": "guide",
+   "title": "Ba phần của một bài khiến khách nhắn tin",
+   "body": "Bạn sẽ yêu cầu AI viết đủ ba phần này.",
+   "bullets": [
+    "Câu đầu nói đúng tình huống khách đang gặp. Người lướt Facebook chỉ thấy vài dòng đầu.",
+    "Thân bài trả lời “món này giúp gì cho tôi”, kèm giá và chi tiết thật.",
+    "Câu cuối cho khách một việc dễ làm, ví dụ nhắn số đo hoặc địa chỉ."
+   ]
+  },
+  {
+   "type": "form",
+   "title": "Cho AI biết bạn bán gì",
+   "body": "AI viết hay hay dở phụ thuộc phần này. Chỉ điền điều có thật.",
+   "tip": "{meo_uu_diem}"
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt đã ghép xong",
+   "body": "Phần tô vàng là thông tin của bạn. Sao chép, dán vào ChatGPT rồi gửi.",
+   "template": "Bạn là người viết bài bán hàng Facebook cho shop nhỏ ở Việt Nam. Viết một bài khoảng 100 chữ cho {san_pham}, giá {gia}. Người đọc là {khach}. Ưu điểm có thật: {uu_diem}.\n\nHãy đưa tôi:\n1. Ba câu mở đầu khác nhau, mỗi câu dưới 15 chữ, nói đúng một tình huống khách hay gặp.\n2. Thân bài nói lợi ích cho người dùng, không liệt kê khô khan.\n3. Một lời mời khách nhắn tin, kèm thông tin khách cần gửi.\n\nChỉ dùng thông tin tôi đã cung cấp. Thiếu gì thì hỏi lại tôi.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Chọn câu mở đầu hợp khách của bạn",
+   "body": "Giả sử AI trả về 3 câu này. Câu nào khiến {khach} dừng lại đọc?",
+   "options": [
+    {
+     "text": "{cau_mo_dau}",
+     "ok": true,
+     "why": "Câu này nói đúng cảnh khách hay gặp, đọc là thấy mình trong đó."
+    },
+    {
+     "text": "Hàng đẹp, chất lượng, giá tốt đây cả nhà ơi!",
+     "ok": false,
+     "why": "Shop nào cũng nói được câu này. Khách chưa biết bạn bán gì, cho ai."
+    },
+    {
+     "text": "Chỉ còn hôm nay, không mua là tiếc!",
+     "ok": false,
+     "why": "Hối thúc khi không có đợt giảm thật sẽ làm mất lòng tin."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "title": "AI viết thêm câu “Bán chạy số 1 Việt Nam”. Bạn làm gì?",
+   "options": [
+    {
+     "text": "Giữ nguyên, nghe hấp dẫn",
+     "ok": false,
+     "why": "Không có số liệu chứng minh thì đây là quảng cáo sai sự thật."
+    },
+    {
+     "text": "Xóa đi, thay bằng ưu điểm có thật",
+     "ok": true,
+     "why": "Khách tin điều kiểm tra được, như chất liệu, số đo, ảnh thật."
+    },
+    {
+     "text": "Đổi thành “hàng đầu Việt Nam”",
+     "ok": false,
+     "why": "“Hàng đầu” vẫn là lời khẳng định cần bằng chứng."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Dán bài của bạn vào đây",
+   "body": "Bài tập: chọn một câu mở đầu, sửa lại ít nhất một chỗ theo giọng của bạn, rồi lưu bài.",
+   "saveTitle": "Bài Facebook: {san_pham}"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó, đừng viết lại từ đầu.",
+   "bullets": [
+    "Câu đầu nói đúng tình huống của khách",
+    "Giá và chi tiết đúng với hàng thật",
+    "Không có lời hứa quá mức",
+    "Cuối bài có một việc rõ ràng để khách làm"
+   ]
+  }
+ ]
+}

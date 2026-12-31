@@ -1,0 +1,117 @@
+{
+ "id": "nm04",
+ "version": 1,
+ "courseId": "nhap_mon",
+ "order": 4,
+ "title": "Dùng AI hỗ trợ chốt đơn",
+ "goal": "Trả lời 5 kiểu khách lịch sự, không gây áp lực",
+ "outcome": "Mẫu trả lời khách",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": true,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Khách nhắn, bạn trả lời sao?",
+   "body": "Bạn sẽ thử 5 tình huống hay gặp, rồi dùng AI viết câu trả lời theo giọng của shop."
+  },
+  {
+   "type": "chat",
+   "title": "Chọn câu bạn sẽ gửi",
+   "chats": [
+    {
+     "name": "Chê đắt",
+     "message": "Sao giá {gia} lận, đắt thế shop?",
+     "good": "Dạ em hiểu ạ. Bên em {uu_diem}. Anh chị cần xem ảnh chụp gần em gửi ngay, hoặc em gợi ý loại giá mềm hơn ạ.",
+     "bad": "Tiền nào của nấy ạ, rẻ thì mua chỗ khác.",
+     "whyGood": "Bạn ghi nhận băn khoăn, đưa lý do kiểm tra được và mở thêm lựa chọn.",
+     "whyBad": "Câu này làm khách thấy bị coi thường và rời đi."
+    },
+    {
+     "name": "Phân vân",
+     "message": "{lo_ngai}",
+     "good": "{giai_lo_ngai}",
+     "bad": "Chốt luôn đi ạ, còn đúng một suất thôi!",
+     "whyGood": "Bạn giải quyết đúng nỗi lo của khách trước khi nói chuyện mua.",
+     "whyBad": "Nếu vẫn còn hàng thì đây là nói sai để ép khách."
+    },
+    {
+     "name": "So sánh giá",
+     "message": "Bên kia bán rẻ hơn nè.",
+     "good": "Dạ có thể khác nhau về {tieu_chi_so} ạ. Anh chị so giúp em mấy điểm đó, nếu giống hệt thì mình chọn bên kia cũng hợp lý.",
+     "bad": "Bên đó hàng dỏm đấy, cẩn thận ạ.",
+     "whyGood": "Bạn đưa tiêu chí để khách tự so, nghe đáng tin hơn.",
+     "whyBad": "Nói xấu bên khác khi không có bằng chứng dễ gây rắc rối cho bạn."
+    },
+    {
+     "name": "Hỏi rồi im",
+     "message": "Còn hàng không shop? (đã xem, 2 ngày trước)",
+     "good": "Chào anh chị, {san_pham} vẫn còn ạ. Mình cần thêm thông tin gì em gửi. Nếu chưa cần thì em không nhắn thêm ạ.",
+     "bad": "Alo? Có mua không ạ? Sao không trả lời?",
+     "whyGood": "Bạn nhắc một lần, có ích và cho khách lối từ chối.",
+     "whyBad": "Nhắn dồn khiến khách chặn shop."
+    },
+    {
+     "name": "Nhờ tư vấn",
+     "message": "{hoi_tu_van}",
+     "good": "{tu_van_tot}",
+     "bad": "{tu_van_te}",
+     "whyGood": "Bạn dựa vào thông tin thật và hỏi thêm một câu để tư vấn đúng.",
+     "whyBad": "{vi_sao_tu_van}"
+    }
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho từng tình huống",
+   "body": "Chọn tình huống, sao chép rồi dán vào ChatGPT. Xóa tên và số điện thoại của khách trước khi dán.",
+   "template": "Bạn là nhân viên tư vấn của một shop nhỏ bán {san_pham}, giá {gia}. Thông tin có thật: {uu_diem}.\n\nKhách nhắn: “{tinh_huong}”\n\nViết 3 câu trả lời, mỗi câu tối đa 3 dòng. Ghi nhận ý khách trước rồi mới tư vấn, kết thúc bằng một câu hỏi dễ trả lời. Không nói xấu shop khác, không tạo khan hiếm giả, không hứa điều tôi chưa cung cấp.",
+   "tool": "chatgpt",
+   "bullets": [
+    "Chê đắt",
+    "Phân vân",
+    "So sánh giá",
+    "Hỏi rồi im",
+    "Nhờ tư vấn"
+   ]
+  },
+  {
+   "type": "choice",
+   "title": "Có nên gửi thẳng câu trả lời của AI cho khách?",
+   "options": [
+    {
+     "text": "Có, cho nhanh",
+     "ok": false,
+     "why": "AI có thể nói sai giá, tồn kho hoặc chính sách của shop."
+    },
+    {
+     "text": "Đọc lại giá, tồn kho, chính sách rồi mới gửi",
+     "ok": true,
+     "why": "Mất 10 giây kiểm tra còn hơn phải xin lỗi khách."
+    },
+    {
+     "text": "Để AI tự nhắn với khách",
+     "ok": false,
+     "why": "Chưa kiểm soát được nội dung thì chưa nên để tự động trả lời."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Lưu 3 câu trả lời bạn ưng nhất",
+   "body": "Bài tập: tìm một tin nhắn thật bạn từng thấy khó, nhờ AI viết lại câu trả lời rồi lưu ở đây.",
+   "saveTitle": "Mẫu trả lời khách: {san_pham}"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó, đừng viết lại từ đầu.",
+   "bullets": [
+    "Câu đầu ghi nhận ý của khách",
+    "Giá, tồn kho, chính sách đều đúng",
+    "Không hối thúc, không nói xấu shop khác",
+    "Có một câu hỏi để khách trả lời tiếp"
+   ]
+  }
+ ]
+}

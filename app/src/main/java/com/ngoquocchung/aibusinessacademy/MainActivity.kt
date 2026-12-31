@@ -1,0 +1,151 @@
+package com.ngoquocchung.aibusinessacademy
+
+import android.Manifest
+import android.os.Build
+import android.os.Bundle
+import android.widget.Toast
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.activity.viewModels
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.navigation.NavGraph.Companion.findStartDestination
+import androidx.navigation.NavHostController
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.currentBackStackEntryAsState
+import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navDeepLink
+import com.ngoquocchung.aibusinessacademy.core.AccessPolicy
+import com.ngoquocchung.aibusinessacademy.ui.AcademyScreen
+import com.ngoquocchung.aibusinessacademy.ui.AcademyTheme
+import com.ngoquocchung.aibusinessacademy.ui.BuilderScreen
+import com.ngoquocchung.aibusinessacademy.ui.CourseScreen
+import com.ngoquocchung.aibusinessacademy.ui.DoneScreen
+import com.ngoquocchung.aibusinessacademy.ui.HomeScreen
+import com.ngoquocchung.aibusinessacademy.ui.Ico
+import com.ngoquocchung.aibusinessacademy.ui.JournalScreen
+import com.ngoquocchung.aibusinessacademy.ui.LegalScreen
+import com.ngoquocchung.aibusinessacademy.ui.LessonScreen
+import com.ngoquocchung.aibusinessacademy.ui.MainViewModel
+import com.ngoquocchung.aibusinessacademy.ui.PracticeScreen
+import com.ngoquocchung.aibusinessacademy.ui.ProScreen
+import com.ngoquocchung.aibusinessacademy.ui.ProfileScreen
+import com.ngoquocchung.aibusinessacademy.ui.PromptDetail
+import com.ngoquocchung.aibusinessacademy.ui.PromptScreen
+import com.ngoquocchung.aibusinessacademy.ui.RestoreScreen
+import com.ngoquocchung.aibusinessacademy.ui.SetupScreen
+import com.ngoquocchung.aibusinessacademy.ui.Ui
+import com.ngoquocchung.aibusinessacademy.ui.hue
+import com.ngoquocchung.aibusinessacademy.ui.type
+import com.ngoquocchung.aibusinessacademy.work.Reminder
+
+class MainActivity : ComponentActivity() {
+    private val vm: MainViewModel by viewModels()
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContent {
+            val u by vm.ui.collectAsStateWithLifecycle()
+            AcademyTheme(u.settings.theme) {
+                when {
+                    !u.ready -> Box(Modifier.fillMaxSize().background(hue.bg), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
+                    !u.profile.onboarded -> SetupScreen(u, true, { p, stats -> vm.finishOnboarding(p, stats) }, {})
+                    else -> Shell(u)
+                }
+            }
+        }
+    }
+    override fun onResume() { super.onResume(); vm.resumed() }
+
+    @Composable
+    private fun Shell(u: Ui) {
+        val nav = rememberNavController()
+        val go: (String) -> Unit = { nav.open(it) }
+        val back: () -> Unit = { if (!nav.popBackStack()) nav.open("home") }
+        val box = vm.box
+        val load by vm.lesson.collectAsStateWithLifecycle()
+        val offers by box.billing.offers.collectAsStateWithLifecycle()
+        val state by box.billing.state.collectAsStateWithLifecycle()
+        var afterAsk by remember { mutableStateOf<(() -> Unit)?>(null) }
+        val ask = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { ok ->
+            if (ok) afterAsk?.invoke() else Toast.makeText(this, "Bật thông báo cho app trong Cài đặt máy để nhận nhắc học", Toast.LENGTH_LONG).show()
+        }
+        val route = nav.currentBackStackEntryAsState().value?.destination?.route
+        Column(Modifier.fillMaxSize().background(hue.bg)) {
+            NavHost(nav, "home", Modifier.weight(1f)) {
+                composable("home") { HomeScreen(u, vm, go) }
+                composable("academy") { AcademyScreen(u, go) }
+                composable("prompts") { PromptScreen(u, vm, go) }
+                composable("practice") { PracticeScreen(u, vm, go) }
+                composable("me") {
+                    ProfileScreen(u, vm, go, { then ->
+                        if (Reminder.allowed(this@MainActivity)) then()
+                        else if (Build.VERSION.SDK_INT >= 33) { afterAsk = then; ask.launch(Manifest.permission.POST_NOTIFICATIONS) }
+                        else Toast.makeText(this@MainActivity, "Bật thông báo cho app trong Cài đặt máy trước", Toast.LENGTH_LONG).show()
+                    }, if (box.ads.privacyOptionsNeeded) ({ box.ads.showPrivacyOptions(this@MainActivity) }) else null)
+                }
+                composable("course/{id}") { CourseScreen(u, it.arguments?.getString("id").orEmpty(), go, back) }
+                // Mở bằng deep link vẫn đi qua openLesson, nơi kiểm tra quyền.
+                composable("lesson/{id}", deepLinks = listOf(navDeepLink { uriPattern = "aibusinessacademy://lesson/{id}" })) { e ->
+                    val id = e.arguments?.getString("id").orEmpty()
+                    LaunchedEffect(id) { if (AccessPolicy.showAds(u.grant)) box.ads.prepare(this@MainActivity) }
+                    LessonScreen(u, vm, id, load, go, back) { l ->
+                        vm.finishLesson(l.id) {
+                            // Sau bài 5 là màn hình tổng kết và PRO, nên không chèn quảng cáo.
+                            box.ads.afterLesson(this@MainActivity, AccessPolicy.showAds(box.billing.grant.value) && l.id != "nm05") {
+                                nav.navigate("done/${l.id}") { popUpTo("lesson/{id}") { inclusive = true } }
+                            }
+                        }
+                    }
+                }
+                composable("done/{id}") { DoneScreen(u, it.arguments?.getString("id").orEmpty(), go) { nav.open("home") } }
+                composable("prompt/{id}") { PromptDetail(u, it.arguments?.getString("id").orEmpty(), back) }
+                composable("builder") { BuilderScreen(u, vm, back) }
+                composable("journal/{id}") { JournalScreen(u, it.arguments?.getString("id")?.toLongOrNull() ?: 0, vm, back) }
+                composable("setup") { SetupScreen(u, false, { p, _ -> vm.saveProfile(p); back() }, back) }
+                composable("pro") { ProScreen(u, box.api.ready, offers, state, { box.billing.buy(this@MainActivity, it) }, { vm.proSeen() }, go, back) { box.billing.clearState() } }
+                composable("restore") { RestoreScreen(u, box.api.ready, state, { box.billing.refresh(true) }, go) { box.billing.clearState(); back() } }
+                composable("legal/{kind}") { LegalScreen(it.arguments?.getString("kind").orEmpty(), back) }
+            }
+            if (route == null || route in tabs.map { it.first }) Tabs(route ?: "home", go)
+        }
+    }
+}
+
+private val tabs = listOf(Triple("home", "Trang chủ", "home"), Triple("academy", "Học viện", "book"), Triple("prompts", "Kho Prompt", "receipt"), Triple("practice", "Thực hành", "pen"), Triple("me", "Cá nhân", "person"))
+
+private fun NavHostController.open(route: String) = navigate(route) {
+    launchSingleTop = true
+    if (tabs.any { it.first == route }) { popUpTo(graph.findStartDestination().id) { saveState = true }; restoreState = true }
+}
+
+@Composable
+private fun Tabs(now: String, go: (String) -> Unit) = NavigationBar(containerColor = hue.card) {
+    val colors = NavigationBarItemDefaults.colors(selectedTextColor = hue.link, unselectedTextColor = hue.muted, indicatorColor = Color.Transparent)
+    tabs.forEach { (id, label, icon) ->
+        val on = id == now
+        NavigationBarItem(on, { go(id) }, { Ico(icon, if (on) hue.link else hue.muted) }, label = { Text(label, style = type.labelSmall, maxLines = 1) }, colors = colors)
+    }
+}

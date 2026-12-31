@@ -1,0 +1,249 @@
+{
+ "contentVersion": 1,
+ "totalLessons": 400,
+ "totalPrompts": 2000,
+ "courses": [
+  {
+   "id": "nhap_mon",
+   "name": "Nhập môn sử dụng AI",
+   "count": 20
+  },
+  {
+   "id": "viet_prompt",
+   "name": "Kỹ thuật viết prompt",
+   "count": 30
+  },
+  {
+   "id": "thi_truong",
+   "name": "Nghiên cứu thị trường",
+   "count": 25
+  },
+  {
+   "id": "san_pham",
+   "name": "Tìm kiếm và phát triển sản phẩm",
+   "count": 25
+  },
+  {
+   "id": "noi_dung",
+   "name": "Viết nội dung bán hàng",
+   "count": 40
+  },
+  {
+   "id": "hinh_anh",
+   "name": "Tạo hình ảnh quảng cáo",
+   "count": 40
+  },
+  {
+   "id": "video",
+   "name": "Tạo video quảng cáo",
+   "count": 40
+  },
+  {
+   "id": "facebook_zalo",
+   "name": "Facebook và Zalo",
+   "count": 35
+  },
+  {
+   "id": "tiktok",
+   "name": "TikTok Shop và Affiliate",
+   "count": 40
+  },
+  {
+   "id": "shopee",
+   "name": "Shopee và thương mại điện tử",
+   "count": 35
+  },
+  {
+   "id": "chot_don",
+   "name": "Chăm sóc khách hàng và chốt đơn",
+   "count": 30
+  },
+  {
+   "id": "tu_dong_hoa",
+   "name": "Quản trị và tự động hóa",
+   "count": 40
+  }
+ ],
+ "lessons": [
+  {
+   "id": "nm01",
+   "courseId": "nhap_mon",
+   "order": 1,
+   "title": "Tạo bài bán hàng Facebook bằng AI",
+   "minutes": 10,
+   "free": true,
+   "version": 1
+  },
+  {
+   "id": "nm02",
+   "courseId": "nhap_mon",
+   "order": 2,
+   "title": "Biến ảnh sản phẩm thành ảnh quảng cáo",
+   "minutes": 10,
+   "free": true,
+   "version": 1
+  },
+  {
+   "id": "nm03",
+   "courseId": "nhap_mon",
+   "order": 3,
+   "title": "Tạo kịch bản TikTok 30 giây",
+   "minutes": 10,
+   "free": true,
+   "version": 1
+  },
+  {
+   "id": "nm04",
+   "courseId": "nhap_mon",
+   "order": 4,
+   "title": "Dùng AI hỗ trợ chốt đơn",
+   "minutes": 10,
+   "free": true,
+   "version": 1
+  },
+  {
+   "id": "nm05",
+   "courseId": "nhap_mon",
+   "order": 5,
+   "title": "Lập kế hoạch bán hàng 7 ngày",
+   "minutes": 10,
+   "free": true,
+   "version": 1
+  },
+  {
+   "id": "nm06",
+   "courseId": "nhap_mon",
+   "order": 6,
+   "title": "Hỏi lại khi AI trả lời chưa đúng ý",
+   "minutes": 10,
+   "free": false,
+   "version": 1
+  },
+  {
+   "id": "nm07",
+   "courseId": "nhap_mon",
+   "order": 7,
+   "title": "Nhận ra khi AI bịa thông tin",
+   "minutes": 10,
+   "free": false,
+   "version": 1
+  },
+  {
+   "id": "nm08",
+   "courseId": "nhap_mon",
+   "order": 8,
+   "title": "Chọn ChatGPT, Claude hay Gemini cho từng việc",
+   "minutes": 10,
+   "free": false,
+   "version": 1
+  },
+  {
+   "id": "nm09",
+   "courseId": "nhap_mon",
+   "order": 9,
+   "title": "Đưa bảng giá và mô tả hàng cho AI đọc",
+   "minutes": 10,
+   "free": false,
+   "version": 1
+  },
+  {
+   "id": "nm10",
+   "courseId": "nhap_mon",
+   "order": 10,
+   "title": "Những thông tin khách hàng không nên dán vào AI",
+   "minutes": 10,
+   "free": false,
+   "version": 1
+  },
+  {
+   "id": "nm11",
+   "courseId": "nhap_mon",
+   "order": 11,
+   "title": "Lưu thông tin shop để khỏi nhập lại mỗi lần",
+   "minutes": 10,
+   "free": false,
+   "version": 1
+  },
+  {
+   "id": "nm12",
+   "courseId": "nhap_mon",
+   "order": 12,
+   "title": "Nhờ AI tóm tắt cuộc trò chuyện dài với khách",
+   "minutes": 10,
+   "free": false,
+   "version": 1
+  },
+  {
+   "id": "nm13",
+   "courseId": "nhap_mon",
+   "order": 13,
+   "title": "Đọc ảnh chụp hóa đơn và phiếu nhập hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1
+  },
+  {
+   "id": "nm14",
+   "courseId": "nhap_mon",
+   "order": 14,
+   "title": "Viết lại một nội dung theo ba giọng khác nhau",
+   "minutes": 10,
+   "free": false,
+   "version": 1
+  },
+  {
+   "id": "nm15",
+   "courseId": "nhap_mon",
+   "order": 15,
+   "title": "Dịch mô tả hàng nhập sang tiếng Việt tự nhiên",
+   "minutes": 10,
+   "free": false,
+   "version": 1
+  },
+  {
+   "id": "nm16",
+   "courseId": "nhap_mon",
+   "order": 16,
+   "title": "Dùng giọng nói để ra việc cho AI",
+   "minutes": 10,
+   "free": false,
+   "version": 1
+  },
+  {
+   "id": "nm17",
+   "courseId": "nhap_mon",
+   "order": 17,
+   "title": "Biến ý tưởng lộn xộn thành danh sách việc",
+   "minutes": 10,
+   "free": false,
+   "version": 1
+  },
+  {
+   "id": "nm18",
+   "courseId": "nhap_mon",
+   "order": 18,
+   "title": "Dùng gói miễn phí sao cho đủ",
+   "minutes": 10,
+   "free": false,
+   "version": 1
+  },
+  {
+   "id": "nm19",
+   "courseId": "nhap_mon",
+   "order": 19,
+   "title": "Kiểm tra bản quyền ảnh và chữ trước khi đăng",
+   "minutes": 10,
+   "free": false,
+   "version": 1
+  },
+  {
+   "id": "nm20",
+   "courseId": "nhap_mon",
+   "order": 20,
+   "title": "Tổng kết: bộ công cụ AI riêng cho shop của bạn",
+   "minutes": 10,
+   "free": false,
+   "version": 1
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "id": "nm05",
+ "version": 1,
+ "courseId": "nhap_mon",
+ "order": 5,
+ "title": "Lập kế hoạch bán hàng 7 ngày",
+ "goal": "Ghép 4 bài đã học thành lịch làm việc một tuần",
+ "outcome": "Kế hoạch 7 ngày",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": true,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "7 ngày bán {san_pham}",
+   "body": "Bạn đã có bài đăng, ảnh, kịch bản và mẫu trả lời. Bài này xếp chúng thành lịch để mỗi ngày chỉ phải làm một việc."
+  },
+  {
+   "type": "plan",
+   "title": "Chạm một ngày để xem việc cần làm",
+   "body": "Có thể đưa cả tuần vào Lịch đăng bằng một nút.",
+   "days": [
+    {
+     "title": "Chụp ảnh và làm ảnh quảng cáo",
+     "detail": "Chụp 3 ảnh cạnh cửa sổ, đổi phông nền, so lại với sản phẩm thật.",
+     "uses": "Dùng bài 2",
+     "channel": "Chuẩn bị"
+    },
+    {
+     "title": "Đăng bài Facebook đầu tiên",
+     "detail": "Dùng câu mở đầu bạn đã chọn. Trả lời bình luận trong tối đó.",
+     "uses": "Dùng bài 1",
+     "channel": "Facebook"
+    },
+    {
+     "title": "Quay và đăng video 30 giây",
+     "detail": "Quay 5 cảnh theo kịch bản, ghép rồi đăng buổi tối.",
+     "uses": "Dùng bài 3",
+     "channel": "TikTok"
+    },
+    {
+     "title": "Trả lời hết tin nhắn tồn",
+     "detail": "Dùng mẫu đã lưu, sửa lại theo từng khách.",
+     "uses": "Dùng bài 4",
+     "channel": "Tin nhắn"
+    },
+    {
+     "title": "Đăng bài thứ hai: {goc_hai}",
+     "detail": "Cùng sản phẩm, đổi góc nhìn. Cuối bài hỏi ý kiến khách.",
+     "uses": "Dùng bài 1 và 2",
+     "channel": "Facebook"
+    },
+    {
+     "title": "Nhắn lại khách đã hỏi",
+     "detail": "Mỗi người một tin, có thông tin mới, không nhắn dồn.",
+     "uses": "Dùng bài 4",
+     "channel": "Tin nhắn"
+    },
+    {
+     "title": "Xem lại và chọn việc tuần sau",
+     "detail": "Ghi số tin nhắn, số đơn của từng bài. Giữ góc tốt nhất.",
+     "uses": "Dùng Nhật ký thực hành",
+     "channel": "Tổng kết"
+    }
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt lập kế hoạch riêng",
+   "body": "Chọn số phút bạn có mỗi ngày, rồi nhờ AI điều chỉnh kế hoạch cho vừa sức.",
+   "template": "Lập kế hoạch bán hàng 7 ngày cho {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Kênh bán: {kenh}. Tôi có {so_phut} phút mỗi ngày và làm một mình.\n\nMỗi ngày ghi: một việc chính, kênh đăng, nội dung cụ thể, cách đo kết quả. Xen kẽ bài bán hàng với bài hữu ích. Ngày 7 để xem lại số tin nhắn và số đơn. Không dự đoán doanh thu.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Kế hoạch AI đưa ra có 4 việc một ngày, bạn chỉ có 30 phút. Làm sao?",
+   "options": [
+    {
+     "text": "Cố làm hết, thiếu ngủ vài hôm",
+     "ok": false,
+     "why": "Kế hoạch quá sức thường bỏ dở từ ngày thứ ba."
+    },
+    {
+     "text": "Yêu cầu AI giữ một việc chính mỗi ngày",
+     "ok": true,
+     "why": "Đều đặn một việc mỗi ngày giúp bạn đi hết 7 ngày và có số liệu để so sánh."
+    },
+    {
+     "text": "Bỏ kế hoạch, đăng khi rảnh",
+     "ok": false,
+     "why": "Không có lịch thì cũng không biết cách nào hiệu quả."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Lưu kế hoạch của bạn",
+   "body": "Bài tập: ghi thêm một con số bạn sẽ theo dõi trong tuần, ví dụ số khách nhắn tin.",
+   "saveTitle": "Kế hoạch 7 ngày: {san_pham}"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó, đừng viết lại từ đầu.",
+   "bullets": [
+    "Mỗi ngày chỉ có một việc chính",
+    "Có cả bài bán hàng và bài hữu ích",
+    "Mỗi ngày có cách đo kết quả",
+    "Ngày 7 dành để xem lại"
+   ]
+  }
+ ]
+}

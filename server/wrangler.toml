@@ -1,0 +1,24 @@
+name = "ai-business-academy"
+main = "src/index.js"
+compatibility_date = "2026-06-01"
+
+[vars]
+PACKAGE_NAME = "com.ngoquocchung.aibusinessacademy"
+# Điền khi bật thông báo thời gian thực của Google Play
+RTDN_AUDIENCE = ""
+RTDN_EMAIL = ""
+
+# Bí mật, nhập bằng lệnh: wrangler secret put TÊN
+#   GOOGLE_SA_EMAIL, GOOGLE_SA_KEY (khóa PKCS8), GRANT_PRIVATE_KEY (PKCS8 P-256, base64)
+
+[[r2_buckets]]
+binding = "CONTENT"
+bucket_name = "ai-business-academy-content"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ai-business-academy"
+database_id = "DIEN_ID_SAU_KHI_TAO"
+
+[triggers]
+crons = ["17 3 * * *"]

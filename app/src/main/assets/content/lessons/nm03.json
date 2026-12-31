@@ -1,0 +1,106 @@
+{
+ "id": "nm03",
+ "version": 1,
+ "courseId": "nhap_mon",
+ "order": 3,
+ "title": "Tạo kịch bản TikTok 30 giây",
+ "goal": "Có kịch bản 5 cảnh quay được bằng điện thoại",
+ "outcome": "Kịch bản TikTok",
+ "minutes": 10,
+ "tool": "claude",
+ "free": true,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "30 giây chia thành 5 cảnh",
+   "body": "Học xong bạn có lời thoại, hình cần quay và caption. Không cần diễn giỏi, chỉ cần quay theo từng cảnh."
+  },
+  {
+   "type": "timeline",
+   "title": "Xem một kịch bản mẫu",
+   "body": "Chạm từng đoạn để xem hình quay và lời thoại.",
+   "scenes": [
+    {
+     "start": 0,
+     "end": 3,
+     "name": "Mở đầu giữ chân",
+     "shoot": "Cận mặt hoặc cận sản phẩm, nói ngay, không chào dài.",
+     "say": "{cau_mo_dau}"
+    },
+    {
+     "start": 3,
+     "end": 10,
+     "name": "Giới thiệu",
+     "shoot": "{quay_gioi_thieu}",
+     "say": "{noi_gioi_thieu}"
+    },
+    {
+     "start": 10,
+     "end": 18,
+     "name": "Cho xem thật kỹ",
+     "shoot": "{quay_can}",
+     "say": "{noi_can}"
+    },
+    {
+     "start": 18,
+     "end": 25,
+     "name": "Lúc sử dụng",
+     "shoot": "{quay_dung}",
+     "say": "{noi_dung}"
+    },
+    {
+     "start": 25,
+     "end": 30,
+     "name": "Mời mua hàng",
+     "shoot": "Nhìn vào máy, chỉ tay về phía giỏ hàng.",
+     "say": "{loi_moi}"
+    }
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt viết kịch bản",
+   "body": "Dùng được với cả Claude và ChatGPT. Cần sửa thông tin thì vào mục Tạo prompt.",
+   "template": "Viết kịch bản TikTok 30 giây cho {san_pham}, giá {gia}. Khách là {khach}. Ưu điểm có thật: {uu_diem}.\n\nChia 5 cảnh có mốc giây: mở đầu 0-3, giới thiệu 3-10, quay cận 10-18, cách dùng 18-25, mời mua 25-30. Mỗi cảnh ghi: hình cần quay bằng điện thoại, lời thoại đọc vừa thời gian, chữ trên màn hình.\n\nCuối cùng viết một caption dưới 150 ký tự và 3 hashtag. Không dùng thông tin tôi chưa cung cấp.",
+   "tool": "claude"
+  },
+  {
+   "type": "choice",
+   "title": "Đọc thử kịch bản mất 42 giây. Nên sửa thế nào?",
+   "options": [
+    {
+     "text": "Đọc thật nhanh cho kịp",
+     "ok": false,
+     "why": "Khách nghe không kịp sẽ lướt qua."
+    },
+    {
+     "text": "Nhờ AI rút lời ở cảnh dài nhất, giữ nguyên câu mở đầu",
+     "ok": true,
+     "why": "Câu mở đầu quyết định khách có xem tiếp. Rút phần giữa là an toàn nhất."
+    },
+    {
+     "text": "Bỏ câu mời mua ở cuối",
+     "ok": false,
+     "why": "Khách xem xong sẽ không biết phải làm gì tiếp."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Lưu kịch bản của bạn",
+   "body": "Bài tập: đọc to kịch bản và bấm giờ. Quá 30 giây thì nhờ AI rút lại rồi mới lưu.",
+   "saveTitle": "Kịch bản TikTok: {san_pham}"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó, đừng viết lại từ đầu.",
+   "bullets": [
+    "Câu đầu nói xong trong 3 giây",
+    "Cảnh nào cũng quay được bằng điện thoại",
+    "Đọc to không quá 30 giây",
+    "Lời thoại không hứa điều sản phẩm không làm được"
+   ]
+  }
+ ]
+}

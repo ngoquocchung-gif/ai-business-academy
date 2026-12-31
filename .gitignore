@@ -1,0 +1,12 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.jks
+*.keystore
+*.p8
+.dev.vars
+node_modules/
+.wrangler/
+# Nội dung PRO không bao giờ đưa lên repo công khai này
+pro-content/

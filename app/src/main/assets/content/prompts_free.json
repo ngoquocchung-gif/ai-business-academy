@@ -1,0 +1,95 @@
+{
+ "prompts": [
+  {
+   "id": "fb_ban_hang",
+   "title": "Bài đăng Facebook cho một sản phẩm",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "lessonId": "nm01",
+   "template": "Bạn là người viết bài bán hàng Facebook cho shop nhỏ ở Việt Nam. Viết một bài khoảng 100 chữ cho {san_pham}, giá {gia}. Người đọc là {khach}. Ưu điểm có thật: {uu_diem}.\n\nHãy đưa tôi:\n1. Ba câu mở đầu khác nhau, mỗi câu dưới 15 chữ, nói đúng một tình huống khách hay gặp.\n2. Thân bài nói lợi ích cho người dùng, không liệt kê khô khan.\n3. Một lời mời khách nhắn tin, kèm thông tin khách cần gửi.\n\nChỉ dùng thông tin tôi đã cung cấp. Thiếu gì thì hỏi lại tôi.",
+   "tool": "chatgpt"
+  },
+  {
+   "id": "anh_doi_nen",
+   "title": "Đổi phông nền ảnh sản phẩm",
+   "channel": "Mọi kênh",
+   "group": "Ảnh và video",
+   "lessonId": "nm02",
+   "template": "Dùng ảnh {san_pham} tôi đính kèm. Chỉ thay phông nền thành {boi_canh}. Đặt sản phẩm ở giữa, chừa khoảng trống phía trên để tôi tự thêm chữ. Ánh sáng tự nhiên, bóng đổ đúng hướng.\n\nGiữ nguyên hoàn toàn: {giu_nguyen}. Không thêm chữ, không thêm vật làm khách hiểu sai về sản phẩm.",
+   "tool": "chatgpt"
+  },
+  {
+   "id": "tiktok_30s",
+   "title": "Kịch bản TikTok 30 giây",
+   "channel": "TikTok",
+   "group": "Ảnh và video",
+   "lessonId": "nm03",
+   "template": "Viết kịch bản TikTok 30 giây cho {san_pham}, giá {gia}. Khách là {khach}. Ưu điểm có thật: {uu_diem}.\n\nChia 5 cảnh có mốc giây: mở đầu 0-3, giới thiệu 3-10, quay cận 10-18, cách dùng 18-25, mời mua 25-30. Mỗi cảnh ghi: hình cần quay bằng điện thoại, lời thoại đọc vừa thời gian, chữ trên màn hình.\n\nCuối cùng viết một caption dưới 150 ký tự và 3 hashtag. Không dùng thông tin tôi chưa cung cấp.",
+   "tool": "claude"
+  },
+  {
+   "id": "tl_che_dat",
+   "title": "Trả lời khách chê đắt",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách",
+   "lessonId": "nm04",
+   "template": "Bạn là nhân viên tư vấn của một shop nhỏ bán {san_pham}, giá {gia}. Thông tin có thật: {uu_diem}.\n\nKhách nhắn: “Sao giá {gia} lận, đắt thế shop?”\n\nViết 3 câu trả lời, mỗi câu tối đa 3 dòng. Ghi nhận ý khách trước rồi mới tư vấn, kết thúc bằng một câu hỏi dễ trả lời. Không nói xấu shop khác, không tạo khan hiếm giả, không hứa điều tôi chưa cung cấp.",
+   "tool": "chatgpt"
+  },
+  {
+   "id": "tl_im_lang",
+   "title": "Nhắn lại khách đã hỏi rồi im lặng",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách",
+   "lessonId": "nm04",
+   "template": "Bạn là nhân viên tư vấn của một shop nhỏ bán {san_pham}, giá {gia}. Thông tin có thật: {uu_diem}.\n\nKhách nhắn: “Còn hàng không shop? (khách đã xem trả lời, 2 ngày chưa nhắn lại)”\n\nViết 3 câu trả lời, mỗi câu tối đa 3 dòng. Ghi nhận ý khách trước rồi mới tư vấn, kết thúc bằng một câu hỏi dễ trả lời. Không nói xấu shop khác, không tạo khan hiếm giả, không hứa điều tôi chưa cung cấp.",
+   "tool": "chatgpt"
+  },
+  {
+   "id": "ke_hoach_7",
+   "title": "Kế hoạch bán hàng 7 ngày",
+   "channel": "Mọi kênh",
+   "group": "Kế hoạch",
+   "lessonId": "nm05",
+   "template": "Lập kế hoạch bán hàng 7 ngày cho {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Kênh bán: {kenh}. Tôi có 30 phút mỗi ngày và làm một mình.\n\nMỗi ngày ghi: một việc chính, kênh đăng, nội dung cụ thể, cách đo kết quả. Xen kẽ bài bán hàng với bài hữu ích. Ngày 7 để xem lại số tin nhắn và số đơn. Không dự đoán doanh thu.",
+   "tool": "chatgpt"
+  }
+ ],
+ "goals": [
+  {
+   "id": "quang_cao",
+   "name": "Viết quảng cáo",
+   "template": "Viết một bài quảng cáo khoảng 120 chữ cho {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Mở đầu bằng một tình huống khách hay gặp, kết thúc bằng lời mời nhắn tin.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi."
+  },
+  {
+   "id": "video",
+   "name": "Kịch bản video",
+   "template": "Viết kịch bản video dọc 30 giây, chia 5 cảnh có mốc giây, cho {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Mỗi cảnh ghi hình quay và lời thoại.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi."
+  },
+  {
+   "id": "mo_ta",
+   "name": "Mô tả trên sàn",
+   "template": "Viết tên và mô tả sản phẩm trên sàn thương mại điện tử cho {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Tên có từ khóa khách hay tìm, không nhồi chữ. Mô tả gồm điểm chính, thông số, cách dùng, chính sách. Thông số nào thiếu thì để [CẦN ĐIỀN].\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi."
+  },
+  {
+   "id": "khach_cu",
+   "name": "Nhắn khách cũ",
+   "template": "Viết một tin nhắn ngắn gửi khách đã từng mua, giới thiệu {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Giọng thân thiện, có câu để khách từ chối nhận tin.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi."
+  },
+  {
+   "id": "livestream",
+   "name": "Mở đầu livestream",
+   "template": "Viết lời dẫn 3 phút đầu livestream bán {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Gồm câu chào ngắn, điều người xem sẽ được xem, một câu hỏi để bình luận.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi."
+  },
+  {
+   "id": "doi_thu",
+   "name": "So sánh đối thủ",
+   "template": "Lập bảng câu hỏi để tôi tự so sánh sản phẩm của mình với 3 đối thủ. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Chỉ rõ tôi cần tìm số liệu ở đâu, không tự đoán số liệu.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi."
+  },
+  {
+   "id": "chi_phi",
+   "name": "Tính chi phí",
+   "template": "Lập bảng các khoản chi phí cần tính khi bán {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Gồm vốn, phí sàn, đóng gói, giao hàng, quảng cáo, hàng hoàn. Để trống số cho tôi điền và ghi công thức tính lãi mỗi đơn.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi."
+  }
+ ]
+}

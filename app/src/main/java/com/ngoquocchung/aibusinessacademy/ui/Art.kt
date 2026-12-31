@@ -1,0 +1,124 @@
+package com.ngoquocchung.aibusinessacademy.ui
+
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.size
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.StrokeJoin
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.scale
+import androidx.compose.ui.graphics.drawscope.translate
+import androidx.compose.ui.graphics.vector.PathParser
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+
+private val cache = HashMap<String, Path>()
+private fun path(d: String): Path = cache.getOrPut(d) { PathParser().parsePathString(d).toPath() }
+
+/** Mái hiên sọc: dấu hiệu nhận ra gian hàng đang mở. */
+@Composable
+fun Awning(modifier: Modifier = Modifier, height: Dp = 28.dp, a: Color = Pink, b: Color = Blush) {
+    Canvas(modifier.fillMaxWidth().height(height)) {
+        val n = maxOf(6, (size.width / (size.height * 0.9f)).toInt() / 2 * 2)
+        val w = size.width / n
+        for (i in 0 until n) {
+            val c = if (i % 2 == 0) a else b
+            drawRect(c, Offset(i * w, 0f), Size(w + 0.5f, size.height - w / 2))
+            drawArc(c, 0f, 180f, true, Offset(i * w, size.height - w), Size(w, w))
+        }
+    }
+}
+
+/** Cửa cuốn đang đóng: bài hoặc khóa PRO. */
+@Composable
+fun Shutter(modifier: Modifier = Modifier) {
+    val h = hue
+    Canvas(modifier) {
+        drawRect(h.sunk)
+        var y = 10.dp.toPx()
+        while (y < size.height) { drawLine(h.shade, Offset(0f, y), Offset(size.width, y), 1.dp.toPx()); y += 10.dp.toPx() }
+    }
+}
+
+private val Cream = Color(0xFFF7F1DC)
+private val shapes: Map<String, List<Pair<String, Color?>>> = mapOf(
+    "thoi_trang" to listOf("M22 28L41 17C46 25 54 25 59 17L78 28L92 56L76 63L71 53V88H29V53L24 63L8 56Z" to Cream, "M50 24V88M43 18L50 32L57 18" to null, "M54 44h1M54 57h1M54 70h1" to null),
+    "my_pham" to listOf("M34 34H66V84Q66 90 60 90H40Q34 90 34 84Z" to Cream, "M40 34V24H60V34Z" to Mango, "M44 24V12H56V24Z" to Pink, "M40 52H60M40 60H60M40 68H52" to null),
+    "nha_hang" to listOf("M12 50H88Q86 82 62 86H38Q14 82 12 50Z" to Cream, "M18 50Q26 34 38 42Q48 28 60 40Q74 34 82 50Z" to Mango, "M38 26Q34 20 40 14M54 24Q50 18 56 12" to null, "M30 64H70" to null),
+    "ca_phe" to listOf("M30 26H70L64 90H36Z" to Cream, "M32 46H68L64 88H36Z" to Color(0xFFB87A4B), "M26 26V20H74V26Z" to Pink, "M52 20L60 6" to null, "M40 54h8v8h-8zM52 64h8v8h-8z" to Color(0xFFF1F5F3)),
+    "bat_dong_san" to listOf("M20 46V88H80V46Z" to Cream, "M10 48L50 14L90 48Z" to Pink, "M42 88V62H58V88Z" to Mango, "M27 56H37V66H27ZM63 56H73V66H63Z" to Mint),
+    "noi_that" to listOf("M10 44H90V52H10Z" to Mango, "M56 52H84V76H56Z" to Cream, "M56 64H84" to null, "M16 52V88M84 76V88M60 76V88" to null, "M22 44V26H46V44Z" to Mint, "M34 26V18" to null),
+    "nong_san" to listOf("M14 52H86L78 88H22Z" to Color(0xFFD9A25C), "M22 52a14 14 0 0 1 28 0Z" to Mango, "M48 52a15 15 0 0 1 30 0Z" to Color(0xFFF08A24), "M36 38Q38 26 48 26M63 37Q66 28 74 28" to null, "M18 66H82M20 77H80" to null),
+    "khac" to listOf("M16 36L50 20L84 36V74L50 90L16 74Z" to Cream, "M16 36L50 52L84 36L50 20Z" to Mango, "M50 52V90M33 28L67 44V56" to null),
+)
+
+fun DrawScope.product(id: String, box: Float, at: Offset) = translate(at.x, at.y) {
+    scale(box / 100f, box / 100f, Offset.Zero) {
+        for ((d, fill) in shapes[id] ?: shapes.getValue("khac")) {
+            val p = path(d)
+            if (fill != null) drawPath(p, fill)
+            drawPath(p, Night, style = Stroke(2.4f, cap = StrokeCap.Round, join = StrokeJoin.Round))
+        }
+    }
+}
+
+@Composable
+fun ProductArt(id: String, label: String, modifier: Modifier = Modifier, back: Color = Mint, spot: Color = Mango, zoom: Float = 0.62f) {
+    Canvas(modifier.semantics { contentDescription = label }) {
+        val m = minOf(size.width, size.height)
+        drawRect(back)
+        drawCircle(spot, m * 0.43f, center)
+        val b = m * zoom
+        product(id, b, Offset(center.x - b / 2, center.y - b / 2))
+    }
+}
+
+/** Cùng một hình sản phẩm vẽ hai lần, chỉ phông nền thay đổi. */
+fun DrawScope.beforeScene(id: String) {
+    val w = size.width; val h = size.height
+    drawRect(Color(0xFF8E9691)); drawRect(Color(0xFF6D7571), Offset(0f, h * .76f), Size(w, h * .24f))
+    drawRect(Color(0xFF5B625E), Offset(w * .05f, h * .45f), Size(w * .2f, h * .37f))
+    drawCircle(Color(0xFF565D59), w * .12f, Offset(w * .88f, h * .85f))
+    drawLine(Color(0xFF6D7571), Offset(w * .86f, 0f), Offset(w * .86f, h * .3f), w * .017f)
+    val b = h * .56f; product(id, b, Offset(w / 2 - b / 2, h * .25f))
+    drawRect(Night.copy(alpha = .26f))
+}
+fun DrawScope.afterScene(id: String) {
+    val w = size.width; val h = size.height
+    drawRect(Mint)
+    val ray = Path().apply { moveTo(w * .1f, 0f); lineTo(w * .45f, 0f); lineTo(w * .2f, h * .82f); lineTo(0f, h * .82f); lineTo(0f, h * .3f); close() }
+    drawPath(ray, Color(0xFFD8EFE5)); drawRect(Leaf, Offset(0f, h * .82f), Size(w, h * .18f))
+    drawRoundRect(Mango, Offset(w * .24f, h * .77f), Size(w * .52f, h * .08f), CornerRadius(8f, 8f))
+    val b = h * .56f; product(id, b, Offset(w / 2 - b / 2, h * .25f))
+}
+
+private val icons = mapOf(
+    "home" to "M4 11L12 4L20 11V20H15V14H9V20H4Z", "book" to "M12 6C10 4 7 4 4 4V18C7 18 10 18 12 20C14 18 17 18 20 18V4C17 4 14 4 12 6ZM12 6V20",
+    "receipt" to "M5 3H19V21L15.5 19L12 21L8.500 19L5 21ZM9 8H15M9 12H15", "pen" to "M4 20L5 15L16 4L20 8L9 19ZM14 6L18 10", "person" to "M8 8a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M4 21C4 16.500 7.500 14 12 14S20 16.500 20 21",
+    "lock" to "M5 11H19V20H5ZM8 11V8a4 4 0 0 1 8 0V11", "next" to "M9 5L16 12L9 19", "back" to "M15 5L8 12L15 19", "close" to "M6 6L18 18M18 6L6 18", "tick" to "M4 12L10 18L20 6",
+    "heart" to "M12 20S4 15 4 9.500A4.300 4.300 0 0 1 12 7A4.300 4.300 0 0 1 20 9.500C20 15 12 20 12 20Z", "open" to "M13 4H20V11M20 4L11 13M18 14V20H4V6H10", "plus" to "M12 5V19M5 12H19", "search" to "M5 11a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M16 16L21 21",
+    "flame" to "M12 3C13 7 18 8.500 18 14a6 6 0 0 1 -12 0C6 11.500 7.500 10 8.500 9C9 10.500 10 11 10.500 11C11 8 11 6 12 3Z", "shop" to "M4 10L6 4H18L20 10M5 10V20H19V10M4 10H20M10 20V14H14V20", "camera" to "M3 8H7L9 5H15L17 8H21V19H3ZM8.500 13a3.500 3.500 0 1 0 7 0a3.500 3.500 0 1 0 -7 0",
+    "video" to "M4 6H15V18H4ZM15 11L20 8V16L15 13", "chat" to "M4 5H20V16H11L7 20V16H4Z", "star" to "M12 4L14.500 9.500L20.500 10L16 14L17.500 20L12 17L6.500 20L8 14L3.500 10L9.500 9.500Z", "calendar" to "M4 6H20V20H4ZM4 10H20M8 3V7M16 3V7", "trash" to "M5 7H19M9 7V4H15V7M7 7L8 20H16L17 7",
+)
+
+@Composable
+fun Ico(name: String, tint: Color, modifier: Modifier = Modifier, box: Dp = 24.dp, filled: Boolean = false) {
+    Canvas(modifier.size(box)) {
+        val p = path(icons.getValue(name))
+        scale(size.width / 24f, size.width / 24f, Offset.Zero) {
+            if (filled) drawPath(p, tint)
+            drawPath(p, tint, style = Stroke(if (name == "tick") 3f else 2f, cap = StrokeCap.Round, join = StrokeJoin.Round))
+        }
+    }
+}
