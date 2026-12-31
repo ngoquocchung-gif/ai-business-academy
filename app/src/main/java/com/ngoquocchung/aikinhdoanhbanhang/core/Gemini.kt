@@ -1,12 +1,10 @@
 package com.ngoquocchung.aikinhdoanhbanhang.core
 
-import java.io.File
 import java.io.IOException
 import java.net.HttpURLConnection
 import java.net.URL
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
-import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.buildJsonObject
@@ -27,20 +25,15 @@ enum class AiError(val text: String) {
     NETWORK("Không kết nối được tới Gemini. Kiểm tra mạng rồi thử lại."),
     BLOCKED("Gemini không trả lời nội dung này. Thử viết lại yêu cầu cho rõ và nhẹ hơn."),
     REGION("Gemini chưa hỗ trợ khu vực bạn đang ở."),
-    BILLING("Key này chưa tạo được video. Google chỉ cho tạo video bằng key đã bật thanh toán và còn hạn mức. Bạn vẫn dùng được nút Mở Flow."),
-    UNSURE("Mất kết nối lúc gửi yêu cầu. Video có thể vẫn được tạo và bị tính tiền. Xem mục Usage trong Google AI Studio trước khi bấm tạo lại."),
-    SLOW("Chưa lấy được video. Video có thể đã tạo xong, bấm Lấy lại video để thử tiếp mà không mất thêm tiền."),
     OTHER("Gemini chưa trả lời được. Thử lại sau."),
 }
 class AiException(val error: AiError) : Exception(error.text)
 data class Reply(val text: String, val cut: Boolean)
 
 /** Gọi thẳng Gemini bằng key của chính người dùng, không qua máy chủ nào của app. */
-class Gemini(private val root: String = "https://generativelanguage.googleapis.com/v1beta", private val pause: Long = 5_000, private val discover: Boolean = true) {
+class Gemini(private val root: String = "https://generativelanguage.googleapis.com/v1beta", private val discover: Boolean = true) {
     private val base = "$root/models"
     companion object {
-        val videoModels = listOf("gemini-omni-1.2-flash", "gemini-omni-1.1-flash")
-        private const val VIDEO_WAIT = 12 * 60_000L
         /**
          * Các bản có lượt miễn phí, mới nhất đứng trước (đối chiếu 31/12/2026). Bản nào hết lượt miễn phí, quá tải hoặc bị Google gỡ thì lùi xuống bản kế.
          * Không thêm bản chỉ có trả phí (Argon, Neon, Carbon, Pro): key đã bật thanh toán sẽ bị tính tiền cao mà người dùng không biết.
@@ -104,20 +97,7 @@ class Gemini(private val root: String = "https://generativelanguage.googleapis.c
                 .filter { it.prompt.isNotEmpty() }.ifEmpty { throw AiException(AiError.OTHER) }
         }
 
-        fun renderBody(model: String, jpeg: ByteArray, prompt: String, ratio: String, cast: Cast): String = buildJsonObject {
-            put("model", model); put("background", true)
-            putJsonArray("input") { addJsonObject { put("type", "image"); put("mime_type", "image/jpeg"); put("data", b64(jpeg)) }; addJsonObject { put("type", "text"); put("text", prompt) } }
-            putJsonObject("response_format") { put("type", "video"); put("aspect_ratio", ratio); put("resolution", "720p"); put("delivery", "uri") }
-            // Có người thì ảnh chỉ là mẫu tham khảo của món hàng; còn lại ảnh là khung hình đầu.
-            putJsonObject("generation_config") { putJsonObject("video_config") { put("task", if (cast == Cast.MODEL) "reference_to_video" else "image_to_video") } }
-        }.toString()
-
         private fun b64(b: ByteArray) = java.util.Base64.getEncoder().encodeToString(b)
-        private fun videoIn(e: JsonElement?): JsonObject? = when (e) {
-            is JsonObject -> if ((e["type"] as? JsonPrimitive)?.contentOrNull == "video" && (e["uri"] != null || e["data"] != null)) e else e.values.firstNotNullOfOrNull { videoIn(it) }
-            is JsonArray -> e.firstNotNullOfOrNull { videoIn(it) }
-            else -> null
-        }
         private fun JsonObject.str(k: String) = (this[k] as? JsonPrimitive)?.contentOrNull
 
         fun read(text: String, tidy: Boolean = true): Reply {
@@ -184,53 +164,6 @@ class Gemini(private val root: String = "https://generativelanguage.googleapis.c
         throw AiException(last)
     }
 
-    /** Gửi yêu cầu tạo video, trả về mã theo dõi. Có tính tiền, nên chỉ thử bản khác khi Google báo không có bản đó, không bao giờ tự gửi lại. */
-    fun startVideo(apiKey: String, jpeg: ByteArray, prompt: String, ratio: String, cast: Cast): String {
-        for (m in videoModels) {
-            val (code, text) = try { call("$root/interactions", apiKey, renderBody(m, jpeg, prompt, ratio, cast)) } catch (e: AiException) { throw AiException(AiError.UNSURE) }
-            if (code == 200) return obj(text)?.str("id") ?: throw AiException(AiError.OTHER)
-            if (code == 404) continue
-            throw AiException(errorOf(code, text).let { if (code >= 500) AiError.UNSURE else if (it == AiError.QUOTA || (code == 403 && it == AiError.KEY) || "billing" in text.lowercase()) AiError.BILLING else it })
-        }
-        throw AiException(AiError.OTHER)
-    }
-
-    /** Chờ video [id] xong rồi ghi vào [out]. Mất mạng giữa chừng thì chờ tiếp, vì video đã được tính tiền. */
-    fun fetchVideo(apiKey: String, id: String, out: File) {
-        val end = System.nanoTime() + VIDEO_WAIT * 1_000_000
-        while (System.nanoTime() < end) {
-            val (code, text) = try { call("$root/interactions/$id", apiKey, null) } catch (e: AiException) { 0 to "" }
-            val o = if (code == 200) obj(text) else null
-            val video = videoIn(o?.get("steps") ?: o?.get("outputs"))
-            if (video != null) {
-                video.str("data")?.let { d -> out.writeBytes(java.util.Base64.getDecoder().decode(d)); return }
-                // Chỉ lấy mã tệp rồi tự ghép địa chỉ của Google, để key không bao giờ gửi sang nơi khác.
-                val file = Regex("files/([A-Za-z0-9_-]+)").find(video.str("uri").orEmpty())?.groupValues?.get(1) ?: throw AiException(AiError.OTHER)
-                return download(apiKey, file, out, end)
-            }
-            if (o?.str("status") in listOf("failed", "cancelled", "incomplete", "completed")) throw AiException(AiError.BLOCKED)
-            if (code == 404) throw AiException(AiError.OTHER)
-            if (code == 401 || code == 403) throw AiException(AiError.KEY)
-            Thread.sleep(pause)
-        }
-        throw AiException(AiError.SLOW)
-    }
-    private fun download(apiKey: String, file: String, out: File, end: Long) {
-        while (System.nanoTime() < end) {
-            val (code, text) = try { call("$root/files/$file", apiKey, null) } catch (e: AiException) { 0 to "" }
-            val state = if (code == 200) obj(text)?.str("state") else null
-            if (state == "FAILED") throw AiException(AiError.OTHER)
-            if (state == "ACTIVE") try {
-                val c = URL("$root/files/$file:download?alt=media").openConnection() as HttpURLConnection
-                try {
-                    c.connectTimeout = 15_000; c.readTimeout = 60_000; c.setRequestProperty("x-goog-api-key", apiKey)
-                    if (c.responseCode == 200) { c.inputStream.use { i -> out.outputStream().use { i.copyTo(it) } }; if (out.length() > 0) return }
-                } finally { c.disconnect() }
-            } catch (e: IOException) { /* mất mạng: tải lại từ đầu */ }
-            Thread.sleep(pause)
-        }
-        throw AiException(AiError.SLOW)
-    }
     private fun obj(text: String) = runCatching { json.parseToJsonElement(text) as? JsonObject }.getOrNull()
 
     /** null là key dùng được. */

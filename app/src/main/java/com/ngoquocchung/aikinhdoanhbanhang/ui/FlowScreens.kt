@@ -333,7 +333,7 @@ fun LegalScreen(kind: String, back: () -> Unit) = Column(Modifier.fillMaxSize().
 }
 val privacy = listOf(
     "Dữ liệu nằm trên máy bạn" to "Sản phẩm, giá, khách hàng, nhật ký, lịch đăng và prompt lưu trên điện thoại này. App chỉ gửi đi phần bạn tự bấm gửi cho Gemini. Gỡ app là xóa khỏi máy.",
-    "Gemini trong app" to "Nếu bạn dán API key Gemini, key được mã hóa và chỉ nằm trên máy này. Khi bạn bấm gửi, câu lệnh và cuộc trò chuyện đó đi thẳng tới Google bằng key của bạn, không qua máy chủ nào của app. Dùng Xưởng video thì ảnh sản phẩm bạn chọn cũng được gửi theo cách đó, và video tạo xong được lưu vào thư viện của máy. Với key miễn phí, Google có thể dùng nội dung để cải thiện sản phẩm và có người xem lại. Đừng gửi thông tin riêng của khách. Xóa key ở mục Cá nhân, Gemini trong app.",
+    "Gemini trong app" to "Nếu bạn dán API key Gemini, key được mã hóa và chỉ nằm trên máy này. Khi bạn bấm gửi, câu lệnh và cuộc trò chuyện đó đi thẳng tới Google bằng key của bạn, không qua máy chủ nào của app. Dùng Xưởng video thì ảnh sản phẩm bạn chọn cũng được gửi theo cách đó. Với key miễn phí, Google có thể dùng nội dung để cải thiện sản phẩm và có người xem lại. Đừng gửi thông tin riêng của khách. Xóa key ở mục Cá nhân, Gemini trong app.",
     "Không thu số liệu" to "App không có máy chủ riêng, không yêu cầu đăng nhập và không ghi lại việc bạn học gì để gửi đi nơi khác.",
     "Sao lưu của Android" to "Nếu bạn bật sao lưu của Google trên máy, tiến độ và nhật ký có thể được lưu vào tài khoản Google của chính bạn để dùng khi đổi máy.",
     "Mua PRO" to "Google Play xử lý thanh toán. App không thấy số thẻ, chỉ hỏi Google Play trên máy xem gói còn hiệu lực không.",

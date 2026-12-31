@@ -52,7 +52,4 @@ object VideoStudio {
         if (s.note.isNotBlank()) append("Seller's wish, follow it only if it fits the rules above: \"${s.note.replace('"', ' ').take(300)}\"\n")
         append("Return a JSON array. Each item: name (the Vietnamese style name), prompt (English), meaning (Vietnamese, one or two short sentences saying what happens in the video), tip (Vietnamese, one short tip on the photo to use or a mistake to check).")
     }
-
-    /** Ước tính theo giá 720p khoảng 0,10 USD mỗi giây; giá thật do Google quyết định. */
-    fun costUsd(seconds: Int): String = "%.1f".format(java.util.Locale.GERMANY, seconds * 0.10)
 }

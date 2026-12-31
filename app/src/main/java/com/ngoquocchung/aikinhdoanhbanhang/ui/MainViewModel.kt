@@ -37,7 +37,6 @@ import com.ngoquocchung.aikinhdoanhbanhang.data.ScheduleRow
 import com.ngoquocchung.aikinhdoanhbanhang.data.Settings
 import com.ngoquocchung.aikinhdoanhbanhang.data.TaskRow
 import com.ngoquocchung.aikinhdoanhbanhang.work.Reminder
-import java.io.File
 import java.time.LocalDate
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -78,11 +77,10 @@ data class GeminiChat(
     val id: Long = 0, val title: String = "", val lessonId: String = "", val draft: String = "", val turns: List<Turn> = emptyList(),
     val busy: Boolean = false, val error: AiError? = null, val cut: Boolean = false, val model: String = "",
 )
-/** Xưởng video. [madeSeconds], [madeRatio], [madeCast] là lựa chọn lúc viết loạt prompt đang hiện. */
+/** Xưởng video. [madeSeconds], [madeRatio] là lựa chọn lúc viết loạt prompt đang hiện. */
 data class Studio(
     val photo: Photo? = null, val cast: Cast = Cast.PRODUCT, val styles: Set<String> = emptySet(), val seconds: Int = 8, val ratio: String = "9:16", val note: String = "",
-    val busy: Boolean = false, val error: AiError? = null, val results: List<VideoPrompt> = emptyList(), val madeSeconds: Int = 8, val madeRatio: String = "9:16", val madeCast: Cast = Cast.PRODUCT, val madePhoto: Photo? = null,
-    val rendering: Boolean = false, val waiting: Boolean = false, val video: Uri? = null, val videoError: AiError? = null,
+    val busy: Boolean = false, val error: AiError? = null, val results: List<VideoPrompt> = emptyList(), val madeSeconds: Int = 8, val madeRatio: String = "9:16",
 )
 data class KeyState(val busy: Boolean = false, val ok: Boolean = false, val message: String = "")
 
@@ -226,43 +224,11 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         viewModelScope.launch {
             val r = withContext(Dispatchers.IO) { runCatching { box.gemini.videoPrompts(key, photo.jpeg, spec) } }
             _studio.update { now -> r.fold(
-                { now.copy(busy = false, results = it, madeSeconds = spec.seconds, madeRatio = spec.ratio, madeCast = spec.cast, madePhoto = photo) },
+                { now.copy(busy = false, results = it, madeSeconds = spec.seconds, madeRatio = spec.ratio) },
                 { now.copy(busy = false, error = (it as? AiException)?.error ?: AiError.OTHER) },
             ) }
         }
     }
-    /** Có tính tiền vào key của người dùng, nên chỉ gọi sau khi họ đã đồng ý ở hộp hỏi. */
-    fun makeVideo(p: VideoPrompt) {
-        val key = box.vault.key.value ?: return; val s = _studio.value; val photo = s.madePhoto ?: return
-        if (s.rendering) return
-        _studio.update { it.copy(rendering = true, video = null, videoError = null, waiting = false) }
-        box.scope.launch {
-            val r = withContext(Dispatchers.IO) { runCatching { box.gemini.startVideo(key, photo.jpeg, p.prompt, s.madeRatio, s.madeCast).also { box.pending.id = it } } }
-            r.fold({ take(key, it) }, { e -> _studio.update { it.copy(rendering = false, videoError = (e as? AiException)?.error ?: AiError.UNSURE) } })
-        }
-    }
-    /** Mở lại xưởng video mà còn video đang chờ thì lấy tiếp, không tạo mới. */
-    fun resumeVideo() {
-        val id = box.pending.id ?: return; val key = box.vault.key.value ?: return
-        if (_studio.value.rendering) return
-        _studio.update { it.copy(rendering = true, videoError = null, waiting = false) }
-        box.scope.launch { take(key, id) }
-    }
-    fun dropVideo() { box.pending.id = null; _studio.update { it.copy(videoError = null, waiting = false) } }
-    private suspend fun take(key: String, id: String) {
-        val app = getApplication<Application>(); val temp = File(app.cacheDir, "video-tam.mp4")
-        val r = withContext(Dispatchers.IO) { runCatching { box.gemini.fetchVideo(key, id, temp); Media.saveVideo(app, temp) }.also { temp.delete() } }
-        r.fold(
-            { uri -> box.pending.id = null; _studio.update { it.copy(rendering = false, video = uri) }; Toast.makeText(app, "Video đã lưu vào máy", Toast.LENGTH_LONG).show() },
-            { e ->
-                val why = (e as? AiException)?.error ?: AiError.SLOW
-                // Google từ chối hoặc không còn video thì thôi chờ; lỗi khác thì giữ mã để lấy lại.
-                if (why == AiError.BLOCKED || why == AiError.OTHER) box.pending.id = null
-                _studio.update { it.copy(rendering = false, videoError = why, waiting = box.pending.id != null) }
-            },
-        )
-    }
-
     fun saveKey(raw: String) {
         val key = Gemini.findKey(raw)
         if (key == null) { _keyState.value = KeyState(message = "Chưa thấy API key trong nội dung vừa dán. Key bắt đầu bằng AIza hoặc AQ., hãy sao chép lại cả chuỗi."); return }

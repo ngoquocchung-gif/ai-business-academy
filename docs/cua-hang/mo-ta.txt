@@ -41,7 +41,7 @@ DỮ LIỆU CỦA BẠN
 
 CẦN BIẾT
 
-• App dạy cách dùng AI và viết sẵn câu lệnh. Muốn chạy Gemini ngay trong app, bạn dán API key Google của mình. Tạo video ngay trong app cần key đã bật thanh toán, Google thu phí riêng
+• App dạy cách dùng AI và viết sẵn câu lệnh. Muốn chạy Gemini ngay trong app, bạn dán API key Google của mình. App không tự tạo ảnh hay video
 • ChatGPT, Claude, Gemini, Google Flow, Canva, CapCut thuộc các công ty khác, có thể thu phí riêng và không liên kết với app
 • AI có thể sai, bạn cần kiểm tra trước khi đăng. App không cam kết doanh thu
 • Dành cho người từ 18 tuổi

@@ -32,6 +32,4 @@ Trước khi phát hành bản có Gemini: sửa trang chính sách quyền riê
 Danh sách bản Gemini nằm ở `core/Gemini.kt`, mục `models`: chỉ gồm bản có lượt miễn phí, mới nhất đứng trước. Hết lượt thì app lùi xuống bản kế, hết lượt trong ngày thì hôm sau tự quay lại bản mới. Bản Flash mới Google ra sau này app tự thấy; dòng tên khác (như Helium) thì cần thêm vào danh sách.
 
 ### Xưởng video (PRO)
-Google Flow không có API chính thức, nên app không tự gửi prompt vào Flow hay tự tải video từ Flow được: app chép prompt, mở Flow, người dùng tải xuống trong Flow. Không dùng các dịch vụ API Flow không chính thức, vì chúng cần tài khoản Google của người dùng và có thể hỏng bất cứ lúc nào.
-
-Nút "Tạo video ngay trong app" gọi Gemini Omni Flash (Interactions API) bằng key của người dùng, key phải bật thanh toán. Phần này viết theo tài liệu của Google, **chưa thử bằng key thật**. Thử một video 4 giây trước khi phát hành.
+Người dùng đưa ảnh món hàng, chọn kiểu và thời lượng, Gemini viết loạt prompt. App chép prompt và mở Google Flow, người dùng dán vào, tạo video và tải xuống trong Flow bằng credit miễn phí của họ. Flow không có API chính thức nên app không tự làm các bước đó được.
