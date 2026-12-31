@@ -185,7 +185,7 @@ fun LockedScreen(u: Ui, id: String, go: Go, close: () -> Unit) {
 @Composable
 fun ProScreen(u: Ui, offers: List<PlanOffer>, state: BuyState, buy: (PlanOffer) -> Unit, ask: () -> Unit, go: Go, close: () -> Unit, clear: () -> Unit) {
     if (state == BuyState.PENDING) { Notice("wait", "Đang chờ Google Play xác nhận", "PRO sẽ tự mở khi thanh toán xong. Bạn có thể học tiếp bài miễn phí.", "Nếu bạn trả tiền tại cửa hàng hoặc qua ngân hàng, việc xác nhận có thể mất thêm thời gian. Đừng đăng ký lần hai.", "Học tiếp trong lúc chờ", { clear(); close() }, "Kiểm tra lại", { go("restore") }); return }
-    if (u.grant != null) { Notice("open", "PRO đã mở trên máy này", "Bạn học được cả 400 bài, dùng đủ 2.000 mẫu prompt và không thấy quảng cáo.", if (u.grant.forever) "Gói trọn đời: bạn đã trả một lần, không gia hạn." else "Quản lý hoặc hủy thuê bao trong Google Play lúc nào cũng được.", "Vào học viện", { clear(); go("academy") }, "Đóng", { clear(); close() }); return }
+    if (u.grant != null) { Notice("open", "PRO đã mở trên máy này", "Bạn học được cả 410 bài, dùng đủ 2.000 mẫu prompt và không thấy quảng cáo.", if (u.grant.forever) "Gói trọn đời: bạn đã trả một lần, không gia hạn." else "Quản lý hoặc hủy thuê bao trong Google Play lúc nào cũng được.", "Vào học viện", { clear(); go("academy") }, "Đóng", { clear(); close() }); return }
     LaunchedEffect(Unit) { ask() }
     var pick by rememberSaveable { mutableStateOf(BillingManager.YEARLY) }
     val chosen = offers.firstOrNull { it.planId == pick } ?: offers.firstOrNull()
@@ -197,7 +197,7 @@ fun ProScreen(u: Ui, offers: List<PlanOffer>, state: BuyState, buy: (PlanOffer) 
                 Awning(height = 32.dp, a = Mango, b = Color(0xFFFFF0C7))
                 Row(Modifier.padding(20.dp, 12.dp, 8.dp, 28.dp)) {
                     Column(Modifier.weight(1f).padding(top = 12.dp), Arrangement.spacedBy(8.dp)) {
-                        T("Mở đủ 400 bài cho shop của bạn", style = type.displaySmall, color = Color.White)
+                        T("Mở đủ 410 bài cho shop của bạn", style = type.displaySmall, color = Color.White)
                         T("Ví dụ và prompt theo ngành ${u.industry.name.lowercase()}, điền sẵn ${u.fill("{san_pham}").lowercase()}.", color = OnHero)
                     }
                     IconBtn("close", "Đóng", Color.White, onClick = close)
@@ -230,10 +230,10 @@ fun ProScreen(u: Ui, offers: List<PlanOffer>, state: BuyState, buy: (PlanOffer) 
                     H2("Miễn phí và PRO khác gì nhau")
                     Group {
                         Compare("", "Miễn phí", "PRO", true)
-                        Compare("Bài học", "5", "400"); Compare("Mẫu prompt", "${u.free.prompts.size}", "2.000"); Compare("Khóa học", "1 phần", "12"); Compare("Dùng với mọi AI", "Có", "Có")
+                        Compare("Bài học", "5", "410"); Compare("Mẫu prompt", "${u.free.prompts.size}", "2.000"); Compare("Khóa học", "1 phần", "13"); Compare("Dạy tạo video bằng Google Flow", "Không", "10 bài"); Compare("Dùng với mọi AI", "Có", "Có")
                         Compare("Học khi mất mạng", "Có", "Có"); Compare("Quảng cáo", "Có thể có", "Không", last = true)
                     }
-                    T("Tên của cả 400 bài nằm sẵn trong Học viện. Xem trước rồi hãy quyết định.", style = type.bodySmall, color = hue.muted)
+                    T("Tên của cả 410 bài nằm sẵn trong Học viện. Xem trước rồi hãy quyết định.", style = type.bodySmall, color = hue.muted)
                 }
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     if (chosen?.planId == BillingManager.FOREVER) T("Trả một lần ${chosen.price}, không tự gia hạn. Dùng được trên các máy đăng nhập cùng tài khoản Google Play.", style = type.bodySmall, color = hue.muted)

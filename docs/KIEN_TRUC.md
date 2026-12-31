@@ -10,7 +10,7 @@ Kotlin, Jetpack Compose, Material 3, MVVM, một module `app`. Không có máy c
 | `ads/` | AdMob và màn hình đồng ý |
 | `work/` | Nhắc học bằng WorkManager |
 | `ui/` | Giao diện |
-| `assets/content/` | Ngành, danh mục, 400 bài học, 2.000 mẫu prompt |
+| `assets/content/` | Ngành, danh mục, 410 bài học, 2.000 mẫu prompt |
 
 ## Khóa bài PRO
 1. Mã 5 bài miễn phí ghi cố định trong `AccessPolicy`.

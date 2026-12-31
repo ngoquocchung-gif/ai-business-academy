@@ -18,10 +18,10 @@ class CoreTest {
     private val catalog = json.decodeFromString(Catalog.serializer(), File(dir, "catalog.json").readText())
     private val pack = json.decodeFromString(PromptPack.serializer(), File(dir, "prompts_free.json").readText())
 
-    @Test fun `du 395 bai PRO va 2000 mau doc duoc`() {
+    @Test fun `du 405 bai PRO va hon 2000 mau doc duoc`() {
         val names = industries.map { it.id }.toSet() + ""
         val metas = catalog.lessons.filter { !it.free }
-        assertEquals(395, metas.size)
+        assertEquals(405, metas.size)
         for (m in metas) {
             val text = File(dir, "lessons/${m.id}.json").readText()
             val l = json.decodeFromString(Lesson.serializer(), text)
@@ -32,19 +32,19 @@ class CoreTest {
             for (i in industries) for (s in l.steps) assertFalse("${l.id} ${i.id}", PromptEngine.fill(s.template + s.body, PromptEngine.vars(Profile(industry = i.id), i)).contains(Regex("\\{\\w+\\}")))
         }
         val all = json.decodeFromString(PromptPack.serializer(), File(dir, "prompts_pro.json").readText()).prompts
-        assertEquals(2000, all.map { it.id }.toSet().size)
+        assertEquals(2010, all.map { it.id }.toSet().size)
         assertTrue(all.all { it.industry in names })
         val mine = PromptLibrary.pick(all, PromptLibrary.ALL, "ca_phe", emptySet(), "")
         val other = PromptLibrary.pick(all, PromptLibrary.OTHER, "ca_phe", emptySet(), "")
-        assertEquals(2000, mine.size + other.size)
+        assertEquals(2010, mine.size + other.size)
         assertTrue(PromptLibrary.pick(all, PromptLibrary.MINE, "ca_phe", emptySet(), "").all { it.industry == "ca_phe" })
         assertTrue(PromptLibrary.pick(all, "Theo nghề", "ca_phe", emptySet(), "tiệm hoa").size >= 10)
         assertTrue(PromptLibrary.groups(all, "ca_phe").size <= 21)
     }
 
-    @Test fun `dung 5 bai mien phi trong 400 bai`() {
+    @Test fun `dung 5 bai mien phi trong 410 bai`() {
         assert(lessons.size == 5 && catalog.lessons.count { it.free } == 5)
-        assertEquals(400, catalog.courses.sumOf { it.count })
+        assertEquals(410, catalog.courses.sumOf { it.count })
         assertEquals(AccessPolicy.freeIds, catalog.lessons.filter { it.free }.map { it.id }.toSet())
     }
     @Test fun `khong mo duoc bai 6 neu chua co PRO`() {

@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
-      - name: Kiểm tra 400 bài và 2.000 mẫu
+      - name: Kiểm tra 410 bài và 2.000 mẫu
         run: python3 noi-dung/dung.py && git diff --exit-code
       - name: Kiểm thử, lint và build APK
         run: ./gradlew --no-daemon testDebugUnitTest lintDebug assembleDebug

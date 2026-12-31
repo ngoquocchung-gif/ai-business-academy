@@ -9,11 +9,11 @@ Phần bổ sung từng bài (kết quả mẫu, lỗi hay gặp, bước thêm,
 @SP trong prompt là dòng thông tin sản phẩm của người học."""
 import difflib, json, os, re, sys
 G = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); N = G + '/noi-dung/'; A = G + '/app/src/main/assets/content/'; R = A
-KHOA = [('nhap_mon', 'nm', 'Nhập môn sử dụng AI', 20), ('viet_prompt', 'vp', 'Kỹ thuật viết prompt', 30), ('thi_truong', 'tt', 'Nghiên cứu thị trường', 25), ('san_pham', 'sp', 'Tìm kiếm và phát triển sản phẩm', 25), ('noi_dung', 'nd', 'Viết nội dung bán hàng', 40), ('hinh_anh', 'ha', 'Tạo hình ảnh quảng cáo', 40), ('video', 'vd', 'Tạo video quảng cáo', 40), ('facebook_zalo', 'fz', 'Facebook và Zalo', 35), ('tiktok', 'tk', 'TikTok Shop và Affiliate', 40), ('shopee', 'sh', 'Shopee và thương mại điện tử', 35), ('chot_don', 'cd', 'Chăm sóc khách hàng và chốt đơn', 30), ('tu_dong_hoa', 'td', 'Quản trị và tự động hóa', 40)]
+KHOA = [('nhap_mon', 'nm', 'Nhập môn sử dụng AI', 20), ('viet_prompt', 'vp', 'Kỹ thuật viết prompt', 30), ('thi_truong', 'tt', 'Nghiên cứu thị trường', 25), ('san_pham', 'sp', 'Tìm kiếm và phát triển sản phẩm', 25), ('noi_dung', 'nd', 'Viết nội dung bán hàng', 40), ('hinh_anh', 'ha', 'Tạo hình ảnh quảng cáo', 40), ('video', 'vd', 'Tạo video quảng cáo', 40), ('google_flow', 'gf', 'Tạo video bằng Google Flow', 10), ('facebook_zalo', 'fz', 'Facebook và Zalo', 35), ('tiktok', 'tk', 'TikTok Shop và Affiliate', 40), ('shopee', 'sh', 'Shopee và thương mại điện tử', 35), ('chot_don', 'cd', 'Chăm sóc khách hàng và chốt đơn', 30), ('tu_dong_hoa', 'td', 'Quản trị và tự động hóa', 40)]
 SP = 'Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}.'
 CUOI = '\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.'
 ngành = json.load(open(A + 'industries.json')); BIEN = set(ngành[0]['vars']) | {'san_pham', 'gia', 'khach', 'uu_diem', 'kenh'}
-TOOL = {'chatgpt', 'claude', 'gemini', 'canva', 'capcut'}
+TOOL = {'chatgpt', 'claude', 'gemini', 'canva', 'capcut', 'flow'}
 loi = []
 
 def doc_them(path):
@@ -52,7 +52,7 @@ def doc(path, course, dau, tu):
         if len(buoc) < 3 or len(tc) < 3: loi.append(f'{id}: cần ít nhất 3 bước và 3 tiêu chí')
         tool = b.get('K', 'chatgpt').strip()
         if tool not in TOOL: loi.append(f'{id}: công cụ lạ {tool}')
-        p = b['P'].replace('@SP', SP) + CUOI
+        p = b['P'].replace('@SP', SP) + ('' if tool == 'flow' else CUOI)  # Flow vẽ theo từng chữ, không trò chuyện nên không kèm câu dặn
         out.append(dict(id=id, version=2, courseId=course, order=n, title=b['t'], goal=b['M'], outcome=b['T'].split('.')[0], minutes=10, tool=tool, free=False, steps=[
             dict(type='intro', title=b['t'], body='Ví dụ thực tế trước khi bắt đầu:', example=b['V']), dict(type='guide', title='Làm từng bước', body=b['M'], bullets=buoc),
             dict(type='prompt', title='Prompt cho bài này', body='Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.', template=p, tool=tool),
@@ -75,7 +75,7 @@ for c, d, ten, so in KHOA:
     b = doc(N + f'bai/{c}.txt', c, d, 6 if c == 'nhap_mon' else 1); co = len(b) + (5 if c == 'nhap_mon' else 0)
     if b and co != so: loi.append(f'{ten}: có {co}/{so} bài')
     bai += b
-trung('Tiêu đề', [(l['id'], l['title']) for l in bai], .8); trung('Prompt', [(l['id'], l['steps'][2]['template'][:-len(CUOI)].replace(SP, '')) for l in bai], .7); trung('Câu hỏi', [(l['id'], l['steps'][4]['title']) for l in bai], .8); trung('Kết quả mẫu', [(l['id'], l['steps'][3]['example']) for l in bai], .7); trung('Ví dụ', [(l['id'], l['steps'][0]['example']) for l in bai], .75)
+trung('Tiêu đề', [(l['id'], l['title']) for l in bai], .8); trung('Prompt', [(l['id'], l['steps'][2]['template'].removesuffix(CUOI).replace(SP, '')) for l in bai], .7); trung('Câu hỏi', [(l['id'], l['steps'][4]['title']) for l in bai], .8); trung('Kết quả mẫu', [(l['id'], l['steps'][3]['example']) for l in bai], .7); trung('Ví dụ', [(l['id'], l['steps'][0]['example']) for l in bai], .75)
 
 mau = []; ids = set()
 
@@ -105,7 +105,7 @@ def them(id, title, channel, group, template, tool, industry=''):
     if group not in GOM: channel = group
     group = GOM.get(group, 'Theo nghề')
     mau.append(dict(id=id, title=title, channel=channel, group=group, template=template, tool=tool, industry=industry))
-NHOM = dict(nm='Cơ bản', vp='Viết prompt', tt='Nghiên cứu', sp='Sản phẩm', nd='Viết quảng cáo', ha='Ảnh', vd='Video', fz='Facebook, Zalo', tk='TikTok', sh='Sàn bán hàng', cd='Chăm sóc khách', td='Quản trị')
+NHOM = dict(nm='Cơ bản', vp='Viết prompt', tt='Nghiên cứu', sp='Sản phẩm', nd='Viết quảng cáo', ha='Ảnh', vd='Video', gf='Video', fz='Facebook, Zalo', tk='TikTok', sh='Sàn bán hàng', cd='Chăm sóc khách', td='Quản trị')
 for l in bai: them('b_' + l['id'], l['title'], 'Bài học', NHOM[l['id'][:2]], l['steps'][2]['template'], l['tool'])
 # noi-dung/mau/<ngành hoặc chung>_*.txt: dòng "## Nhóm | Kênh | công cụ", rồi mỗi dòng "Tên mẫu :: nội dung"
 import glob
@@ -119,7 +119,7 @@ for f in sorted(glob.glob(N + 'mau/*.txt')):
         t, p = [x.strip() for x in d.split('::', 1)]; k += 1
         if len(p) < 60: loi.append(f'{dau} {t}: quá ngắn')
         them(f'{dau}_{k:03d}', t, nh[1], nh[0], p.replace('@SP', SP) + CUOI, nh[2] if len(nh) > 2 else 'chatgpt', ng)
-trung('Mẫu', [(m['id'], m['template'][:-len(CUOI)].replace(SP, '')) for m in mau], .8)
+trung('Mẫu', [(m['id'], m['template'].removesuffix(CUOI).replace(SP, '')) for m in mau], .8)
 for x in bai + mau:
     la = set(re.findall(r'\{(\w+)\}', json.dumps(x, ensure_ascii=False))) - BIEN
     if la: loi.append(f'{x["id"]}: chỗ điền lạ {la}')
@@ -130,8 +130,8 @@ ls = [{k: v for k, v in l.items() if k != 'sha256'} for l in free] + [dict(id=l[
 cu = open(R + 'prompts_pro.json').read() if os.path.exists(R + 'prompts_pro.json') else ''
 mau_doi = json.loads(cu or '{}') != dict(prompts=mau)
 ghi(R + 'prompts_pro.json', dict(prompts=mau))
-if len(ls) != 400 or len(mau) != 2000: sys.exit(f'Cần đủ 400 bài và 2000 mẫu, đang có {len(ls)} và {len(mau)}')
-moi = dict(contentVersion=cat['contentVersion'], totalLessons=400, totalPrompts=2000, courses=[dict(id=c, name=t, count=s) for c, _, t, s in KHOA], lessons=ls)
+if len(ls) != 410 or len(mau) != 2010: sys.exit(f'Cần đủ 410 bài và 2010 mẫu, đang có {len(ls)} và {len(mau)}')
+moi = dict(contentVersion=cat['contentVersion'], totalLessons=410, totalPrompts=2010, courses=[dict(id=c, name=t, count=s) for c, _, t, s in KHOA], lessons=ls)
 if moi['lessons'] != cat['lessons'] or mau_doi: moi['contentVersion'] += 1
 ghi(A + 'catalog.json', moi)
 print(f'{len(free) + len(bai)} bài, {len(mau)} mẫu prompt, không trùng')

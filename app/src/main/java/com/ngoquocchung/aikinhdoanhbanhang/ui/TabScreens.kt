@@ -79,7 +79,7 @@ fun HomeScreen(u: Ui, vm: MainViewModel, monthPrice: String, go: Go) = LazyColum
         Column(Modifier.padding(horizontal = 20.dp), Arrangement.spacedBy(28.dp)) {
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 NextCard(u, go)
-                if (u.grant == null) Banner("Nâng cấp PRO", "400 bài, 2.000 mẫu, không quảng cáo. Từ $monthPrice mỗi tháng", "star") { go("pro") }
+                if (u.grant == null) Banner("Nâng cấp PRO", "410 bài, 2.000 mẫu, không quảng cáo. Từ $monthPrice mỗi tháng", "star") { go("pro") }
                 Goal(u)
             }
             Path(u, go)
@@ -186,7 +186,7 @@ fun LessonRow(l: LessonMeta, u: Ui, last: Boolean, go: Go) = Column(Modifier.cli
 private val sections = listOf(
     "Nền tảng" to listOf("nhap_mon" to "spark", "viet_prompt" to "receipt"),
     "Thị trường và sản phẩm" to listOf("thi_truong" to "chart", "san_pham" to "crate"),
-    "Nội dung, ảnh, video" to listOf("noi_dung" to "pen", "hinh_anh" to "camera", "video" to "video"),
+    "Nội dung, ảnh, video" to listOf("noi_dung" to "pen", "hinh_anh" to "camera", "video" to "video", "google_flow" to "video"),
     "Kênh bán" to listOf("facebook_zalo" to "chat", "tiktok" to "phone", "shopee" to "bag"),
     "Khách hàng và vận hành" to listOf("chot_don" to "heart", "tu_dong_hoa" to "bolt"),
 )

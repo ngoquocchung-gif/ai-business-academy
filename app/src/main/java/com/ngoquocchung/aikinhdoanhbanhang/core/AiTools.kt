@@ -11,7 +11,7 @@ object AiTools {
 
     /** [own] là công cụ ghi trong bài. Canva và CapCut dùng sau khi AI đã viết xong nên đứng cuối. */
     fun suggest(template: String, own: String): List<String> {
-        val chat = if (makesVideo(template)) listOf("flow", "gemini") else if (makesImage(template)) listOf("chatgpt", "gemini") else listOf("chatgpt", "claude", "gemini")
+        val chat = if (makesVideo(template)) listOf("flow", "gemini") else if (makesImage(template)) listOf("chatgpt", "gemini") + if (own == "flow") listOf("flow") else emptyList() else listOf("chatgpt", "claude", "gemini")
         return if (makesVideo(template)) chat else if (own in chat) listOf(own) + (chat - own) else if (own == "canva" || own == "capcut") chat + own else chat
     }
 }

@@ -45,12 +45,12 @@ def pro():
     tap('Tiếp tục', True)
     for _ in range(4): tap('Tiếp tục', True)
     tap('Vào học', True); time.sleep(2); shot('pro_trang_chu')
-    for id in ('nm06', 'ha12', 'cd05'):
+    for id in ('nm06', 'ha12', 'gf03'):
         link(id); shot(id + '_1'); tap('Bắt đầu', True); shot(id + '_2'); tap('Tiếp tục', True); shot(id + '_3'); tap('Tôi đã có kết quả', True); shot(id + '_4'); tap('Tiếp tục', True)
         # Câu hỏi: chọn phương án đầu tiên.
         o = [x for x in nodes() if 'EditText' not in x[2] and x[1][1] > 500 and len(x[0]) > 20 and x[1][3] < 2000]; adb('shell', 'input', 'tap', '500', str((o[0][1][1] + o[0][1][3]) // 2)); time.sleep(1); shot(id + '_5')
     adb('shell', 'am', 'force-stop', PKG); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(5); alive()
-    tap('Học viện', True, 0); shot('pro_hoc_vien'); tap('Kho Prompt', True, 0); time.sleep(3); shot('pro_kho'); swipe(); shot('pro_kho_2'); tap('Cá nhân', True, 0); shot('pro_ca_nhan')
+    tap('Học viện', True, 0); shot('pro_hoc_vien'); tap('Tạo video bằng Google Flow', True); shot('pro_khoa_flow'); adb('shell', 'input', 'keyevent', '4'); time.sleep(1); tap('Kho Prompt', True, 0); time.sleep(3); shot('pro_kho'); swipe(); shot('pro_kho_2'); tap('Cá nhân', True, 0); shot('pro_ca_nhan')
     print('ĐẠT PRO', n, 'ảnh')
 
 adb('logcat', '-c', '-b', 'all')
@@ -76,7 +76,7 @@ for id, name, steps in (('nm02', 'so_sanh', 2), ('nm03', 'kich_ban', 1), ('nm04'
     shot(f'{id}_{name}')
 link('nm06'); find('Bài này mở với PRO', scroll=0); shot('bai6_khoa')
 assert not [x for x in nodes() if x[0] == 'Bắt đầu'], 'bài 6 bị mở'
-tap('Xem gói PRO', True); find('Mở đủ 400 bài', scroll=0); find('199.000đ', scroll=0); find('1.990.000đ', scroll=0); shot('pro')
+tap('Xem gói PRO', True); find('Mở đủ 410 bài', scroll=0); find('199.000đ', scroll=0); find('1.990.000đ', scroll=0); shot('pro')
 adb('shell', 'am', 'force-stop', PKG); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(4); alive()
 find('5 bài miễn phí')
 for t, name in (('Học viện', 'hoc_vien'), ('Kho Prompt', 'kho_prompt'), ('Thực hành', 'thuc_hanh'), ('Cá nhân', 'ca_nhan')): tap(t, True, 0); shot(name)

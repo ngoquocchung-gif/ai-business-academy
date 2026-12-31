@@ -1,0 +1,129 @@
+# Làm quen Google Flow để tạo video bán hàng
+M: Mở được Google Flow và biết mỗi ngày mình làm được mấy đoạn video miễn phí
+V: Một shop có đúng một tấm ảnh {san_pham}. Đưa ảnh vào Google Flow, viết vài dòng tả chuyển động, chờ vài phút là có đoạn video 8 giây.
+B: Bấm “Mở công cụ AI”, chọn Google Flow, đăng nhập bằng tài khoản Google của bạn (từ 18 tuổi). Bấm tạo dự án mới. // Trong ô nhập, chọn Video, chọn khung hình (Frames), rồi thêm ảnh sản phẩm vào ô khung hình đầu. // Chọn khung dọc 9:16, số bản là 1. Nhìn số tín dụng Flow báo trước khi bấm tạo.
+K: flow
+P: Tạo video dọc 9:16 dài 8 giây, lấy ảnh {san_pham} tôi đính kèm làm khung hình đầu. Máy quay tiến lại gần thật chậm và đều. Ánh sáng lướt nhẹ qua sản phẩm từ trái sang phải. Sản phẩm đứng yên, giữ nguyên {giu_nguyen}. Không có người, không thêm chữ, không thêm logo, không đổi hình dáng sản phẩm.
+H: Vì sao nên để số bản là 1 khi mới tập?
++ Mỗi bản tạo ra đều trừ tín dụng => Để 4 bản là trừ gấp bốn cho cùng một yêu cầu.
+- Vì làm nhiều bản cùng lúc thì video sẽ bị mờ đi => Độ nét không phụ thuộc vào số bản.
+- Vì Flow chỉ cho phép một bản mỗi ngày => Bạn làm được nhiều bản, miễn là còn tín dụng.
+T: Tạo đoạn video đầu tiên từ một ảnh sản phẩm của bạn. Ghi lại số tín dụng trước và sau khi tạo.
+C: Video đúng khung dọc 9:16 // Sản phẩm giống ảnh gốc // Đã ghi số tín dụng bị trừ
+
+# Chuẩn bị ảnh gốc để Google Flow quay không bị méo
+M: Có tấm ảnh đầu vào sạch, vì video đẹp hay xấu quyết định ở tấm ảnh này
+V: Ảnh {san_pham} chụp bị cắt mất một góc. Khi quay, AI phải tự đoán phần thiếu nên hình ra sai. Chụp lại thấy trọn sản phẩm là hết lỗi.
+B: Chụp thẳng, thấy trọn sản phẩm, chừa khoảng trống bốn phía để có chỗ chuyển động. // Nhờ AI đổi ảnh sang khung dọc 9:16 với nền sạch, giữ nguyên sản phẩm. // Phóng to ảnh mới, so từng chi tiết với hàng thật rồi mới đem đi quay.
+K: flow
+P: Tạo ảnh dọc 9:16 từ ảnh {san_pham} tôi đính kèm để làm khung hình đầu cho một video quảng cáo. Đặt sản phẩm ở chính giữa, chiếm khoảng 60% chiều cao, thấy trọn vẹn, chừa trống bốn phía. Bối cảnh: {boi_canh}. Ánh sáng ban ngày dịu, bóng đổ thật. Giữ nguyên {giu_nguyen}. Không thêm chữ, không thêm vật khác, không làm sản phẩm đẹp hơn thật.
+H: Ảnh nào hợp làm khung hình đầu nhất?
++ Thấy trọn sản phẩm, nền gọn => AI không phải đoán phần bị che.
+- Ảnh ghép sáu góc chụp khác nhau vào một khung => AI sẽ cho cả sáu ô cùng chuyển động lộn xộn.
+- Ảnh đã chèn sẵn giá tiền và số điện thoại => Chữ trong ảnh rất hay bị méo khi chuyển động.
+T: Làm một ảnh dọc sạch cho món bán chạy nhất. Lưu cạnh ảnh gốc để so.
+C: Thấy trọn sản phẩm // Khung dọc 9:16 // Không có chữ trong ảnh // Chi tiết giống hàng thật
+
+# Tạo video sản phẩm tự chuyển động bằng Google Flow
+M: Cho sản phẩm tự xoay, tự bay, tự bước đi mà không cần người mẫu
+V: Một chiếc váy lơ lửng giữa phòng, tà váy xòe ra rồi tự xoay một vòng, không thấy ai mặc. Khách nhìn được cả mặt trước lẫn mặt sau trong 8 giây.
+B: Đưa ảnh dọc đã làm ở bài trước vào ô khung hình đầu. // Tả một chuyển động duy nhất: xoay một vòng, bay nhẹ, hoặc mở nắp. // Dặn rõ thứ không được xuất hiện: người, tay, chân, chữ.
+K: flow
+P: Tạo video dọc 9:16 dài 8 giây, lấy ảnh {san_pham} tôi đính kèm làm khung hình đầu. {san_pham} tự chuyển động như có phép màu: nhấc nhẹ lên, xoay chậm đúng một vòng để thấy mặt trước, hai bên và mặt sau, rồi trở về vị trí cũ. Chuyển động mềm, đúng trọng lượng và chất liệu thật. Máy quay đứng yên. Giữ nguyên {giu_nguyen}. Tuyệt đối không có người, không có tay, không có chân, không có ma-nơ-canh, không có chữ.
+H: Váy tự đi mà lòi ra đôi chân, bạn sửa thế nào?
++ Bỏ giày khỏi ảnh, ghi “không có chân” => Có đôi giày trong hình, AI thường tự vẽ thêm chân.
+- Bấm tạo lại y nguyên câu cũ cho tới khi nào được => Nguyên nhân còn đó, bạn chỉ tốn thêm tín dụng.
+- Viết thêm “đẹp hơn, chuyên nghiệp hơn” vào cuối câu lệnh => Câu này không nói cho AI biết lỗi nằm ở đâu.
+T: Tạo một đoạn sản phẩm tự chuyển động. Ghi lại câu lệnh cho ra bản đẹp nhất.
+C: Chỉ có một chuyển động // Không có tay chân lạ // Sản phẩm không đổi hình dáng
+
+# Tạo video đổi nền: từ góc nhà bừa thành phông đẹp
+M: Có đoạn “trước và sau” trong một cú máy để làm phần mở đầu gây chú ý
+V: Khung đầu là {san_pham} trong góc nhà bừa bộn. Khung cuối vẫn món đó, nền thành {boi_canh}. Flow tự quay đoạn biến đổi ở giữa.
+B: Chụp ảnh thật ở chỗ bừa bộn, đó là khung hình đầu. // Nhờ AI đổi nền tấm đó, giữ nguyên sản phẩm và góc máy, đó là khung hình cuối. // Đưa hai ảnh vào hai ô khung đầu và khung cuối, rồi dán câu lệnh.
+K: flow
+P: Tạo video dọc 9:16 dài 8 giây, đi từ ảnh khung hình đầu tới ảnh khung hình cuối tôi đính kèm. {san_pham} đứng yên ở giữa, không đổi vị trí. Nền cũ được thay dần từ trái sang phải bằng một dải sáng ấm: đồ bừa bộn biến mất, {boi_canh} hiện ra. Ánh sáng trên sản phẩm sáng dần theo nền. Máy quay đứng yên. Giữ nguyên {giu_nguyen}. Không có người, không thêm chữ.
+H: Muốn đoạn biến đổi mượt, hai ảnh đầu và cuối cần gì?
++ Cùng góc máy, cùng cỡ sản phẩm => Chỉ có nền đổi nên mắt không bị giật.
+- Hai góc chụp thật khác nhau để người xem thấy mới lạ => Sản phẩm sẽ bị kéo méo giữa hai góc.
+- Ảnh cuối phải là một sản phẩm khác đẹp hơn hàng thật => Khách mua về thấy khác là mất tin.
+T: Làm một đoạn đổi nền cho một món bạn đang bán. Dùng ảnh chụp thật làm khung đầu.
+C: Sản phẩm không xê dịch // Nền cuối sạch, sáng // Món hàng vẫn đúng như thật
+
+# Tạo video đổi màu sản phẩm cho đủ mẫu của shop
+M: Giới thiệu nhiều màu trong một đoạn video, chỉ cần có ảnh một màu
+V: Váy đỏ đang treo trên tường, màu xanh lá chảy dần từ vai xuống gấu. Khách thấy ngay shop có hai màu mà không phải lướt album.
+B: Liệt kê đúng những màu shop đang có sẵn hàng. // Nhờ AI đổi màu trên ảnh gốc, so với hàng thật dưới ánh sáng ban ngày. // Đưa ảnh màu cũ vào khung đầu, ảnh màu mới vào khung cuối.
+K: flow
+P: Tạo video dọc 9:16 dài 8 giây, đi từ ảnh khung hình đầu tới ảnh khung hình cuối tôi đính kèm. {san_pham} giữ nguyên vị trí và hình dáng, chỉ đổi màu từ [MÀU CŨ] sang [MÀU MỚI]. Màu mới lan từ trên xuống dưới, êm như mực loang trong nước. Nền và ánh sáng không đổi. Máy quay đứng yên. Không có người, không thêm chữ, không thêm chi tiết mới.
+H: Shop chỉ còn màu đỏ và xanh, nên làm video mấy màu?
++ Hai màu đang có hàng => Quay màu không có sẵn là khách hỏi rồi thất vọng.
+- Cả bảy màu để nhìn cho phong phú, khách hỏi rồi tính sau => Dễ bị coi là quảng cáo sai.
+- Chỉ một màu, vì đổi màu bằng AI là không được phép => Được phép, miễn là màu đúng với hàng thật.
+T: Làm một đoạn đổi màu cho món có từ hai màu trở lên. Nếu hàng chỉ có một màu, đổi màu nền thay cho màu sản phẩm.
+C: Chỉ có màu shop đang bán // Màu gần đúng hàng thật // Hình dáng giữ nguyên
+
+# Tạo video có người mẫu AI bằng Google Flow
+M: Có cảnh người đang dùng sản phẩm mà không phải thuê người mẫu
+V: Từ ảnh chiếc váy treo trên móc, shop làm ảnh một cô gái do AI tạo ra mặc đúng váy đó, rồi quay cảnh cô xoay người giữa phố hoa giấy.
+B: Làm ảnh trước: nhờ AI tạo người mẫu trưởng thành đang dùng sản phẩm của bạn. // So kỹ sản phẩm trên người với hàng thật, sai thì làm lại ảnh, đừng vội quay. // Đưa ảnh đạt vào khung hình đầu, tả một động tác đơn giản.
+K: flow
+P: Tạo video dọc 9:16 dài 8 giây, lấy ảnh người mẫu tôi đính kèm làm khung hình đầu. Người trong ảnh là nhân vật do AI tạo, đã trưởng thành. Người ấy mỉm cười, chuyển động chậm và tự nhiên cùng {san_pham}, xoay nhẹ để thấy rõ sản phẩm rồi nhìn vào máy quay. Máy quay lùi chậm. Gió nhẹ, nắng ban ngày. Giữ nguyên khuôn mặt, dáng người và {giu_nguyen}. Bàn tay đủ năm ngón. Không nói, không có chữ.
+H: Muốn có người mẫu trong video, cách nào an toàn?
++ Dùng nhân vật do AI tạo mới => Không đụng tới hình ảnh của người thật nào.
+- Lấy ảnh một ca sĩ nổi tiếng trên mạng cho dễ thu hút khách => Dùng hình người khác để bán hàng khi chưa được phép là vi phạm.
+- Lấy ảnh khách đã mua hàng ở phần bình luận rồi cho chuyển động => Phải xin phép khách trước.
+T: Làm một ảnh người mẫu AI đạt yêu cầu. Sau đó quay một đoạn với đúng một động tác.
+C: Sản phẩm trên người đúng hàng thật // Tay và mặt không bị méo // Đã ghi chú để gắn nhãn AI
+
+# Tạo video cận cảnh nhìn là muốn mua
+M: Có cảnh quay sát thấy rõ chất liệu, loại cảnh mà điện thoại khó quay đẹp
+V: Thỏi son đứng giữa mặt nước, vài giọt nước bắn lên chậm rãi, ánh sáng chạy dọc thân son. Đoạn này chỉ dài 3 giây nhưng giữ người xem ở lại.
+B: Chọn chi tiết đáng tiền nhất của món hàng: chất vải, đường may, bề mặt, độ bóng. // Chọn một thứ chuyển động xung quanh: nước, hơi nóng, cánh hoa, ánh sáng. // Quay 8 giây, sau đó chỉ cắt lấy 2 đến 3 giây đẹp nhất.
+K: flow
+P: Tạo video dọc 9:16 dài 8 giây quay cận cảnh, lấy ảnh {san_pham} tôi đính kèm làm khung hình đầu. Quay chậm. Máy quay trượt sát bề mặt để thấy rõ chất liệu, dừng lại ở chi tiết [CHI TIẾT ĐÁNG TIỀN NHẤT]. Xung quanh có [NƯỚC / HƠI NÓNG / CÁNH HOA / BỤI SÁNG] chuyển động nhẹ, không che sản phẩm. Nền mờ. Giữ nguyên {giu_nguyen}. Không có người, không thêm chữ.
+H: Cảnh cận nào dễ làm khách hiểu sai nhất?
++ Vẽ thêm công dụng không có thật => Ví dụ nước trượt khỏi vải trong khi vải không chống nước.
+- Quay chậm hơn tốc độ bình thường để người xem kịp nhìn chất liệu => Quay chậm chỉ là cách kể, không nói sai.
+- Làm mờ phần nền phía sau để mắt tập trung vào sản phẩm => Nền mờ không làm sai thông tin món hàng.
+T: Tạo một đoạn cận cảnh. Cắt lấy 3 giây đẹp nhất.
+C: Thấy rõ chất liệu // Không vẽ thêm công dụng // Đã cắt còn 2 đến 3 giây
+
+# Sửa đoạn video Google Flow bị lỗi mà ít tốn tín dụng
+M: Tìm đúng nguyên nhân rồi mới tạo lại, không bấm cầu may
+V: Đoạn video có sản phẩm bị nhân đôi ở giây thứ 5. Bốn giây đầu vẫn đẹp, nên shop cắt lấy bốn giây đó, khỏi phải tạo lại.
+B: Xem chậm từng giây, ghi lỗi gì và ở giây thứ mấy. // Nếu còn đủ 3 giây sạch thì cắt dùng luôn. // Nếu phải làm lại, chỉ sửa một điều trong câu lệnh cho mỗi lần tạo.
+K: claude
+P: Tôi tạo video {san_pham} bằng Google Flow từ một tấm ảnh. Câu lệnh đã dùng: [DÁN CÂU LỆNH]. Lỗi thấy được: [LỖI GÌ, Ở GIÂY THỨ MẤY]. Cho tôi biết: 1) câu nào trong câu lệnh dễ gây ra lỗi này, 2) nên sửa câu lệnh hay sửa ảnh khung đầu, 3) viết lại câu lệnh, chỉ đổi đúng một điều, giữ dài 8 giây và khung 9:16, 4) nếu bản mới vẫn lỗi thì cắt lấy đoạn nào của bản cũ là hợp lý.
+H: Sản phẩm bị méo khi xoay nhanh, nên thử gì trước?
++ Cho xoay chậm lại, nửa vòng thôi => Ít chuyển động thì AI ít phải đoán mặt khuất.
+- Đổi hết ảnh, câu lệnh và thời lượng cùng một lúc => Đổi hết thì không biết điều gì có tác dụng.
+- Giữ nguyên rồi bấm tạo thêm mười bản để chọn => Rất tốn tín dụng mà nguyên nhân vẫn còn.
+T: Lấy một đoạn bị lỗi, ghi nguyên nhân và sửa đúng một điều. Lưu câu lệnh trước và sau khi sửa.
+C: Đã ghi lỗi ở giây nào // Mỗi lần chỉ sửa một điều // Đã thử cắt trước khi tạo lại
+
+# Viết lời thuyết minh và tạo giọng đọc cho video Flow
+M: Có lời dẫn nghe như người bán hàng nói chuyện, khớp với từng đoạn quay
+V: “Váy đẹp thế này, mà lên live khách lại hỏi: hàng cũ hả chị?” Câu đầu nói đúng nỗi bực của người bán nên họ dừng lại xem.
+B: Ghi thứ tự các đoạn quay và số giây của từng đoạn. // Dán câu lệnh để AI viết lời, đọc to lên, câu nào vấp thì sửa. // Dán lời vào một công cụ tạo giọng đọc có tiếng Việt như phần tạo giọng nói của Google AI Studio hoặc giọng đọc trong CapCut, nghe hết rồi mới tải.
+K: claude
+P: Viết lời thuyết minh cho video quảng cáo {san_pham} dài 25 đến 30 giây, giọng người dẫn chương trình vui, nói như trò chuyện. Các đoạn quay theo thứ tự: [ĐOẠN 1, SỐ GIÂY], [ĐOẠN 2, SỐ GIÂY], [ĐOẠN 3, SỐ GIÂY]. Người nghe: {khach}. Ưu điểm có thật: {uu_diem}. Câu đầu dưới 10 chữ, nói đúng điều người nghe đang bực. Mỗi câu dưới 12 chữ, mỗi giây khoảng 3 đến 4 chữ. Câu cuối mời làm một việc. Trả về bảng: đoạn, số giây, lời đọc.
+H: Lời dài 150 chữ cho video 30 giây, bạn làm gì?
++ Cắt còn khoảng 100 chữ => Người nghe cần chỗ nghỉ để kịp nhìn hình.
+- Tăng tốc giọng đọc lên gấp rưỡi cho vừa đúng 30 giây => Nghe dồn dập, khách không kịp hiểu.
+- Kéo dài video ra 45 giây dù không còn hình để chiếu => Đoạn thiếu hình làm người xem lướt đi.
+T: Viết lời cho một video 30 giây và tạo một bản giọng đọc. Nhờ một người chưa biết sản phẩm nghe thử.
+C: Câu đầu dưới 10 chữ // Đọc vừa số giây // Không hứa điều không có // Tên shop đọc đúng
+
+# Ghép các đoạn Google Flow thành video quảng cáo 30 giây
+M: Có một video hoàn chỉnh để đăng TikTok, Facebook, Shopee
+V: 4 đoạn quay bằng Flow: góc nhà bừa, đổi nền, sản phẩm tự xoay, người mẫu. Ghép với giọng đọc, chữ và một khung cuối ghi cách mua.
+B: Tải các đoạn về máy, đặt tên 1, 2, 3, 4 theo thứ tự lời đọc. // Trong CapCut, đặt giọng đọc trước, rồi cắt từng đoạn cho khớp câu nói, mỗi đoạn 2 đến 4 giây. // Thêm chữ ngắn, nhạc nhỏ hơn giọng đọc, khung cuối ghi tên shop và cách mua.
+K: capcut
+P: Lập bảng dựng video quảng cáo {san_pham} dài 30 giây từ các đoạn tôi đã tạo bằng Google Flow: [LIỆT KÊ TỪNG ĐOẠN VÀ PHẦN ĐẸP NHẤT]. Lời đọc: [DÁN LỜI]. Giá {gia}, kênh đăng: {kenh}. Bảng gồm: giây bắt đầu, giây kết thúc, đoạn nào, cắt từ giây nào, chữ trên màn hình dưới 6 chữ, tiếng động. Ba giây đầu dùng cảnh gây chú ý nhất. Ba giây cuối là tên shop và cách mua. Sau bảng, viết 1 tiêu đề, 1 mô tả ngắn có ghi rõ video có hình do AI tạo.
+H: Đăng video có hình người mẫu AI, cần làm gì?
++ Bật nhãn nội dung do AI tạo => TikTok yêu cầu gắn nhãn với hình AI trông như thật.
+- Không cần nói gì, chờ khách hỏi thì mới trả lời là AI => Video có thể bị gỡ và khách thấy bị giấu.
+- Ghi trong mô tả rằng đây là khách thật của shop cho đáng tin => Nói sai sự thật, dễ mất uy tín và bị phạt.
+T: Ghép một video hoàn chỉnh từ ít nhất 3 đoạn Flow. Xem lại trên điện thoại một lần có tiếng, một lần tắt tiếng.
+C: Ba giây đầu có cảnh mạnh // Tắt tiếng vẫn hiểu // Có tên shop và cách mua // Đã bật nhãn AI

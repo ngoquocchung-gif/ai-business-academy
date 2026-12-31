@@ -1,0 +1,40 @@
+## 1
+Q: Shop túi vải tải ảnh lên, để 1 bản, khung 9:16. Kết quả: đoạn 8 giây, máy tiến gần, ánh sáng lướt qua quai túi, túi không méo. Ghi sổ: trước khi tạo còn 50 tín dụng, sau khi tạo còn 40.
+L: Để số bản là 4 khi đang thử => chỉnh về 1 rồi mới bấm tạo. // Bấm tạo mà không nhìn số tín dụng => đọc con số Flow báo trước mỗi lần tạo.
+B: Lúc soạn bài (tháng 12/2026), mỗi tài khoản có 50 tín dụng miễn phí mỗi ngày, một đoạn 8 giây bằng Veo 3.1 Lite tốn 10. Google có thể đổi, nên luôn xem số trong Flow.
+## 2
+Q: Ảnh gốc: nồi đất đặt sát mép bàn, mất một quai. Ảnh làm lại: nồi ở giữa, đủ hai quai, bàn gỗ trống, chừa một gang tay phía trên. Phóng to thấy vân đất nung vẫn như thật.
+L: Dùng ảnh ngang rồi quay dọc => đổi ảnh sang 9:16 trước, đừng để Flow tự cắt. // Ảnh mờ, chụp lại từ màn hình => dùng ảnh gốc trong máy.
+B: Tạo riêng một thư mục “Khung đầu” cho từng món, lần sau quay cảnh mới khỏi phải làm lại ảnh.
+## 3
+Q: Chiếc mũ cói nhấc lên khỏi bàn, xoay chậm một vòng, thấy nơ phía sau, rồi hạ xuống đúng chỗ. Không có tay ai cầm. Vành mũ rung nhẹ như có gió. Dùng được trọn 6 giây.
+L: Đòi vừa xoay, vừa bay, vừa đổi màu trong 8 giây => chọn một chuyển động, chuyển động khác để đoạn sau. // Mặt sau bị AI vẽ sai => đính thêm ảnh chụp mặt sau thật hoặc chỉ cho xoay nửa vòng.
+B: Hàng nặng như tủ, nồi gang thì đừng cho bay. Cho máy quay đi vòng quanh, sản phẩm đứng yên, nhìn sẽ thật hơn.
+## 4
+Q: Khung đầu: ấm trà trên bàn bếp đầy rổ rá. Khung cuối: vẫn ấm trà ấy trên mặt gỗ sạch, nắng sớm. Đoạn giữa: dải sáng quét qua, rổ rá tan dần, ấm trà không nhúc nhích.
+L: Sản phẩm nhảy sang chỗ khác => làm lại ảnh cuối từ chính ảnh đầu, dặn giữ nguyên góc máy và vị trí. // Nền cuối lộng lẫy không hợp món hàng => chọn nền khách hay dùng món đó.
+B: Đặt đoạn này ở đầu video quảng cáo và tua nhanh gấp đôi, người xem thấy thay đổi ngay trong 2 giây.
+## 5
+Q: Ghế nhựa từ trắng sang xanh rêu, màu lan từ lưng ghế xuống chân trong 4 giây. Shop đặt ghế thật cạnh màn hình: màu trên video hơi đậm nên ghi thêm “màu có thể lệch nhẹ do màn hình”.
+L: Đổi màu xong hoa văn cũng đổi theo => ghi rõ “giữ nguyên hoa văn, chỉ đổi màu nền vải”. // Làm màu shop đã hết => kiểm tra kho trước khi quay.
+B: Có ba màu thì làm hai đoạn nối nhau: màu 1 sang màu 2, rồi màu 2 sang màu 3. Dùng lại ảnh màu 2 cho khớp.
+## 6
+Q: Ảnh: chị khoảng 30 tuổi do AI tạo, đeo đúng chiếc túi nâu có khóa đồng. Đoạn quay: chị bước hai bước, xoay túi ra trước rồi cười. Khóa túi, quai túi khớp hàng thật, tay đủ năm ngón.
+L: Vừa đi vừa nói vừa mở túi => bỏ bớt, chỉ giữ một động tác. // Cho người mẫu cầm chữ hoặc bảng giá => bỏ chữ ra, thêm sau trong CapCut.
+B: Muốn nhiều cảnh cùng một người, dùng lại đúng tấm ảnh người mẫu đó làm khung đầu cho mọi đoạn.
+## 7
+Q: Chai mật ong: máy trượt sát thành chai, một giọt mật rơi chậm xuống mặt gỗ, nắng xuyên qua màu hổ phách. Shop cắt giây 3 tới giây 6, đặt vào giữa video.
+L: Nước bắn che hết nhãn hàng => ghi “không che sản phẩm”. // Chữ trên nhãn bị méo khi quay sát => quay lệch sang phần không có chữ, chèn ảnh nhãn thật ở cảnh sau.
+B: Bán dịch vụ hoặc nhà đất thì quay cận vật thật có trong ảnh: tay nắm cửa, mặt bàn, góc cửa sổ.
+## 8
+Q: Lỗi: giây 5 quạt mọc thêm một cánh. Nguyên nhân: câu “quay tít”. Sửa đúng một điều: “cánh quạt quay chậm, thấy rõ ba cánh”. Bản mới dùng được cả 8 giây, tốn thêm một lần tạo.
+L: Sửa năm chỗ một lần => đổi một điều, so rồi mới đổi tiếp. // Xóa bản lỗi ngay => giữ lại, có thể vẫn cắt được vài giây đẹp.
+B: Lập sổ hai cột “lỗi” và “câu đã sửa được lỗi”. Sau mười đoạn, bạn có bộ câu dặn riêng cho mặt hàng của mình.
+## 9
+Q: 0–3 giây: “Nồi nhà bạn cũng cháy đáy hả?” 3–9 giây: “Đổi sang nồi này xem sao.” 9–20 giây: “Đáy dày, đun nhỏ lửa vẫn đều.” 20–27 giây: “Nhắn cho shop, shop tư vấn cỡ nồi nhé.”
+L: Mở đầu bằng “Xin chào quý khách” => vào thẳng điều khách đang bực. // Số tiền, tên riêng bị đọc sai => viết ra bằng chữ, ví dụ “một trăm chín mươi chín nghìn”.
+B: Tạo hai giọng khác nhau cho cùng một lời, gửi vài khách quen chọn giọng dễ nghe hơn.
+## 10
+Q: 0–3s: góc bếp bừa, chữ “Hàng đẹp mà ế?”. 3–6s: đổi nền. 6–12s: ấm trà tự xoay. 12–20s: người mẫu AI rót trà. 20–27s: cận cảnh hơi nóng. 27–30s: tên shop, “Nhắn tin để đặt”.
+L: Để nguyên mỗi đoạn 8 giây => cắt còn 2 đến 4 giây, chỉ lấy lúc đẹp nhất. // Nhạc to hơn giọng đọc => kéo nhạc xuống tới khi nghe rõ từng chữ.
+B: Xuất hai bản từ cùng dự án: một bản có giá để đăng Facebook, một bản không giá để dùng lại khi đổi giá.
