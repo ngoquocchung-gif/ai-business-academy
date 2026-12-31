@@ -1,6 +1,7 @@
 package com.ngoquocchung.aibusinessacademy
 
 import android.Manifest
+import android.content.Intent
 import android.os.Build
 import android.os.Bundle
 import android.widget.Toast
@@ -20,6 +21,7 @@ import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -28,6 +30,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.core.util.Consumer
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavHostController
@@ -84,6 +87,12 @@ class MainActivity : ComponentActivity() {
         val nav = rememberNavController()
         val go: (String) -> Unit = { nav.open(it) }
         val back: () -> Unit = { if (!nav.popBackStack()) nav.open("home") }
+        // App đang mở mà bấm đường dẫn bài học thì Android gửi vào onNewIntent.
+        DisposableEffect(nav) {
+            val onLink = Consumer<Intent> { nav.handleDeepLink(it) }
+            addOnNewIntentListener(onLink)
+            onDispose { removeOnNewIntentListener(onLink) }
+        }
         val box = vm.box
         val load by vm.lesson.collectAsStateWithLifecycle()
         val offers by box.billing.offers.collectAsStateWithLifecycle()
