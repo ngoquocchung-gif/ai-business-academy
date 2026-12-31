@@ -56,7 +56,7 @@ val Type = Typography(
 fun AcademyTheme(mode: String, content: @Composable () -> Unit) {
     val dark = when (mode) { "dark" -> true; "light" -> false; else -> isSystemInDarkTheme() }
     val h = if (dark) Dark else Light
-    val scheme = if (dark) darkColorScheme(primary = Pink, onPrimary = Color.White, secondary = h.accent, background = h.bg, onBackground = h.ink, surface = h.card, onSurface = h.ink, onSurfaceVariant = h.muted, outline = h.muted)
-    else lightColorScheme(primary = Pink, onPrimary = Color.White, secondary = h.accent, background = h.bg, onBackground = h.ink, surface = h.card, onSurface = h.ink, onSurfaceVariant = h.muted, outline = h.muted)
+    val scheme = if (dark) darkColorScheme(primary = Pink, onPrimary = Color.White, secondary = h.accent, background = h.bg, onBackground = h.ink, surface = h.card, onSurface = h.ink, onSurfaceVariant = h.muted, outline = h.muted, secondaryContainer = h.sunk, surfaceContainerHighest = h.sunk)
+    else lightColorScheme(primary = Pink, onPrimary = Color.White, secondary = h.accent, background = h.bg, onBackground = h.ink, surface = h.card, onSurface = h.ink, onSurfaceVariant = h.muted, outline = h.muted, secondaryContainer = h.sunk, surfaceContainerHighest = h.sunk)
     CompositionLocalProvider(LocalHue provides h) { MaterialTheme(colorScheme = scheme, typography = Type, content = content) }
 }

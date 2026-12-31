@@ -5,7 +5,7 @@ Cập nhật 31/12/2026.
 | Giai đoạn | Trạng thái |
 |---|---|
 | 1. Kiến trúc, dữ liệu, giao diện | Xong |
-| 2. App nền tảng và hệ thống học | Đã viết, chờ thử trên máy thật |
+| 2. App nền tảng và hệ thống học | Đã viết, chạy thử tự động trên máy ảo Android 14; chờ thử trên máy thật |
 | 3. Năm bài miễn phí, ví dụ cho 8 nhóm ngành | Đã viết |
 | 4. 395 bài PRO và 2.000 mẫu | **Chưa làm.** Mới có 15 tiêu đề khóa Nhập môn |
 | 5. Thanh toán, phân quyền, AdMob | Đã viết, chưa thử giao dịch thật; cần cấu hình |

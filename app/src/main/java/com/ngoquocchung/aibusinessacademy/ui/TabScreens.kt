@@ -114,7 +114,7 @@ private fun FreeRow(u: Ui, go: Go) = Column(verticalArrangement = Arrangement.sp
         }
     }
 }
-private val short = mapOf("nm01" to "Bài Facebook", "nm02" to "Ảnh quảng cáo", "nm03" to "Kịch bản TikTok", "nm04" to "Chốt đơn", "nm05" to "Kế hoạch 7 ngày")
+private val short = mapOf("nm01" to "Bài đăng", "nm02" to "Ảnh quảng cáo", "nm03" to "Kịch bản TikTok", "nm04" to "Chốt đơn", "nm05" to "Kế hoạch 7 ngày")
 
 @Composable
 private fun TaskList(u: Ui, vm: MainViewModel) = Column {

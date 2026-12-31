@@ -51,6 +51,7 @@ import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import com.ngoquocchung.aibusinessacademy.core.PromptEngine
@@ -70,7 +71,7 @@ fun H2(text: String, modifier: Modifier = Modifier) = T(text, modifier.semantics
 
 @Composable
 fun Main(text: String, modifier: Modifier = Modifier, enabled: Boolean = true, onClick: () -> Unit) =
-    Button(onClick, modifier.fillMaxWidth().heightIn(min = 50.dp), enabled = enabled, shape = R12, colors = ButtonDefaults.buttonColors(containerColor = Pink, contentColor = Color.White)) { Text(text, style = type.labelLarge) }
+    Button(onClick, modifier.fillMaxWidth().heightIn(min = 50.dp), enabled = enabled, shape = R12, colors = ButtonDefaults.buttonColors(containerColor = Pink, contentColor = Color.White)) { Text(text, textAlign = TextAlign.Center, style = type.labelLarge) }
 
 @Composable
 fun Second(text: String, modifier: Modifier = Modifier, onClick: () -> Unit) =

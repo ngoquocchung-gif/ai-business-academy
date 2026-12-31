@@ -14,15 +14,21 @@ import androidx.activity.viewModels
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.windowInsetsTopHeight
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -30,7 +36,10 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.unit.Density
 import androidx.core.util.Consumer
+import androidx.core.view.WindowCompat
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavHostController
@@ -74,13 +83,21 @@ class MainActivity : ComponentActivity() {
             AcademyTheme(u.settings.theme) {
                 when {
                     !u.ready -> Box(Modifier.fillMaxSize().background(hue.bg), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
-                    !u.profile.onboarded -> SetupScreen(u, true, { p, stats -> vm.finishOnboarding(p, stats) }, {})
+                    !u.profile.onboarded -> { BarIcons(light = true); SetupScreen(u, true, { p, stats -> vm.finishOnboarding(p, stats) }, {}) }
                     else -> Shell(u)
                 }
             }
         }
     }
     override fun onResume() { super.onResume(); vm.resumed() }
+
+    @Composable
+    private fun BarIcons(light: Boolean) {
+        val dark = hue.dark
+        SideEffect {
+            WindowCompat.getInsetsController(window, window.decorView).run { isAppearanceLightStatusBars = !light; isAppearanceLightNavigationBars = !dark }
+        }
+    }
 
     @Composable
     private fun Shell(u: Ui) {
@@ -102,8 +119,11 @@ class MainActivity : ComponentActivity() {
             if (ok) afterAsk?.invoke() else Toast.makeText(this, "Bật thông báo cho app trong Cài đặt máy để nhận nhắc học", Toast.LENGTH_LONG).show()
         }
         val route = nav.currentBackStackEntryAsState().value?.destination?.route
+        // Đầu trang màu đậm thì biểu tượng giờ, pin phải sáng.
+        BarIcons(light = hue.dark || route == null || route in tabs.map { it.first } || route == "done/{id}" || route == "pro" || route == "restore")
         Column(Modifier.fillMaxSize().background(hue.bg)) {
-            NavHost(nav, "home", Modifier.weight(1f)) {
+            Box(Modifier.weight(1f)) {
+            NavHost(nav, "home", Modifier.fillMaxSize()) {
                 composable("home") { HomeScreen(u, vm, go) }
                 composable("academy") { AcademyScreen(u, go) }
                 composable("prompts") { PromptScreen(u, vm, go) }
@@ -138,7 +158,13 @@ class MainActivity : ComponentActivity() {
                 composable("restore") { RestoreScreen(u, box.api.ready, state, { box.billing.refresh(true) }, go) { box.billing.clearState(); back() } }
                 composable("legal/{kind}") { LegalScreen(it.arguments?.getString("kind").orEmpty(), back) }
             }
-            if (route == null || route in tabs.map { it.first }) Tabs(route ?: "home", go)
+            // Nội dung cuộn không chui xuống dưới giờ và pin.
+            if (route in tabs.map { it.first }) Box(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(hue.hero))
+            }
+            if (route == null || route in tabs.map { it.first }) {
+                val d = LocalDensity.current
+                CompositionLocalProvider(LocalDensity provides Density(d.density, minOf(d.fontScale, 1.1f))) { Tabs(route ?: "home", go) }
+            }
         }
     }
 }
