@@ -2,7 +2,7 @@ package com.ngoquocchung.aikinhdoanhbanhang.core
 
 /** Chọn công cụ hợp với từng prompt. Prompt nào cũng dùng được ở nhiều nơi, không gắn với riêng một hãng. */
 object AiTools {
-    private val image = Regex("^(Dùng ảnh|Trong ảnh|Tạo (\\d+ )?(ảnh|hình|phiên bản nền)|Đặt \\{san_pham\\} từ ảnh|Chỉnh ảnh|Vẽ hình|Đổi nền|Tách \\{san_pham\\}|Ảnh 1 là|Ảnh vừa tạo)")
+    private val image = Regex("^(Dùng ảnh|Trong ảnh|Tạo (\\d+ )?(ảnh|hình|phiên bản nền)|Đặt \\{san_pham\\} (từ ảnh|lên nền|cạnh)|Tạo (cảnh|hai ảnh|\\d+ bối cảnh)|Xóa \\[VẬT\\]|Chỉnh ảnh|Vẽ hình|Đổi nền|Tách \\{san_pham\\}|Ảnh 1 là|Ảnh vừa tạo)")
 
     /** Prompt yêu cầu AI trả về một bức ảnh. */
     fun makesImage(template: String) = image.containsMatchIn(template)

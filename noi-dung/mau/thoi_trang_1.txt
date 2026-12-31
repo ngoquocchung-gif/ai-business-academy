@@ -21,7 +21,7 @@ Bài hỏi ý kiến chọn mẫu nhập :: Shop đang phân vân mẫu [A] và 
 Thử một món với ba chiều cao :: Viết kịch bản 30 giây thử {san_pham} trên ba người cao [SỐ ĐO], đã đồng ý quay. Mỗi người 7 giây, chữ hiện chiều cao và size.
 Đổi đồ trong 15 giây :: Viết kịch bản biến hóa {san_pham} thành ba bộ, mỗi bộ 4 giây, chuyển cảnh bằng vẫy tay che máy. Ghi món phối từng bộ.
 Kiểm tra vải trước máy :: Viết kịch bản 25 giây cho xem {san_pham}: vò nhẹ, soi sáng, kéo giãn, thả rơi. Mỗi thao tác một câu nói đúng điều nhìn thấy.
-Lỗi khi tự đo size :: Viết kịch bản 30 giây chỉ ba lỗi đo ngực, eo, vai và cách đo đúng bằng thước dây, kết bằng mời gửi số đo.
+Lỗi khi tự đo size :: Viết kịch bản 30 giây chỉ ba lỗi đo ngực, eo, vai và cách đo đúng bằng thước dây, kết bằng mời gửi số đo.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Soạn đồ đi chơi 2 ngày :: Viết kịch bản 30 giây xếp vali 2 ngày với {san_pham} làm món chính, đủ 4 bộ từ 5 món. Có danh sách chữ hiện trên hình.
 Hậu trường ủi và gói đồ :: Viết kịch bản 20 giây theo một đơn {san_pham}: soát chỉ thừa, ủi, gấp, gói. Lời kể ngôi thứ nhất, không tự khen.
 Hỏi nhanh đáp gọn về size :: Viết kịch bản trả lời câu “{hoi_tu_van}” trong 20 giây, vừa nói vừa chỉ bảng số đo trên màn hình.
@@ -32,7 +32,7 @@ Chọn đồ phỏng vấn xin việc :: Viết kịch bản 30 giây gợi ý m
 Mở live bằng trò đoán chất liệu :: Viết 3 phút mở đầu livestream cho người xem đoán chất liệu {san_pham} qua cận cảnh, có câu dẫn, gợi ý và cách công bố đáp án.
 Trả lời size khi có 50 người hỏi :: Viết cách trả lời gom nhóm theo khoảng chiều cao, cân nặng khi live {san_pham}, kèm bảng [DÁN] và câu mời nhắn riêng ca khó.
 Kịch bản thử đồ liên tục 20 phút :: Lập thứ tự thử 6 món gồm {san_pham}, mỗi món 3 phút: chất vải, số đo, cách phối, giá. Có câu nói khi đang thay đồ.
-Giải thích giá khi bị so sánh :: Viết 4 câu trả lời trực tiếp khi người xem nói nơi khác rẻ hơn, dựa vào chất vải, đường may, đổi size. Không chê nơi khác.
+Giải thích giá khi bị so sánh :: Viết 4 câu trả lời trực tiếp khi người xem nói nơi khác rẻ hơn, dựa vào chất vải, đường may, đổi size. Không chê nơi khác.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Khung nhắc lại cho người vào sau :: Viết 5 phiên bản câu tóm tắt 15 giây về {san_pham} gồm giá, size, cách mua, mỗi bản mở đầu khác nhau để nhắc trong live.
 ## SEO sản phẩm | Shopee
 Tên sản phẩm có dáng và dịp mặc :: Viết 6 tên cho {san_pham} theo thứ tự loại đồ, dáng, chất liệu, dịp mặc. Giới hạn [SỐ] ký tự, không nhồi từ, không nhắc thương hiệu khác.
@@ -70,5 +70,5 @@ Chi phí đổi size mỗi tháng :: Số đơn [SỐ], đơn đổi size [SỐ]
 Lãi theo từng size và màu :: Từ bảng [DÁN], tính lãi và tồn của từng size, màu {san_pham}. Chỉ ra tổ hợp nên dừng nhập và tổ hợp hay hết sớm.
 ## Tự động hóa | Mọi kênh
 Bảng tra size tự động :: Viết công thức cho [GOOGLE SHEETS/EXCEL] nhập chiều cao, cân nặng ra size gợi ý theo bảng [DÁN], có thông báo khi nằm giữa hai size.
-Mẫu ghi đơn đổi size :: Thiết kế bảng theo dõi đổi size gồm mã đơn, size cũ, size mới, lý do, ngày nhận, trạng thái, có cảnh báo quá 3 ngày.
+Mẫu ghi đơn đổi size :: Thiết kế bảng theo dõi đổi size gồm mã đơn, size cũ, size mới, lý do, ngày nhận, trạng thái, có cảnh báo quá 3 ngày.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
 Đặt tên ảnh theo mẫu và màu :: Lập quy tắc tên tệp ảnh thời trang gồm mã mẫu, màu, góc chụp, tháng. Cho 8 ví dụ và cách đổi tên hàng loạt trên bản sao.

@@ -1,26 +1,26 @@
 ## Viết quảng cáo | Zalo, Facebook
 Bài đo sai một lần nhớ mãi :: Từ chuyện [GHI], viết 100 chữ về lần đo sai cửa, cách shop đổi quy trình, bảng đo gửi khách.
-Bài ghế ngồi lâu cần gì :: Viết bài về độ sâu, tựa lưng, chiều cao ghế, cách thử 10 phút; không hứa chữa đau lưng.
+Bài ghế ngồi lâu cần gì :: Viết bài về độ sâu, tựa lưng, chiều cao ghế, cách thử 10 phút; không hứa chữa đau lưng.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Bài căn bếp hai mét :: Viết bài sắp bếp dài 2 mét: chỗ nấu, rửa, soạn, đồ treo, lỗi khoảng cách, có {san_pham} nếu hợp.
-Bài kệ cho người thuê nhà :: Viết bài chọn kệ không khoan, giới hạn tải, chống lật, tháo mang đi, giá theo cỡ.
-Bài bàn ăn gấp gọn :: Viết bài về nhà ít người nhưng hay có khách, kích thước mở và gấp, số chỗ thật.
+Bài kệ cho người thuê nhà :: Viết bài chọn kệ không khoan, giới hạn tải, chống lật, tháo mang đi, giá theo cỡ.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
+Bài bàn ăn gấp gọn :: Viết bài về nhà ít người nhưng hay có khách, kích thước mở và gấp, số chỗ thật.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 ## Kịch bản | TikTok
 Xếp phòng bằng băng dính :: Viết kịch bản 25 giây dán hình {san_pham} lên sàn trước khi mua để thử lối đi.
-Tẩy vết nước trên bàn gỗ :: Viết kịch bản thử cách làm theo lớp phủ, góc khuất trước, dừng khi màu đổi.
-Bốn vị trí đặt một chiếc kệ :: Viết kịch bản 30 giây đặt cùng món ở cửa, bếp, phòng ngủ, góc học; ưu nhược mỗi nơi.
-Từ tấm ván tới chiếc bàn :: Viết kịch bản tua nhanh 35 giây các công đoạn thật, tiếng máy vừa phải, an toàn lao động.
+Tẩy vết nước trên bàn gỗ :: Viết kịch bản thử cách làm theo lớp phủ, góc khuất trước, dừng khi màu đổi.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
+Bốn vị trí đặt một chiếc kệ :: Viết kịch bản 30 giây đặt cùng món ở cửa, bếp, phòng ngủ, góc học; ưu nhược mỗi nơi.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
+Từ tấm ván tới chiếc bàn :: Viết kịch bản tua nhanh 35 giây các công đoạn thật, tiếng máy vừa phải, an toàn lao động.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 ## Chăm sóc khách hàng | Tin nhắn
-Khách lắp nhầm một bước :: Viết tin hỏi ảnh, chỉ bước quay lại, tránh tháo mạnh, video hỗ trợ, thời gian gọi.
-Khách xin bản vẽ trước khi cọc :: Viết câu trả lời nêu phần tư vấn miễn phí, phần có phí, quyền dùng bản vẽ.
-Ngày giao gặp mưa lớn :: Viết tin đề nghị lùi hoặc bọc chống nước, rủi ro, để khách chọn.
-Bảo hành ray ngăn kéo :: Viết tin nhận bảo hành, xin video, kiểm hạn, lịch thợ, phí nếu ngoài điều kiện.
-Màu gỗ không giống mẫu :: Viết phản hồi so ảnh và mẫu dưới sáng ngày, khác tự nhiên hay lỗi, phương án xử lý.
+Khách lắp nhầm một bước :: Viết tin hỏi ảnh, chỉ bước quay lại, tránh tháo mạnh, video hỗ trợ, thời gian gọi.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Khách xin bản vẽ trước khi cọc :: Viết câu trả lời nêu phần tư vấn miễn phí, phần có phí, quyền dùng bản vẽ.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Ngày giao gặp mưa lớn :: Viết tin đề nghị lùi hoặc bọc chống nước, rủi ro, để khách chọn.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Bảo hành ray ngăn kéo :: Viết tin nhận bảo hành, xin video, kiểm hạn, lịch thợ, phí nếu ngoài điều kiện.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Màu gỗ không giống mẫu :: Viết phản hồi so ảnh và mẫu dưới sáng ngày, khác tự nhiên hay lỗi, phương án xử lý.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 ## Lập kế hoạch kinh doanh | Mọi kênh
-Dịch vụ xem phòng tại nhà :: Lập dịch vụ khảo sát 45 phút: phí, bán kính, dụng cụ, phiếu, trừ phí khi đặt.
+Dịch vụ xem phòng tại nhà :: Lập dịch vụ khảo sát 45 phút: phí, bán kính, dụng cụ, phiếu, trừ phí khi đặt.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
 Mẫu bán chậm xử lý thế nào :: Từ [DÁN], chọn sửa ảnh, đổi màu, giảm cỡ, bán bộ, ngừng; phép thử 30 ngày.
 Xếp lịch xưởng và giao :: Từ 10 đơn [KÍCH THƯỚC, HẠN], xếp công đoạn, máy, thợ, giao; chỉ đơn có nguy cơ trễ.
-Góc trưng bày kể một căn phòng :: Lên góc 6 m2 theo người ở giả định, đồ đủ dùng, giá từng món, nhãn rõ.
+Góc trưng bày kể một căn phòng :: Lên góc 6 m2 theo người ở giả định, đồ đủ dùng, giá từng món, nhãn rõ.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
 ## Phân tích chi phí | Mọi kênh
 Hao hụt ván khi cắt :: Từ cỡ tấm và chi tiết [DÁN], ước lượng dùng, thừa, cách xếp giảm phế; ghi giới hạn tính tay.
-Chi phí một lần đổi hàng lớn :: Tính xe, thợ, bao gói, thời gian, trầy; so với chi phí khảo sát kỹ hơn.
+Chi phí một lần đổi hàng lớn :: Tính xe, thợ, bao gói, thời gian, trầy; so với chi phí khảo sát kỹ hơn.\n\nMón cần tính: {san_pham}, giá bán {gia}. Số liệu của tôi: [GHI TỪNG KHOẢN, SỐ TIỀN].
 Giá bản nhỏ và bản lớn :: So giá thành ba cỡ {san_pham}, công không tăng đều, gợi ý chênh giá hợp lý.

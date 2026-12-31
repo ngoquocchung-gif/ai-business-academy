@@ -17,4 +17,6 @@ Cập nhật 31/12/2026.
 
 Người dùng chỉ mua được PRO sau khi tạo gói thuê bao trên Play Console. Trước lúc đó đừng quảng bá là người dùng đã mua được.
 
+Ngày 31/12/2026 sửa 738 mẫu: 215 mẫu tách dòng thông tin sản phẩm ra khỏi giữa câu, 523 mẫu thêm chỗ điền. Chưa thử từng mẫu qua AI và chưa có người bán hàng thật đọc soát.
+
 Người đang thuê gói tháng đổi được sang gói năm hoặc trọn đời trong màn hình PRO. Phần này chưa thử giao dịch thật.

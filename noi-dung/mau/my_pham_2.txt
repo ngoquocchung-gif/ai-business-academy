@@ -1,27 +1,27 @@
 ## Viết quảng cáo | Zalo, Facebook
 Bài chọn cỡ nhỏ trước :: Viết bài 70 chữ khuyên người mới thử bản nhỏ của {san_pham} trước, so giá mỗi ml minh bạch.
-Bài dọn túi trang điểm :: Viết bài 5 bước dọn túi, kiểm hạn, rửa cọ, món nên bỏ, món còn dùng được theo nhãn.
+Bài dọn túi trang điểm :: Viết bài 5 bước dọn túi, kiểm hạn, rửa cọ, món nên bỏ, món còn dùng được theo nhãn.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Bài cho nam giới dưỡng da cơ bản :: Viết bài 90 chữ với giọng thẳng, 3 bước dễ nhớ, chỗ {san_pham} nằm trong chu trình.
 Bài mùi hương cần biết trước :: Viết bài tả mùi của {san_pham} bằng từ đời thường, độ lưu, ai nhạy mùi nên thử trước.
-Bài so hai cách làm sạch cọ :: Viết bài so xà phòng dịu và dung dịch chuyên dụng theo thời gian, chi phí, độ khô.
+Bài so hai cách làm sạch cọ :: Viết bài so xà phòng dịu và dung dịch chuyên dụng theo thời gian, chi phí, độ khô.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Bài đọc số lô để làm gì :: Viết bài giải thích số lô trên {san_pham}, cách chụp lại khi cần khiếu nại, không nói số lô chứng minh hàng thật.
-Bài trang điểm chụp ảnh thẻ :: Viết bài gợi ý lớp nền mỏng, tránh bắt sáng, thử dưới đèn, dùng món đã quen với da.
+Bài trang điểm chụp ảnh thẻ :: Viết bài gợi ý lớp nền mỏng, tránh bắt sáng, thử dưới đèn, dùng món đã quen với da.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Bài gội đầu đúng thứ tự :: Viết bài 90 chữ về lượng, thời gian, cách xả theo nhãn [SẢN PHẨM], không hứa mọc tóc.
 ## Kịch bản | TikTok
 Dùng quá nhiều sẽ ra sao :: Viết kịch bản 20 giây so lượng vừa và lượng thừa của {san_pham} trên tay: bóng, vón, lãng phí.
-Son lâu trôi thử với bữa ăn :: Viết kịch bản quay son trước ăn, sau ăn, sau uống, cùng ánh sáng, kết luận đúng quan sát.
-Rửa cọ trong 40 giây :: Viết kịch bản tua nhanh rửa cọ, nước đổi màu, cách phơi, tần suất gợi ý theo hướng dẫn.
-Gói đơn chống vỡ :: Viết kịch bản 20 giây bọc phấn, chai thủy tinh, chèn góc, lắc thử, dán niêm phong.
-Đọc bình luận về giá :: Viết kịch bản 20 giây trả lời bình luận chê đắt bằng dung tích, số lần dùng, lựa chọn nhỏ hơn.
+Son lâu trôi thử với bữa ăn :: Viết kịch bản quay son trước ăn, sau ăn, sau uống, cùng ánh sáng, kết luận đúng quan sát.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
+Rửa cọ trong 40 giây :: Viết kịch bản tua nhanh rửa cọ, nước đổi màu, cách phơi, tần suất gợi ý theo hướng dẫn.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
+Gói đơn chống vỡ :: Viết kịch bản 20 giây bọc phấn, chai thủy tinh, chèn góc, lắc thử, dán niêm phong.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
+Đọc bình luận về giá :: Viết kịch bản 20 giây trả lời bình luận chê đắt bằng dung tích, số lần dùng, lựa chọn nhỏ hơn.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 ## Chăm sóc khách hàng | Tin nhắn
-Khách nhận hàng gần hết hạn :: Viết phản hồi xin ảnh hạn, xin lỗi, đổi lô mới hoặc hoàn, nêu việc shop kiểm kho.
-Chọn tông nền qua ảnh :: Viết tin xin ảnh cổ tay dưới sáng ngày, nói giới hạn của ảnh, đề xuất mẫu nhỏ hai tông.
+Khách nhận hàng gần hết hạn :: Viết phản hồi xin ảnh hạn, xin lỗi, đổi lô mới hoặc hoàn, nêu việc shop kiểm kho.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Chọn tông nền qua ảnh :: Viết tin xin ảnh cổ tay dưới sáng ngày, nói giới hạn của ảnh, đề xuất mẫu nhỏ hai tông.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 Khách mua cho mẹ lớn tuổi :: Viết 4 câu hỏi về thói quen, dị ứng, cách mở nắp, số bước chấp nhận trước khi gợi ý {san_pham}.
 Báo thu hồi một lô :: Hãng thông báo thu hồi lô [SỐ]. Viết tin rõ mã lô, ngừng dùng, cách trả, hoàn tiền, nguồn thông báo.
 ## Lập kế hoạch kinh doanh | Mọi kênh
-Nhập thương hiệu mới :: Lập 12 câu hỏi cho nhà phân phối: công bố, hạn, đổi trả, giá, ảnh, độc quyền, mẫu thử, hỗ trợ.
+Nhập thương hiệu mới :: Lập 12 câu hỏi cho nhà phân phối: công bố, hạn, đổi trả, giá, ảnh, độc quyền, mẫu thử, hỗ trợ.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
 Góc thử sản phẩm vệ sinh :: Thiết kế góc thử gồm que dùng một lần, khăn, thùng rác, nhãn ngày mở, lịch thay {san_pham} thử.
 Lịch xả hàng cận hạn :: Lập kế hoạch bán hàng còn [SỐ] tháng: ghi rõ hạn, mức giảm, đối tượng, ngày dừng bán.
 ## Phân tích chi phí | Mọi kênh
 Chi phí mỗi lần dùng :: Tính {gia} chia số lần dùng ước lượng từ [DUNG TÍCH, LƯỢNG], so với bản nhỏ, ghi rõ cách ước lượng.
-Vốn nằm trong mẫu thử :: Cộng tiền mẫu mở tại quầy, mẫu tặng, hao hụt mỗi tháng; đề xuất mức trần và cách ghi sổ.
+Vốn nằm trong mẫu thử :: Cộng tiền mẫu mở tại quầy, mẫu tặng, hao hụt mỗi tháng; đề xuất mức trần và cách ghi sổ.\n\nMón cần tính: {san_pham}, giá bán {gia}. Số liệu của tôi: [GHI TỪNG KHOẢN, SỐ TIỀN].

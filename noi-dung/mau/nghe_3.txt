@@ -1,63 +1,63 @@
 ## Hiệu thuốc, thiết bị chăm sóc | Zalo, tại cửa hàng
-Câu trả lời khi khách hỏi thuốc qua tin :: Viết tin mời khách trao đổi trực tiếp với dược sĩ, nêu thông tin cần mang theo, không gợi ý thuốc hay liều.
-Báo giờ có dược sĩ trực :: Viết thông báo 40 chữ về giờ dược sĩ có mặt, cách liên hệ, việc nên đến cơ sở y tế ngay.
+Câu trả lời khi khách hỏi thuốc qua tin :: Viết tin mời khách trao đổi trực tiếp với dược sĩ, nêu thông tin cần mang theo, không gợi ý thuốc hay liều.\n\nTình huống cụ thể: [GHI]. Quy định của tiệm liên quan việc này: [GHI].
+Báo giờ có dược sĩ trực :: Viết thông báo 40 chữ về giờ dược sĩ có mặt, cách liên hệ, việc nên đến cơ sở y tế ngay.\n\nTiệm của tôi: [NGHỀ, QUY MÔ, MÓN HOẶC DỊCH VỤ CHÍNH].
 Hướng dẫn đo huyết áp tại nhà :: Viết lại hướng dẫn máy [DÁN TỪ HÃNG] thành 7 bước, nhắc kết quả bất thường cần hỏi bác sĩ.
 Lịch kiểm hạn quầy :: Lập lịch kiểm hạn, nhiệt độ, khu cách ly, người ký theo quy trình nhà thuốc [DÁN].
-Bài tủ y tế gia đình :: Viết bài nhắc sắp xếp, kiểm hạn, cất xa trẻ, hỏi dược sĩ nên có gì; không liệt kê liều dùng.
+Bài tủ y tế gia đình :: Viết bài nhắc sắp xếp, kiểm hạn, cất xa trẻ, hỏi dược sĩ nên có gì; không liệt kê liều dùng.\n\nMón hoặc dịch vụ của tôi: [TÊN, GIÁ]. Khách chính: [GHI]. Chi tiết thật nên nhắc: [GHI].
 Khách không có đơn :: Viết 4 câu lịch sự giải thích vì sao một số thuốc cần đơn, hướng khách tới bác sĩ.
 ## Kính mắt | Facebook, Zalo
-Tư vấn gọng theo cách dùng :: Viết 6 câu hỏi về công việc, độ kính, trọng lượng thích, thể thao, gọng cũ, ngân sách.
-Bài khi nào nên đo lại mắt :: Viết bài nhắc khám mắt định kỳ, dấu hiệu cần gặp bác sĩ, không tự chẩn đoán.
-Kính mới bị choáng :: Viết tin hỏi thời gian đeo, độ, triệu chứng, mời kiểm kính và mắt, ngừng lái xe khi khó nhìn.
-Kịch bản chỉnh gọng tại tiệm :: Viết kịch bản 20 giây chỉnh gọng, dấu hiệu lệch, nhắc không tự hơ nóng.
+Tư vấn gọng theo cách dùng :: Viết 6 câu hỏi về công việc, độ kính, trọng lượng thích, thể thao, gọng cũ, ngân sách.\n\nTiệm của tôi: [NGHỀ, MÓN HOẶC DỊCH VỤ CHÍNH]. Chính sách và thông tin thật: [GHI].
+Bài khi nào nên đo lại mắt :: Viết bài nhắc khám mắt định kỳ, dấu hiệu cần gặp bác sĩ, không tự chẩn đoán.\n\nMón hoặc dịch vụ của tôi: [TÊN, GIÁ]. Khách chính: [GHI]. Chi tiết thật nên nhắc: [GHI].
+Kính mới bị choáng :: Viết tin hỏi thời gian đeo, độ, triệu chứng, mời kiểm kính và mắt, ngừng lái xe khi khó nhìn.\n\nTình huống cụ thể: [GHI]. Quy định của tiệm liên quan việc này: [GHI].
+Kịch bản chỉnh gọng tại tiệm :: Viết kịch bản 20 giây chỉnh gọng, dấu hiệu lệch, nhắc không tự hơ nóng.\n\nMón hoặc dịch vụ của tôi: [TÊN, GIÁ]. Khách chính: [GHI]. Chi tiết thật nên nhắc: [GHI].
 Mô tả tròng kính dễ hiểu :: Viết bảng so 3 loại tròng từ hãng [DÁN]: lớp phủ, độ dày, giá, ai cần, điều chưa rõ.
-Phiếu giao kính :: Tạo phiếu kiểm độ, tâm, gọng, vết, thử đọc xa gần, cách lau, ngày hẹn chỉnh.
+Phiếu giao kính :: Tạo phiếu kiểm độ, tâm, gọng, vết, thử đọc xa gần, cách lau, ngày hẹn chỉnh.\n\nTiệm của tôi: [NGHỀ, QUY MÔ, MÓN HOẶC DỊCH VỤ CHÍNH].
 ## Nhạc cụ, lớp nhạc | Facebook, TikTok
-Bài chọn đàn đầu tiên :: Viết bài chọn đàn theo tuổi, cỡ, ngân sách, thuê hay mua, phụ kiện cần, nghe thử.
-Kịch bản so âm hai cây đàn :: Viết kịch bản chơi cùng đoạn tự sáng tác trên hai cây, cùng micro, không chỉnh âm.
-Báo tiến bộ học viên nhạc :: Viết tin tuần: bài, nhịp, điểm tốt, 5 phút luyện mỗi ngày, lời động viên cụ thể.
+Bài chọn đàn đầu tiên :: Viết bài chọn đàn theo tuổi, cỡ, ngân sách, thuê hay mua, phụ kiện cần, nghe thử.\n\nMón hoặc dịch vụ của tôi: [TÊN, GIÁ]. Khách chính: [GHI]. Chi tiết thật nên nhắc: [GHI].
+Kịch bản so âm hai cây đàn :: Viết kịch bản chơi cùng đoạn tự sáng tác trên hai cây, cùng micro, không chỉnh âm.\n\nMón hoặc dịch vụ của tôi: [TÊN, GIÁ]. Khách chính: [GHI]. Chi tiết thật nên nhắc: [GHI].
+Báo tiến bộ học viên nhạc :: Viết tin tuần: bài, nhịp, điểm tốt, 5 phút luyện mỗi ngày, lời động viên cụ thể.\n\nMón hoặc dịch vụ của tôi: [TÊN, GIÁ]. Khách chính: [GHI]. Chi tiết thật nên nhắc: [GHI].
 Buổi diễn nhỏ của lớp :: Lập kế hoạch 60 phút cho [SỐ] học viên: thứ tự, tập, run, ghi hình cần phép, chỗ ngồi.
-Đàn giao bị lệch dây :: Viết tin hướng dẫn chờ ổn nhiệt, lên dây nhẹ, lúc cần thợ, đổi theo chính sách.
+Đàn giao bị lệch dây :: Viết tin hướng dẫn chờ ổn nhiệt, lên dây nhẹ, lúc cần thợ, đổi theo chính sách.\n\nTình huống cụ thể: [GHI]. Quy định của tiệm liên quan việc này: [GHI].
 Lịch bảo dưỡng nhạc cụ :: Lập lịch lau, thay dây, độ ẩm, kiểm thợ cho [LOẠI] theo khuyến cáo hãng.
 ## Xe đạp, xe điện | Zalo, Shopee
 Mô tả xe theo chiều cao :: Viết mô tả xe [TÊN] gồm khung, chiều cao theo hãng, phanh, trọng tải, lắp, bảo hành.
 Bài sạc pin xe an toàn :: Viết bài theo sách hãng [DÁN]: sạc nơi thoáng, đúng bộ, không để qua đêm khi có cảnh báo, gọi thợ.
-Kịch bản kiểm xe trước đi học :: Viết kịch bản 20 giây kiểm lốp, phanh, đèn, yên, mũ cho học sinh có người lớn cùng xem.
-Khách nói xe đi hụt quãng đường :: Viết câu hỏi về tải, dốc, lốp, tuổi pin, thời tiết; mời kiểm, nói số hãng là điều kiện thử.
-Bảng chọn xe theo quãng đi :: Tạo bảng giúp chọn theo km, dốc, chỗ sạc, tầng nhà, ngân sách, người lái.
+Kịch bản kiểm xe trước đi học :: Viết kịch bản 20 giây kiểm lốp, phanh, đèn, yên, mũ cho học sinh có người lớn cùng xem.\n\nMón hoặc dịch vụ của tôi: [TÊN, GIÁ]. Khách chính: [GHI]. Chi tiết thật nên nhắc: [GHI].
+Khách nói xe đi hụt quãng đường :: Viết câu hỏi về tải, dốc, lốp, tuổi pin, thời tiết; mời kiểm, nói số hãng là điều kiện thử.\n\nTiệm của tôi: [NGHỀ, MÓN HOẶC DỊCH VỤ CHÍNH]. Chính sách và thông tin thật: [GHI].
+Bảng chọn xe theo quãng đi :: Tạo bảng giúp chọn theo km, dốc, chỗ sạc, tầng nhà, ngân sách, người lái.\n\nTiệm của tôi: [NGHỀ, QUY MÔ, MÓN HOẶC DỊCH VỤ CHÍNH].
 Lịch bảo dưỡng 12 tháng :: Lập việc theo tháng cho [XE], tự kiểm và thợ làm, tin nhắc ngắn.
 ## Tiệm trà sữa, đồ uống nhanh | Facebook, sàn giao đồ ăn
-Bài topping làm trong ngày :: Viết bài 60 chữ nói topping nấu lúc mấy giờ, số mẻ, khi hết thì thay gì.
-Mẫu ghi đơn 8 ly không nhầm :: Tạo mẫu đơn theo tên, cỡ, đường, đá, topping, ghi chú dị ứng, cách đọc lại.
-Kịch bản nấu trân châu :: Viết kịch bản 25 giây từ nước sôi tới ngâm, thời gian, độ dai, cảnh kiểm hạt.
-Khách nói trà quá đắng :: Viết phản hồi hỏi mức đường, đá, thời gian uống; đổi vị lần sau hoặc bù theo quy định.
-Giá vốn ba cỡ ly trà sữa :: Tính trà, sữa, đường, topping, ly, phí app cho ba cỡ; cỡ nào lãi mỏng.
+Bài topping làm trong ngày :: Viết bài 60 chữ nói topping nấu lúc mấy giờ, số mẻ, khi hết thì thay gì.\n\nMón hoặc dịch vụ của tôi: [TÊN, GIÁ]. Khách chính: [GHI]. Chi tiết thật nên nhắc: [GHI].
+Mẫu ghi đơn 8 ly không nhầm :: Tạo mẫu đơn theo tên, cỡ, đường, đá, topping, ghi chú dị ứng, cách đọc lại.\n\nTiệm của tôi: [NGHỀ, QUY MÔ, MÓN HOẶC DỊCH VỤ CHÍNH].
+Kịch bản nấu trân châu :: Viết kịch bản 25 giây từ nước sôi tới ngâm, thời gian, độ dai, cảnh kiểm hạt.\n\nMón hoặc dịch vụ của tôi: [TÊN, GIÁ]. Khách chính: [GHI]. Chi tiết thật nên nhắc: [GHI].
+Khách nói trà quá đắng :: Viết phản hồi hỏi mức đường, đá, thời gian uống; đổi vị lần sau hoặc bù theo quy định.\n\nTình huống cụ thể: [GHI]. Quy định của tiệm liên quan việc này: [GHI].
+Giá vốn ba cỡ ly trà sữa :: Tính trà, sữa, đường, topping, ly, phí app cho ba cỡ; cỡ nào lãi mỏng.\n\nSố liệu của tôi: [GHI TỪNG KHOẢN, SỐ TIỀN].
 Thực đơn rút còn 15 món :: Từ số bán [DÁN], chọn 15 món, nguyên liệu chung, món thay, cách báo khách quen.
 ## Hải sản, thịt tươi | Zalo, Facebook
-Bài hàng về sáng nay :: Viết bài 60 chữ: loại, giờ về, cân, giá, sơ chế, giữ lạnh, giờ giao cuối.
-Tin chọn cách sơ chế :: Viết tin hỏi khách làm sạch, cắt khúc, chia túi, phần giữ lại, thời gian nhận.
-Khách nhận hàng hết lạnh :: Viết phản hồi khuyên không dùng khi nghi hỏng, xin ảnh, thời gian, đổi hoặc hoàn.
-Kịch bản nhận biết cá tươi :: Viết kịch bản 30 giây về mắt, mang, mùi, thịt; nói một dấu hiệu không đủ kết luận.
+Bài hàng về sáng nay :: Viết bài 60 chữ: loại, giờ về, cân, giá, sơ chế, giữ lạnh, giờ giao cuối.\n\nMón hoặc dịch vụ của tôi: [TÊN, GIÁ]. Khách chính: [GHI]. Chi tiết thật nên nhắc: [GHI].
+Tin chọn cách sơ chế :: Viết tin hỏi khách làm sạch, cắt khúc, chia túi, phần giữ lại, thời gian nhận.\n\nTình huống cụ thể: [GHI]. Quy định của tiệm liên quan việc này: [GHI].
+Khách nhận hàng hết lạnh :: Viết phản hồi khuyên không dùng khi nghi hỏng, xin ảnh, thời gian, đổi hoặc hoàn.\n\nTình huống cụ thể: [GHI]. Quy định của tiệm liên quan việc này: [GHI].
+Kịch bản nhận biết cá tươi :: Viết kịch bản 30 giây về mắt, mang, mùi, thịt; nói một dấu hiệu không đủ kết luận.\n\nMón hoặc dịch vụ của tôi: [TÊN, GIÁ]. Khách chính: [GHI]. Chi tiết thật nên nhắc: [GHI].
 Bảng giữ lạnh trong ngày :: Thiết kế bảng ghi nhiệt độ, giờ, tủ, người kiểm, việc khi vượt ngưỡng theo quy định [DÁN].
 Định giá theo phần còn lại :: Từ kg mua, bỏ, bán [DÁN], tính giá phi lê, đầu, xương; tổng thu phải khớp.
 ## Du lịch theo nhóm | Facebook, email
 Mô tả chuyến đi trong ngày :: Viết mô tả chuyến [NƠI]: giờ, đi bộ, ăn, gồm gì, không gồm, ai không nên đi.
-Tin họp đoàn trước chuyến :: Viết tin giờ, nơi, đồ mang, thời tiết cần xem, trưởng đoàn, quy tắc đúng giờ.
-Đổi lịch vì thời tiết xấu :: Viết tin an toàn trước tiên, 3 lựa chọn, tiền hoàn theo điều khoản, hạn trả lời.
-Khách lạc đoàn :: Viết quy trình 20 phút đầu: gọi, điểm hẹn, chia người, báo hỗ trợ, giữ đoàn an toàn.
-Tính giá tour nhóm 12 người :: Tính xe, vé, ăn, người dẫn, bảo hiểm, dự phòng; điểm hòa vốn khi thiếu khách.
-Phiếu góp ý sau chuyến :: Viết 6 câu về lịch, sức đi, bữa ăn, người dẫn, điều bất ngờ, điều cần bỏ.
+Tin họp đoàn trước chuyến :: Viết tin giờ, nơi, đồ mang, thời tiết cần xem, trưởng đoàn, quy tắc đúng giờ.\n\nTình huống cụ thể: [GHI]. Quy định của tiệm liên quan việc này: [GHI].
+Đổi lịch vì thời tiết xấu :: Viết tin an toàn trước tiên, 3 lựa chọn, tiền hoàn theo điều khoản, hạn trả lời.\n\nTình huống cụ thể: [GHI]. Quy định của tiệm liên quan việc này: [GHI].
+Khách lạc đoàn :: Viết quy trình 20 phút đầu: gọi, điểm hẹn, chia người, báo hỗ trợ, giữ đoàn an toàn.\n\nTiệm của tôi: [NGHỀ, QUY MÔ, MÓN HOẶC DỊCH VỤ CHÍNH].
+Tính giá tour nhóm 12 người :: Tính xe, vé, ăn, người dẫn, bảo hiểm, dự phòng; điểm hòa vốn khi thiếu khách.\n\nSố liệu của tôi: [GHI TỪNG KHOẢN, SỐ TIỀN].
+Phiếu góp ý sau chuyến :: Viết 6 câu về lịch, sức đi, bữa ăn, người dẫn, điều bất ngờ, điều cần bỏ.\n\nTình huống cụ thể: [GHI]. Quy định của tiệm liên quan việc này: [GHI].
 ## Tổ chức tiệc, trang trí | Facebook, Zalo
-Hỏi ý khách về tiệc :: Viết 9 câu hỏi về dịp, số người, nơi, giờ dựng, màu, điều tránh, ngân sách, điện, mưa.
+Hỏi ý khách về tiệc :: Viết 9 câu hỏi về dịp, số người, nơi, giờ dựng, màu, điều tránh, ngân sách, điện, mưa.\n\nTiệm của tôi: [NGHỀ, MÓN HOẶC DỊCH VỤ CHÍNH]. Chính sách và thông tin thật: [GHI].
 Báo giá trang trí ba mức :: Trình bày ba mức từ [DÁN], đồ thuê hay tặng, công dựng dọn, phát sinh.
 Lịch dựng tiệc theo phút :: Lập lịch dựng 3 giờ cho [SỐ] người, thứ tự đồ nặng, điện, bóng, kiểm ảnh, dọn.
-Ý tưởng trang trí đồ sẵn có :: Đề xuất 5 góc trang trí từ vật trong nhà, một màu chính, không treo gần lửa.
-Khách đổi màu sát ngày :: Viết tin nêu đồ đã mua, phần còn đổi được, chi phí, giờ chốt.
+Ý tưởng trang trí đồ sẵn có :: Đề xuất 5 góc trang trí từ vật trong nhà, một màu chính, không treo gần lửa.\n\nTiệm của tôi: [NGHỀ, QUY MÔ, MÓN HOẶC DỊCH VỤ CHÍNH].
+Khách đổi màu sát ngày :: Viết tin nêu đồ đã mua, phần còn đổi được, chi phí, giờ chốt.\n\nTình huống cụ thể: [GHI]. Quy định của tiệm liên quan việc này: [GHI].
 Danh sách mang tới tiệc :: Lập túi đồ nghề, dây, kéo, băng, đồ sửa, giấy tờ, nước, túi rác, vật dự phòng.
 ## Nông trại trải nghiệm, trường học nghề | Facebook
-Bài mời lớp học tới tham quan :: Viết bài cho trường: hoạt động theo tuổi, an toàn, vệ sinh, tỷ lệ người lớn, mưa, chi phí.
+Bài mời lớp học tới tham quan :: Viết bài cho trường: hoạt động theo tuổi, an toàn, vệ sinh, tỷ lệ người lớn, mưa, chi phí.\n\nMón hoặc dịch vụ của tôi: [TÊN, GIÁ]. Khách chính: [GHI]. Chi tiết thật nên nhắc: [GHI].
 Bài giới thiệu lớp nghề ngắn :: Viết bài lớp [NGHỀ]: học gì, giờ thực hành, dụng cụ, chứng nhận thật là gì, không hứa việc làm.
-Câu hỏi thường gặp của học viên nghề :: Viết 8 hỏi đáp về đầu vào, học phí, bỏ buổi, vật tư, thực hành, việc làm.
+Câu hỏi thường gặp của học viên nghề :: Viết 8 hỏi đáp về đầu vào, học phí, bỏ buổi, vật tư, thực hành, việc làm.\n\nTiệm của tôi: [NGHỀ, MÓN HOẶC DỊCH VỤ CHÍNH]. Chính sách và thông tin thật: [GHI].
 Nhật ký một học viên :: Từ ghi chú được phép [DÁN], viết 100 chữ về lần làm hỏng, sửa, tiến bộ.
 Kế hoạch dạy một kỹ năng :: Chia kỹ năng [GHI] thành 6 buổi, mẫu, tập, kiểm tra tay nghề, lỗi an toàn.
-Phiếu an toàn xưởng học :: Tạo phiếu trang bị, máy, điện, tóc, tay áo, sơ cứu, người phụ trách, dừng khẩn.
+Phiếu an toàn xưởng học :: Tạo phiếu trang bị, máy, điện, tóc, tay áo, sơ cứu, người phụ trách, dừng khẩn.\n\nTiệm của tôi: [NGHỀ, QUY MÔ, MÓN HOẶC DỊCH VỤ CHÍNH].

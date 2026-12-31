@@ -1,78 +1,78 @@
 ## Nghiên cứu khách hàng | Mọi kênh
 Phỏng vấn khách 15 phút :: Viết 9 câu hỏi mở về lần gần nhất khách mua hoặc cần [LOẠI HÀNG], tránh gợi ý, câu xin phép ghi chú.
 Tóm 10 cuộc trò chuyện :: Từ ghi chú đã che tên [DÁN], nhóm việc khách muốn làm, trở ngại, từ họ dùng, số người nói mỗi ý.
-Chân dung từ dữ liệu thật :: Từ [DÁN DỮ KIỆN], mô tả 2 nhóm mua @SP, căn cứ từng ý, phần chưa biết; không bịa tuổi, tên, thu nhập.
-Lý do không mua :: Viết cách hỏi 5 người đã không mua @SP, giọng nhẹ, một câu chính, hai câu đào sâu, cảm ơn.
+Chân dung từ dữ liệu thật :: Từ [DÁN DỮ KIỆN], mô tả 2 nhóm mua {san_pham}, căn cứ từng ý, phần chưa biết; không bịa tuổi, tên, thu nhập.\n\n@SP
+Lý do không mua :: Viết cách hỏi 5 người đã không mua {san_pham}, giọng nhẹ, một câu chính, hai câu đào sâu, cảm ơn.\n\n@SP
 Khảo sát 6 câu không dẫn dắt :: Viết khảo sát về [CHỦ ĐỀ], kiểm từng câu có ép ý không, thứ tự, thời gian làm.
 Phân biệt nói và làm :: So điều khách nói [DÁN] với đơn thật [DÁN], tìm chỗ khác, giả thuyết, cách kiểm tiếp.
-Bản đồ hành trình mua :: Vẽ các bước khách từ biết tới dùng @SP, câu hỏi, cảm giác, kênh, chỗ rời đi, việc sửa.
-Khách mua để giải quyết việc gì :: Từ 15 lý do [DÁN], viết câu “khi…, tôi muốn…, để…” cho 4 nhóm mua @SP
+Bản đồ hành trình mua :: Vẽ các bước khách từ biết tới dùng {san_pham}, câu hỏi, cảm giác, kênh, chỗ rời đi, việc sửa.\n\n@SP
+Khách mua để giải quyết việc gì :: Từ 15 lý do [DÁN], viết câu “khi…, tôi muốn…, để…” cho 4 nhóm mua {san_pham}.\n\n@SP
 Từ khách hay dùng :: Trích từ và cụm lặp trong tin nhắn [DÁN], tách lời khách và lời shop, chọn 10 từ nên dùng.
 Thử nhu cầu trước khi nhập :: Thiết kế phép thử 7 ngày cho [Ý TƯỞNG], ngân sách [SỐ], số đo, mức đạt; nói rõ hàng chưa có.
 Chọn nhóm khách ưu tiên :: So 3 nhóm [DÁN] theo nhu cầu, tiếp cận, lãi, độ phức tạp; chọn một nhóm cho 60 ngày.
-Câu hỏi sau khi khách rời đi :: Viết 3 câu hỏi cho khách ngừng mua, không níu kéo, cách ghi và dùng câu trả lời.
-Quan sát tại cửa hàng :: Lập phiếu quan sát khách xem @SP: dừng bao lâu, cầm gì, hỏi gì, rời vì sao có thể; không quay lén.
+Câu hỏi sau khi khách rời đi :: Viết 3 câu hỏi cho khách ngừng mua, không níu kéo, cách ghi và dùng câu trả lời.\n\nTôi bán {san_pham}. Chính sách và thông tin thật: [GHI].
+Quan sát tại cửa hàng :: Lập phiếu quan sát khách xem {san_pham}: dừng bao lâu, cầm gì, hỏi gì, rời vì sao có thể; không quay lén.\n\n@SP
 Dữ liệu còn thiếu là gì :: Tôi định [QUYẾT ĐỊNH]. Liệt kê điều đã biết, đang đoán, cần kiểm, cách kiểm rẻ nhất.
 ## Nghiên cứu đối thủ | Mọi kênh
-Chọn đúng 5 đối thủ :: Từ [DANH SÁCH], phân đối thủ trực tiếp, thay thế, truyền cảm hứng cho @SP; chọn 5 nơi cần theo dõi.
-Phiếu mua thử :: Tạo phiếu mua thử hợp pháp ở nơi khác: tìm, hỏi, đặt, nhận, đóng gói, đổi; chấm 1 đến 5 có bằng chứng.
+Chọn đúng 5 đối thủ :: Từ [DANH SÁCH], phân đối thủ trực tiếp, thay thế, truyền cảm hứng cho {san_pham}; chọn 5 nơi cần theo dõi.\n\n@SP
+Phiếu mua thử :: Tạo phiếu mua thử hợp pháp ở nơi khác: tìm, hỏi, đặt, nhận, đóng gói, đổi; chấm 1 đến 5 có bằng chứng.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
 So lời hứa trên trang bán :: Từ mô tả tôi chép ý [DÁN], so lời hứa, bằng chứng, chính sách; tìm điều shop nói rõ hơn được.
 Tìm khoảng trống nội dung :: Từ chủ đề 5 kênh [DÁN], tìm câu hỏi khách chưa ai trả lời kỹ, đề xuất 10 bài cho shop.
-Phản ứng khi nơi khác giảm giá :: Đối thủ giảm còn [GIÁ]. Tính lãi @SP, đưa 4 lựa chọn, khi nào nên không làm gì.
-Theo dõi hằng tháng 30 phút :: Lập bảng ghi giá, hàng mới, nội dung, đánh giá của 5 nơi, nguồn, ngày; quy tắc khi nào hành động.
+Phản ứng khi nơi khác giảm giá :: Đối thủ giảm còn [GIÁ]. Tính lãi {san_pham}, đưa 4 lựa chọn, khi nào nên không làm gì.\n\n@SP
+Theo dõi hằng tháng 30 phút :: Lập bảng ghi giá, hàng mới, nội dung, đánh giá của 5 nơi, nguồn, ngày; quy tắc khi nào hành động.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
 Học mà không sao chép :: Tôi thích cách [MÔ TẢ]. Rút nguyên tắc, tạo 5 cách riêng cho shop, chỉ ra phần không nên bắt chước.
 So trải nghiệm trả lời tin :: Từ thời gian và nội dung trả lời thử [DÁN], so 4 nơi, đặt chuẩn trả lời cho shop.
-Bản đồ giá và chất lượng :: Xếp [8 LỰA CHỌN] theo hai trục giá và [TIÊU CHÍ], nêu dữ kiện, vị trí @SP, chỗ ít lựa chọn.
+Bản đồ giá và chất lượng :: Xếp [8 LỰA CHỌN] theo hai trục giá và [TIÊU CHÍ], nêu dữ kiện, vị trí {san_pham}, chỗ ít lựa chọn.\n\n@SP
 Điểm mạnh thật của shop :: Từ dữ kiện shop và đối thủ [DÁN], tìm 3 điểm khác có bằng chứng, điểm khách có quan tâm không.
 Cảnh báo kết luận vội :: Đọc phân tích đối thủ [DÁN], tìm chỗ suy đoán doanh số, lý do, chất lượng khi không có dữ liệu.
 Đối thủ mới xuất hiện :: Viết danh sách 10 điều quan sát trong 30 ngày về shop mới [TẢ], tránh phản ứng quá sớm.
 Lý do khách chọn nơi khác :: Từ 12 câu khách nói [DÁN], nhóm giá, tiện, tin, hàng, dịch vụ; chọn 2 việc trong khả năng.
 ## Định vị và thương hiệu | Mọi kênh
-Câu giới thiệu shop :: Viết 8 câu dưới 18 chữ nói shop bán @SP cho ai, khác gì có thật; loại câu nơi nào cũng nói được.
+Câu giới thiệu shop :: Viết 8 câu dưới 18 chữ nói shop bán {san_pham} cho ai, khác gì có thật; loại câu nơi nào cũng nói được.\n\n@SP
 Kiểm tra tên shop :: Chấm [5 TÊN] theo dễ đọc, nhớ, viết, không nhầm nghĩa, mở rộng; danh sách nơi cần tra trùng.
 Ba điều shop không làm :: Từ giá trị [GHI], viết 3 nguyên tắc nói không, ví dụ tình huống, câu giải thích với khách.
 Lời hứa phục vụ đo được :: Đổi [LỜI HỨA CHUNG] thành 4 cam kết có thời gian, điều kiện, cách bù, shop làm được.
-Bộ câu trả lời thống nhất :: Viết cách nói chuẩn về giá, giao, đổi, chất lượng @SP cho mọi nhân viên, cho phép đổi giọng.
+Bộ câu trả lời thống nhất :: Viết cách nói chuẩn về giá, giao, đổi, chất lượng {san_pham} cho mọi nhân viên, cho phép đổi giọng.\n\n@SP
 Bảng màu và cách dùng :: Từ 3 màu [MÃ], đề xuất vai trò nền, chữ, nút, tỷ lệ tương phản cần kiểm, ví dụ đúng sai.
 Tính cách thương hiệu dễ dùng :: Chọn 3 tính từ hợp shop từ [DỮ KIỆN], mỗi từ có nên nói, không nên nói, một câu mẫu.
-Câu chuyện 60 giây khi gặp đối tác :: Viết lời giới thiệu shop bán @SP: khách, vấn đề, cách làm, dữ kiện thật, điều đang tìm.
-Đổi hình ảnh không mất khách cũ :: Lập kế hoạch đổi logo hoặc màu trong 30 ngày: thông báo, nơi cập nhật, hàng in còn, câu hỏi.
+Câu chuyện 60 giây khi gặp đối tác :: Viết lời giới thiệu shop bán {san_pham}: khách, vấn đề, cách làm, dữ kiện thật, điều đang tìm.\n\n@SP
+Đổi hình ảnh không mất khách cũ :: Lập kế hoạch đổi logo hoặc màu trong 30 ngày: thông báo, nơi cập nhật, hàng in còn, câu hỏi.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
 Kiểm sự nhất quán các kênh :: So tên, ảnh, mô tả, giờ, giá ở [CÁC KÊNH DÁN], lập bảng chỗ lệch và thứ tự sửa.
 ## Tạo ảnh và video | Tạo ảnh
-Đổi nền cho mùa mới :: Dùng ảnh @SP đính kèm, tạo nền gợi mùa [MÙA], ánh sáng tự nhiên. Giữ nguyên {giu_nguyen}, không thêm chữ.
-Nền trơn theo màu shop :: Đặt @SP lên nền màu [MÃ MÀU], bóng mềm bên dưới, sản phẩm chiếm 60% khung, tỷ lệ 1:1, giữ nhãn đúng.
-Ảnh dọc chừa chỗ cho chữ :: Tạo ảnh 9:16 với @SP ở nửa dưới, nửa trên thoáng để đặt chữ, bối cảnh {boi_canh}.
-Ảnh ngang làm bìa :: Tạo ảnh 16:9, @SP bên phải một phần ba, bên trái nền dịu, không vật cản, giữ chi tiết thật.
-Bộ 4 ảnh cùng phong cách :: Tạo 4 bối cảnh cho @SP cùng ánh sáng, tông, độ cao máy; chỉ thay đồ phụ, ghi rõ yếu tố khóa.
-Bớt vật thừa trong ảnh :: Xóa [VẬT] phía sau @SP, dựng lại nền tự nhiên, không chỉnh sản phẩm, vết, chữ hay kích thước.
+Đổi nền cho mùa mới :: Dùng ảnh {san_pham} đính kèm, tạo nền gợi mùa [MÙA], ánh sáng tự nhiên. Giữ nguyên {giu_nguyen}, không thêm chữ.
+Nền trơn theo màu shop :: Đặt {san_pham} lên nền màu [MÃ MÀU], bóng mềm bên dưới, sản phẩm chiếm 60% khung, tỷ lệ 1:1, giữ nhãn đúng. Giữ nguyên {giu_nguyen}.
+Ảnh dọc chừa chỗ cho chữ :: Tạo ảnh 9:16 với {san_pham} ở nửa dưới, nửa trên thoáng để đặt chữ, bối cảnh {boi_canh}. Giữ nguyên {giu_nguyen}.
+Ảnh ngang làm bìa :: Tạo ảnh 16:9, {san_pham} bên phải một phần ba, bên trái nền dịu, không vật cản, giữ chi tiết thật. Giữ nguyên {giu_nguyen}.
+Bộ 4 ảnh cùng phong cách :: Tạo 4 bối cảnh cho {san_pham} cùng ánh sáng, tông, độ cao máy; chỉ thay đồ phụ, ghi rõ yếu tố khóa. Giữ nguyên {giu_nguyen}.
+Bớt vật thừa trong ảnh :: Xóa [VẬT] phía sau {san_pham}, dựng lại nền tự nhiên, không chỉnh sản phẩm, vết, chữ hay kích thước. Giữ nguyên {giu_nguyen}.
 Ảnh minh họa không có sản phẩm thật :: Tạo hình minh họa phẳng về [VẤN ĐỀ], 4 màu, không giống ảnh chụp, để dùng cho bài mẹo.
-Bối cảnh Việt Nam đúng :: Tạo cảnh [NƠI] ở Việt Nam cho @SP: vật dụng, ánh sáng, cây, sàn phù hợp; tránh chi tiết nơi khác.
+Bối cảnh Việt Nam đúng :: Tạo cảnh [NƠI] ở Việt Nam cho {san_pham}: vật dụng, ánh sáng, cây, sàn phù hợp; tránh chi tiết nơi khác. Giữ nguyên {giu_nguyen}.
 Sửa ảnh AI sai chi tiết :: Ảnh ra sai [LỖI]. Viết prompt sửa chỉ vùng đó, giữ phần đúng, liệt kê điểm so với ảnh gốc.
-Prompt từ ảnh tham khảo :: Phân tích ảnh [ĐÍNH KÈM] về ánh sáng, góc, bố cục, màu; viết prompt mới cho @SP không sao chép ảnh.
-Ảnh trước khi gửi in :: Tạo yêu cầu ảnh @SP đủ độ phân giải [CỠ], lề an toàn, không chữ do AI vẽ, nền mở rộng.
-Bóng đổ khớp nguồn sáng :: Chỉnh ảnh ghép @SP: hướng sáng từ [TRÁI/PHẢI], bóng mềm, tiếp xúc mặt bàn, màu phản chiếu nhẹ.
-Hai phiên bản để thử :: Tạo hai ảnh @SP chỉ khác [YẾU TỐ], mọi thứ khác giữ nguyên, để so kết quả công bằng.
+Prompt từ ảnh tham khảo :: Phân tích ảnh [ĐÍNH KÈM] về ánh sáng, góc, bố cục, màu; viết prompt mới cho {san_pham} không sao chép ảnh.
+Ảnh trước khi gửi in :: Tạo yêu cầu ảnh {san_pham} đủ độ phân giải [CỠ], lề an toàn, không chữ do AI vẽ, nền mở rộng.
+Bóng đổ khớp nguồn sáng :: Chỉnh ảnh ghép {san_pham}: hướng sáng từ [TRÁI/PHẢI], bóng mềm, tiếp xúc mặt bàn, màu phản chiếu nhẹ. Giữ nguyên {giu_nguyen}.
+Hai phiên bản để thử :: Tạo hai ảnh {san_pham} chỉ khác [YẾU TỐ], mọi thứ khác giữ nguyên, để so kết quả công bằng. Giữ nguyên {giu_nguyen}.
 Icon cho danh mục hàng :: Tạo bộ 8 biểu tượng nét đơn cho [DANH MỤC], cùng độ dày, nền trong, dễ hiểu ở cỡ nhỏ.
-Ảnh không gây hiểu nhầm về cỡ :: Đặt @SP cạnh [VẬT CHUẨN] đúng tỷ lệ từ kích thước [SỐ], góc ngang, không phóng to.
+Ảnh không gây hiểu nhầm về cỡ :: Đặt {san_pham} cạnh [VẬT CHUẨN] đúng tỷ lệ từ kích thước [SỐ], góc ngang, không phóng to. Giữ nguyên {giu_nguyen}.
 ## Tạo ảnh và video | Canva
-Bố cục ảnh bìa trang :: Lên bố cục bìa Facebook cho shop: tên, câu mô tả, @SP, vùng an toàn trên điện thoại, tối đa 12 chữ.
-Bộ mẫu 5 bài đăng :: Thiết kế 5 khung dùng lại: hỏi đáp, mẹo, sản phẩm, thông báo, góp ý; vị trí chữ, màu, ảnh.
+Bố cục ảnh bìa trang :: Lên bố cục bìa Facebook cho shop: tên, câu mô tả, {san_pham}, vùng an toàn trên điện thoại, tối đa 12 chữ.\n\n@SP
+Bộ mẫu 5 bài đăng :: Thiết kế 5 khung dùng lại: hỏi đáp, mẹo, sản phẩm, thông báo, góp ý; vị trí chữ, màu, ảnh.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Ảnh nhiều trang giải thích :: Viết nội dung 6 trang vuông về [CHỦ ĐỀ], mỗi trang dưới 22 chữ, trang 1 rõ lợi ích, trang 6 tóm.
 Bảng giá dễ đọc :: Lên bố cục bảng giá [SỐ] món: nhóm, giá thẳng cột, ghi chú, cỡ chữ tối thiểu, chỗ cập nhật.
-Tờ rơi A5 :: Viết và sắp nội dung tờ rơi @SP hai mặt: ai cần, dữ kiện, cách tới, liên hệ; tối đa 80 chữ.
-Thiệp cảm ơn trong hộp :: Viết nội dung thiệp cỡ [CỠ]: cảm ơn, cách chăm @SP, đổi trả, liên hệ; không xin năm sao.
+Tờ rơi A5 :: Viết và sắp nội dung tờ rơi {san_pham} hai mặt: ai cần, dữ kiện, cách tới, liên hệ; tối đa 80 chữ.\n\n@SP
+Thiệp cảm ơn trong hộp :: Viết nội dung thiệp cỡ [CỠ]: cảm ơn, cách chăm {san_pham}, đổi trả, liên hệ; không xin năm sao.\n\n@SP
 Kiểm thiết kế trước khi đăng :: Tôi tả thiết kế [TẢ]. Kiểm thứ bậc chữ, tương phản, lề, ảnh, một thông điệp; đưa 5 sửa.
 Chọn cặp phông chữ :: Gợi ý 3 cặp phông có dấu tiếng Việt cho phong cách [GHI], nơi dùng, cỡ, câu thử nhiều dấu.
-Ảnh báo lịch nghỉ :: Lên ảnh báo nghỉ lễ: ngày nghỉ, ngày gửi lại, kênh hỗ trợ; đọc trong 5 giây.
-Ảnh trích câu hỏi khách :: Thiết kế khung câu hỏi thật và trả lời ngắn về @SP, che tên, phân cấp chữ rõ.
+Ảnh báo lịch nghỉ :: Lên ảnh báo nghỉ lễ: ngày nghỉ, ngày gửi lại, kênh hỗ trợ; đọc trong 5 giây.\n\nNgày nghỉ: [TỪ, ĐẾN]. Kênh hỗ trợ: [GHI].
+Ảnh trích câu hỏi khách :: Thiết kế khung câu hỏi thật và trả lời ngắn về {san_pham}, che tên, phân cấp chữ rõ.\n\n@SP
 ## Tạo ảnh và video | CapCut
-Kế hoạch dựng video 30 giây :: Từ cảnh [LIỆT KÊ], lập bảng thời gian, cắt, chữ, âm, chuyển cảnh cho video @SP
+Kế hoạch dựng video 30 giây :: Từ cảnh [LIỆT KÊ], lập bảng thời gian, cắt, chữ, âm, chuyển cảnh cho video {san_pham}.\n\n@SP
 Chọn đoạn cần cắt bỏ :: Từ phụ đề [DÁN], tìm câu lặp, khoảng lặng, ý thừa; đưa mốc và bản còn dưới 35 giây.
 Phụ đề dễ đọc :: Chia lời [DÁN] thành dòng dưới 7 chữ, đúng nhịp, sửa chính tả, giữ tên riêng, tránh che sản phẩm.
 Âm thanh rõ tiếng nói :: Lập các bước cân tiếng nói, nhạc, tiếng nền cho video [TẢ], cách nghe thử trên loa điện thoại.
-Mẫu dựng lặp lại :: Thiết kế khung dựng cho loạt video @SP: mở, chữ, màu, nhạc, kết; phần cố định và thay đổi.
+Mẫu dựng lặp lại :: Thiết kế khung dựng cho loạt video {san_pham}: mở, chữ, màu, nhạc, kết; phần cố định và thay đổi.\n\n@SP
 Ghép ảnh thành video :: Từ 7 ảnh [TẢ], xếp thứ tự, thời lượng, chuyển động nhẹ, lời dẫn 20 giây, chữ.
-Chỉnh màu giữ màu thật :: Hướng dẫn chỉnh sáng video @SP, so với hàng thật, thông số nên động ít, dấu hiệu quá tay.
+Chỉnh màu giữ màu thật :: Hướng dẫn chỉnh sáng video {san_pham}, so với hàng thật, thông số nên động ít, dấu hiệu quá tay.\n\n@SP
 Xuất video đúng kênh :: Lập bảng tỷ lệ, vùng an toàn, thời lượng cho [KÊNH], nhắc kiểm quy định hiện tại.
-Dựng nhanh hai phiên bản :: Từ một bộ cảnh, làm bản 15 và 30 giây; cảnh nào bỏ, câu nào rút, chữ nào giữ.
+Dựng nhanh hai phiên bản :: Từ một bộ cảnh, làm bản 15 và 30 giây; cảnh nào bỏ, câu nào rút, chữ nào giữ.\n\nDanh sách cảnh và lời thoại: [DÁN]. Video bán {san_pham}.
 Kiểm bản cuối trước đăng :: Tạo 12 mục kiểm video: 3 giây đầu, chính tả, giá, tiếng, bản quyền nhạc, riêng tư, nhãn quảng cáo.

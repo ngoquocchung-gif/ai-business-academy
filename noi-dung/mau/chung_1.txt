@@ -1,74 +1,74 @@
 ## Viết quảng cáo | Facebook
-Mở bài bằng một câu khách từng nói :: Lấy câu thật của khách [DÁN], viết bài 90 chữ về @SP trả lời đúng điều họ băn khoăn. Đổi tên, che thông tin.
-Viết bài theo kiểu nhật ký người bán :: Viết bài ngôi thứ nhất 110 chữ về một ngày bán @SP, có một chuyện nhỏ thật [GHI] và một bài học.
-Bài chỉ dùng câu ngắn :: Viết bài bán @SP, mỗi câu tối đa 8 chữ, 10 câu, câu cuối nói cách nhắn shop.
-Bài so chi phí mỗi lần dùng :: Tính giá mỗi lần dùng @SP từ [SỐ LẦN DỰ KIẾN], viết bài 80 chữ, ghi rõ đây là ước lượng.
-Bài hướng tới người mua hộ :: Viết bài cho người mua @SP giúp cha mẹ hoặc bạn, nêu 4 điều cần hỏi người dùng trước khi chọn.
-Bài nói một điều sản phẩm không làm được :: Viết bài mở đầu bằng giới hạn thật [GHI] của @SP, sau đó nói việc nó làm tốt. Giọng thẳng, không tự hạ thấp.
-Bài dạng danh sách kiểm trước khi mua :: Viết 6 ô kiểm giúp khách tự biết @SP có hợp không; đủ 4 ô trở lên mới nên hỏi mua.
+Mở bài bằng một câu khách từng nói :: Lấy câu thật của khách [DÁN], viết bài 90 chữ về {san_pham} trả lời đúng điều họ băn khoăn. Đổi tên, che thông tin.\n\n@SP
+Viết bài theo kiểu nhật ký người bán :: Viết bài ngôi thứ nhất 110 chữ về một ngày bán {san_pham}, có một chuyện nhỏ thật [GHI] và một bài học.\n\n@SP
+Bài chỉ dùng câu ngắn :: Viết bài bán {san_pham}, mỗi câu tối đa 8 chữ, 10 câu, câu cuối nói cách nhắn shop.\n\n@SP
+Bài so chi phí mỗi lần dùng :: Tính giá mỗi lần dùng {san_pham} từ [SỐ LẦN DỰ KIẾN], viết bài 80 chữ, ghi rõ đây là ước lượng.\n\n@SP
+Bài hướng tới người mua hộ :: Viết bài cho người mua {san_pham} giúp cha mẹ hoặc bạn, nêu 4 điều cần hỏi người dùng trước khi chọn.\n\n@SP
+Bài nói một điều sản phẩm không làm được :: Viết bài mở đầu bằng giới hạn thật [GHI] của {san_pham}, sau đó nói việc nó làm tốt. Giọng thẳng, không tự hạ thấp.\n\n@SP
+Bài dạng danh sách kiểm trước khi mua :: Viết 6 ô kiểm giúp khách tự biết {san_pham} có hợp không; đủ 4 ô trở lên mới nên hỏi mua.\n\n@SP
 Viết lại bài ít người đọc :: Bài cũ: [DÁN]. Tìm 3 chỗ khiến người đọc bỏ qua, viết lại 2 bản khác góc nhìn, giữ nguyên dữ kiện.
-Bài cho khách từng bỏ giỏ hàng :: Viết nội dung quảng cáo cho người đã xem @SP, trả lời phí giao, đổi trả, thời gian nhận; không nhắc rằng shop theo dõi họ.
-Quảng cáo 25 chữ :: Viết 10 câu quảng cáo @SP tối đa 25 chữ, mỗi câu một lợi ích thật, xếp từ cụ thể nhất.
-Chữ trên ảnh quảng cáo :: Viết 8 dòng chữ dưới 7 từ đặt trên ảnh @SP, mỗi dòng không lặp nội dung phần mô tả.
-Bài trả lời câu có đáng tiền không :: Viết bài 100 chữ cân nhắc giá {gia} của @SP với độ bền, tần suất dùng, lựa chọn rẻ hơn.
+Bài cho khách từng bỏ giỏ hàng :: Viết nội dung quảng cáo cho người đã xem {san_pham}, trả lời phí giao, đổi trả, thời gian nhận; không nhắc rằng shop theo dõi họ.\n\n@SP
+Quảng cáo 25 chữ :: Viết 10 câu quảng cáo {san_pham} tối đa 25 chữ, mỗi câu một lợi ích thật, xếp từ cụ thể nhất.\n\n@SP
+Chữ trên ảnh quảng cáo :: Viết 8 dòng chữ dưới 7 từ đặt trên ảnh {san_pham}, mỗi dòng không lặp nội dung phần mô tả.\n\n@SP
+Bài trả lời câu có đáng tiền không :: Viết bài 100 chữ cân nhắc giá {gia} của {san_pham} với độ bền, tần suất dùng, lựa chọn rẻ hơn.\n\n@SP
 Bài về một lỗi shop đã sửa :: Từ sự việc [GHI], viết bài 100 chữ nói lỗi, việc đã đổi, khách được lợi gì; không kể khổ.
 Bài khách tự kể với đồng ý :: Từ lời khách đã cho phép [DÁN], biên tập 100 chữ, giữ ý và giọng, không thêm kết quả.
 Bài thông báo đổi giờ làm việc :: Viết bài 45 chữ báo giờ mới từ [NGÀY], kênh liên hệ ngoài giờ, đơn đang xử lý có ảnh hưởng không.
-Bài mời theo dõi trang có lý do :: Viết bài 60 chữ nói trang đăng gì mỗi tuần, ai có ích, không xin theo dõi kiểu năn nỉ.
-Bài chọn giữa hai phiên bản :: So bản [A] và [B] của @SP theo 4 điểm, kết bằng hai câu “chọn A nếu”, “chọn B nếu”.
+Bài mời theo dõi trang có lý do :: Viết bài 60 chữ nói trang đăng gì mỗi tuần, ai có ích, không xin theo dõi kiểu năn nỉ.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
+Bài chọn giữa hai phiên bản :: So bản [A] và [B] của {san_pham} theo 4 điểm, kết bằng hai câu “chọn A nếu”, “chọn B nếu”.\n\n@SP
 Bài kể vì sao bỏ một mẫu :: Viết bài về lý do shop ngừng bán [MẪU]: phản hồi, chất lượng, thay bằng gì. Giọng trách nhiệm.
-Bài khung giờ ít người hỏi :: Viết bài đăng tối muộn 40 chữ về @SP, nhẹ nhàng, dễ đọc khi sắp ngủ, không gây lo thiếu hàng.
-Bài hỏi đáp ba câu :: Chọn 3 câu hỏi phổ biến nhất [DÁN], trả lời mỗi câu dưới 25 chữ thành một bài về @SP
-Bài theo ngân sách khách :: Viết bài gợi ý mua gì với [3 MỨC TIỀN], trong đó @SP ở mức phù hợp, không ép mức cao.
+Bài khung giờ ít người hỏi :: Viết bài đăng tối muộn 40 chữ về {san_pham}, nhẹ nhàng, dễ đọc khi sắp ngủ, không gây lo thiếu hàng.\n\n@SP
+Bài hỏi đáp ba câu :: Chọn 3 câu hỏi phổ biến nhất [DÁN], trả lời mỗi câu dưới 25 chữ thành một bài về {san_pham}.\n\n@SP
+Bài theo ngân sách khách :: Viết bài gợi ý mua gì với [3 MỨC TIỀN], trong đó {san_pham} ở mức phù hợp, không ép mức cao.\n\n@SP
 Bài báo lỗi giá đã đăng :: Shop ghi nhầm giá [CŨ], đúng là [MỚI]. Viết bài đính chính, xin lỗi, cách xử lý đơn đã đặt.
 ## Viết quảng cáo | Google
-Tiêu đề quảng cáo tìm kiếm :: Viết 15 tiêu đề dưới 30 ký tự cho @SP, chia theo sản phẩm, nhu cầu, giao hàng, đổi trả.
-Mô tả quảng cáo tìm kiếm :: Viết 6 mô tả dưới 90 ký tự cho @SP, mỗi mô tả có một dữ kiện và một hành động.
-Từ khóa phủ định :: Từ báo cáo cụm tìm kiếm [DÁN], tìm cụm không liên quan @SP, giải thích lý do loại, đánh dấu cụm cần xem thêm.
+Tiêu đề quảng cáo tìm kiếm :: Viết 15 tiêu đề dưới 30 ký tự cho {san_pham}, chia theo sản phẩm, nhu cầu, giao hàng, đổi trả.\n\n@SP
+Mô tả quảng cáo tìm kiếm :: Viết 6 mô tả dưới 90 ký tự cho {san_pham}, mỗi mô tả có một dữ kiện và một hành động.\n\n@SP
+Từ khóa phủ định :: Từ báo cáo cụm tìm kiếm [DÁN], tìm cụm không liên quan {san_pham}, giải thích lý do loại, đánh dấu cụm cần xem thêm.\n\n@SP
 Nhóm từ khóa theo ý định :: Chia [DANH SÁCH TỪ KHÓA] thành tìm hiểu, so sánh, muốn mua, tìm địa chỉ; gán trang đích phù hợp.
-Trang đích khớp quảng cáo :: So quảng cáo [DÁN] với trang bán @SP [DÁN], tìm chỗ không khớp lời hứa, giá, hình; đề xuất sửa.
-Lịch thử hai mẫu tìm kiếm :: Lập kế hoạch thử 2 mẫu quảng cáo @SP trong [NGÀY] ngày: chỉ đổi một thứ, ngân sách, số tối thiểu, cách quyết định.
+Trang đích khớp quảng cáo :: So quảng cáo [DÁN] với trang bán {san_pham} [DÁN], tìm chỗ không khớp lời hứa, giá, hình; đề xuất sửa.\n\n@SP
+Lịch thử hai mẫu tìm kiếm :: Lập kế hoạch thử 2 mẫu quảng cáo {san_pham} trong [NGÀY] ngày: chỉ đổi một thứ, ngân sách, số tối thiểu, cách quyết định.\n\n@SP
 ## Bài bán hàng | Zalo
-Tin cập nhật buổi sáng :: Viết tin nhật ký Zalo 40 chữ: việc shop hôm nay, đơn sẽ gửi giờ nào, một câu về @SP
-Tin hỏi ý khách quen về mẫu :: Viết tin hỏi khách quen chọn giữa hai màu của @SP, trả lời bằng một số, cảm ơn dù không trả lời.
-Tin sau khi khách im lặng :: Khách hỏi @SP rồi im 2 ngày. Viết một tin hỏi còn cần thông tin gì, có câu cho phép từ chối.
+Tin cập nhật buổi sáng :: Viết tin nhật ký Zalo 40 chữ: việc shop hôm nay, đơn sẽ gửi giờ nào, một câu về {san_pham}.\n\n@SP
+Tin hỏi ý khách quen về mẫu :: Viết tin hỏi khách quen chọn giữa hai màu của {san_pham}, trả lời bằng một số, cảm ơn dù không trả lời.\n\n@SP
+Tin sau khi khách im lặng :: Khách hỏi {san_pham} rồi im 2 ngày. Viết một tin hỏi còn cần thông tin gì, có câu cho phép từ chối.\n\n@SP
 Chúc sinh nhật không bán hàng :: Viết tin chúc sinh nhật khách 25 chữ, ấm áp, không kèm mã giảm hay liên kết.
-Gửi báo giá trong một ảnh :: Viết nội dung ảnh báo giá @SP: tên, cỡ, giá, phí, hạn, liên hệ; tối đa 45 chữ.
-Tin nhóm khách hàng thân :: Viết nội quy và tin chào nhóm Zalo 6 dòng: chủ đề, giờ nhắn, riêng tư, cách rời nhóm.
-Tin báo đơn sắp giao :: Viết tin báo đơn @SP tới hôm nay, khung giờ, số tiền thu, cách hẹn lại; dưới 35 chữ.
+Gửi báo giá trong một ảnh :: Viết nội dung ảnh báo giá {san_pham}: tên, cỡ, giá, phí, hạn, liên hệ; tối đa 45 chữ.\n\n@SP
+Tin nhóm khách hàng thân :: Viết nội quy và tin chào nhóm Zalo 6 dòng: chủ đề, giờ nhắn, riêng tư, cách rời nhóm.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Tin báo đơn sắp giao :: Viết tin báo đơn {san_pham} tới hôm nay, khung giờ, số tiền thu, cách hẹn lại; dưới 35 chữ.\n\n@SP
 Tin hỏi địa chỉ thiếu :: Khách gửi địa chỉ thiếu [PHẦN]. Viết tin hỏi đúng phần còn thiếu, nhắc lại phần đã có để kiểm.
-Tin mời quay lại sau thời gian dài :: Viết tin cho khách 6 tháng chưa mua, hỏi thăm sản phẩm cũ, một cập nhật hữu ích, cách dừng nhận tin.
+Tin mời quay lại sau thời gian dài :: Viết tin cho khách 6 tháng chưa mua, hỏi thăm sản phẩm cũ, một cập nhật hữu ích, cách dừng nhận tin.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 Tin xin lỗi vì nhắn nhầm :: Viết tin 25 chữ xin lỗi gửi nhầm nội dung, báo khách bỏ qua, không kéo dài.
 ## Ưu đãi | Mọi kênh
 Điều kiện ưu đãi dễ hiểu :: Viết lại điều kiện [DÁN] thành 5 dòng: ai, món nào, khi nào, bao nhiêu, không áp dụng khi nào.
-Ưu đãi không giảm giá :: Đề xuất 8 cách tăng giá trị cho @SP như gói quà, hướng dẫn, đổi lâu hơn; tính chi phí từng cách.
-Kết thúc ưu đãi đúng hẹn :: Viết 3 tin: còn 1 ngày, hôm nay hết, đã kết thúc; dùng ngày thật, không gia hạn giả.
-Mã giảm cho lần mua thứ hai :: Thiết kế ưu đãi lần hai của @SP: mức, hạn, giá trị tối thiểu, chi phí, cách đo.
-Kiểm ưu đãi có lỗ không :: Tính lãi khi giảm [SỐ %] cho @SP giá {gia}, vốn [SỐ], phí [SỐ]; số đơn cần để bằng lãi cũ.
-Quà tặng kèm hợp lý :: Từ kho [DÁN], chọn 3 quà kèm @SP hữu ích, dễ gửi, chi phí dưới [SỐ], không tặng đồ sắp hỏng.
-Giải thích vì sao không giảm :: Viết 4 câu từ chối giảm thêm cho @SP, tôn trọng, có lựa chọn khác, không làm khách thấy bị chê.
-Ưu đãi mua theo nhóm bạn :: Viết thể lệ mua chung @SP cho 3 người: giá, hạn đủ nhóm, nếu thiếu người thì sao, giao thế nào.
+Ưu đãi không giảm giá :: Đề xuất 8 cách tăng giá trị cho {san_pham} như gói quà, hướng dẫn, đổi lâu hơn; tính chi phí từng cách.\n\n@SP
+Kết thúc ưu đãi đúng hẹn :: Viết 3 tin: còn 1 ngày, hôm nay hết, đã kết thúc; dùng ngày thật, không gia hạn giả.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Mã giảm cho lần mua thứ hai :: Thiết kế ưu đãi lần hai của {san_pham}: mức, hạn, giá trị tối thiểu, chi phí, cách đo.\n\n@SP
+Kiểm ưu đãi có lỗ không :: Tính lãi khi giảm [SỐ %] cho {san_pham} giá {gia}, vốn [SỐ], phí [SỐ]; số đơn cần để bằng lãi cũ.\n\n@SP
+Quà tặng kèm hợp lý :: Từ kho [DÁN], chọn 3 quà kèm {san_pham} hữu ích, dễ gửi, chi phí dưới [SỐ], không tặng đồ sắp hỏng.\n\n@SP
+Giải thích vì sao không giảm :: Viết 4 câu từ chối giảm thêm cho {san_pham}, tôn trọng, có lựa chọn khác, không làm khách thấy bị chê.\n\n@SP
+Ưu đãi mua theo nhóm bạn :: Viết thể lệ mua chung {san_pham} cho 3 người: giá, hạn đủ nhóm, nếu thiếu người thì sao, giao thế nào.\n\n@SP
 ## Bài kể chuyện | Facebook, TikTok
 Chuyện khởi đầu của shop :: Từ ghi chú [DÁN], viết 150 chữ về lý do mở shop, một quyết định khó, điều vẫn giữ; không bi kịch hóa.
 Chuyện một đơn đáng nhớ :: Viết chuyện 120 chữ về đơn [GHI], đổi thông tin nhận dạng, kết bằng điều shop thay đổi sau đó.
-Chuyện sản phẩm được cải tiến :: Kể @SP qua 3 phiên bản [DÁN]: lỗi, góp ý, thay đổi. Mỗi phiên bản 35 chữ.
-Chuyện người gói hàng :: Viết 100 chữ về một ca gói hàng, chi tiết âm thanh, đồ vật, thói quen; người được kể đã đồng ý.
+Chuyện sản phẩm được cải tiến :: Kể {san_pham} qua 3 phiên bản [DÁN]: lỗi, góp ý, thay đổi. Mỗi phiên bản 35 chữ.\n\n@SP
+Chuyện người gói hàng :: Viết 100 chữ về một ca gói hàng, chi tiết âm thanh, đồ vật, thói quen; người được kể đã đồng ý.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Chuyện một lời góp ý thẳng :: Viết 110 chữ về góp ý [GHI] và việc shop làm sau đó, cảm ơn mà không khoe mình tử tế.
-Chuyện chọn nhà cung cấp :: Từ 3 lần thử hàng [DÁN], kể cách shop chọn nơi nhập @SP, không nêu tên bên bị loại.
-Chuyện ngày không có đơn :: Viết 90 chữ thật lòng về một ngày vắng, việc hữu ích đã làm, không xin thương hại.
+Chuyện chọn nhà cung cấp :: Từ 3 lần thử hàng [DÁN], kể cách shop chọn nơi nhập {san_pham}, không nêu tên bên bị loại.\n\n@SP
+Chuyện ngày không có đơn :: Viết 90 chữ thật lòng về một ngày vắng, việc hữu ích đã làm, không xin thương hại.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Chuyện khách trở thành bạn :: Viết 100 chữ từ dữ kiện [DÁN], được phép kể, nhấn hành động cụ thể thay vì lời khen.
-Chuỗi 5 phần về một sản phẩm :: Chia chuyện @SP thành 5 bài ngắn, mỗi bài tự đứng được, câu cuối gợi phần sau tự nhiên.
+Chuỗi 5 phần về một sản phẩm :: Chia chuyện {san_pham} thành 5 bài ngắn, mỗi bài tự đứng được, câu cuối gợi phần sau tự nhiên.\n\n@SP
 Biến chuyện dài thành ba câu :: Rút chuyện [DÁN] còn 3 câu: tình huống, thay đổi, ý nghĩa; giữ chi tiết đáng nhớ nhất.
 ## Tiêu đề và mở đầu | Mọi kênh
-Mở đầu bằng con số thật :: Từ số liệu [DÁN], viết 8 câu mở về @SP, ghi nguồn và thời gian, không làm tròn có lợi.
-Mở đầu bằng cảnh quen thuộc :: Viết 10 câu mở dưới 15 chữ tả khoảnh khắc khách gặp vấn đề mà @SP giúp được.
-Mở đầu ngược mong đợi :: Viết 6 câu mở nói điều shop khuyên khách đừng mua hoặc đừng làm, có lý do thật liên quan @SP
-Tiêu đề hỏi có trả lời :: Viết 10 tiêu đề dạng câu hỏi khách thật hay gõ, bài phía sau phải trả lời được ngay.
+Mở đầu bằng con số thật :: Từ số liệu [DÁN], viết 8 câu mở về {san_pham}, ghi nguồn và thời gian, không làm tròn có lợi.\n\n@SP
+Mở đầu bằng cảnh quen thuộc :: Viết 10 câu mở dưới 15 chữ tả khoảnh khắc khách gặp vấn đề mà {san_pham} giúp được.\n\n@SP
+Mở đầu ngược mong đợi :: Viết 6 câu mở nói điều shop khuyên khách đừng mua hoặc đừng làm, có lý do thật liên quan {san_pham}.\n\n@SP
+Tiêu đề hỏi có trả lời :: Viết 10 tiêu đề dạng câu hỏi khách thật hay gõ, bài phía sau phải trả lời được ngay.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Chấm điểm tiêu đề :: Chấm 8 tiêu đề [DÁN] theo rõ, đúng, tò mò vừa đủ, không giật gân; sửa 3 cái điểm thấp.
 Đổi tiêu đề sáo thành cụ thể :: Viết lại [DÁN 6 TIÊU ĐỀ] bằng cách thêm vật, số, cảnh, người thật; giữ dưới 12 chữ.
-Mở đầu cho người lớn tuổi :: Viết 6 câu mở về @SP dễ đọc cho người trên 60, không tiếng lóng, không viết tắt.
-Mở đầu cho người bận :: Viết 6 câu mở nói ngay kết luận về @SP trong 10 chữ, phần sau giải thích.
-Câu kết không ép mua :: Viết 12 câu kết bài cho @SP: hỏi, lưu lại, nhắn số đo, chia sẻ, xem thêm; mỗi câu một hành động.
+Mở đầu cho người lớn tuổi :: Viết 6 câu mở về {san_pham} dễ đọc cho người trên 60, không tiếng lóng, không viết tắt.\n\n@SP
+Mở đầu cho người bận :: Viết 6 câu mở nói ngay kết luận về {san_pham} trong 10 chữ, phần sau giải thích.\n\n@SP
+Câu kết không ép mua :: Viết 12 câu kết bài cho {san_pham}: hỏi, lưu lại, nhắn số đo, chia sẻ, xem thêm; mỗi câu một hành động.\n\n@SP
 Kiểm lời hứa ở tiêu đề :: So tiêu đề và nội dung [DÁN], chỉ ra lời hứa chưa được đáp ứng, sửa một trong hai.
 ## Biên tập và giọng văn | Mọi kênh
 Tạo giọng thương hiệu từ bài cũ :: Từ 5 bài tôi thích [DÁN], rút 5 đặc điểm giọng, từ nên dùng, từ tránh, một đoạn mẫu.

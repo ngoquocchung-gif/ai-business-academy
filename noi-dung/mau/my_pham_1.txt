@@ -11,9 +11,9 @@ Bài mang mỹ phẩm đi du lịch :: Viết bài gợi ý chiết, xếp và b
 Bài da nhạy cảm cần hỏi gì :: Viết bài 5 điều người da nhạy cảm nên hỏi trước khi mua {san_pham}, có câu khuyên hỏi bác sĩ khi đang điều trị.
 Bài so hai kết cấu :: So dạng [GEL/KEM/SỮA] theo cảm giác, thời gian thấm, thời tiết phù hợp từ thử nghiệm của shop [GHI]. Kết bằng cách tự chọn.
 Bài trang điểm nhẹ đi làm :: Viết bài hướng dẫn 5 phút trang điểm có {san_pham}, mỗi bước dưới 12 chữ, nêu bước nào bỏ được khi vội.
-Bài tẩy trang đúng cách :: Viết bài 100 chữ về tẩy trang cuối ngày, 3 lỗi hay gặp, cách nhận ra còn sót. Không dọa hậu quả quá mức.
+Bài tẩy trang đúng cách :: Viết bài 100 chữ về tẩy trang cuối ngày, 3 lỗi hay gặp, cách nhận ra còn sót. Không dọa hậu quả quá mức.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Bài quà tặng mỹ phẩm an toàn :: Viết bài giúp chọn {san_pham} làm quà khi chưa biết loại da: hỏi gì, tránh gì, hỗ trợ đổi thế nào.
-Bài lý do shop không nhận hàng xách tay lạ :: Viết bài thẳng thắn về tiêu chí nhập hàng của shop: giấy tờ, hạn dùng, nguồn. Không bôi nhọ nơi khác.
+Bài lý do shop không nhận hàng xách tay lạ :: Viết bài thẳng thắn về tiêu chí nhập hàng của shop: giấy tờ, hạn dùng, nguồn. Không bôi nhọ nơi khác.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 ## Kịch bản | TikTok | claude
 Thử kết cấu trên mu bàn tay :: Viết kịch bản 20 giây tán {san_pham} trên tay, bấm giờ lúc hết bóng, nói đúng điều quan sát, thêm lưu ý mỗi loại da một khác.
 Đọc nhãn cùng khách :: Viết kịch bản 30 giây lần lượt chỉ tên, thể tích, số lô, hạn, thành phần trên {san_pham}. Mỗi mục nói cần nhìn gì.
@@ -22,22 +22,22 @@ Ba hiểu lầm về dưỡng da :: Viết kịch bản 30 giây sửa 3 hiểu 
 Quay bàn trang điểm gọn :: Viết kịch bản 20 giây sắp lại bàn trang điểm, bỏ món quá hạn, đặt {san_pham} đúng chỗ dễ dùng.
 Son trên ba nền ánh sáng :: Viết kịch bản cho xem màu [TÊN MÀU] dưới nắng, đèn trắng, đèn vàng. Không dùng bộ lọc, ghi chữ rõ loại sáng.
 Nhật ký 14 ngày dùng thử :: Lập khung quay ngắn mỗi ngày cho {san_pham}: ngày, cảm giác, điều chưa ưng. Không kết luận thay cho mọi người.
-Trả lời dùng cho bà bầu được không :: Viết kịch bản 20 giây nói cần xem khuyến cáo của hãng và hỏi bác sĩ, không tự khẳng định an toàn.
+Trả lời dùng cho bà bầu được không :: Viết kịch bản 20 giây nói cần xem khuyến cáo của hãng và hỏi bác sĩ, không tự khẳng định an toàn.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Cách bảo quản mùa nóng :: Viết kịch bản 25 giây về nơi nên và không nên để {san_pham} khi trời nóng, theo nhãn [DÁN].
 ## Livestream | TikTok, Facebook
-Soi da qua câu hỏi, không chẩn đoán :: Viết 6 câu hỏi live giúp khách tự mô tả da và nhu cầu, câu nói chuyển sang bác sĩ khi có dấu hiệu bất thường.
+Soi da qua câu hỏi, không chẩn đoán :: Viết 6 câu hỏi live giúp khách tự mô tả da và nhu cầu, câu nói chuyển sang bác sĩ khi có dấu hiệu bất thường.\n\nTôi bán {san_pham}. Chính sách và thông tin thật: [GHI].
 Giới thiệu bộ 3 bước trong 10 phút :: Viết kịch bản 10 phút trình bày bộ dưỡng gồm {san_pham}, có phần ai không cần mua đủ bộ.
-Xử lý câu hỏi trị mụn, trị nám :: Viết 5 câu trả lời trên live nói rõ mỹ phẩm không phải thuốc, gợi ý gặp bác sĩ da liễu, giữ giọng thân thiện.
+Xử lý câu hỏi trị mụn, trị nám :: Viết 5 câu trả lời trên live nói rõ mỹ phẩm không phải thuốc, gợi ý gặp bác sĩ da liễu, giữ giọng thân thiện.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Kiểm hàng thật giả trực tiếp :: Viết kịch bản 5 phút hướng dẫn xem tem, số lô, nhãn phụ của {san_pham} ngay trên sóng, không nêu tên nơi bán khác.
 ## SEO sản phẩm | Shopee
 Mô tả mỹ phẩm đủ thông tin bắt buộc :: Viết mô tả {san_pham} gồm công dụng theo công bố [DÁN], loại da, thành phần, cách dùng, bảo quản, hạn, xuất xứ, cảnh báo.
 Tên sản phẩm có kết cấu và dung tích :: Viết 6 tên cho {san_pham} gồm loại, kết cấu, dung tích, loại da phù hợp theo nhãn. Không dùng từ đặc trị, vĩnh viễn.
 Bảng chọn theo loại da :: Tạo bảng giúp khách chọn trong các sản phẩm [DÁN] theo da dầu, khô, hỗn hợp, nhạy cảm, chỉ dùng thông tin của hãng.
-Hỏi đáp về kích ứng :: Viết 6 câu hỏi đáp về thử trước, dấu hiệu ngừng dùng, phối với sản phẩm khác, khi nào gặp bác sĩ, đổi trả khi không hợp.
+Hỏi đáp về kích ứng :: Viết 6 câu hỏi đáp về thử trước, dấu hiệu ngừng dùng, phối với sản phẩm khác, khi nào gặp bác sĩ, đổi trả khi không hợp.\n\nTôi bán {san_pham}. Chính sách và thông tin thật: [GHI].
 Viết lại câu vượt mức cho phép :: Soát mô tả [DÁN], tìm câu có công dụng như thuốc, cam kết thời gian, từ tuyệt đối. Thay bằng câu đúng công bố.
 ## Chăm sóc khách hàng | Tin nhắn
 Hỏi loại da và thói quen :: Viết 4 câu hỏi ngắn trước khi tư vấn {san_pham}: loại da, sản phẩm đang dùng, từng dị ứng gì, thời gian ở ngoài trời.
-Khách báo bị đỏ rát :: Viết tin khuyên ngừng dùng, rửa sạch theo hướng dẫn hãng, gặp bác sĩ nếu nặng hoặc kéo dài, xin thông tin lô và hỗ trợ đổi trả.
+Khách báo bị đỏ rát :: Viết tin khuyên ngừng dùng, rửa sạch theo hướng dẫn hãng, gặp bác sĩ nếu nặng hoặc kéo dài, xin thông tin lô và hỗ trợ đổi trả.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 Tư vấn khi khách đang trị mụn :: Viết câu trả lời đề nghị hỏi bác sĩ đang điều trị trước khi thêm {san_pham}, đưa bảng thành phần để khách mang theo.
 Nhắc cách dùng tuần đầu :: Viết 3 tin ngày 1, 3, 7 nhắc lượng dùng, tần suất {san_pham} theo nhãn và hỏi cảm giác trên da. Không chào bán.
 Khách hỏi bao lâu thấy kết quả :: Viết câu trả lời trung thực: tùy da, nêu thông tin của hãng nếu có [GHI], không hứa ngày cụ thể.
@@ -50,14 +50,14 @@ Tìm câu hỏi chưa ai trả lời :: Từ bình luận công khai tôi ghi [D
 Phân tích cách trình bày nhãn :: So cách 4 thương hiệu trình bày thông tin [GHI CHÚ CỦA TÔI], rút điều dễ hiểu, điều gây nhầm, áp dụng cho trang của shop.
 ## Tạo ảnh và video | Mọi kênh
 Ảnh sản phẩm trên đá sáng :: Đổi nền ảnh {san_pham} thành {boi_canh}. Giữ nguyên {giu_nguyen}. Không thêm giọt nước hay hiệu ứng gợi công dụng.
-Ảnh vệt kem đúng màu :: Hướng dẫn chụp vệt kem hoặc son trên giấy trắng, ánh sáng ban ngày, để giữ màu thật. Kèm cách kiểm tra với hàng.
+Ảnh vệt kem đúng màu :: Hướng dẫn chụp vệt kem hoặc son trên giấy trắng, ánh sáng ban ngày, để giữ màu thật. Kèm cách kiểm tra với hàng.\n\nMón chính: {san_pham}. Phải giữ đúng như thật: {giu_nguyen}.
 Ảnh các bước dùng :: Lên 4 khung ảnh hướng dẫn dùng {san_pham} theo nhãn, mỗi khung một động tác, chữ dưới 8 chữ, không chụp da đang tổn thương.
-Ảnh bộ sản phẩm có thứ tự :: Bố cục ảnh các món trong bộ xếp theo thứ tự sử dụng, đánh số lớn, chừa chỗ ghi sáng hoặc tối.
+Ảnh bộ sản phẩm có thứ tự :: Bố cục ảnh các món trong bộ xếp theo thứ tự sử dụng, đánh số lớn, chừa chỗ ghi sáng hoặc tối.\n\nMón chính: {san_pham}. Phải giữ đúng như thật: {giu_nguyen}.
 Video mở nắp và đọc nhãn :: Viết 5 cảnh cận 3 giây: tem, vòi, kết cấu, nhãn phụ, hạn dùng của {san_pham}. Sáng đều, không che chữ.
 ## Lập kế hoạch kinh doanh | Mọi kênh
 Kế hoạch bán mùa nắng :: Lập kế hoạch 4 tuần bán {san_pham} trước mùa nắng gồm kiến thức, thử kết cấu, hỏi đáp, bán. Có mốc kiểm hạn dùng và tồn.
 Chọn 10 món mở shop mỹ phẩm :: Tiêu chí chọn danh mục ban đầu với vốn [SỐ]: giấy tờ, vòng quay, hạn dùng, nhu cầu. Đưa bảng chấm, không gợi ý thương hiệu.
-Lịch xoay chủ đề dưỡng da :: Lập lịch 4 tuần nội dung mỹ phẩm: thành phần, cách dùng, hiểu lầm, chọn mua. Mỗi tuần 4 bài, ghi nguồn cần kiểm chứng.
+Lịch xoay chủ đề dưỡng da :: Lập lịch 4 tuần nội dung mỹ phẩm: thành phần, cách dùng, hiểu lầm, chọn mua. Mỗi tuần 4 bài, ghi nguồn cần kiểm chứng.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Tổ chức buổi hướng dẫn nhỏ :: Lên kế hoạch buổi 60 phút cho 8 khách học dùng {san_pham} an toàn, gồm vệ sinh dụng cụ, thử trên tay, phiếu góp ý.
 ## Phân tích chi phí | Mọi kênh
 Chi phí mẫu thử :: Tính chi phí tặng mẫu {san_pham}: dung tích mẫu, bao bì, nhãn, phí gửi, số người nhận, tỷ lệ mua lại dự kiến cần đo.
@@ -65,5 +65,5 @@ Hao hụt vì hết hạn :: Từ bảng [TỒN, HẠN, TỐC ĐỘ BÁN], ướ
 Lãi bộ sản phẩm và bán lẻ :: So lãi của bộ [CÁC MÓN] với bán lẻ, tính phí, bao bì, ưu đãi. Chỉ ra mức giảm tối đa.
 ## Tự động hóa | Mọi kênh
 Bảng cảnh báo hạn dùng :: Viết công thức bảng tính tô màu lô {san_pham} còn dưới 180, 90, 30 ngày và danh sách việc tương ứng.
-Phiếu tư vấn da không nhạy cảm :: Thiết kế biểu mẫu 6 câu cho khách tự điền trước khi tư vấn, chỉ hỏi điều cần, có câu đồng ý và hạn xóa dữ liệu.
-Sổ ghi phản ứng theo lô :: Thiết kế bảng ghi phản hồi bất thường gồm số lô, ngày, mô tả, xử lý, có quy tắc tạm ngừng bán khi lặp lại.
+Phiếu tư vấn da không nhạy cảm :: Thiết kế biểu mẫu 6 câu cho khách tự điền trước khi tư vấn, chỉ hỏi điều cần, có câu đồng ý và hạn xóa dữ liệu.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
+Sổ ghi phản ứng theo lô :: Thiết kế bảng ghi phản hồi bất thường gồm số lô, ngày, mô tả, xử lý, có quy tắc tạm ngừng bán khi lặp lại.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].

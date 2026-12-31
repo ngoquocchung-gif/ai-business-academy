@@ -107,7 +107,7 @@ def them(id, title, channel, group, template, tool, industry=''):
     mau.append(dict(id=id, title=title, channel=channel, group=group, template=template, tool=tool, industry=industry))
 NHOM = dict(nm='Cơ bản', vp='Viết prompt', tt='Nghiên cứu', sp='Sản phẩm', nd='Viết quảng cáo', ha='Ảnh', vd='Video', gf='Video', fz='Facebook, Zalo', tk='TikTok', sh='Sàn bán hàng', cd='Chăm sóc khách', td='Quản trị')
 for l in bai: them('b_' + l['id'], l['title'], 'Bài học', NHOM[l['id'][:2]], l['steps'][2]['template'], l['tool'])
-# noi-dung/mau/<ngành hoặc chung>_*.txt: dòng "## Nhóm | Kênh | công cụ", rồi mỗi dòng "Tên mẫu :: nội dung"
+# noi-dung/mau/<ngành hoặc chung>_*.txt: dòng "## Nhóm | Kênh | công cụ", rồi mỗi dòng "Tên mẫu :: nội dung". Viết yêu cầu trước, gọi món bằng {san_pham}; dòng thông tin @SP để riêng ở cuối sau \\n\\n, không chèn @SP giữa câu.
 import glob
 for f in sorted(glob.glob(N + 'mau/*.txt')):
     ng = next((i['id'] for i in ngành if os.path.basename(f).startswith(i['id'])), ''); dau = os.path.basename(f)[:-4]; nh = None; k = 0
@@ -116,10 +116,11 @@ for f in sorted(glob.glob(N + 'mau/*.txt')):
         if not d: continue
         if d.startswith('## '): nh = [x.strip() for x in d[3:].split('|')]; continue
         if '::' not in d: loi.append(f'{dau}: dòng lạ {d[:50]}'); continue
-        t, p = [x.strip() for x in d.split('::', 1)]; k += 1
+        t, p = [x.strip().replace('\\n', '\n') for x in d.split('::', 1)]; k += 1
+        if '@SP' in p.split('\n\n')[0]: loi.append(f'{dau} {t}: @SP nằm giữa câu')
         if len(p) < 60: loi.append(f'{dau} {t}: quá ngắn')
         them(f'{dau}_{k:03d}', t, nh[1], nh[0], p.replace('@SP', SP) + CUOI, nh[2] if len(nh) > 2 else 'chatgpt', ng)
-trung('Mẫu', [(m['id'], m['template'].removesuffix(CUOI).replace(SP, '')) for m in mau], .8)
+trung('Mẫu', [(m['id'], m['template'].removesuffix(CUOI).replace(SP, '') if m['id'].startswith('b_') else m['template'].split('\n\n')[0]) for m in mau], .8)
 for x in bai + mau:
     la = set(re.findall(r'\{(\w+)\}', json.dumps(x, ensure_ascii=False))) - BIEN
     if la: loi.append(f'{x["id"]}: chỗ điền lạ {la}')

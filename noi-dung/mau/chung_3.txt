@@ -1,88 +1,88 @@
 ## Chăm sóc khách hàng | Tin nhắn
-Trả lời khi chưa biết đáp án :: Khách hỏi [CÂU HỎI] về @SP mà shop chưa chắc. Viết tin nhận câu hỏi, hẹn giờ trả lời, nêu sẽ kiểm ở đâu.
-Khách nhắn lúc nửa đêm :: Viết tin tự động ngoài giờ: giờ trả lời, cách để lại thông tin, đường dẫn hướng dẫn, không giả làm người thật.
+Trả lời khi chưa biết đáp án :: Khách hỏi [CÂU HỎI] về {san_pham} mà shop chưa chắc. Viết tin nhận câu hỏi, hẹn giờ trả lời, nêu sẽ kiểm ở đâu.\n\n@SP
+Khách nhắn lúc nửa đêm :: Viết tin tự động ngoài giờ: giờ trả lời, cách để lại thông tin, đường dẫn hướng dẫn, không giả làm người thật.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 Khách gửi tin thoại dài :: Tóm tin thoại [DÁN CHỮ] thành nhu cầu, câu hỏi, cảm xúc; soạn trả lời theo từng ý.
 Khách hỏi cùng lúc năm câu :: Trả lời [DÁN] theo số 1 đến 5, câu ngắn, câu chưa rõ thì hỏi lại, dưới 110 chữ.
-Khách viết sai tên hàng :: Viết tin xác nhận lại món khách muốn kèm ảnh, không sửa lỗi khách theo kiểu dạy đời.
-Khách cần hàng trong hôm nay :: Viết tin kiểm tồn, giờ chốt, phí nhanh, rủi ro trễ, lựa chọn đến lấy; không hứa chắc nếu chưa hỏi đơn vị giao.
-Khách nói để suy nghĩ :: Viết 3 câu tôn trọng, gửi một thông tin giúp quyết định, không đặt hạn giả.
-Khách hỏi mua số lượng lớn :: Viết 5 câu hỏi về số lượng, hạn, nơi nhận, hóa đơn, mẫu thử trước khi báo giá @SP
-Khách muốn nói chuyện với chủ shop :: Viết tin nhân viên ghi nhận, tóm vấn đề, giờ chủ gọi lại, việc xử lý ngay trong lúc chờ.
-Khách nhầm shop với nơi khác :: Viết tin giúp khách nhận ra nhầm, chỉ cách tìm đúng nơi, giữ thiện cảm.
-Khách khen riêng qua tin nhắn :: Viết câu cảm ơn và xin phép dùng lời khen, nói rõ có thể ẩn tên, từ chối cũng không sao.
-Khách gửi ảnh sản phẩm hỏng :: Viết tin cảm ơn ảnh, xin mã đơn, một góc ảnh nữa, nêu hai hướng xử lý và thời gian.
+Khách viết sai tên hàng :: Viết tin xác nhận lại món khách muốn kèm ảnh, không sửa lỗi khách theo kiểu dạy đời.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Khách cần hàng trong hôm nay :: Viết tin kiểm tồn, giờ chốt, phí nhanh, rủi ro trễ, lựa chọn đến lấy; không hứa chắc nếu chưa hỏi đơn vị giao.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Khách nói để suy nghĩ :: Viết 3 câu tôn trọng, gửi một thông tin giúp quyết định, không đặt hạn giả.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Khách hỏi mua số lượng lớn :: Viết 5 câu hỏi về số lượng, hạn, nơi nhận, hóa đơn, mẫu thử trước khi báo giá {san_pham}.\n\n@SP
+Khách muốn nói chuyện với chủ shop :: Viết tin nhân viên ghi nhận, tóm vấn đề, giờ chủ gọi lại, việc xử lý ngay trong lúc chờ.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Khách nhầm shop với nơi khác :: Viết tin giúp khách nhận ra nhầm, chỉ cách tìm đúng nơi, giữ thiện cảm.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Khách khen riêng qua tin nhắn :: Viết câu cảm ơn và xin phép dùng lời khen, nói rõ có thể ẩn tên, từ chối cũng không sao.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Khách gửi ảnh sản phẩm hỏng :: Viết tin cảm ơn ảnh, xin mã đơn, một góc ảnh nữa, nêu hai hướng xử lý và thời gian.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 Khách đổi ý sau khi gửi hàng :: Viết phản hồi về cách thử chặn đơn, phí phát sinh, trả lại theo chính sách [DÁN].
 Khách hẹn trả lời rồi quên :: Viết tin nhắc một lần sau [NGÀY] ngày, nhắc bối cảnh ngắn, cho lựa chọn đóng yêu cầu.
 Khách nghi lừa đảo :: Viết tin giúp khách tự kiểm địa chỉ, đánh giá, cách trả khi nhận; không khó chịu vì bị nghi.
 Khách dùng lời nặng :: Viết phản hồi giữ ranh giới, nhắc vấn đề cần xử lý, nêu điều kiện tiếp tục trao đổi.
-Khách không nhận được mã giảm :: Viết tin hỏi thông tin, kiểm điều kiện, sửa lỗi nếu do shop, giải thích nếu không đủ.
-Khách xin ảnh thật :: Viết danh sách 5 ảnh nên gửi về @SP, câu kèm từng ảnh, hỏi chi tiết khách quan tâm.
-Khách hỏi có bán lại được không :: Viết tin nêu chính sách sỉ, điều kiện dùng ảnh, giá, không hứa lợi nhuận.
-Khách không rành công nghệ :: Viết hướng dẫn đặt @SP 6 bước lời đơn giản, mỗi bước một ảnh cần chụp, số gọi khi kẹt.
+Khách không nhận được mã giảm :: Viết tin hỏi thông tin, kiểm điều kiện, sửa lỗi nếu do shop, giải thích nếu không đủ.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Khách xin ảnh thật :: Viết danh sách 5 ảnh nên gửi về {san_pham}, câu kèm từng ảnh, hỏi chi tiết khách quan tâm.\n\n@SP
+Khách hỏi có bán lại được không :: Viết tin nêu chính sách sỉ, điều kiện dùng ảnh, giá, không hứa lợi nhuận.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Khách không rành công nghệ :: Viết hướng dẫn đặt {san_pham} 6 bước lời đơn giản, mỗi bước một ảnh cần chụp, số gọi khi kẹt.\n\n@SP
 ## Chăm sóc khách hàng | Sau bán
-Hỏi thăm sau ba ngày nhận :: Viết tin 25 chữ hỏi @SP dùng có vướng gì không, không xin đánh giá trong tin này.
-Mẹo dùng gửi sau một tuần :: Viết tin một mẹo ít người biết khi dùng @SP, dưới 40 chữ, có cách xem lại.
-Xin đánh giá trung thực :: Viết tin mời đánh giá thật, tốt hay chưa đều có ích, liên kết, không đổi quà lấy năm sao.
+Hỏi thăm sau ba ngày nhận :: Viết tin 25 chữ hỏi {san_pham} dùng có vướng gì không, không xin đánh giá trong tin này.\n\n@SP
+Mẹo dùng gửi sau một tuần :: Viết tin một mẹo ít người biết khi dùng {san_pham}, dưới 40 chữ, có cách xem lại.\n\n@SP
+Xin đánh giá trung thực :: Viết tin mời đánh giá thật, tốt hay chưa đều có ích, liên kết, không đổi quà lấy năm sao.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 Trả lời đánh giá ba sao :: Đánh giá: [DÁN]. Viết phản hồi nhận điểm chưa ổn, nêu một việc làm, hỏi riêng nếu cần.
 Trả lời năm sao không rập khuôn :: Viết 10 lời cảm ơn khác nhau dựa trên chi tiết [DÁN], mỗi lời dưới 25 chữ.
-Khách quay lại sau khi khiếu nại :: Viết tin chào đón, nhắc lỗi trước đã sửa gì, không làm khách ngại.
+Khách quay lại sau khi khiếu nại :: Viết tin chào đón, nhắc lỗi trước đã sửa gì, không làm khách ngại.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 Hướng dẫn đổi trả một trang :: Viết quy trình đổi trả từ [CHÍNH SÁCH] theo bước, ảnh cần gửi, hạn, phí, thời gian hoàn.
-Theo dõi ca khiếu nại :: Thiết kế bảng ca: ngày, vấn đề, người xử lý, hứa gì, hạn, kết quả, nguyên nhân; có cảnh báo quá hạn.
-Khảo sát hai câu :: Viết hai câu khảo sát sau mua @SP: một chọn mức, một mở; giải thích cách đọc kết quả ít mẫu.
+Theo dõi ca khiếu nại :: Thiết kế bảng ca: ngày, vấn đề, người xử lý, hứa gì, hạn, kết quả, nguyên nhân; có cảnh báo quá hạn.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Khảo sát hai câu :: Viết hai câu khảo sát sau mua {san_pham}: một chọn mức, một mở; giải thích cách đọc kết quả ít mẫu.\n\n@SP
 Báo có phụ kiện thay thế :: Viết tin tới người đã mua báo có [PHỤ KIỆN], dấu hiệu khi nào mới cần thay.
 Cảm ơn khách giới thiệu bạn :: Viết tin cảm ơn, nêu ưu đãi thật [GHI], không yêu cầu cung cấp số điện thoại bạn bè.
 Đóng yêu cầu hỗ trợ :: Viết tin tóm việc đã làm, hỏi đã ổn chưa, cách mở lại, dưới 40 chữ.
 ## Kịch bản tư vấn | Điện thoại
 Mở cuộc gọi 15 giây :: Viết 5 cách mở cuộc gọi: tên, lý do, hỏi có tiện nghe không, thời lượng; dừng ngay nếu bận.
-Câu hỏi khám phá nhu cầu :: Viết 10 câu hỏi mở theo thứ tự trước khi giới thiệu @SP, câu nào bỏ được nếu khách đã nói.
-Gọi xác nhận đơn giá trị cao :: Viết lời gọi xác nhận món, giá, địa chỉ, giờ, cách kiểm khi nhận; không hỏi mã thẻ hay mật khẩu.
+Câu hỏi khám phá nhu cầu :: Viết 10 câu hỏi mở theo thứ tự trước khi giới thiệu {san_pham}, câu nào bỏ được nếu khách đã nói.\n\n@SP
+Gọi xác nhận đơn giá trị cao :: Viết lời gọi xác nhận món, giá, địa chỉ, giờ, cách kiểm khi nhận; không hỏi mã thẻ hay mật khẩu.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 Gọi báo tin không vui :: Viết lời gọi báo [SỰ CỐ], nói thẳng trong hai câu đầu, lắng nghe, đưa lựa chọn, chốt bước tiếp.
 Tóm tắt cuộc gọi :: Từ ghi chú [DÁN], viết tin xác nhận điều đã thống nhất, việc hai bên, hạn, điều còn mở.
 Để lại lời nhắn thoại :: Viết lời nhắn 20 giây: tên, việc, số, giờ rảnh, không nói thông tin riêng của khách.
 Xử lý khi khách nói nhanh :: Viết 5 câu lịch sự nhờ khách nói lại, xác nhận số, tên đường, cỡ, không gây ngại.
-Luyện đóng vai khách khó :: Đóng khách [KIỂU], hỏi tôi về @SP từng lượt, sau 6 lượt chấm lắng nghe, rõ, đúng; góp ý.
+Luyện đóng vai khách khó :: Đóng khách [KIỂU], hỏi tôi về {san_pham} từng lượt, sau 6 lượt chấm lắng nghe, rõ, đúng; góp ý.\n\n@SP
 ## SEO sản phẩm | Shopee
-Rà tên sản phẩm đang có :: Chấm tên [DÁN] theo từ chính, dễ đọc, đúng loại, thừa từ; viết 5 tên mới cho @SP trong [SỐ] ký tự.
-Mô tả mở đầu 2 dòng :: Viết 6 phiên bản hai dòng đầu mô tả @SP cho màn hình điện thoại, thông tin quyết định đứng trước.
+Rà tên sản phẩm đang có :: Chấm tên [DÁN] theo từ chính, dễ đọc, đúng loại, thừa từ; viết 5 tên mới cho {san_pham} trong [SỐ] ký tự.\n\n@SP
+Mô tả mở đầu 2 dòng :: Viết 6 phiên bản hai dòng đầu mô tả {san_pham} cho màn hình điện thoại, thông tin quyết định đứng trước.\n\n@SP
 Biến thông số thành lợi ích :: Từ thông số [DÁN], viết bảng thông số, nghĩa là gì, khi nào có ích; không thêm tính năng.
-Tách từ khóa chính và phụ :: Từ cụm [DÁN], chọn 1 cụm chính, 6 cụm phụ cho @SP, vị trí đặt, cụm nên tránh.
+Tách từ khóa chính và phụ :: Từ cụm [DÁN], chọn 1 cụm chính, 6 cụm phụ cho {san_pham}, vị trí đặt, cụm nên tránh.\n\n@SP
 Mô tả bộ sản phẩm :: Viết mô tả combo [MÓN]: có gì, dùng chung thế nào, giá từng món, ai không cần mua bộ.
-Hỏi đáp chặn hiểu nhầm :: Từ 10 lý do trả hàng [DÁN], viết 8 câu hỏi đáp đặt trong mô tả @SP
+Hỏi đáp chặn hiểu nhầm :: Từ 10 lý do trả hàng [DÁN], viết 8 câu hỏi đáp đặt trong mô tả {san_pham}.\n\n@SP
 Phân loại hàng rõ ràng :: Sắp phân loại [DÁN] theo tên, ảnh, cỡ, giá; tìm nhãn gây nhầm và tên mới.
-Kịch bản 9 ảnh trang bán :: Lên nội dung 9 ảnh @SP: chính, cỡ, chất, dùng, so, đóng gói, bảo hành, lỗi hay nhầm, ai hợp.
+Kịch bản 9 ảnh trang bán :: Lên nội dung 9 ảnh {san_pham}: chính, cỡ, chất, dùng, so, đóng gói, bảo hành, lỗi hay nhầm, ai hợp.\n\n@SP
 Đánh giá trang sau 14 ngày :: So số liệu trước và sau sửa [DÁN], kiểm mùa, quảng cáo, giá; kết luận mức chắc chắn.
-Mô tả cho khách lớn tuổi :: Viết mô tả @SP câu dưới 14 chữ, cỡ rõ, cách gọi hỗ trợ, tránh từ nước ngoài.
-Bài giới thiệu gian hàng :: Viết phần giới thiệu shop 120 chữ: bán gì, kiểm hàng, giờ trả lời, đổi trả, điểm riêng thật.
-Từ khóa mùa vụ :: Lập lịch cụm tìm cho @SP theo 12 tháng, thời điểm sửa tên, chỗ cần kiểm bằng dữ liệu thật.
+Mô tả cho khách lớn tuổi :: Viết mô tả {san_pham} câu dưới 14 chữ, cỡ rõ, cách gọi hỗ trợ, tránh từ nước ngoài.\n\n@SP
+Bài giới thiệu gian hàng :: Viết phần giới thiệu shop 120 chữ: bán gì, kiểm hàng, giờ trả lời, đổi trả, điểm riêng thật.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
+Từ khóa mùa vụ :: Lập lịch cụm tìm cho {san_pham} theo 12 tháng, thời điểm sửa tên, chỗ cần kiểm bằng dữ liệu thật.\n\n@SP
 Mã sản phẩm dễ quản lý :: Đặt quy tắc mã SKU cho [LOẠI, MÀU, CỠ], ngắn, không nhầm chữ O và số 0, 12 ví dụ.
 Soát mô tả trước khi đăng :: Kiểm [DÁN] về sai cỡ, sai giá, từ cấm, chính tả, thiếu đổi trả; trả bảng lỗi theo mức.
 ## SEO sản phẩm | TikTok Shop
-Tiêu đề ngắn cho giỏ hàng :: Viết 8 tên hiển thị @SP dưới 34 ký tự, đọc hiểu trong 1 giây trên video.
-Mô tả khớp video :: Video nói [TÓM TẮT]. Viết mô tả @SP khớp từng lời hứa trong video, thêm điều video chưa nói.
-Nhãn chú thích trên giỏ :: Viết 10 dòng chú thích sản phẩm dưới 28 ký tự, nêu cỡ, màu, công dụng thật.
-Câu hỏi dưới giỏ hàng :: Từ bình luận [DÁN], viết 6 trả lời ghim cho @SP, mỗi câu dưới 20 chữ.
-Phụ đề và từ khóa video :: Viết phụ đề 150 ký tự cho video @SP, cụm tìm tự nhiên, tối đa 5 nhãn liên quan.
+Tiêu đề ngắn cho giỏ hàng :: Viết 8 tên hiển thị {san_pham} dưới 34 ký tự, đọc hiểu trong 1 giây trên video.\n\n@SP
+Mô tả khớp video :: Video nói [TÓM TẮT]. Viết mô tả {san_pham} khớp từng lời hứa trong video, thêm điều video chưa nói.\n\n@SP
+Nhãn chú thích trên giỏ :: Viết 10 dòng chú thích sản phẩm dưới 28 ký tự, nêu cỡ, màu, công dụng thật.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
+Câu hỏi dưới giỏ hàng :: Từ bình luận [DÁN], viết 6 trả lời ghim cho {san_pham}, mỗi câu dưới 20 chữ.\n\n@SP
+Phụ đề và từ khóa video :: Viết phụ đề 150 ký tự cho video {san_pham}, cụm tìm tự nhiên, tối đa 5 nhãn liên quan.\n\n@SP
 ## SEO và trang web | Google
 Dàn ý bài so sánh :: Lập dàn ý bài so [A] và [B] giúp người đọc chọn, tiêu chí, bảng, ai hợp, nguồn cần kiểm.
-Thẻ tiêu đề và mô tả trang :: Viết 5 cặp tiêu đề dưới 60 ký tự và mô tả dưới 155 ký tự cho trang @SP
+Thẻ tiêu đề và mô tả trang :: Viết 5 cặp tiêu đề dưới 60 ký tự và mô tả dưới 155 ký tự cho trang {san_pham}.\n\n@SP
 Trang câu hỏi thường gặp :: Nhóm 25 câu [DÁN] thành 5 mục, viết trả lời ngắn, loại câu trùng, chỗ cần cập nhật.
 Trang chính sách dễ đọc :: Viết lại chính sách [DÁN] bằng lời thường, giữ đủ điều kiện, thêm ví dụ, nhắc người có chuyên môn kiểm.
-Bài hướng dẫn dùng có hình :: Lập bài hướng dẫn @SP 7 bước, ảnh cần chụp, lỗi, câu hỏi, phần an toàn.
+Bài hướng dẫn dùng có hình :: Lập bài hướng dẫn dùng {san_pham} 7 bước, ảnh cần chụp, lỗi, câu hỏi, phần an toàn.\n\n@SP
 Trang giới thiệu tin cậy :: Viết trang giới thiệu 180 chữ từ dữ kiện [DÁN], địa chỉ, người phụ trách, cách làm; không số liệu không có thật.
 Liên kết nội bộ giữa bài :: Từ 15 bài [TIÊU ĐỀ], đề xuất liên kết có ích cho người đọc, chữ liên kết tự nhiên, bài còn thiếu.
 Cập nhật bài cũ :: Bài [DÁN] viết năm [NĂM]. Tìm dữ kiện có thể cũ, phần thiếu, câu cần nguồn; lập việc sửa.
 Mô tả ảnh cho người dùng trình đọc :: Viết chữ thay thế cho 8 ảnh [TẢ], dưới 120 ký tự, tả điều quan trọng, không nhồi từ khóa.
 Trang địa phương không sao chép :: Viết trang cho cửa hàng [KHU VỰC] với đường đi, giờ, chỗ xe, dịch vụ khác thật so với chi nhánh kia.
-Bài giải đáp trước mua :: Viết bài 500 chữ trả lời câu “có nên mua @SP không” gồm khi nên, khi không, cách kiểm, lựa chọn khác.
-Kế hoạch 8 bài trong 2 tháng :: Lập 8 chủ đề web cho @SP theo ý định người tìm, thứ tự viết, dữ kiện cần, liên kết giữa bài.
+Bài giải đáp trước mua :: Viết bài 500 chữ trả lời câu “có nên mua {san_pham} không” gồm khi nên, khi không, cách kiểm, lựa chọn khác.\n\n@SP
+Kế hoạch 8 bài trong 2 tháng :: Lập 8 chủ đề web cho {san_pham} theo ý định người tìm, thứ tự viết, dữ kiện cần, liên kết giữa bài.\n\n@SP
 ## Email | Email
-Email xác nhận đặt hàng :: Viết email đơn @SP: món, tiền, địa chỉ, thời gian, cách sửa, hỗ trợ; tiêu đề có mã đơn.
-Email chào khách mới :: Viết email 120 chữ chào, nói sẽ nhận gì, bao lâu một lần, bài hữu ích đầu tiên, cách hủy.
-Chuỗi 3 email hướng dẫn :: Lập email ngày 1, 4, 10 giúp khách dùng @SP; mỗi email một việc, không giảm giá.
-Email giỏ hàng bỏ quên :: Viết 2 email nhắc @SP: hỗ trợ thắc mắc, phí, đổi trả; không nói hết hàng nếu không đúng.
+Email xác nhận đặt hàng :: Viết email xác nhận đơn {san_pham}: món, tiền, địa chỉ, thời gian, cách sửa, hỗ trợ; tiêu đề có mã đơn.\n\n@SP
+Email chào khách mới :: Viết email 120 chữ chào, nói sẽ nhận gì, bao lâu một lần, bài hữu ích đầu tiên, cách hủy.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Chuỗi 3 email hướng dẫn :: Lập email ngày 1, 4, 10 giúp khách dùng {san_pham}; mỗi email một việc, không giảm giá.\n\n@SP
+Email giỏ hàng bỏ quên :: Viết 2 email nhắc khách còn {san_pham} trong giỏ hàng: hỗ trợ thắc mắc, phí, đổi trả; không nói hết hàng nếu không đúng.\n\n@SP
 Tiêu đề email trung thực :: Viết 12 tiêu đề dưới 45 ký tự cho nội dung [TÓM TẮT], không giả trả lời thư cũ, không dọa.
 Email xin lỗi sự cố :: Viết email về [SỰ CỐ]: ai ảnh hưởng, đã làm gì, khách cần làm gì, liên hệ; không giấu phần chính ở cuối.
-Bản tin tháng một trang :: Từ ghi chú [DÁN], viết bản tin 180 chữ: một mẹo, một tin shop, một câu hỏi, @SP nếu hợp.
-Email mời hợp tác nhà cung cấp :: Viết email giới thiệu shop, nhu cầu @SP, lượng dự kiến thật, câu hỏi, lịch gọi; dưới 140 chữ.
+Bản tin tháng một trang :: Từ ghi chú [DÁN], viết bản tin 180 chữ: một mẹo, một tin shop, một câu hỏi, {san_pham} nếu hợp.\n\n@SP
+Email mời hợp tác nhà cung cấp :: Viết email giới thiệu shop, nhu cầu về {san_pham}, lượng dự kiến thật, câu hỏi, lịch gọi; dưới 140 chữ.\n\n@SP
 Email nhắc hóa đơn :: Viết email nhắc hóa đơn [SỐ] quá hạn [NGÀY], đính kèm, cách trả, liên hệ khi có vướng mắc.
-Dọn danh sách nhận thư :: Viết email hỏi người lâu không mở có muốn tiếp tục, hai lựa chọn rõ, ngày ngừng gửi.
+Dọn danh sách nhận thư :: Viết email hỏi người lâu không mở có muốn tiếp tục, hai lựa chọn rõ, ngày ngừng gửi.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].

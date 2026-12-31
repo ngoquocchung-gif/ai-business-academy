@@ -1,29 +1,29 @@
 ## Bài bán hàng | Instagram, Threads
-Chú thích ảnh một câu :: Viết 10 chú thích dưới 12 chữ cho ảnh @SP, mỗi câu thêm một điều ảnh chưa cho thấy.
+Chú thích ảnh một câu :: Viết 10 chú thích dưới 12 chữ cho ảnh {san_pham}, mỗi câu thêm một điều ảnh chưa cho thấy.\n\n@SP
 Chuỗi 5 đoạn ngắn :: Viết 5 đoạn Threads về [CHỦ ĐỀ], mỗi đoạn dưới 40 chữ, đoạn cuối hỏi trải nghiệm người đọc.
-Story hỏi chọn A hay B :: Viết 6 khung story cho khách chọn mẫu @SP, có khung công bố kết quả và việc shop sẽ làm.
-Mục nổi bật trên trang :: Sắp 6 mục story nổi bật: giá, cỡ, đổi trả, cách mua, góc thật, địa chỉ; nội dung từng mục.
-Tiểu sử trang 150 ký tự :: Viết 5 tiểu sử cho shop @SP: bán gì, nơi, giao, cách liên hệ; không chuỗi biểu tượng dài.
-Ảnh xoay 6 khung chăm sản phẩm :: Viết 6 khung cách chăm @SP, mỗi khung một hành động và một lỗi, dưới 18 chữ.
-Trả lời tin nhắn story :: Viết 8 câu trả lời khi khách thả biểu tượng hoặc hỏi giá từ story, có bước hỏi nhu cầu.
+Story hỏi chọn A hay B :: Viết 6 khung story cho khách chọn mẫu {san_pham}, có khung công bố kết quả và việc shop sẽ làm.\n\n@SP
+Mục nổi bật trên trang :: Sắp 6 mục story nổi bật: giá, cỡ, đổi trả, cách mua, góc thật, địa chỉ; nội dung từng mục.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
+Tiểu sử trang 150 ký tự :: Viết 5 tiểu sử cho shop bán {san_pham}: bán gì, nơi, giao, cách liên hệ; không chuỗi biểu tượng dài.\n\n@SP
+Ảnh xoay 6 khung chăm sản phẩm :: Viết 6 khung cách chăm {san_pham}, mỗi khung một hành động và một lỗi, dưới 18 chữ.\n\n@SP
+Trả lời tin nhắn story :: Viết 8 câu trả lời khi khách thả biểu tượng hoặc hỏi giá từ story, có bước hỏi nhu cầu.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 ## Bài bán hàng | Shopee, sàn
-Tin tự động khi có người hỏi :: Viết tin chào trên sàn 45 chữ: giờ trả lời, thông tin cần gửi, nơi xem cỡ, không dán liên kết ngoài.
+Tin tự động khi có người hỏi :: Viết tin chào trên sàn 45 chữ: giờ trả lời, thông tin cần gửi, nơi xem cỡ, không dán liên kết ngoài.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 Trả lời đánh giá một sao :: Đánh giá: [DÁN]. Viết phản hồi 50 chữ nhận vấn đề, cách xử lý, liên hệ qua sàn, không đòi sửa sao.
-Tham gia chương trình của sàn :: Tính có nên đưa @SP vào chương trình [ĐIỀU KIỆN], lãi, tồn, thời gian, tác động giá cũ.
-Bộ ảnh cho phân loại màu :: Lên yêu cầu ảnh từng màu @SP: cùng góc, sáng, cỡ, tên màu, kiểm lệch màu.
-Mô tả hàng đặt trước :: Viết mô tả @SP đặt trước: ngày gửi dự kiến, lý do, quyền hủy, cập nhật, không trộn hàng sẵn.
-Khách hủy vì chờ lâu :: Viết tin nhận hủy, xin lỗi, lý do chậm thật, mời nhận báo khi có sẵn nếu khách muốn.
-Lịch rà gian hàng 30 phút :: Lập việc hằng tuần trên sàn: giá, tồn, câu hỏi, đánh giá, đơn trễ, ảnh lỗi; chia phút.
-Sản phẩm ít lượt xem :: Từ [HIỂN THỊ, BẤM, MUA], tìm tên, ảnh, giá hay nhu cầu là điểm yếu của @SP; thử một thay đổi.
-Giải thích giá khác nhau giữa kênh :: Viết câu trả lời khi khách thấy giá sàn và cửa hàng khác nhau, lý do phí hoặc ưu đãi thật.
-Bản tin gian hàng :: Viết bài ngắn trong gian hàng về hàng mới, cách chọn, lịch nghỉ; dưới 60 chữ mỗi bài.
+Tham gia chương trình của sàn :: Tính có nên đưa {san_pham} vào chương trình [ĐIỀU KIỆN], lãi, tồn, thời gian, tác động giá cũ.\n\n@SP
+Bộ ảnh cho phân loại màu :: Lên yêu cầu ảnh từng màu {san_pham}: cùng góc, sáng, cỡ, tên màu, kiểm lệch màu.\n\n@SP
+Mô tả hàng đặt trước :: Viết mô tả {san_pham} đặt trước: ngày gửi dự kiến, lý do, quyền hủy, cập nhật, không trộn hàng sẵn.\n\n@SP
+Khách hủy vì chờ lâu :: Viết tin nhận hủy, xin lỗi, lý do chậm thật, mời nhận báo khi có sẵn nếu khách muốn.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Lịch rà gian hàng 30 phút :: Lập việc hằng tuần trên sàn: giá, tồn, câu hỏi, đánh giá, đơn trễ, ảnh lỗi; chia phút.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
+Sản phẩm ít lượt xem :: Từ [HIỂN THỊ, BẤM, MUA], tìm tên, ảnh, giá hay nhu cầu là điểm yếu của {san_pham}; thử một thay đổi.\n\n@SP
+Giải thích giá khác nhau giữa kênh :: Viết câu trả lời khi khách thấy giá sàn và cửa hàng khác nhau, lý do phí hoặc ưu đãi thật.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Bản tin gian hàng :: Viết bài ngắn trong gian hàng về hàng mới, cách chọn, lịch nghỉ; dưới 60 chữ mỗi bài.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 ## Kịch bản video | Quảng cáo
-Quảng cáo 15 giây một ý :: Viết 3 kịch bản 15 giây cho @SP, mỗi bản chỉ một ý khác nhau, cảnh đầu có sản phẩm hoặc vấn đề.
-Quảng cáo kiểu hướng dẫn :: Viết kịch bản 30 giây dạy [VIỆC], @SP là công cụ, người xem học được dù không mua.
-Quảng cáo cho người đã xem :: Viết 20 giây trả lời 2 thắc mắc còn lại về @SP: cỡ, đổi trả; không lặp video đầu.
-Quảng cáo từ lời chê :: Dùng lời chê thật [DÁN], thừa nhận, cho xem cải tiến của @SP, 25 giây, có bằng chứng.
-Quảng cáo không người nói :: Viết kịch bản 15 giây bằng chữ và âm thật, 5 cảnh @SP, dòng cuối rõ việc cần làm.
-Ba câu đầu để thử :: Viết 9 câu mở cho cùng thân video @SP, chia vấn đề, kết quả thật, câu hỏi; cách so công bằng.
+Quảng cáo 15 giây một ý :: Viết 3 kịch bản 15 giây cho {san_pham}, mỗi bản chỉ một ý khác nhau, cảnh đầu có sản phẩm hoặc vấn đề.\n\n@SP
+Quảng cáo kiểu hướng dẫn :: Viết kịch bản 30 giây dạy [VIỆC], {san_pham} là công cụ, người xem học được dù không mua.\n\n@SP
+Quảng cáo cho người đã xem :: Viết 20 giây trả lời 2 thắc mắc còn lại về {san_pham}: cỡ, đổi trả; không lặp video đầu.\n\n@SP
+Quảng cáo từ lời chê :: Dùng lời chê thật [DÁN], thừa nhận, cho xem cải tiến của {san_pham}, 25 giây, có bằng chứng.\n\n@SP
+Quảng cáo không người nói :: Viết kịch bản 15 giây bằng chữ và âm thật, 5 cảnh {san_pham}, dòng cuối rõ việc cần làm.\n\n@SP
+Ba câu đầu để thử :: Viết 9 câu mở cho cùng thân video {san_pham}, chia vấn đề, kết quả thật, câu hỏi; cách so công bằng.\n\n@SP
 Lời dẫn cho hình có sẵn :: Từ danh sách cảnh [DÁN], viết lời khớp từng cảnh, không nhắc điều hình không chứng minh.
 Kiểm video trước chạy tiền :: Chấm kịch bản [DÁN] theo rõ sản phẩm, đúng sự thật, dễ hiểu không tiếng, lời mời; sửa 3 lỗi lớn.
 ## Chăm sóc khách hàng | Tại cửa hàng
@@ -32,46 +32,46 @@ Khách so giá trên điện thoại :: Viết 4 câu tôn trọng khi khách tr
 Khách đi cùng trẻ nhỏ :: Lập cách hỗ trợ: chỗ ngồi, món dễ vỡ, nói với phụ huynh, thanh toán nhanh.
 Phục vụ khách khiếm thính :: Viết hướng dẫn nhìn mặt khi nói, giấy viết, chỉ mẫu, bảng câu hay dùng; hỏi khách muốn cách nào.
 Phục vụ khách nhìn kém :: Viết cách giới thiệu, mô tả vị trí, đọc giá, đưa đồ, xin phép trước khi dẫn đi.
-Khách nước ngoài hỏi mua :: Viết 15 câu tiếng Anh đơn giản để bán @SP, kèm nghĩa và cách đọc gần đúng.
+Khách nước ngoài hỏi mua :: Viết 15 câu tiếng Anh đơn giản để bán {san_pham}, kèm nghĩa và cách đọc gần đúng.\n\n@SP
 Hàng chờ thanh toán dài :: Lập 6 cách giảm chờ trong ngày đông, câu báo thời gian, ai mở thêm quầy.
 Khách làm vỡ hàng :: Viết cách xử lý an toàn trước, hỏi thăm, quy định, câu nói không gây xấu hổ.
 Khách đến ngay giờ đóng cửa :: Viết 3 câu linh hoạt: hỗ trợ nhanh, giữ hàng, hẹn mai; rõ giờ của nhân viên.
 Khách vào chỉ để tránh mưa :: Viết cách tiếp đón tử tế, không ép mua, một câu nói nhỏ dễ nhớ.
 ## Mở hàng và ngày lễ | Mọi kênh
 Lời chúc đầu năm của shop :: Viết 8 lời chúc dưới 25 chữ cho khách, không nhắc tiền bạc quá đà, có giọng riêng.
-Lịch nghỉ Tết cho khách :: Viết thông báo nghỉ Tết: đơn cuối, ngày gửi lại, hỗ trợ, đổi trả trong thời gian nghỉ.
-Ngày của Mẹ không sáo rỗng :: Viết bài 90 chữ từ một chi tiết đời thường [GHI], @SP xuất hiện nhẹ, tôn trọng người có hoàn cảnh khác.
-Trung thu cho gia đình xa nhà :: Viết bài 80 chữ về gửi quà xa, hạn đặt, đóng gói, lời thiệp ngắn.
-Tuần khuyến mãi lớn có chuẩn bị :: Lập 14 ngày trước ngày đôi: tồn, giá, nhân lực, câu trả lời, đơn hoàn, mức dừng.
-Lễ tốt nghiệp :: Viết 5 ý bài và quà liên quan @SP nếu hợp, lời chúc cho người chưa biết đi hướng nào.
-Ngày hội mua sắm mà không giảm :: Viết bài nói vì sao shop không giảm hôm nay, giá thường ngày, quyền chọn của khách.
+Lịch nghỉ Tết cho khách :: Viết thông báo nghỉ Tết: đơn cuối, ngày gửi lại, hỗ trợ, đổi trả trong thời gian nghỉ.\n\nNgày nghỉ: [TỪ, ĐẾN]. Hạn nhận đơn cuối: [GHI]. Shop tôi bán {san_pham}.
+Ngày của Mẹ không sáo rỗng :: Viết bài 90 chữ từ một chi tiết đời thường [GHI], {san_pham} xuất hiện nhẹ, tôn trọng người có hoàn cảnh khác.\n\n@SP
+Trung thu cho gia đình xa nhà :: Viết bài 80 chữ về gửi quà xa, hạn đặt, đóng gói, lời thiệp ngắn.\n\n@SP Hạn đặt hàng: [GHI].
+Tuần khuyến mãi lớn có chuẩn bị :: Lập 14 ngày trước ngày đôi: tồn, giá, nhân lực, câu trả lời, đơn hoàn, mức dừng.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
+Lễ tốt nghiệp :: Viết 5 ý bài và quà liên quan {san_pham} nếu hợp, lời chúc cho người chưa biết đi hướng nào.\n\n@SP
+Ngày hội mua sắm mà không giảm :: Viết bài nói vì sao shop không giảm hôm nay, giá thường ngày, quyền chọn của khách.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Sinh nhật shop :: Viết bài kỷ niệm [SỐ] năm: một sai lầm, một thay đổi, lời cảm ơn, hoạt động nhỏ.
 ## Đóng gói thông điệp | Mọi kênh
-Một ý cho năm kênh :: Đổi ý [GHI] về @SP thành bài Facebook, tin Zalo, 20 giây video, dòng sàn, email; đúng cách đọc từng nơi.
+Một ý cho năm kênh :: Đổi ý [GHI] về {san_pham} thành bài Facebook, tin Zalo, 20 giây video, dòng sàn, email; đúng cách đọc từng nơi.\n\n@SP
 Lý do mua thành câu ngắn :: Từ 12 lý do khách nói [DÁN], viết 12 câu dưới 10 chữ, không thêm lời hứa.
 Thông điệp cho khách mới và cũ :: Viết hai bản về cùng tin [GHI]: khách chưa biết shop, khách đã mua; khác thông tin cần có.
 Bỏ từ rỗng khỏi bài :: Tìm từ như chất lượng, uy tín, cao cấp trong [DÁN], thay bằng chi tiết kiểm được.
-Giải thích trong một phép so sánh :: Tìm 5 phép so đời thường giúp hiểu [TÍNH NĂNG] của @SP, nêu chỗ so sánh chưa đúng.
+Giải thích trong một phép so sánh :: Tìm 5 phép so đời thường giúp hiểu [TÍNH NĂNG] của {san_pham}, nêu chỗ so sánh chưa đúng.\n\n@SP
 Dịch vụ vô hình thành thấy được :: Biến [DỊCH VỤ] thành 6 bằng chứng: bước, tài liệu, ảnh, thời gian, bàn giao, lời khách có phép.
 Tin quan trọng lên trước :: Sắp lại [DÁN] để 2 dòng đầu có ai, gì, khi nào; phần nền xuống dưới.
-Câu nói dễ nhớ cho nhân viên :: Viết 5 câu mô tả @SP mà nhân viên nói tự nhiên, dưới 14 chữ, đúng dữ kiện.
+Câu nói dễ nhớ cho nhân viên :: Viết 5 câu mô tả {san_pham} mà nhân viên nói tự nhiên, dưới 14 chữ, đúng dữ kiện.\n\n@SP
 ## Bán hàng cho người mới | Mọi AI
 Chọn sản phẩm đầu tiên :: Hỏi tôi về vốn, thời gian, sở trường, chỗ chứa, rồi chấm 5 loại hàng tôi đưa [DÁN]; không chọn thay.
 Tính vốn nhỏ nhất để thử :: Với [LOẠI HÀNG], lập cách thử dưới [SỐ] đồng: nhập ít, đặt trước, mượn chụp; rủi ro từng cách.
-Mười khách đầu tiên :: Lập kế hoạch tìm 10 khách thật cho @SP mà không làm phiền người quen, câu nói, nơi tìm, học gì.
-Giới thiệu với người quen :: Viết tin riêng nói tôi bắt đầu bán @SP, nhờ góp ý, không ép mua, dễ bỏ qua.
-Lỗi tuần đầu bán hàng :: Lập 12 lỗi hay gặp của người mới về giá, ảnh, tin, đơn, tiền; cách tự kiểm.
-Bài đầu tiên trên trang mới :: Viết bài mở trang 90 chữ: ai bán, bán gì, cách mua, điều đang học; không giả nhiều khách.
-Đơn đầu tiên đi trọn vẹn :: Lập các bước cho đơn đầu: xác nhận, tiền, gói, gửi, theo dõi, hỏi thăm, ghi lãi.
-Khi một tuần không có đơn :: Hướng dẫn kiểm 5 nơi theo thứ tự, mỗi nơi một câu hỏi, một việc nhỏ, tránh giảm giá vội.
+Mười khách đầu tiên :: Lập kế hoạch tìm 10 khách thật cho {san_pham} mà không làm phiền người quen, câu nói, nơi tìm, học gì.\n\n@SP
+Giới thiệu với người quen :: Viết tin riêng nói tôi bắt đầu bán {san_pham}, nhờ góp ý, không ép mua, dễ bỏ qua.\n\n@SP
+Lỗi tuần đầu bán hàng :: Lập 12 lỗi hay gặp của người mới về giá, ảnh, tin, đơn, tiền; cách tự kiểm.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
+Bài đầu tiên trên trang mới :: Viết bài mở trang 90 chữ: ai bán, bán gì, cách mua, điều đang học; không giả nhiều khách.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
+Đơn đầu tiên đi trọn vẹn :: Lập các bước cho đơn đầu: xác nhận, tiền, gói, gửi, theo dõi, hỏi thăm, ghi lãi.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
+Khi một tuần không có đơn :: Hướng dẫn kiểm 5 nơi theo thứ tự, mỗi nơi một câu hỏi, một việc nhỏ, tránh giảm giá vội.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
 Phân biệt lời khuyên và sự thật :: Đọc lời khuyên bán hàng [DÁN], chỉ phần có căn cứ, phần quảng cáo, điều cần thử.
 Kiểm khóa học trước khi trả tiền :: Viết 10 câu hỏi về nội dung, giảng viên, hoàn tiền, kết quả hứa hẹn, tài liệu miễn phí tương tự.
 ## Quản lý sản phẩm | Mọi kênh
-Hồ sơ một sản phẩm :: Tạo mẫu hồ sơ @SP: thông số, giá, ảnh, nguồn, bảo quản, câu hỏi, lỗi, lịch sử đổi giá.
-Danh sách lỗi thường gặp :: Từ phản hồi [DÁN], xếp lỗi @SP theo tần suất, ảnh hưởng, cách phát hiện, cách sửa.
+Hồ sơ một sản phẩm :: Tạo mẫu hồ sơ sản phẩm {san_pham}: thông số, giá, ảnh, nguồn, bảo quản, câu hỏi, lỗi, lịch sử đổi giá.\n\n@SP
+Danh sách lỗi thường gặp :: Từ phản hồi [DÁN], xếp lỗi {san_pham} theo tần suất, ảnh hưởng, cách phát hiện, cách sửa.\n\n@SP
 Quyết định ngừng bán :: Chấm món [DÁN] theo lãi, bán, lỗi, khách cần, chỗ chứa; cách xả và báo khách.
-Phiên bản mới sửa điều gì :: Từ 20 góp ý [DÁN], chọn 3 thay đổi cho @SP, bỏ ý nào, phép thử với khách.
+Phiên bản mới sửa điều gì :: Từ 20 góp ý [DÁN], chọn 3 thay đổi cho {san_pham}, bỏ ý nào, phép thử với khách.\n\n@SP
 Đặt tên bộ sản phẩm :: Viết 12 tên cho bộ [MÓN], dễ đoán bên trong, dưới 5 chữ, tránh trùng nhãn khác.
-Tài liệu đi kèm sản phẩm :: Viết tờ hướng dẫn @SP một mặt: chuẩn bị, 5 bước, cảnh báo, chăm sóc, liên hệ.
-Thử sản phẩm với năm người :: Lập buổi thử @SP: việc giao, quan sát, câu hỏi, không nhắc trước, tổng hợp.
+Tài liệu đi kèm sản phẩm :: Viết tờ hướng dẫn dùng {san_pham} một mặt: chuẩn bị, 5 bước, cảnh báo, chăm sóc, liên hệ.\n\n@SP
+Thử sản phẩm với năm người :: Lập buổi thử {san_pham}: việc giao, quan sát, câu hỏi, không nhắc trước, tổng hợp.\n\n@SP
 Kiểm nhãn hàng hóa :: Tạo danh sách mục trên nhãn cần đối chiếu cho [LOẠI], nơi tra quy định chính thức, chỗ còn thiếu.

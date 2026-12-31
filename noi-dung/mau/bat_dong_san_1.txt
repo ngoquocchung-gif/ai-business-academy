@@ -3,68 +3,68 @@ Bài giới thiệu căn hộ theo cách sống :: Viết bài 130 chữ về {s
 Bài nêu cả ưu và nhược :: Viết bài về nhà [ĐỊA CHỈ KHÁI QUÁT] gồm 4 ưu điểm, 2 điểm cần cân nhắc như ngõ nhỏ, tiếng ồn. Không hứa tăng giá.
 Bài cho thuê phòng sinh viên :: Viết bài 90 chữ ghi giá, cọc, điện nước, giờ giấc, chỗ để xe, khoảng cách tới [TRƯỜNG], điều chủ nhà yêu cầu.
 Bài cho thuê mặt bằng nhỏ :: Viết bài cho mặt bằng [M2]: mặt tiền, lưu lượng quan sát thật, phù hợp nghề nào, thời hạn, chi phí ngoài tiền thuê.
-Bài giải thích tổng chi phí mua nhà :: Viết bài liệt kê các nhóm chi phí người mua cần hỏi ngoài giá nhà; không ghi mức thuế, nhắc hỏi nơi có thẩm quyền.
+Bài giải thích tổng chi phí mua nhà :: Viết bài liệt kê các nhóm chi phí người mua cần hỏi ngoài giá nhà; không ghi mức thuế, nhắc hỏi nơi có thẩm quyền.\n\nBất động sản: {san_pham}. Thông tin thật: [VỊ TRÍ, DIỆN TÍCH, GIÁ BÁN HOẶC THUÊ, TÌNH TRẠNG].
 Bài hỏi gì khi xem nhà :: Viết danh sách 10 câu nên hỏi khi xem {san_pham}, chia nhóm pháp lý, kết cấu, hàng xóm, chi phí tháng.
 Bài khu vực sống quanh nhà :: Viết bài về chợ, trường, bệnh viện quanh [KHU VỰC] với thời gian đi thật do tôi đo [DÁN], ghi rõ giờ đo.
 Bài nhà nhỏ cho hai vợ chồng :: Viết bài gợi ý cách sống trong {san_pham} diện tích [M2], chỗ để đồ, làm việc, nấu ăn, dựa trên mặt bằng thật.
 Bài giảm giá vì cần bán :: Chủ nhà giảm từ [GIÁ] còn [GIÁ], lý do được phép công khai [GHI]. Viết bài rõ ràng, không dùng từ ngộp, cắt lỗ sâu.
 Bài báo đã có người đặt cọc :: Viết bài cập nhật {san_pham} đã nhận cọc, cảm ơn người quan tâm, mời để lại nhu cầu tìm nhà tương tự.
-Bài thuê ngắn hạn cho gia đình :: Viết bài nhà cho thuê theo tuần: số giường, bếp, quy định, phí dọn, giờ nhận trả, điều không được làm.
-Bài nói về hướng nắng :: Viết bài 80 chữ tả nắng vào nhà lúc 8, 12, 16 giờ theo ảnh chụp thật, người thích mát hay sáng nên cân nhắc gì.
+Bài thuê ngắn hạn cho gia đình :: Viết bài nhà cho thuê theo tuần: số giường, bếp, quy định, phí dọn, giờ nhận trả, điều không được làm.\n\nBất động sản: {san_pham}. Thông tin thật: [VỊ TRÍ, DIỆN TÍCH, GIÁ BÁN HOẶC THUÊ, TÌNH TRẠNG].
+Bài nói về hướng nắng :: Viết bài 80 chữ tả nắng vào nhà lúc 8, 12, 16 giờ theo ảnh chụp thật, người thích mát hay sáng nên cân nhắc gì.\n\nBất động sản: {san_pham}. Thông tin thật: [VỊ TRÍ, DIỆN TÍCH, GIÁ BÁN HOẶC THUÊ, TÌNH TRẠNG].
 Bài đất nền thận trọng :: Viết bài về lô đất [DỮ KIỆN], ghi rõ giấy tờ đang có, quy hoạch cần tự tra, đường vào, điều chưa xác minh.
-Bài tìm người ở ghép :: Viết bài tìm bạn ở ghép nêu thói quen sinh hoạt, chi phí chia, phòng, không hỏi thông tin quá riêng hay phân biệt.
+Bài tìm người ở ghép :: Viết bài tìm bạn ở ghép nêu thói quen sinh hoạt, chi phí chia, phòng, không hỏi thông tin quá riêng hay phân biệt.\n\nBất động sản: {san_pham}. Thông tin thật: [VỊ TRÍ, DIỆN TÍCH, GIÁ BÁN HOẶC THUÊ, TÌNH TRẠNG].
 Bài chung cư cũ sửa mới :: Viết bài nêu hạng mục đã sửa, năm sửa, phần chưa sửa, phí quản lý, thang máy của {san_pham}.
 ## Kịch bản | TikTok | claude
-Đi một vòng căn nhà 60 giây :: Viết kịch bản đi từ cửa vào, mỗi phòng 7 giây, đọc kích thước, chỉ một điểm chưa ưng, kết bằng cách hẹn xem.
+Đi một vòng căn nhà 60 giây :: Viết kịch bản đi từ cửa vào, mỗi phòng 7 giây, đọc kích thước, chỉ một điểm chưa ưng, kết bằng cách hẹn xem.\n\nBất động sản: {san_pham}. Thông tin thật: [VỊ TRÍ, DIỆN TÍCH, GIÁ BÁN HOẶC THUÊ, TÌNH TRẠNG].
 Đo thật bằng thước :: Viết kịch bản 30 giây đo phòng ngủ, cửa, bếp của {san_pham} trên hình, so với giường và tủ phổ biến.
-Tiếng ồn lúc 7 giờ sáng :: Viết kịch bản quay âm thanh thật quanh nhà ở ba thời điểm, không chỉnh âm, giúp người xem tự đánh giá.
-Ba câu người thuê hay quên hỏi :: Viết kịch bản 25 giây về cọc, sửa chữa, tăng giá thuê, mỗi câu kèm lý do nên ghi vào hợp đồng.
-Từ nhà tới trung tâm mất bao lâu :: Viết kịch bản quay chuyến đi thật giờ cao điểm, hiện đồng hồ, ghi ngày giờ, không cắt đoạn kẹt xe.
+Tiếng ồn lúc 7 giờ sáng :: Viết kịch bản quay âm thanh thật quanh nhà ở ba thời điểm, không chỉnh âm, giúp người xem tự đánh giá.\n\nBất động sản: {san_pham}. Thông tin thật: [VỊ TRÍ, DIỆN TÍCH, GIÁ BÁN HOẶC THUÊ, TÌNH TRẠNG].
+Ba câu người thuê hay quên hỏi :: Viết kịch bản 25 giây về cọc, sửa chữa, tăng giá thuê, mỗi câu kèm lý do nên ghi vào hợp đồng.\n\nBất động sản: {san_pham}. Thông tin thật: [VỊ TRÍ, DIỆN TÍCH, GIÁ BÁN HOẶC THUÊ, TÌNH TRẠNG].
+Từ nhà tới trung tâm mất bao lâu :: Viết kịch bản quay chuyến đi thật giờ cao điểm, hiện đồng hồ, ghi ngày giờ, không cắt đoạn kẹt xe.\n\nBất động sản: {san_pham}. Thông tin thật: [VỊ TRÍ, DIỆN TÍCH, GIÁ BÁN HOẶC THUÊ, TÌNH TRẠNG].
 Đọc bản vẽ mặt bằng :: Viết kịch bản 40 giây dạy đọc cửa, tường, hướng, khu ướt trên mặt bằng {san_pham}, có mũi tên chỉ.
-Ban công dùng được không :: Viết kịch bản 20 giây kiểm tra độ rộng, nắng, chỗ phơi, tầm nhìn của ban công bằng cảnh thật.
-Dọn nhà trống trước khi quay :: Viết kịch bản hậu trường 25 giây về chuẩn bị nhà để quay, nói rõ đồ trang trí không kèm khi bán.
+Ban công dùng được không :: Viết kịch bản 20 giây kiểm tra độ rộng, nắng, chỗ phơi, tầm nhìn của ban công bằng cảnh thật.\n\nBất động sản: {san_pham}. Thông tin thật: [VỊ TRÍ, DIỆN TÍCH, GIÁ BÁN HOẶC THUÊ, TÌNH TRẠNG].
+Dọn nhà trống trước khi quay :: Viết kịch bản hậu trường 25 giây về chuẩn bị nhà để quay, nói rõ đồ trang trí không kèm khi bán.\n\nBất động sản: {san_pham}. Thông tin thật: [VỊ TRÍ, DIỆN TÍCH, GIÁ BÁN HOẶC THUÊ, TÌNH TRẠNG].
 ## Livestream | Facebook, TikTok
 Live xem nhà trực tiếp :: Lập kịch bản 30 phút dẫn xem {san_pham}, thứ tự phòng, 8 câu hỏi dự kiến, phần không trả lời được thì ghi lại.
-Live hỏi đáp người mua lần đầu :: Viết khung 40 phút trả lời về quy trình xem, cọc, vay, giấy tờ ở mức chung; chỉ người có chuyên môn cho ca riêng.
+Live hỏi đáp người mua lần đầu :: Viết khung 40 phút trả lời về quy trình xem, cọc, vay, giấy tờ ở mức chung; chỉ người có chuyên môn cho ca riêng.\n\nBất động sản: {san_pham}. Thông tin thật: [VỊ TRÍ, DIỆN TÍCH, GIÁ BÁN HOẶC THUÊ, TÌNH TRẠNG].
 ## SEO sản phẩm | Google, sàn nhà đất
 Tiêu đề tin đăng trung thực :: Viết 8 tiêu đề cho {san_pham} gồm loại nhà, diện tích, khu vực, điểm đáng chú ý, giá. Không dùng từ siêu rẻ, duy nhất.
-Mô tả tin đăng theo mục :: Viết tin nhà gồm vị trí, diện tích, phòng, tình trạng, pháp lý, chi phí, lịch xem. Chỗ thiếu ghi cần xác minh.
+Mô tả tin đăng theo mục :: Viết tin nhà gồm vị trí, diện tích, phòng, tình trạng, pháp lý, chi phí, lịch xem. Chỗ thiếu ghi cần xác minh.\n\nBất động sản: {san_pham}. Tình huống cụ thể: [GHI].
 Trang giới thiệu khu vực :: Viết dàn ý trang về sống ở [KHU VỰC]: đi lại, trường, chợ, ngập, tiếng ồn, với nguồn cần kiểm cho mỗi ý.
 Mô tả phòng cho thuê theo giường :: Viết mô tả cho từng loại phòng [DÁN], thống nhất cách ghi diện tích, nội thất, phí, số người tối đa.
 Từ khóa theo nhu cầu người tìm nhà :: Nhóm các cụm tìm kiếm [DÁN] theo thuê, mua, khu vực, ngân sách, loại nhà; gán trang nên viết.
 ## Chăm sóc khách hàng | Tin nhắn
-Hỏi nhu cầu trước khi gửi nhà :: Viết 6 câu hỏi về ngân sách, khu vực, số người, thời điểm chuyển, đi lại, điều không chấp nhận.
-Hẹn lịch xem nhà :: Viết tin đưa hai khung giờ, địa điểm gặp, thời lượng, giấy tờ được xem tại chỗ, cách báo đổi lịch.
+Hỏi nhu cầu trước khi gửi nhà :: Viết 6 câu hỏi về ngân sách, khu vực, số người, thời điểm chuyển, đi lại, điều không chấp nhận.\n\nBất động sản: {san_pham}. Quy định và thông tin thật: [GHI].
+Hẹn lịch xem nhà :: Viết tin đưa hai khung giờ, địa điểm gặp, thời lượng, giấy tờ được xem tại chỗ, cách báo đổi lịch.\n\nBất động sản: {san_pham}. Tình huống cụ thể: [GHI].
 Nhắc sau buổi xem :: Viết tin sau 24 giờ hỏi điều khách thích, điều băn khoăn về {san_pham}, gửi thông tin còn thiếu đã hứa.
 Khách trả giá thấp :: Viết phản hồi cảm ơn mức [GIÁ], nêu căn cứ giá chủ nhà, hỏi điều kiện thanh toán, không nói có người khác trả cao nếu không thật.
-Khách hỏi giá có tăng không :: Viết câu trả lời không dự đoán giá, đưa cách tự xem giao dịch, quy hoạch, nhu cầu thuê từ nguồn chính thức.
+Khách hỏi giá có tăng không :: Viết câu trả lời không dự đoán giá, đưa cách tự xem giao dịch, quy hoạch, nhu cầu thuê từ nguồn chính thức.\n\nBất động sản: {san_pham}. Tình huống cụ thể: [GHI].
 Báo nhà không còn trống :: Viết tin báo {san_pham} đã có người thuê, hỏi có muốn nhận lựa chọn tương tự và tiêu chí nào được linh hoạt.
 Thông báo tăng tiền thuê :: Viết thư báo tăng từ [GIÁ] lên [GIÁ] theo điều khoản [DÁN], lý do, ngày áp dụng, cách trao đổi.
-Người thuê báo hỏng thiết bị :: Viết tin xác nhận đã nhận báo hỏng, xin ảnh, thời gian thợ tới, việc an toàn cần làm ngay.
-Nhắc tiền phòng nhẹ nhàng :: Viết 3 tin nhắc trước hạn, đúng hạn, quá hạn 3 ngày, lịch sự, ghi số tiền và cách thanh toán.
-Trả lời khi chưa rõ pháp lý :: Viết câu trả lời nói phần giấy tờ đang có, phần chưa xác minh, nơi khách nên kiểm tra trước khi cọc.
+Người thuê báo hỏng thiết bị :: Viết tin xác nhận đã nhận báo hỏng, xin ảnh, thời gian thợ tới, việc an toàn cần làm ngay.\n\nBất động sản: {san_pham}. Tình huống cụ thể: [GHI].
+Nhắc tiền phòng nhẹ nhàng :: Viết 3 tin nhắc trước hạn, đúng hạn, quá hạn 3 ngày, lịch sự, ghi số tiền và cách thanh toán.\n\nBất động sản: {san_pham}. Tình huống cụ thể: [GHI].
+Trả lời khi chưa rõ pháp lý :: Viết câu trả lời nói phần giấy tờ đang có, phần chưa xác minh, nơi khách nên kiểm tra trước khi cọc.\n\nBất động sản: {san_pham}. Tình huống cụ thể: [GHI].
 ## Nghiên cứu đối thủ | Mọi kênh
 So tin đăng cùng phân khúc :: Từ 8 tin công khai [DÁN], so giá mỗi m2, diện tích, ngày đăng, điều thiếu. Nhắc giá rao khác giá giao dịch.
-Lỗi thường gặp của tin nhà đất :: Từ 5 tin tôi ghi lại, tìm thông tin mơ hồ, ảnh dễ gây nhầm, câu cam kết; đề xuất cách tin của tôi làm tốt hơn.
+Lỗi thường gặp của tin nhà đất :: Từ 5 tin tôi ghi lại, tìm thông tin mơ hồ, ảnh dễ gây nhầm, câu cam kết; đề xuất cách tin của tôi làm tốt hơn.\n\n5 tin tôi ghi lại: [DÁN]. Tin của tôi: [DÁN].
 ## Tạo ảnh và video | Mọi kênh
 Danh sách ảnh chụp nhà :: Lập 15 góc chụp {san_pham} đủ mặt tiền, phòng, bếp, vệ sinh, cửa sổ, lối vào, công tơ, khuyết điểm.
-Dọn ảnh nhưng không sửa sự thật :: Hướng dẫn chỉnh sáng, thẳng tường cho ảnh nhà; liệt kê điều không được xóa như vết nứt, cột điện, nhà đối diện.
+Dọn ảnh nhưng không sửa sự thật :: Hướng dẫn chỉnh sáng, thẳng tường cho ảnh nhà; liệt kê điều không được xóa như vết nứt, cột điện, nhà đối diện.\n\nBất động sản: {san_pham}. Thông tin thật: [VỊ TRÍ, DIỆN TÍCH, GIÁ BÁN HOẶC THUÊ, TÌNH TRẠNG].
 Bản phối cảnh nội thất ghi chú rõ :: Viết prompt đặt nội thất kiểu [GHI] vào ảnh phòng trống, giữ cửa, tường, tỷ lệ; chữ ghi ảnh minh họa.
-Bản đồ tiện ích đơn giản :: Lên nội dung bản đồ quanh nhà với 6 điểm, thời gian đi bộ hoặc xe đo thật, chú giải, ngày cập nhật.
+Bản đồ tiện ích đơn giản :: Lên nội dung bản đồ quanh nhà với 6 điểm, thời gian đi bộ hoặc xe đo thật, chú giải, ngày cập nhật.\n\nBất động sản: {san_pham}. Thông tin thật: [VỊ TRÍ, DIỆN TÍCH, GIÁ BÁN HOẶC THUÊ, TÌNH TRẠNG].
 Video dọc xem phòng trọ :: Viết 8 cảnh cho phòng [M2], mỗi cảnh 4 giây, có chữ kích thước, cửa sổ, nước chảy, chỗ để xe.
 ## Lập kế hoạch kinh doanh | Mọi kênh
 Kế hoạch cho thuê trong 21 ngày :: Lập kế hoạch cho {san_pham}: sửa nhỏ, chụp, đăng, lịch xem, chọn người thuê, mốc xem lại giá.
-Lịch nội dung môi giới mới :: Lập 4 tuần nội dung cho môi giới mới: khu vực, hỏi đáp, xem nhà, bài học. Không khoe doanh số, không giả giao dịch.
-Quy trình bàn giao nhà :: Viết các bước bàn giao: ảnh hiện trạng, công tơ, chìa khóa, danh sách đồ, chữ ký hai bên, việc còn dang dở.
+Lịch nội dung môi giới mới :: Lập 4 tuần nội dung cho môi giới mới: khu vực, hỏi đáp, xem nhà, bài học. Không khoe doanh số, không giả giao dịch.\n\nBất động sản: {san_pham}. Thông tin thật: [VỊ TRÍ, DIỆN TÍCH, GIÁ BÁN HOẶC THUÊ, TÌNH TRẠNG].
+Quy trình bàn giao nhà :: Viết các bước bàn giao: ảnh hiện trạng, công tơ, chìa khóa, danh sách đồ, chữ ký hai bên, việc còn dang dở.\n\nBất động sản: {san_pham}. Thông tin thật: [VỊ TRÍ, DIỆN TÍCH, GIÁ BÁN HOẶC THUÊ, TÌNH TRẠNG].
 Sửa nhà trước khi cho thuê :: Ngân sách [SỐ], hạng mục [DÁN]. Xếp ưu tiên theo an toàn, dễ cho thuê, chi phí, thời gian; bỏ phần chỉ để đẹp.
-Quản lý 5 phòng trọ :: Lập kế hoạch vận hành 5 phòng: thu tiền, sửa chữa, vệ sinh, quy định, dự phòng hỏng hóc, việc mỗi tháng.
+Quản lý 5 phòng trọ :: Lập kế hoạch vận hành 5 phòng: thu tiền, sửa chữa, vệ sinh, quy định, dự phòng hỏng hóc, việc mỗi tháng.\n\nTôi phụ trách {san_pham}. Tình hình hiện tại: [SỐ CĂN HOẶC PHÒNG, SỐ NGƯỜI LÀM].
 ## Phân tích chi phí | Mọi kênh
 Tiền ròng khi cho thuê :: Tính tiền còn lại mỗi năm: thuê [SỐ], tháng trống, sửa, phí quản lý, bảo hiểm, thuế cần hỏi. Trình bày từng dòng.
 So thuê dài và thuê ngắn :: So hai cách cho thuê {san_pham}: công quản lý, tỷ lệ trống giả định, đồ dùng, rủi ro, quy định cần kiểm tra.
-Chi phí dọn vào ở :: Lập bảng chi phí tháng đầu cho người thuê: cọc, tiền phòng, chuyển đồ, mua sắm, phí khác; tổng thấp và cao.
-Chi phí marketing một căn nhà :: Tính chi phí ảnh, quảng cáo, đi lại, giờ làm cho đến khi có người chốt; đề xuất mức trần cho mỗi căn.
+Chi phí dọn vào ở :: Lập bảng chi phí tháng đầu cho người thuê: cọc, tiền phòng, chuyển đồ, mua sắm, phí khác; tổng thấp và cao.\n\nBất động sản: {san_pham}. Số liệu của tôi: [GHI TỪNG KHOẢN, SỐ TIỀN].
+Chi phí marketing một căn nhà :: Tính chi phí ảnh, quảng cáo, đi lại, giờ làm cho đến khi có người chốt; đề xuất mức trần cho mỗi căn.\n\nBất động sản: {san_pham}. Số liệu của tôi: [GHI TỪNG KHOẢN, SỐ TIỀN].
 ## Tự động hóa | Mọi kênh
-Bảng theo dõi khách xem nhà :: Thiết kế bảng nhu cầu, căn đã xem, phản hồi, bước tiếp, ngày hẹn; chỉ lưu dữ liệu cần và có hạn xóa.
-Phiếu so sánh nhiều căn nhà :: Tạo bảng tính cho khách so 5 căn theo tiêu chí tự đặt trọng số, tổng chi phí tháng, điều cần xác minh.
-Nhắc hạn hợp đồng thuê :: Viết công thức cảnh báo hợp đồng còn 60, 30, 7 ngày và nội dung tin hỏi gia hạn cho từng mốc.
-Mẫu biên bản hiện trạng :: Tạo biểu mẫu ghi từng phòng: tường, sàn, điện, nước, đồ đạc, ảnh số mấy, ghi chú, xác nhận hai bên.
+Bảng theo dõi khách xem nhà :: Thiết kế bảng nhu cầu, căn đã xem, phản hồi, bước tiếp, ngày hẹn; chỉ lưu dữ liệu cần và có hạn xóa.\n\nTôi phụ trách {san_pham}. Tình hình hiện tại: [SỐ CĂN HOẶC PHÒNG, SỐ NGƯỜI LÀM].
+Phiếu so sánh nhiều căn nhà :: Tạo bảng tính cho khách so 5 căn theo tiêu chí tự đặt trọng số, tổng chi phí tháng, điều cần xác minh.\n\nTôi phụ trách {san_pham}. Tình hình hiện tại: [SỐ CĂN HOẶC PHÒNG, SỐ NGƯỜI LÀM].
+Nhắc hạn hợp đồng thuê :: Viết công thức cảnh báo hợp đồng còn 60, 30, 7 ngày và nội dung tin hỏi gia hạn cho từng mốc.\n\nBất động sản: {san_pham}. Số liệu của tôi: [GHI TỪNG KHOẢN, SỐ TIỀN].
+Mẫu biên bản hiện trạng :: Tạo biểu mẫu ghi từng phòng: tường, sàn, điện, nước, đồ đạc, ảnh số mấy, ghi chú, xác nhận hai bên.\n\nTôi phụ trách {san_pham}. Tình hình hiện tại: [SỐ CĂN HOẶC PHÒNG, SỐ NGƯỜI LÀM].

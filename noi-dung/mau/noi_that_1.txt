@@ -11,7 +11,7 @@ Bài góc làm việc tại nhà :: Viết bài gợi ý bàn, ghế, ánh sáng
 Bài đồ cho phòng thuê :: Viết bài chọn đồ dễ tháo, không khoan tường, dễ chuyển nhà, trong đó {san_pham} đáp ứng điểm nào.
 Bài chăm đồ gỗ mùa nồm :: Viết bài 100 chữ về lau, thông gió, chống mốc cho đồ gỗ, theo hướng dẫn chất liệu [DÁN].
 Bài hàng trưng bày giảm giá :: Viết bài bán mẫu trưng bày [TÊN], ghi vết xước, ảnh số mấy, bảo hành còn lại, phí chở, lý do giảm.
-Bài đặt làm theo kích thước :: Viết bài về quy trình đặt đóng: gửi số đo, xác nhận bản vẽ, cọc, thời gian, trường hợp không đổi trả.
+Bài đặt làm theo kích thước :: Viết bài về quy trình đặt đóng: gửi số đo, xác nhận bản vẽ, cọc, thời gian, trường hợp không đổi trả.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Bài hậu trường xưởng mộc :: Từ ghi chú [DÁN], viết bài 120 chữ kể ba công đoạn làm {san_pham}, một chi tiết khó, không phóng đại tay nghề.
 Bài phòng khách ngân sách nhỏ :: Ngân sách [SỐ]. Viết bài chia tiền cho 5 món phòng khách, món nên đầu tư, món mua sau.
 Bài tủ nhiều đồ mà vẫn gọn :: Viết bài 5 cách chia ngăn trong {san_pham}, nhóm đồ dùng hằng ngày, theo mùa, ít dùng.
@@ -19,46 +19,46 @@ Bài tủ nhiều đồ mà vẫn gọn :: Viết bài 5 cách chia ngăn trong 
 Lắp nhanh từ hộp tới xong :: Viết kịch bản tua nhanh 30 giây lắp {san_pham}, chữ ghi số bước, thời gian thật, chỗ dễ lắp ngược.
 Phòng trước và sau :: Viết kịch bản 25 giây cùng góc máy trước và sau khi đặt {san_pham}, ghi rõ những món khác đã thay.
 Thử tải trọng an toàn :: Viết kịch bản kiểm tra {san_pham} trong giới hạn hãng ghi [KG], đặt vật từng bước, nói rõ không vượt giới hạn.
-Ba lỗi chọn kích thước :: Viết kịch bản 30 giây về bàn quá sâu, tủ chắn cửa, đèn quá thấp; mỗi lỗi một cảnh minh họa.
+Ba lỗi chọn kích thước :: Viết kịch bản 30 giây về bàn quá sâu, tủ chắn cửa, đèn quá thấp; mỗi lỗi một cảnh minh họa.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Nghe tiếng ngăn kéo :: Viết kịch bản 15 giây quay ray, bản lề, khớp nối của {san_pham} với tiếng thật, chữ mô tả vật liệu.
 Bàn bừa thành gọn 5 phút :: Viết kịch bản dọn góc bàn theo thứ tự bỏ, gom, đặt, dùng {san_pham}, có đồng hồ đếm.
-Chọn đèn cho từng việc :: Viết kịch bản 30 giây so ánh sáng vàng, trắng, trung tính khi đọc, ăn, thư giãn; không nói lợi ích y tế.
+Chọn đèn cho từng việc :: Viết kịch bản 30 giây so ánh sáng vàng, trắng, trung tính khi đọc, ăn, thư giãn; không nói lợi ích y tế.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Chuyển đồ lên tầng 4 :: Viết kịch bản vui 25 giây về đo cầu thang và bọc góc khi giao {san_pham}, có đội giao thật.
 ## Livestream | TikTok, Facebook
-Live tư vấn mặt bằng phòng :: Lập khung 40 phút nhận ảnh phòng đã che riêng tư, gợi ý bố trí, mỗi phòng 5 phút, có câu hỏi về kích thước.
+Live tư vấn mặt bằng phòng :: Lập khung 40 phút nhận ảnh phòng đã che riêng tư, gợi ý bố trí, mỗi phòng 5 phút, có câu hỏi về kích thước.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Live so ba mẫu cùng loại :: Viết kịch bản 25 phút so 3 mẫu theo kích thước, chất liệu, cách lau, giá, phù hợp ai, gồm {san_pham}.
-Live lắp thử có hỏi đáp :: Viết kịch bản 30 phút vừa lắp vừa trả lời, chỗ dừng cho người xem hỏi, câu nói khi lắp sai.
+Live lắp thử có hỏi đáp :: Viết kịch bản 30 phút vừa lắp vừa trả lời, chỗ dừng cho người xem hỏi, câu nói khi lắp sai.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 ## SEO sản phẩm | Shopee
 Tên có kích thước rõ :: Viết 6 tên cho {san_pham} gồm loại, dài rộng cao, chất liệu, màu, phòng phù hợp. Giới hạn [SỐ] ký tự.
 Mô tả tránh nhầm kích cỡ :: Viết mô tả {san_pham} mở bằng kích thước và ảnh so sánh, tiếp theo tải trọng, lắp ráp, đóng gói, phí chở, bảo hành.
-Hỏi đáp về giao và lắp :: Viết 8 câu hỏi đáp: có lắp sẵn không, mấy kiện, lên lầu, thiếu ốc, vết xước, đổi màu, thời gian, dụng cụ.
+Hỏi đáp về giao và lắp :: Viết 8 câu hỏi đáp: có lắp sẵn không, mấy kiện, lên lầu, thiếu ốc, vết xước, đổi màu, thời gian, dụng cụ.\n\nTôi bán {san_pham}. Chính sách và thông tin thật: [GHI].
 Hướng dẫn chọn theo số đo tường :: Viết đoạn 100 chữ chỉ khách lấy chiều dài tường trừ khoảng cửa, ổ điện để chọn cỡ {san_pham}.
-Trang nhóm sản phẩm phòng ngủ :: Viết phần mở đầu cho danh mục phòng ngủ 120 chữ, giúp chọn theo diện tích và ngân sách, không lặp từ.
+Trang nhóm sản phẩm phòng ngủ :: Viết phần mở đầu cho danh mục phòng ngủ 120 chữ, giúp chọn theo diện tích và ngân sách, không lặp từ.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 ## Chăm sóc khách hàng | Tin nhắn
 Xin số đo trước khi tư vấn :: Viết tin xin ảnh góc phòng, chiều dài tường, bề rộng cửa để tư vấn {san_pham}, kèm lưu ý che đồ riêng tư.
-Báo lịch giao đồ lớn :: Viết tin xác nhận ngày, khung giờ, số kiện, tầng, thang máy, người nhận, phí thêm nếu có.
+Báo lịch giao đồ lớn :: Viết tin xác nhận ngày, khung giờ, số kiện, tầng, thang máy, người nhận, phí thêm nếu có.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 Khách thiếu ốc khi lắp :: Viết tin hỏi mã ốc theo hướng dẫn, gửi bù trong [SỐ] ngày, cách tạm dừng an toàn, xin lỗi ngắn.
 Đồ bị trầy khi nhận :: Viết phản hồi xin ảnh, vị trí, mức ảnh hưởng, đưa lựa chọn sửa, đổi, bù theo chính sách [DÁN].
-Khách đặt sai kích thước :: Viết tin kiểm tra tình trạng sản xuất, phương án đổi, chi phí, hạn quyết định; không trách khách.
+Khách đặt sai kích thước :: Viết tin kiểm tra tình trạng sản xuất, phương án đổi, chi phí, hạn quyết định; không trách khách.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 Nhắc siết lại sau một tháng :: Viết tin 35 chữ nhắc kiểm ốc, chân đế, cách lau {san_pham}, gửi sau 30 ngày cho khách đồng ý nhận tin.
 Báo chậm vì xưởng :: Viết tin báo đơn đóng riêng chậm [SỐ] ngày vì [LÝ DO], lịch mới, quyền hủy theo thỏa thuận.
 Khách hỏi có mùi sơn không :: Viết câu trả lời theo thực tế [GHI], cách để thoáng, thời gian, trường hợp nhạy cảm nên cân nhắc.
-Báo giá nhiều món cho một phòng :: Viết báo giá gọn dạng danh sách: món, cỡ, số lượng, giá, chở, lắp, tổng, hạn giá.
+Báo giá nhiều món cho một phòng :: Viết báo giá gọn dạng danh sách: món, cỡ, số lượng, giá, chở, lắp, tổng, hạn giá.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 ## Nghiên cứu đối thủ | Mọi kênh
 So chính sách giao lắp :: Từ thông tin công khai 5 shop nội thất [DÁN], so phí giao, lắp, đổi trả, bảo hành; tìm điểm shop nên viết rõ hơn.
 Tìm lời chê hay lặp về đồ lắp ráp :: Nhóm ghi chú đánh giá [DÁN] theo hướng dẫn khó, thiếu ốc, mùi, lệch màu; lập danh sách kiểm {san_pham}.
-Phân tích phong cách ảnh ngành :: Mô tả điểm chung ảnh của 6 shop tôi ghi lại, chọn một hướng khác dễ nhận mà vẫn thấy rõ hàng.
+Phân tích phong cách ảnh ngành :: Mô tả điểm chung ảnh của 6 shop tôi ghi lại, chọn một hướng khác dễ nhận mà vẫn thấy rõ hàng.\n\nGhi chú về 6 shop: [DÁN]. Tôi bán {san_pham}.
 ## Tạo ảnh và video | Mọi kênh
 Đặt đồ vào phòng thật :: Dùng ảnh {san_pham} và ảnh phòng đính kèm, đặt đúng tỷ lệ theo kích thước [SỐ], giữ cửa sổ, tường; ghi ảnh minh họa.
 Ảnh có đường kích thước :: Lên bố cục ảnh {san_pham} chính diện với ba đường đo dài, rộng, cao, chữ lớn, kiểm lại số từ dữ liệu gốc.
-Ảnh cận vân gỗ :: Hướng dẫn chụp vân gỗ dưới sáng xiên, không tăng bão hòa, có thẻ trắng để đối chiếu màu.
+Ảnh cận vân gỗ :: Hướng dẫn chụp vân gỗ dưới sáng xiên, không tăng bão hòa, có thẻ trắng để đối chiếu màu.\n\nMón chính: {san_pham}. Phải giữ đúng như thật: {giu_nguyen}.
 Bảng phối màu phòng :: Tạo bảng 5 màu lấy từ {san_pham}, gợi ý tường, rèm, thảm; ghi mã màu và nhắc xem mẫu thật.
 Ảnh hướng dẫn lắp từng bước :: Lên danh sách 8 ảnh lắp {san_pham}, mỗi ảnh một động tác, mũi tên, tên chi tiết, cảnh báo dễ kẹt tay.
 ## Lập kế hoạch kinh doanh | Mọi kênh
-Quy trình nhận đơn đặt đóng :: Viết quy trình 8 bước từ hỏi nhu cầu tới bàn giao, chỗ khách ký xác nhận, tài liệu, thời gian, rủi ro.
+Quy trình nhận đơn đặt đóng :: Viết quy trình 8 bước từ hỏi nhu cầu tới bàn giao, chỗ khách ký xác nhận, tài liệu, thời gian, rủi ro.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
 Chọn mẫu trưng bày :: Mặt bằng [M2], ngân sách [SỐ]. Chọn tiêu chí và cách xếp 8 mẫu để khách thử được, xoay mẫu mỗi quý.
-Hợp tác với người thiết kế :: Lập đề nghị hợp tác cho nhà thiết kế nội thất: phần việc, mẫu, giá, hoa hồng minh bạch, quyền ảnh.
-Kế hoạch bán trước Tết :: Lập lịch 8 tuần cho đồ nội thất: hạn đặt đóng, hạn giao, đội lắp, bài đăng, ngày ngừng nhận đơn.
+Hợp tác với người thiết kế :: Lập đề nghị hợp tác cho nhà thiết kế nội thất: phần việc, mẫu, giá, hoa hồng minh bạch, quyền ảnh.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
+Kế hoạch bán trước Tết :: Lập lịch 8 tuần cho đồ nội thất: hạn đặt đóng, hạn giao, đội lắp, bài đăng, ngày ngừng nhận đơn.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
 Kho cho đồ cồng kềnh :: Từ kích thước kiện [DÁN] và kho [M2], đề xuất cách xếp, lối đi, hàng nặng, chống ẩm, số kiện tối đa.
 ## Phân tích chi phí | Mọi kênh
 Giá thành món đóng riêng :: Tính giá {san_pham} từ gỗ, phụ kiện, sơn, giờ công, hao hụt, chở, lắp, dự phòng sửa. Chỉ ra khoản hay bị quên.
@@ -66,7 +66,7 @@ Chi phí giao theo khoảng cách :: Từ xe, xăng, người, thời gian [DÁN
 Chi phí bảo hành mỗi món :: Từ số ca bảo hành [SỐ], phụ tùng, đi lại, tính mức cần cộng vào giá và lỗi nên sửa từ xưởng.
 So tự lắp và thuê lắp :: So chi phí, lỗi, thời gian khi khách tự lắp và đội shop lắp {san_pham}; đề xuất cách báo giá dễ hiểu.
 ## Tự động hóa | Mọi kênh
-Bảng tính giá theo kích thước :: Viết công thức nhập dài, rộng, cao, loại gỗ để ra giá tạm tính, có phí tối thiểu và cảnh báo cỡ ngoài khả năng.
-Theo dõi đơn đóng theo công đoạn :: Thiết kế bảng các bước cắt, ráp, sơn, khô, kiểm, giao; tô màu khi công đoạn quá hạn.
-Biểu mẫu khảo sát phòng :: Tạo form thu kích thước, ảnh, phong cách, ngân sách, thang máy, hạn; mỗi câu ghi lý do hỏi.
-Phiếu kiểm trước khi giao :: Tạo phiếu 10 mục: kích thước, màu, ốc, tài liệu, góc bọc, ảnh, số kiện, địa chỉ, lịch, người kiểm.
+Bảng tính giá theo kích thước :: Viết công thức nhập dài, rộng, cao, loại gỗ để ra giá tạm tính, có phí tối thiểu và cảnh báo cỡ ngoài khả năng.\n\nMón cần tính: {san_pham}, giá bán {gia}. Số liệu của tôi: [GHI TỪNG KHOẢN, SỐ TIỀN].
+Theo dõi đơn đóng theo công đoạn :: Thiết kế bảng các bước cắt, ráp, sơn, khô, kiểm, giao; tô màu khi công đoạn quá hạn.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
+Biểu mẫu khảo sát phòng :: Tạo form thu kích thước, ảnh, phong cách, ngân sách, thang máy, hạn; mỗi câu ghi lý do hỏi.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
+Phiếu kiểm trước khi giao :: Tạo phiếu 10 mục: kích thước, màu, ốc, tài liệu, góc bọc, ảnh, số kiện, địa chỉ, lịch, người kiểm.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].

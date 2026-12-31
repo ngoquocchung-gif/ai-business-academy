@@ -1,75 +1,75 @@
 ## Viết quảng cáo | Facebook
 Bài góc ngồi làm việc :: Viết bài 80 chữ giới thiệu góc yên tĩnh ở quán, số ổ cắm, giờ vắng, đồ uống dễ ngồi lâu như {san_pham}.
 Bài giải thích vị chua, đắng :: Viết bài dễ hiểu về vị của hạt [TÊN HẠT], cách rang, ai sẽ thích, không dùng từ chuyên môn khó.
-Bài đồ uống không cà phê :: Viết bài giới thiệu 3 món cho khách không uống được cà phê, mỗi món 20 chữ, ghi mức ngọt có thể chọn.
+Bài đồ uống không cà phê :: Viết bài giới thiệu 3 món cho khách không uống được cà phê, mỗi món 20 chữ, ghi mức ngọt có thể chọn.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Bài sáng sớm trước giờ làm :: Viết bài 50 chữ mời ghé lấy {san_pham} lúc [GIỜ], cách đặt trước để không phải chờ.
 Bài đổi ly riêng :: Viết bài mời khách mang ly cá nhân, ưu đãi [GHI], cách nhân viên giữ vệ sinh khi rót.
 Bài món theo mùa trái cây :: Mùa [TRÁI] từ [THÁNG] đến [THÁNG]. Viết bài giới thiệu đồ uống mới, nói lượng trái thật trong ly.
 Bài chọn độ ngọt :: Viết bài hướng dẫn chọn 0, 30, 50, 70% đường với {san_pham}, tả vị từng mức để khách mới dễ gọi.
-Bài mang thú cưng tới quán :: Viết bài về quy định đưa thú cưng: khu ngồi, dây dắt, nước uống, lời nhắc khách sợ chó mèo. Giọng vui.
+Bài mang thú cưng tới quán :: Viết bài về quy định đưa thú cưng: khu ngồi, dây dắt, nước uống, lời nhắc khách sợ chó mèo. Giọng vui.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Bài bán hạt mang về :: Viết bài giới thiệu gói hạt [GRAM], ngày rang, dụng cụ phù hợp, cách bảo quản ở nhà.
-Bài đọc sách tối thứ Năm :: Viết bài mời tham gia buổi đọc yên lặng 60 phút tại quán, quy ước, đồ uống, số chỗ thật.
+Bài đọc sách tối thứ Năm :: Viết bài mời tham gia buổi đọc yên lặng 60 phút tại quán, quy ước, đồ uống, số chỗ thật.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Bài giới thiệu người pha chế :: Từ ghi chú [DÁN], viết 100 chữ về một nhân viên pha chế và món họ thích làm, có sự đồng ý của họ.
 Bài xin lỗi vì máy hỏng :: Máy pha hỏng tới [GIỜ]. Viết bài báo ngắn, món nào vẫn phục vụ, khi nào có tin mới.
-Bài quán nhỏ cho hẹn đầu tiên :: Viết bài hóm hỉnh, lịch sự về góc ngồi hợp cho lần gặp đầu, gợi ý món dễ uống, không sáo rỗng.
+Bài quán nhỏ cho hẹn đầu tiên :: Viết bài hóm hỉnh, lịch sự về góc ngồi hợp cho lần gặp đầu, gợi ý món dễ uống, không sáo rỗng.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Bài học nhóm mùa thi :: Viết bài cho học sinh, sinh viên: giờ mở muộn, bàn nhóm, quy định giữ yên, gói đồ uống [GHI].
-Bài so pha phin và pha máy :: Viết bài 120 chữ so hai cách pha theo thời gian, độ đậm, hương, để khách chọn hợp mình.
+Bài so pha phin và pha máy :: Viết bài 120 chữ so hai cách pha theo thời gian, độ đậm, hương, để khách chọn hợp mình.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Bài bánh ăn kèm :: Viết bài gợi ý 3 cặp bánh và đồ uống, trong đó có {san_pham}, lý do hợp vị, giá từng cặp.
-Bài hoạt động cuối tuần cho trẻ :: Viết bài mời lớp tô màu nhỏ tại quán: độ tuổi, giờ, chi phí, trách nhiệm trông trẻ của phụ huynh.
+Bài hoạt động cuối tuần cho trẻ :: Viết bài mời lớp tô màu nhỏ tại quán: độ tuổi, giờ, chi phí, trách nhiệm trông trẻ của phụ huynh.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 ## Kịch bản | TikTok | claude
 Pha một ly không lời :: Viết kịch bản 20 giây pha {san_pham} với tiếng thật: xay, rót, khuấy. Chữ chỉ ghi định lượng cơ bản quán cho phép.
-Một ngày của quán nhỏ :: Viết kịch bản 30 giây từ lúc mở cửa tới tắt đèn, 7 cảnh, có một khoảnh khắc sự cố thật và cách xử lý.
+Một ngày của quán nhỏ :: Viết kịch bản 30 giây từ lúc mở cửa tới tắt đèn, 7 cảnh, có một khoảnh khắc sự cố thật và cách xử lý.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Gọi món hộ người khó chọn :: Viết kịch bản hỏi 3 câu rồi đoán đồ uống hợp khách, dùng thực đơn thật [DÁN].
-Ba lỗi pha phin ở nhà :: Viết kịch bản 30 giây chỉ lỗi về nước, độ xay, thời gian ủ và cách sửa từng lỗi.
+Ba lỗi pha phin ở nhà :: Viết kịch bản 30 giây chỉ lỗi về nước, độ xay, thời gian ủ và cách sửa từng lỗi.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Xem ly đổi tầng màu :: Viết kịch bản 15 giây quay cận tầng màu của [MÓN], góc máy ngang ly, cảnh cuối khuấy và nếm.
-Khách quen gọi gì :: Viết kịch bản kể món quen của 3 khách đã đồng ý, tên gọi thân mật, lý do họ thích, không lộ đời tư.
-Dọn quán sau giờ đông :: Viết kịch bản tua nhanh 20 giây cảnh dọn dẹp, lời kể một điều người làm quán học được hôm nay.
+Khách quen gọi gì :: Viết kịch bản kể món quen của 3 khách đã đồng ý, tên gọi thân mật, lý do họ thích, không lộ đời tư.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
+Dọn quán sau giờ đông :: Viết kịch bản tua nhanh 20 giây cảnh dọn dẹp, lời kể một điều người làm quán học được hôm nay.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Thử món khách đề xuất :: Viết kịch bản pha món theo bình luận [DÁN], nhận xét thật, quyết định có đưa vào thực đơn hay không.
-Độ đá ảnh hưởng vị ra sao :: Viết kịch bản so hai ly nhiều đá và ít đá sau 10 phút, tả vị và lượng, giúp khách chọn.
+Độ đá ảnh hưởng vị ra sao :: Viết kịch bản so hai ly nhiều đá và ít đá sau 10 phút, tả vị và lượng, giúp khách chọn.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 ## Livestream | TikTok, Facebook
 Live học pha ở nhà :: Lập khung 30 phút dạy pha {san_pham} với dụng cụ đơn giản, danh sách khách chuẩn bị, chỗ dừng cho người làm theo.
-Live thử hạt mới :: Viết kịch bản 20 phút nếm 3 loại hạt, cách tả vị bằng từ thường, câu hỏi để người xem đoán.
+Live thử hạt mới :: Viết kịch bản 20 phút nếm 3 loại hạt, cách tả vị bằng từ thường, câu hỏi để người xem đoán.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 ## SEO sản phẩm | Google Maps
 Mô tả quán theo nhu cầu tìm :: Viết mô tả bản đồ 500 ký tự cho người tìm quán yên tĩnh, có chỗ đậu xe, mở sớm tại [KHU VỰC]; chỉ ghi điều có thật.
 Tên món dễ hiểu trên ứng dụng :: Đổi tên các món [DÁN] sao cho khách mới biết vị chính, có cà phê hay không, nóng hay lạnh.
-Bài đăng cập nhật trên bản đồ :: Viết 4 bài ngắn dưới 60 chữ cho mục cập nhật của quán: món mới, giờ lễ, góc ngồi, sự kiện.
-Trả lời chê nhạc ồn :: Viết phản hồi 45 chữ cảm ơn góp ý về âm lượng, nêu khung giờ yên hơn và việc quán sẽ chỉnh.
+Bài đăng cập nhật trên bản đồ :: Viết 4 bài ngắn dưới 60 chữ cho mục cập nhật của quán: món mới, giờ lễ, góc ngồi, sự kiện.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
+Trả lời chê nhạc ồn :: Viết phản hồi 45 chữ cảm ơn góp ý về âm lượng, nêu khung giờ yên hơn và việc quán sẽ chỉnh.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 Mô tả gói hạt rang :: Viết mô tả bán hạt trên sàn: vùng trồng, mức rang, ngày rang, vị, cách pha gợi ý, bảo quản, dùng dữ liệu [DÁN].
 ## Chăm sóc khách hàng | Tin nhắn
-Nhận đơn đồ uống cho văn phòng :: Viết mẫu tin nhận đơn 10 ly trở lên: tên người, mức đường, đá, giờ giao, thanh toán, tránh nhầm.
-Giao nhầm mức đường :: Viết tin xin lỗi vì sai mức ngọt, đề nghị làm lại hoặc bù lần sau, để khách chọn.
+Nhận đơn đồ uống cho văn phòng :: Viết mẫu tin nhận đơn 10 ly trở lên: tên người, mức đường, đá, giờ giao, thanh toán, tránh nhầm.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Giao nhầm mức đường :: Viết tin xin lỗi vì sai mức ngọt, đề nghị làm lại hoặc bù lần sau, để khách chọn.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 Khách để quên đồ :: Viết tin báo quán giữ [ĐỒ], cách xác nhận chủ sở hữu mà không mô tả hết đặc điểm công khai.
-Hỏi thuê quán tổ chức nhóm :: Viết 6 câu hỏi để báo giá thuê góc quán: số người, giờ, thiết bị, đồ uống, trang trí, dọn dẹp.
-Khách ngồi quá lâu giờ đông :: Viết 2 câu nói lịch sự nhờ khách ghép bàn hoặc đổi chỗ, không làm khách ngại.
+Hỏi thuê quán tổ chức nhóm :: Viết 6 câu hỏi để báo giá thuê góc quán: số người, giờ, thiết bị, đồ uống, trang trí, dọn dẹp.\n\nTôi bán {san_pham}. Chính sách và thông tin thật: [GHI].
+Khách ngồi quá lâu giờ đông :: Viết 2 câu nói lịch sự nhờ khách ghép bàn hoặc đổi chỗ, không làm khách ngại.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 Thẻ tích ly bị mất :: Viết cách trả lời khi khách mất thẻ, theo quy định [GHI], có cách chuyển sang ghi số điện thoại tự nguyện.
-Hỏi vì sao đổi hạt :: Viết câu giải thích khi khách thấy vị khác vì đổi lô hạt, xin nhận xét và gợi ý món gần vị cũ.
+Hỏi vì sao đổi hạt :: Viết câu giải thích khi khách thấy vị khác vì đổi lô hạt, xin nhận xét và gợi ý món gần vị cũ.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 Mời khách quen thử món mới :: Viết tin 30 chữ mời khách đã đồng ý nhận tin nếm thử [MÓN], ghi rõ thời gian và không bắt buộc đánh giá.
-Khách hỏi lượng caffeine :: Viết câu trả lời nói quán không có số đo chính xác, gợi ý món ít cà phê hơn, khuyên hỏi bác sĩ khi có bệnh.
+Khách hỏi lượng caffeine :: Viết câu trả lời nói quán không có số đo chính xác, gợi ý món ít cà phê hơn, khuyên hỏi bác sĩ khi có bệnh.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 ## Nghiên cứu đối thủ | Mọi kênh
 So chỗ ngồi và giá quanh quán :: Từ bảng quan sát 6 quán [DÁN], so giá ly phổ biến, ổ cắm, chỗ đậu xe, độ ồn, giờ mở. Tìm điểm riêng cho quán.
-Theo dõi món mới ở khu vực :: Lập phiếu ghi hằng tháng món mới các quán công khai, giá, phản hồi; cách học ý tưởng mà không sao chép tên, công thức.
+Theo dõi món mới ở khu vực :: Lập phiếu ghi hằng tháng món mới các quán công khai, giá, phản hồi; cách học ý tưởng mà không sao chép tên, công thức.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
 ## Tạo ảnh và video | Mọi kênh
 Ảnh ly có giọt nước lạnh thật :: Hướng dẫn chụp {san_pham} lạnh trong 3 phút: ly để tủ mát, ánh sáng bên, nền tối vừa, lau vân tay.
 Ảnh góc quán lúc nắng sớm :: Lên danh sách 6 góc chụp quán trong 20 phút có nắng, tránh lộ mặt khách, giữ đường thẳng bàn ghế.
 Thực đơn bảng điện tử :: Bố cục thực đơn ngang cho [SỐ] món, 3 nhóm, chữ lớn, đánh dấu món không cà phê, tránh hơn 7 món mỗi trang.
-Nhãn dán ly mang đi :: Viết nội dung nhãn 5 cm gồm tên món, mức đường, đá, ghi chú, một câu ngắn thay đổi theo tuần.
+Nhãn dán ly mang đi :: Viết nội dung nhãn 5 cm gồm tên món, mức đường, đá, ghi chú, một câu ngắn thay đổi theo tuần.\n\nMón chính: {san_pham}. Phải giữ đúng như thật: {giu_nguyen}.
 Đổi nền ảnh ly nước :: Đổi nền ảnh {san_pham} đính kèm thành {boi_canh}. Giữ nguyên màu nước, mức đầy, logo ly.
-Video rót sữa chậm :: Viết 4 cảnh quay chậm khi rót, góc cao và ngang, thời lượng, cách đặt điện thoại không bị bắn nước.
+Video rót sữa chậm :: Viết 4 cảnh quay chậm khi rót, góc cao và ngang, thời lượng, cách đặt điện thoại không bị bắn nước.\n\nMón chính: {san_pham}. Phải giữ đúng như thật: {giu_nguyen}.
 ## Lập kế hoạch kinh doanh | Mọi kênh
 Thực đơn mở quán 12 món :: Lập thực đơn đầu cho quán [CHỖ] chỗ, vốn [SỐ], máy [GHI]. Ưu tiên nguyên liệu dùng chung, thời gian pha dưới 3 phút.
 Kế hoạch tăng khách buổi chiều :: Khung 13 đến 16 giờ vắng. Đề xuất 5 hoạt động hợp khu [TẢ KHU], chi phí, cách đo, thứ tự thử.
-Thẻ khách quen đơn giản :: Thiết kế thẻ tích ly: số ly, quà, hạn, chi phí mỗi thẻ đầy, cách tránh nhầm và gian lận.
+Thẻ khách quen đơn giản :: Thiết kế thẻ tích ly: số ly, quà, hạn, chi phí mỗi thẻ đầy, cách tránh nhầm và gian lận.\n\nTôi bán {san_pham}, giá {gia}. Giá vốn mỗi ly: [SỐ].
 Kế hoạch sự kiện nhạc nhỏ :: Lập kế hoạch tối nhạc cho [SỐ] khách: âm lượng, hàng xóm, chi phí, bản quyền cần hỏi, đặt chỗ, dự phòng.
-Chọn mặt bằng quán :: Lập bảng chấm 5 mặt bằng theo người qua lại, chỗ đậu, thuê, sửa, hợp đồng, đối thủ; câu hỏi cho chủ nhà.
+Chọn mặt bằng quán :: Lập bảng chấm 5 mặt bằng theo người qua lại, chỗ đậu, thuê, sửa, hợp đồng, đối thủ; câu hỏi cho chủ nhà.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
 Kế hoạch bán ở xe đẩy :: Lập kế hoạch thử xe bán {san_pham} trong 14 ngày: điểm bán, giấy tờ cần hỏi, nước đá, vệ sinh, số ly hòa vốn.
 ## Phân tích chi phí | Mọi kênh
 Giá vốn từng ly :: Tính giá vốn {san_pham}: hạt [GRAM, GIÁ], sữa, đường, đá, ly, nắp, ống hút, hao hụt. So giá vốn ba cỡ ly.
 Chi phí một giờ mở cửa :: Từ thuê, điện, lương, mạng [DÁN], tính chi phí mỗi giờ và số ly tối thiểu cần bán trong khung giờ vắng.
-So mua máy và thuê máy :: So chi phí 24 tháng giữa mua và thuê máy pha: bảo trì, sửa, vốn bỏ ra, số ly. Nêu giả định cần kiểm.
+So mua máy và thuê máy :: So chi phí 24 tháng giữa mua và thuê máy pha: bảo trì, sửa, vốn bỏ ra, số ly. Nêu giả định cần kiểm.\n\nMón cần tính: {san_pham}, giá bán {gia}. Số liệu của tôi: [GHI TỪNG KHOẢN, SỐ TIỀN].
 Lãi combo bánh và nước :: Tính lãi combo [BÁNH, NƯỚC, GIÁ] so với bán lẻ, số combo cần thêm để bù phần giảm.
-Hao hụt sữa và trái cây :: Lập cách ghi lượng bỏ mỗi ngày, tính tiền mất mỗi tháng, đề xuất mức nhập và món dùng phần dư an toàn.
+Hao hụt sữa và trái cây :: Lập cách ghi lượng bỏ mỗi ngày, tính tiền mất mỗi tháng, đề xuất mức nhập và món dùng phần dư an toàn.\n\nMón cần tính: {san_pham}, giá bán {gia}. Số liệu của tôi: [GHI TỪNG KHOẢN, SỐ TIỀN].
 ## Tự động hóa | Mọi kênh
 Bảng định lượng cho nhân viên :: Chuyển công thức [DÁN] thành bảng một trang theo cỡ ly, cách kiểm vị, việc làm khi pha sai.
 Phiếu mở và đóng quán :: Tạo hai phiếu 8 dòng cho quán cà phê: máy, sữa, đá, tủ mát, tiền, khóa nước, khóa cửa, rác.
 Dự báo nguyên liệu cuối tuần :: Từ số ly 6 cuối tuần gần nhất [DÁN], ước lượng sữa, hạt, đá cho tuần này, kèm mức dự phòng.
-Tin nhắn chốt ca cuối ngày :: Viết mẫu báo cáo ca 6 dòng: số ly, doanh thu, món hết, sự cố, đồ cần mua, ghi chú khách.
+Tin nhắn chốt ca cuối ngày :: Viết mẫu báo cáo ca 6 dòng: số ly, doanh thu, món hết, sự cố, đồ cần mua, ghi chú khách.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].

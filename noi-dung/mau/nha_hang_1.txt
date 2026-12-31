@@ -14,22 +14,22 @@ Bài mời góp ý thực đơn mới :: Quán thử 3 món [LIỆT KÊ]. Viết
 Bài đặt tiệc tất niên công ty :: Viết bài mời nhóm 15 đến 40 người đặt tiệc, có hai mức thực đơn [DÁN], hạn xác nhận, điều kiện đổi ngày.
 Bài chuyện người đứng bếp :: Từ ghi chú phỏng vấn đầu bếp [DÁN], viết bài 130 chữ, giữ một chi tiết đời thường, không thêm thành tích.
 Bài món mang về vẫn ngon :: Viết bài chỉ cách mở hộp, trộn và hâm {san_pham} tại nhà, thời gian nên ăn sau khi nhận.
-Bài kết hợp món và đồ uống :: Viết bài gợi ý 3 cặp món và đồ uống tại quán, lý do mỗi cặp dựa trên vị chua, béo, cay.
+Bài kết hợp món và đồ uống :: Viết bài gợi ý 3 cặp món và đồ uống tại quán, lý do mỗi cặp dựa trên vị chua, béo, cay.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Bài báo tăng giá món :: Món [TÊN] tăng từ [GIÁ] lên [GIÁ] từ [NGÀY] vì [LÝ DO THẬT]. Viết bài 80 chữ rõ ràng, có món thay thế giá thấp hơn.
 Bài nhận đặt cỗ gia đình :: Viết bài nhận đặt mâm cỗ [SỐ] người gồm các món [DÁN], ghi thời gian đặt trước, cách giao, phần khách phải tự chuẩn bị.
 ## Kịch bản | TikTok | claude
 Âm thanh trong bếp 20 giây :: Viết kịch bản gần như không lời: tiếng thái, xèo, múc của {san_pham}. Mỗi cảnh 3 giây, một dòng chữ cuối có địa chỉ.
 Một suất từ lúc gọi tới lúc ăn :: Viết kịch bản 30 giây theo phiếu gọi {san_pham}: bếp nhận, nấu, bày, bưng ra. Có đồng hồ thời gian thật.
-Hỏi khách món nào ăn trước :: Viết kịch bản hỏi 3 khách đồng ý lên hình về thứ tự ăn trong mâm, câu hỏi mở, không gợi ý lời khen.
+Hỏi khách món nào ăn trước :: Viết kịch bản hỏi 3 khách đồng ý lên hình về thứ tự ăn trong mâm, câu hỏi mở, không gợi ý lời khen.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Bí quyết nhỏ khách làm được ở nhà :: Viết kịch bản 30 giây chia sẻ một mẹo bếp [GHI], không tiết lộ công thức riêng, nói lý do mẹo có tác dụng.
-Chuẩn bị quán lúc 5 giờ sáng :: Viết kịch bản 25 giây ghi lại việc mở quán, mỗi cảnh một việc, lời kể của người làm, không nhạc quá to.
+Chuẩn bị quán lúc 5 giờ sáng :: Viết kịch bản 25 giây ghi lại việc mở quán, mỗi cảnh một việc, lời kể của người làm, không nhạc quá to.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 So hai cách ăn một món :: Viết kịch bản 25 giây ăn {san_pham} kiểu [A] và [B], tả khác biệt vị, để người xem chọn trong bình luận.
 Món bán hết sớm vì sao :: Viết kịch bản 20 giây nói lý do quán chỉ nấu [SỐ] suất mỗi ngày, cách đặt trước, không tạo khan hiếm giả.
-Thử thách nhân viên đoán vị :: Viết kịch bản vui 30 giây nhân viên nhắm mắt đoán nguyên liệu trong nước chấm, an toàn với người dị ứng.
-Rửa và sơ chế rau :: Viết kịch bản 20 giây cho xem quy trình rửa rau thật của quán, chỉ nói bước đang làm, không tự gắn chứng nhận.
+Thử thách nhân viên đoán vị :: Viết kịch bản vui 30 giây nhân viên nhắm mắt đoán nguyên liệu trong nước chấm, an toàn với người dị ứng.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
+Rửa và sơ chế rau :: Viết kịch bản 20 giây cho xem quy trình rửa rau thật của quán, chỉ nói bước đang làm, không tự gắn chứng nhận.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 ## Livestream | TikTok, Facebook
 Live nấu ăn và nhận đơn :: Lập kịch bản 45 phút live nấu {san_pham}, xen kẽ hỏi đáp, thông báo số suất còn và khu vực giao mỗi 10 phút.
-Live giới thiệu thực đơn tuần :: Viết khung 20 phút đi qua 7 món tuần tới, mỗi món 2 phút, có câu hỏi để khách bình chọn món thứ tám.
+Live giới thiệu thực đơn tuần :: Viết khung 20 phút đi qua 7 món tuần tới, mỗi món 2 phút, có câu hỏi để khách bình chọn món thứ tám.\n\n@SP Chỉ nhắc món này ở chỗ hợp chủ đề.
 Câu trả lời khi bị hỏi vệ sinh :: Viết 4 câu trả lời trực tiếp về vệ sinh bếp dựa trên việc quán làm thật [DÁN], mời khách xem bếp nếu được phép.
 ## SEO sản phẩm | Google Maps
 Mô tả quán trên bản đồ :: Viết mô tả 600 ký tự cho quán: món chính {san_pham}, khu vực, chỗ để xe, giờ mở, phù hợp nhóm nào. Không nhồi từ khóa.
@@ -37,32 +37,32 @@ Trả lời đánh giá khen món cụ thể :: Khách khen [MÓN]. Viết lời
 Trả lời đánh giá chê phục vụ :: Viết phản hồi 60 chữ nhận lỗi [GHI], nêu việc đã sửa, mời liên hệ riêng, không tranh cãi công khai.
 Tên món trên ứng dụng giao đồ ăn :: Viết 8 cách đặt tên cho {san_pham} gồm thành phần chính, khẩu phần, mức cay; dưới 45 ký tự.
 Mô tả món 160 ký tự :: Viết mô tả cho [5 MÓN], mỗi món nêu vị chủ đạo, thành phần dễ gây dị ứng, khẩu phần.
-Hỏi đáp trên trang quán :: Viết 8 câu hỏi đáp: chỗ để xe, đặt bàn, trẻ em, món chay, thanh toán, đông giờ nào, mang bánh kem, xuất hóa đơn.
+Hỏi đáp trên trang quán :: Viết 8 câu hỏi đáp: chỗ để xe, đặt bàn, trẻ em, món chay, thanh toán, đông giờ nào, mang bánh kem, xuất hóa đơn.\n\nTôi bán {san_pham}. Chính sách và thông tin thật: [GHI].
 ## Chăm sóc khách hàng | Tin nhắn
-Xác nhận đặt bàn :: Viết tin xác nhận gồm ngày, giờ, số người, tên, giữ bàn bao lâu, chỗ để xe. Dưới 45 chữ, kèm cách hủy.
+Xác nhận đặt bàn :: Viết tin xác nhận gồm ngày, giờ, số người, tên, giữ bàn bao lâu, chỗ để xe. Dưới 45 chữ, kèm cách hủy.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 Bàn đã kín giờ khách muốn :: Viết tin từ chối khung [GIỜ], đưa hai giờ còn trống và lựa chọn mang về, giọng tiếc nhưng gọn.
-Khách báo dị ứng thực phẩm :: Viết tin hỏi rõ thành phần cần tránh, nói thật nguy cơ nhiễm chéo trong bếp, chỉ xác nhận sau khi bếp trả lời.
+Khách báo dị ứng thực phẩm :: Viết tin hỏi rõ thành phần cần tránh, nói thật nguy cơ nhiễm chéo trong bếp, chỉ xác nhận sau khi bếp trả lời.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 Đơn giao bị đổ :: Viết tin xin ảnh, xin lỗi, đưa hai cách xử lý theo quy định quán [DÁN], hỏi khách còn kịp chờ suất mới không.
 Món thiếu trong đơn mang về :: Viết phản hồi nhận lỗi thiếu [MÓN], đề nghị giao bù hoặc hoàn tiền phần đó, nêu thời gian cụ thể.
 Khách đợi quá lâu tại bàn :: Viết 3 câu nói trực tiếp cho nhân viên khi khách chờ quá [SỐ] phút: báo thật, giờ dự kiến, lựa chọn đổi món.
-Nhắc khách trước giờ đặt bàn :: Viết tin nhắc trước 3 giờ, hỏi có đổi số người không, dưới 30 chữ, không chèn quảng cáo.
-Cảm ơn sau tiệc nhóm :: Viết tin gửi người đặt tiệc hôm sau: cảm ơn, hỏi một điều cần cải thiện, không xin đánh giá năm sao.
-Khách hỏi món ít dầu :: Viết câu trả lời gợi ý 3 món theo cách nấu thật của quán, không khẳng định lợi ích sức khỏe.
-Khách nói món mặn hơn lần trước :: Viết phản hồi cảm ơn, hỏi ngày và món, báo bếp kiểm công thức, đề xuất cách bù hợp lý.
+Nhắc khách trước giờ đặt bàn :: Viết tin nhắc trước 3 giờ, hỏi có đổi số người không, dưới 30 chữ, không chèn quảng cáo.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Cảm ơn sau tiệc nhóm :: Viết tin gửi người đặt tiệc hôm sau: cảm ơn, hỏi một điều cần cải thiện, không xin đánh giá năm sao.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Khách hỏi món ít dầu :: Viết câu trả lời gợi ý 3 món theo cách nấu thật của quán, không khẳng định lợi ích sức khỏe.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
+Khách nói món mặn hơn lần trước :: Viết phản hồi cảm ơn, hỏi ngày và món, báo bếp kiểm công thức, đề xuất cách bù hợp lý.\n\nTôi bán {san_pham}. Tình huống cụ thể: [GHI].
 ## Nghiên cứu đối thủ | Mọi kênh
 So thực đơn quanh khu vực :: Từ thực đơn công khai của 5 quán [DÁN], so số món, khoảng giá, món trùng, món chưa ai làm tốt trong bán kính [SỐ] km.
 Đọc đánh giá của quán lân cận :: Nhóm điều khách khen và chê từ ghi chú [DÁN]: món, giá, chờ, chỗ ngồi, vệ sinh. Rút 5 việc quán nên giữ hoặc sửa.
-Quan sát giờ đông :: Lập phiếu ghi số khách của khu vực theo khung 30 phút trong một tuần, cách đếm và cách dùng số để chọn giờ khuyến mãi.
+Quan sát giờ đông :: Lập phiếu ghi số khách của khu vực theo khung 30 phút trong một tuần, cách đếm và cách dùng số để chọn giờ khuyến mãi.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
 ## Tạo ảnh và video | Mọi kênh
 Ảnh món dưới ánh sáng cửa sổ :: Hướng dẫn chụp {san_pham} trong 5 phút trước khi nguội: vị trí bàn, góc 45 độ, khăn, đũa, giữ màu thật.
 Ảnh thực đơn treo tường :: Lên bố cục thực đơn khổ [CỠ] cho [SỐ] món, chia nhóm, giá thẳng cột, 3 món chính nổi bật, chữ đọc được từ 2 mét.
 Đổi nền ảnh món :: Dùng ảnh {san_pham} đính kèm, đổi nền thành {boi_canh}. Không tăng khẩu phần, không thêm topping không có thật.
 Video hơi nóng bốc lên :: Viết 5 cảnh quay cận {san_pham} lúc vừa ra bếp, đặt nguồn sáng phía sau để thấy hơi nóng, mỗi cảnh 3 giây.
-Bảng hiệu món hôm nay :: Thiết kế nội dung bảng phấn trước cửa: tối đa 3 dòng, tên món, giá, một câu vui phù hợp thời tiết.
+Bảng hiệu món hôm nay :: Thiết kế nội dung bảng phấn trước cửa: tối đa 3 dòng, tên món, giá, một câu vui phù hợp thời tiết.\n\nMón chính: {san_pham}. Phải giữ đúng như thật: {giu_nguyen}.
 ## Lập kế hoạch kinh doanh | Mọi kênh
 Rút gọn thực đơn :: Từ số bán và lãi 60 ngày [DÁN], chia món thành giữ, sửa, bỏ. Tính nguyên liệu dùng chung, đề xuất thực đơn tối đa [SỐ] món.
 Chuẩn bị ngày lễ đông khách :: Lập kế hoạch 7 ngày trước [NGÀY LỄ]: nguyên liệu, ca làm, thực đơn rút gọn, bàn đặt trước, tình huống quá tải.
-Thêm dịch vụ giao tận nơi :: Phân tích việc tự giao so với ứng dụng: phí, bán kính, thời gian, hộp, người. Kế hoạch thử 14 ngày.
+Thêm dịch vụ giao tận nơi :: Phân tích việc tự giao so với ứng dụng: phí, bán kính, thời gian, hộp, người. Kế hoạch thử 14 ngày.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].
 Tăng khách giờ vắng :: Khung [GIỜ] chỉ có [SỐ] khách. Đề xuất 5 cách thử, chi phí thấp, đo từng cách, không giảm giá toàn thực đơn.
 Mở quầy nhỏ thử nghiệm :: Lập kế hoạch thử quầy bán {san_pham} trong 10 ngày: địa điểm, vốn, giấy tờ cần hỏi, suất mỗi ngày, tiêu chí dừng.
 ## Phân tích chi phí | Mọi kênh
@@ -72,7 +72,7 @@ Lãi của món mang về và ăn tại chỗ :: So lãi {san_pham} theo hai cá
 Chi phí một bàn tiệc :: Tính chi phí tiệc [SỐ] người gồm món, nhân công thêm, trang trí, hư hao, từ đó ra mức giá tối thiểu mỗi khách.
 Ảnh hưởng khi thịt tăng giá :: Thịt tăng [SỐ %]. Tính lại giá vốn các món [DÁN], xếp món bị ảnh hưởng nhiều, đưa 3 cách xử lý.
 ## Tự động hóa | Mọi kênh
-Bảng đi chợ tự tính :: Viết công thức nhân định lượng từng món với số suất dự kiến ngày mai để ra danh sách mua theo kg.
+Bảng đi chợ tự tính :: Viết công thức nhân định lượng từng món với số suất dự kiến ngày mai để ra danh sách mua theo kg.\n\nCác món và định lượng mỗi suất: [GHI].
 Phiếu kiểm vệ sinh hằng ngày :: Thiết kế biểu mẫu 8 ô kiểm bếp, có người ký, giờ, ảnh khi cần, cảnh báo nếu bỏ sót hai ngày.
 Lịch chia ca theo giờ đông :: Từ số khách mỗi giờ [DÁN] và giờ rảnh của nhân viên, xếp ca tuần, tôn trọng giờ nghỉ, chỉ ra khung thiếu người.
-Bảng theo dõi bàn đặt trước :: Thiết kế bảng đặt bàn gồm giờ, số người, bàn, ghi chú, trạng thái; cảnh báo khi trùng bàn trong 90 phút.
+Bảng theo dõi bàn đặt trước :: Thiết kế bảng đặt bàn gồm giờ, số người, bàn, ghi chú, trạng thái; cảnh báo khi trùng bàn trong 90 phút.\n\nTôi bán {san_pham} qua {kenh}. Quy mô hiện tại: [SỐ NGƯỜI LÀM, SỐ ĐƠN MỖI NGÀY].

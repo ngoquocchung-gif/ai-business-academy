@@ -92,6 +92,11 @@ class CoreTest {
         val all = json.decodeFromString(PromptPack.serializer(), File(dir, "prompts_pro.json").readText()).prompts
         for (n in industries) for (p in all) assertFalse(p.id, Regex("(?<!\\.)\\.\\.(?!\\.)").containsMatchIn(PromptEngine.fill(p.template, PromptEngine.vars(Profile(industry = n.id), n))))
     }
+    @Test fun `thong tin san pham khong chen giua cau`() {
+        val all = json.decodeFromString(PromptPack.serializer(), File(dir, "prompts_pro.json").readText()).prompts.filter { !it.id.startsWith("b_") }
+        for (p in all) assertFalse(p.id, "Sản phẩm: {san_pham}" in p.template.substringBefore("\n\n"))
+        assertTrue(AiTools.makesImage(all.first { it.id == "chung_4_039" }.template)); assertTrue(AiTools.makesImage(all.first { it.id == "chung_4_042" }.template))
+    }
     @Test fun `tich roi bo tich khong tinh la ngay hoc`() { assertFalse(Habit.active(0, 0)); assertTrue(Habit.active(1, 0)); assertTrue(Habit.active(0, 10)) }
     @Test fun `chuoi ngay hoc`() {
         assertEquals(3, Habit.streak(listOf(8, 9, 10), 10)); assertEquals(2, Habit.streak(listOf(8, 9), 10)); assertEquals(0, Habit.streak(listOf(7, 8), 10))

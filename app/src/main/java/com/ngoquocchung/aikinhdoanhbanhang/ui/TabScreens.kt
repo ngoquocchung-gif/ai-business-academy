@@ -292,6 +292,7 @@ fun PromptDetail(u: Ui, id: String, go: Go, back: () -> Unit) {
         if (p == null) { T("Mẫu này cần gói PRO.", Modifier.padding(20.dp)); return@Column }
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(12.dp)) {
             PromptPaper(PromptEngine.pieces(p.template, u.vars))
+            if ("[" in p.template) T("Phần trong ngoặc vuông, bạn điền trước khi gửi.", style = type.bodySmall, color = hue.muted)
             if ("{gia}" in p.template && u.profile.product.isNotBlank() && u.profile.price.isBlank() || "{uu_diem}" in p.template && u.profile.product.isNotBlank() && u.profile.advantage.isBlank()) Second("Điền giá và ưu điểm của bạn") { go("builder") }
         }
         Foot { PromptButtons(u.fill(p.template), AiTools.suggest(p.template, p.tool)) }
