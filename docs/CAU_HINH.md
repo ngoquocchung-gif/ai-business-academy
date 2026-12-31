@@ -29,7 +29,7 @@ Mỗi người dùng tự dán API key Gemini của họ (mục Cá nhân, Gemin
 
 Trước khi phát hành bản có Gemini: sửa trang chính sách quyền riêng tư trên web cho khớp mục "Gemini trong app" ở màn hình Quyền riêng tư, và khai lại phần An toàn dữ liệu trên Play Console (nội dung người dùng tự gửi tới Google).
 
-Danh sách bản Gemini nằm ở `core/Gemini.kt`, mục `models`. Google gỡ bản nào thì app tự sang bản kế.
+Danh sách bản Gemini nằm ở `core/Gemini.kt`, mục `models`: chỉ gồm bản có lượt miễn phí, mới nhất đứng trước. Hết lượt thì app lùi xuống bản kế, hết lượt trong ngày thì hôm sau tự quay lại bản mới. Bản Flash mới Google ra sau này app tự thấy; dòng tên khác (như Helium) thì cần thêm vào danh sách.
 
 ### Xưởng video (PRO)
 Google Flow không có API chính thức, nên app không tự gửi prompt vào Flow hay tự tải video từ Flow được: app chép prompt, mở Flow, người dùng tải xuống trong Flow. Không dùng các dịch vụ API Flow không chính thức, vì chúng cần tài khoản Google của người dùng và có thể hỏng bất cứ lúc nào.

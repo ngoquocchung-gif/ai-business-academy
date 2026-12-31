@@ -98,7 +98,7 @@ class CoreTest {
         assertTrue(AiTools.makesImage(all.first { it.id == "chung_4_039" }.template)); assertTrue(AiTools.makesImage(all.first { it.id == "chung_4_042" }.template))
     }
     /** Máy chủ giả: trả lần lượt từng câu trong [replies], ghi lại yêu cầu nhận được. */
-    private fun fake(vararg replies: Pair<Int, String>, test: (Gemini, List<String>) -> Unit) {
+    private fun fake(vararg replies: Pair<Int, String>, discover: Boolean = false, test: (Gemini, List<String>) -> Unit) {
         val seen = java.util.Collections.synchronizedList(mutableListOf<String>())
         java.net.ServerSocket(0, 50, java.net.InetAddress.getByName("127.0.0.1")).use { server ->
             Thread {
@@ -113,7 +113,7 @@ class CoreTest {
                     }
                 }
             }.start()
-            test(Gemini("http://127.0.0.1:${server.localPort}", 1), seen)
+            test(Gemini("http://127.0.0.1:${server.localPort}", 1, discover), seen)
         }
     }
     private fun ok(text: String, end: String = "STOP") = 200 to """{"candidates":[{"content":{"parts":[{"text":"nghĩ thầm","thought":true},{"text":"$text"}]},"finishReason":"$end"}]}"""
@@ -128,9 +128,21 @@ class CoreTest {
         // Lần sau dùng ngay bản vừa chạy được.
         g.ask("k", listOf(Turn(true, "a"))); assertTrue(seen[3], Gemini.models[2] in seen[3])
     }
+    @Test fun `uu tien ban moi nhat con mien phi roi lui dan`() {
+        assertEquals(Gemini.models, Gemini.order(emptySet()))
+        val seen = setOf("gemini-5-flash", "gemini-5-flash-lite", "gemini-4-argon", "gemini-5-pro", "gemini-3.7-flash", "gemini-3.8-flash", "gemini-3.1-flash-lite", "gemini-5-flash-image")
+        assertEquals(listOf("gemini-5-flash", "gemini-5-flash-lite", "gemini-3.8-flash", "gemini-3.1-flash-lite"), Gemini.order(seen))
+        val noon = java.time.ZonedDateTime.of(2026, 12, 31, 22, 0, 0, 0, java.time.ZoneId.of("America/Los_Angeles")).toInstant().toEpochMilli()
+        assertEquals(2 * 3_600_000L, Gemini.restFor(429, "quotaId: GenerateRequestsPerDayPerProjectPerModel-FreeTier", noon))
+        assertEquals(30_000L, Gemini.restFor(429, "Please retry in 30s.", noon)); assertEquals(86_400_000L, Gemini.restFor(429, "limit: 0, model", noon))
+        fake(200 to """{"models":[{"name":"models/gemini-3.8-flash"},{"name":"models/gemini-3.6-flash"}]}""", 429 to "PerDay", ok("a"), ok("b"), discover = true) { g, got ->
+            g.ask("k", listOf(Turn(true, "x"))); assertEquals("gemini-3.6-flash", g.used); g.ask("k", listOf(Turn(true, "x")))
+            assertTrue(got[1], "gemini-3.8-flash:" in got[1]); assertTrue(got[3], "gemini-3.6-flash:" in got[3])
+        }
+    }
     @Test fun `gemini bao dung loai loi`() {
         fake(400 to "API_KEY_INVALID") { g, _ -> fails(AiError.KEY) { g.ask("k", listOf(Turn(true, "a"))) } }
-        fake(429 to "", 503 to "", 429 to "", 404 to "") { g, _ -> fails(AiError.QUOTA) { g.ask("k", listOf(Turn(true, "a"))) } }
+        fake(429 to "", 503 to "", 429 to "", 404 to "", 429 to "", 429 to "") { g, _ -> fails(AiError.QUOTA) { g.ask("k", listOf(Turn(true, "a"))) } }
         fake(200 to """{"promptFeedback":{"blockReason":"SAFETY"}}""") { g, _ -> fails(AiError.BLOCKED) { g.ask("k", listOf(Turn(true, "a"))) } }
         fake(200 to "hỏng") { g, _ -> fails(AiError.OTHER) { g.ask("k", listOf(Turn(true, "a"))) } }
         fake(200 to "{}") { g, _ -> assertNull(g.check("k")) }; fake(403 to "") { g, _ -> assertEquals(AiError.KEY, g.check("k")) }

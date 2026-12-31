@@ -22,7 +22,7 @@ data class Turn(val mine: Boolean, val text: String)
 
 enum class AiError(val text: String) {
     KEY("API key không dùng được. Hãy kiểm tra hoặc dán key khác."),
-    QUOTA("Key của bạn đã hết lượt dùng lúc này. Chờ một lát rồi thử lại, hoặc xem hạn mức trong Google AI Studio."),
+    QUOTA("Mọi bản Gemini miễn phí của key này đều hết lượt lúc này. Chờ một lát rồi thử lại. Nếu hết lượt trong ngày, Google cấp lại vào khoảng 2 đến 3 giờ chiều giờ Việt Nam."),
     BUSY("Gemini đang quá tải. Chờ một phút rồi thử lại."),
     NETWORK("Không kết nối được tới Gemini. Kiểm tra mạng rồi thử lại."),
     BLOCKED("Gemini không trả lời nội dung này. Thử viết lại yêu cầu cho rõ và nhẹ hơn."),
@@ -36,13 +36,37 @@ class AiException(val error: AiError) : Exception(error.text)
 data class Reply(val text: String, val cut: Boolean)
 
 /** Gọi thẳng Gemini bằng key của chính người dùng, không qua máy chủ nào của app. */
-class Gemini(private val root: String = "https://generativelanguage.googleapis.com/v1beta", private val pause: Long = 5_000) {
+class Gemini(private val root: String = "https://generativelanguage.googleapis.com/v1beta", private val pause: Long = 5_000, private val discover: Boolean = true) {
     private val base = "$root/models"
     companion object {
         val videoModels = listOf("gemini-omni-1.2-flash", "gemini-omni-1.1-flash")
         private const val VIDEO_WAIT = 12 * 60_000L
-        /** Thử lần lượt. Bản nào hết lượt, quá tải hoặc bị Google gỡ thì sang bản kế. */
-        val models = listOf("gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite")
+        /**
+         * Các bản có lượt miễn phí, mới nhất đứng trước (đối chiếu 31/12/2026). Bản nào hết lượt miễn phí, quá tải hoặc bị Google gỡ thì lùi xuống bản kế.
+         * Không thêm bản chỉ có trả phí (Argon, Neon, Carbon, Pro): key đã bật thanh toán sẽ bị tính tiền cao mà người dùng không biết.
+         */
+        val models = listOf("gemini-helium", "gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite")
+        private val flash = Regex("gemini-(\\d+)(?:\\.(\\d+))?-flash(-lite)?")
+        private fun rank(id: String) = flash.matchEntire(id)?.destructured?.let { (a, b, lite) -> a.toInt() * 1000 + (b.toIntOrNull() ?: 0) * 10 + if (lite.isEmpty()) 1 else 0 }
+
+        /** Ghép danh sách sẵn có với các bản Flash mới hơn mà Google vừa ra (dòng Flash luôn có lượt miễn phí), bỏ bản key này không thấy. */
+        fun order(seen: Set<String>): List<String> {
+            if (seen.isEmpty()) return models
+            val newest = models.mapNotNull { rank(it) }.max()
+            val fresh = seen.filter { id -> id !in models && (rank(id) ?: 0) > newest }.sortedByDescending { rank(it) }
+            return (fresh + models.filter { it in seen }).ifEmpty { models }
+        }
+
+        /** Nghỉ bản này bao lâu (mili giây) sau khi Google báo lỗi. Hết lượt trong ngày thì chờ tới nửa đêm giờ Thái Bình Dương, lúc Google cấp lượt mới. */
+        fun restFor(code: Int, text: String, now: Long): Long = when {
+            code == 404 || Regex("limit: 0\\b").containsMatchIn(text) -> 86_400_000L
+            code == 429 && "PerDay" in text -> {
+                val zone = java.time.ZoneId.of("America/Los_Angeles"); val t = java.time.Instant.ofEpochMilli(now).atZone(zone)
+                t.toLocalDate().plusDays(1).atStartOfDay(zone).toInstant().toEpochMilli() - now
+            }
+            code == 429 -> ((Regex("retry in ([0-9.]+)\\s*s|retryDelay\"\\s*:\\s*\"([0-9.]+)s").find(text)?.groupValues?.drop(1)?.firstOrNull { it.isNotEmpty() }?.toDoubleOrNull() ?: 60.0) * 1000).toLong().coerceIn(15_000, 600_000)
+            else -> 120_000L
+        }
         private const val RULES = "Bạn giúp người bán hàng nhỏ ở Việt Nam. Trả lời bằng tiếng Việt trừ khi được yêu cầu ngôn ngữ khác. " +
             "Viết chữ thường để dán thẳng lên Facebook, Zalo: không dùng ký hiệu markdown như ** hay #, cần bảng thì trình bày thành từng dòng. " +
             "Không bịa số liệu, thiếu thông tin thì hỏi lại. Còn chỗ trong ngoặc vuông chưa điền thì hỏi người dùng trước."
@@ -75,7 +99,8 @@ class Gemini(private val root: String = "https://generativelanguage.googleapis.c
 
         fun readPrompts(text: String): List<VideoPrompt> {
             val list = json.parseToJsonElement(text.trim().removePrefix("```json").removePrefix("```").removeSuffix("```")) as? JsonArray ?: throw AiException(AiError.OTHER)
-            return list.filterIsInstance<JsonObject>().map { o -> fun f(k: String) = (o[k] as? JsonPrimitive)?.contentOrNull.orEmpty().trim(); VideoPrompt(f("name"), f("prompt"), f("meaning"), f("tip")) }
+            fun part(o: JsonObject, k: String) = (o[k] as? JsonPrimitive)?.contentOrNull.orEmpty().trim()
+            return list.filterIsInstance<JsonObject>().map { VideoPrompt(part(it, "name"), part(it, "prompt"), part(it, "meaning"), part(it, "tip")) }
                 .filter { it.prompt.isNotEmpty() }.ifEmpty { throw AiException(AiError.OTHER) }
         }
 
@@ -118,7 +143,26 @@ class Gemini(private val root: String = "https://generativelanguage.googleapis.c
         }
     }
 
-    @Volatile private var good: String? = null
+    /** Bản vừa trả lời gần nhất, để cho người dùng biết. */
+    @Volatile var used: String = ""; private set
+    private val rest = java.util.concurrent.ConcurrentHashMap<String, Long>()
+    @Volatile private var list = models
+    @Volatile private var listAt = 0L
+    @Volatile private var lastKey = ""
+
+    private fun candidates(apiKey: String): List<String> {
+        val now = System.currentTimeMillis()
+        if (apiKey != lastKey) { lastKey = apiKey; rest.clear(); list = models; listAt = 0 }
+        if (discover && now - listAt > 12 * 3_600_000L) {
+            listAt = now
+            runCatching {
+                val (code, text) = call("$base?pageSize=1000", apiKey, null)
+                if (code == 200) list = order((obj(text)?.get("models") as? JsonArray).orEmpty().filterIsInstance<JsonObject>().mapNotNull { it.str("name")?.removePrefix("models/") }.toSet())
+            }
+        }
+        // Mọi bản đều đang nghỉ thì vẫn thử, để người dùng nhận đúng lý do từ Google.
+        return list.filter { (rest[it] ?: 0) <= now }.ifEmpty { list }
+    }
 
     /** Gọi trên luồng nền. Ném [AiException] khi mọi bản Gemini đều không trả lời. */
     fun ask(apiKey: String, turns: List<Turn>): Reply = run(apiKey, body(turns), true)
@@ -128,13 +172,14 @@ class Gemini(private val root: String = "https://generativelanguage.googleapis.c
 
     private fun run(apiKey: String, body: String, tidy: Boolean): Reply {
         var last = AiError.OTHER
-        for (m in listOfNotNull(good) + models.filter { it != good }) {
+        for (m in candidates(apiKey)) {
             val (code, text) = call("$base/$m:generateContent", apiKey, body)
-            if (code == 200) { val r = try { read(text, tidy) } catch (e: IllegalArgumentException) { throw AiException(AiError.OTHER) }; good = m; return r }
+            if (code == 200) { val r = try { read(text, tidy) } catch (e: IllegalArgumentException) { throw AiException(AiError.OTHER) }; used = m; rest.remove(m); return r }
             val e = errorOf(code, text)
             // Bản không tồn tại (404) không che mất lý do thật của bản khác.
             if (code != 404) last = e
             if (e == AiError.KEY || e == AiError.REGION || code == 400) throw AiException(e)
+            rest[m] = System.currentTimeMillis().let { it + restFor(code, text, it) }
         }
         throw AiException(last)
     }

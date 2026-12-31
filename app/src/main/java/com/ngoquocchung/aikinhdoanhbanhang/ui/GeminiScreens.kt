@@ -74,7 +74,7 @@ fun KeyScreen(vm: MainViewModel, back: () -> Unit) {
             Card {
                 T("Cần biết", style = type.titleMedium)
                 T("Câu lệnh bạn gửi đi thẳng tới Google bằng key của bạn, không qua máy chủ của app. Với key miễn phí, Google có thể dùng nội dung đó để cải thiện sản phẩm và có người xem lại, nên đừng gửi tên, số điện thoại, địa chỉ của khách.", style = type.bodySmall, color = hue.muted)
-                T("Key miễn phí có giới hạn lượt. Nếu bạn bật thanh toán cho key, Google tính tiền trực tiếp với bạn, không nằm trong gói PRO.", style = type.bodySmall, color = hue.muted)
+                T("App luôn dùng bản Gemini mới nhất còn lượt miễn phí, hết lượt thì tự lùi xuống bản cũ hơn. Nếu bạn bật thanh toán cho key, Google tính tiền trực tiếp với bạn, không nằm trong gói PRO.", style = type.bodySmall, color = hue.muted)
             }
             if (key != null) Quiet("Xóa key khỏi máy") { vm.clearKey() }
         }
@@ -139,7 +139,7 @@ fun GeminiScreen(vm: MainViewModel, go: Go, back: () -> Unit) {
                         if (e == AiError.KEY) Second("Mở phần API key") { go("key") }
                         Second("Gửi lại") { if (key == null) go("key") else vm.retry() }
                     }
-                    if (!chat.busy && chat.error == null) T("AI có thể sai. Kiểm tra giá, thông tin sản phẩm trước khi đăng.", style = type.bodySmall, color = hue.muted)
+                    if (!chat.busy && chat.error == null) T("${if (chat.model.isEmpty()) "" else "Bản ${chat.model}. "}AI có thể sai. Kiểm tra giá, thông tin sản phẩm trước khi đăng.", style = type.bodySmall, color = hue.muted)
                 }
             }
         }

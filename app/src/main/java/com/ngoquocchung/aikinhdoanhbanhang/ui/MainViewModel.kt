@@ -76,7 +76,7 @@ data class Ui(
 /** Cuộc trò chuyện với Gemini. Chỉ giữ trong lúc app mở; muốn giữ lâu thì lưu vào nhật ký. */
 data class GeminiChat(
     val id: Long = 0, val title: String = "", val lessonId: String = "", val draft: String = "", val turns: List<Turn> = emptyList(),
-    val busy: Boolean = false, val error: AiError? = null, val cut: Boolean = false,
+    val busy: Boolean = false, val error: AiError? = null, val cut: Boolean = false, val model: String = "",
 )
 /** Xưởng video. [madeSeconds], [madeRatio], [madeCast] là lựa chọn lúc viết loạt prompt đang hiện. */
 data class Studio(
@@ -204,7 +204,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             val r = withContext(Dispatchers.IO) { runCatching { box.gemini.ask(key, now.turns) } }
             _chat.update { c ->
                 if (c.id != now.id) c
-                else r.fold({ c.copy(turns = c.turns + Turn(false, it.text), busy = false, cut = it.cut) }, { c.copy(busy = false, error = (it as? AiException)?.error ?: AiError.OTHER) })
+                else r.fold({ c.copy(turns = c.turns + Turn(false, it.text), busy = false, cut = it.cut, model = box.gemini.used) }, { c.copy(busy = false, error = (it as? AiException)?.error ?: AiError.OTHER) })
             }
         }
     }
