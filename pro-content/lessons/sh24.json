@@ -1,6 +1,6 @@
 {
  "id": "sh24",
- "version": 1,
+ "version": 2,
  "courseId": "shopee",
  "order": 24,
  "title": "Giảm tỷ lệ hủy đơn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Phân loại lý do hủy trong 30 ngày.",
     "Đo thời gian từ đặt đến giao cho bên vận chuyển.",
-    "Sửa một nguyên nhân."
+    "Sửa một nguyên nhân.",
+    "So tỷ lệ hủy theo giờ đặt. Thường có một khung giờ gây ra phần lớn vấn đề."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Phân tích đơn hủy 30 ngày: [LÝ DO, GIỜ ĐẶT, GIỜ XỬ LÝ, PHÂN LOẠI]. Chia: khách đổi ý, chờ lâu, đặt nhầm, hết hàng, giá hoặc phí. Tính tỷ lệ từng loại. Với lý do shop kiểm soát được, đề xuất việc làm trong 7 ngày và số đo. Viết tin xác nhận đơn dưới 35 chữ giúp phát hiện đặt nhầm sớm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "40 đơn hủy: chờ lâu 17, đặt nhầm loại 11, đổi ý 9, khác 3. Đơn chờ lâu đều đặt sau 18 giờ, sáng hôm sau mới xử lý. Việc 7 ngày: gói đơn tối lúc 8 giờ sáng. Tin xác nhận: “Mình đặt loại 1,2L ba ngăn đúng không ạ?”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đổ hết cho khách “bom hàng”. Cách sửa: tách lý do shop kiểm soát được.",
+    "Hỏi lý do hủy kiểu trách móc. Cách sửa: hỏi nhẹ, đưa vài lựa chọn."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Ngăn nhầm từ lúc chọn."
     },
     {
-     "text": "Từ chối hủy",
+     "text": "Từ chối cho hủy để khách phải nhận hàng rồi đổi lại sau",
      "ok": false,
      "why": "Đơn sẽ thành hàng hoàn."
     },

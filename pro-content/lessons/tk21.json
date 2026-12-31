@@ -1,6 +1,6 @@
 {
  "id": "tk21",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 21,
  "title": "Đọc số liệu video TikTok",
@@ -23,7 +23,8 @@
    "bullets": [
     "Xem giữ chân, xem hết, bấm sản phẩm, đơn.",
     "Tìm bước rơi mạnh nhất.",
-    "Chỉ sửa bước đó."
+    "Chỉ sửa bước đó.",
+    "Tạo bảng năm cột và điền mỗi tối Chủ nhật. Một tháng sau bạn sẽ thấy phần nào mình hay yếu."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Số liệu 10 video: [XEM, GIỮ 3 GIÂY %, XEM HẾT %, BẤM SẢN PHẨM, ĐƠN]. Chẩn đoán từng video yếu ở phần nào: mở, giữa, lời mời, trang sản phẩm. Ghi lý do dựa trên số. Chọn 2 video để làm lại, chỉ sửa một phần. Nêu trường hợp số quá nhỏ chưa nên kết luận. Trình bày bảng dễ đọc.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Video 3: giữ 3 giây 68%, xem hết 41%, bấm sản phẩm 0,3%. Yếu ở lời mời. Sửa câu chuyển, giữ nguyên phần đầu, bấm lên 1,1%. Video 7 mới 90 lượt xem: chưa kết luận.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Thấy ít đơn là quay lại toàn bộ. Cách sửa: tìm bước rơi trước.",
+    "So với kênh khác. Cách sửa: so với trung bình 10 video của mình."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Video đã làm xong việc của nó."
     },
     {
-     "text": "Ba giây đầu video",
+     "text": "Ba giây đầu của video, vì đây là phần quan trọng nhất mọi video",
      "ok": false,
      "why": "Phần này đang tốt."
     },

@@ -1,5 +1,5 @@
 ## 1
-Q: Giới thiệu mới: “Giày bệt cho người đứng cả ngày. Từ 320.000đ. Trả lời 8–21 giờ.” (59 ký tự). Bài ghim: “Lần đầu mua, đo chân thế nào?” Người lạ trả lời đúng 5 câu sau 10 giây.
+Q: Giới thiệu mới: “Giày bệt cho người đứng cả ngày. Từ 320.000đ. Trả lời 8–21 giờ.” (63 ký tự). Bài ghim: “Lần đầu mua, đo chân thế nào?” Người lạ trả lời đúng 5 câu sau 10 giây.
 L: Phần giới thiệu là câu châm ngôn => ghi bán gì, cho ai, giá từ bao nhiêu. // Giờ trả lời ghi 24/7 => ghi giờ thật.
 B: Xem trang bằng điện thoại ở chế độ khách, vì bố cục khác với màn hình quản trị của bạn.
 S: 1|Bài có nhiều lượt thích nhất để khách thấy shop được yêu mến
@@ -44,7 +44,7 @@ L: Nhìn “giá mỗi tin nhắn” rồi mừng => tính giá mỗi đơn th�
 B: Đặt giới hạn tổng ngay trong cài đặt, đừng chỉ nhớ trong đầu. Xem lại mỗi sáng một lần.
 S: 1|Tăng gấp đôi ngân sách, vì tin nhắn đang rẻ thì nên tận dụng
 ## 10
-Q: “Đây là tin tự động. Shop nghỉ tới 8 giờ sáng. Mình chọn: 1 hỏi giá, 2 tư vấn cỡ, 3 đơn đã đặt. Cần gấp thì nhắn GẤP, shop gọi lại sớm nhất.” 36 chữ, có lối gặp người thật.
+Q: “Đây là tin tự động. Shop nghỉ tới 8 giờ sáng. Mình chọn: 1 hỏi giá, 2 tư vấn cỡ, 3 đơn đã đặt. Cần gấp thì nhắn GẤP, shop gọi lại sớm nhất.” 34 chữ, có lối gặp người thật.
 L: Chọn 1 xong lại ra một bảng lựa chọn khác => trả lời thẳng, không bắt chọn tiếp. // Hết Tết vẫn còn tin nghỉ Tết => ghi ngày tắt vào lịch.
 B: Thử mỗi tháng một lần bằng tài khoản khác, bấm đủ từng lựa chọn.
 S: 1|Nên giả làm người thật để khách thấy thân thiện và dễ nói chuyện hơn

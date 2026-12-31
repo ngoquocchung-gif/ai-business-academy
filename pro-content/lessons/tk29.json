@@ -1,6 +1,6 @@
 {
  "id": "tk29",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 29,
  "title": "Viết tiêu đề giỏ hàng và tên ngắn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Để loại hàng ở đầu.",
     "Thêm một đặc điểm phân biệt.",
-    "Xem thử trên màn hình nhỏ."
+    "Xem thử trên màn hình nhỏ.",
+    "Chụp màn hình giỏ hàng trên điện thoại nhỏ, nhờ người khác chỉ đúng món bạn gọi tên."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Nồi điện mini 1,2L nấu mì” (25 ký tự). 20 ký tự đầu: “Nồi điện mini 1,2L n”, vẫn hiểu. Bản hai cỡ: “Nồi mini 1,2L 1 người”, “Nồi mini 2L 3 người”. Không còn nhầm cỡ.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Tên bắt đầu bằng mã hàng. Cách sửa: đưa loại hàng lên đầu.",
+    "Hai phiên bản khác nhau ở chữ cuối. Cách sửa: đặt điểm khác trong 20 ký tự đầu."
+   ]
+  },
+  {
    "type": "choice",
    "title": "20 ký tự đầu nên chứa gì?",
    "options": [
     {
-     "text": "Lời khen",
+     "text": "Một lời khen thật hấp dẫn để người xem chú ý tới món hàng",
      "ok": false,
      "why": "Không giúp nhận ra món."
     },

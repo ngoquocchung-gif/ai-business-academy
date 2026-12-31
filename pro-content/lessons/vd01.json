@@ -1,6 +1,6 @@
 {
  "id": "vd01",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 1,
  "title": "Lên ý tưởng video từ một câu hỏi của khách",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn câu hỏi có thể trả lời bằng hình.",
     "Viết câu trả lời trong một câu.",
-    "Nghĩ cảnh chứng minh câu trả lời."
+    "Nghĩ cảnh chứng minh câu trả lời.",
+    "Ghi lại 10 câu khách hỏi gần nhất, đánh dấu câu nào có thể trả lời bằng tay. Đó là lịch quay hai tuần."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "claude"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Câu hỏi: “Bình có rỉ khi để trong cặp không?” Trả lời: “Không, nếu vặn tới tiếng tách.” Cảnh chứng minh: đổ đầy nước, vặn, dốc ngược trên khăn giấy khô 10 giây. Tổng 18 giây, một góc máy.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Trả lời ba câu trong một video. Cách sửa: mỗi video một câu.",
+    "Nói nhiều mà không cho xem. Cách sửa: bắt buộc có một cảnh chứng minh."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Câu hỏi nào hợp làm video nhất?",
    "options": [
     {
-     "text": "“Shop mở cửa mấy giờ?”",
+     "text": "“Shop mở cửa tới mấy giờ và cuối tuần có làm việc không?”",
      "ok": false,
      "why": "Một dòng chữ là đủ."
     },

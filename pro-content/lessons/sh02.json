@@ -1,6 +1,6 @@
 {
  "id": "sh02",
- "version": 1,
+ "version": 2,
  "courseId": "shopee",
  "order": 2,
  "title": "Viết tên sản phẩm dễ tìm trên sàn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Gõ thử vào ô tìm kiếm của sàn, ghi gợi ý.",
     "Đặt loại hàng lên đầu.",
-    "Đối chiếu độ dài và quy định đặt tên."
+    "Đối chiếu độ dài và quy định đặt tên.",
+    "Tìm chính tên đó trên sàn. Kết quả ra toàn món khác loại thì khách cũng sẽ lạc."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết 6 tên sản phẩm trên sàn cho {san_pham}. Từ khách hay gõ tôi ghi được: [DÁN]. Đặc điểm thật: {uu_diem}. Giới hạn ký tự hiện hành: [SỐ]. Cấu trúc: loại hàng, đặc điểm, đối tượng hoặc dịp dùng, quy cách. Không lặp từ, không dùng thương hiệu khác. Cho biết 30 ký tự đầu của mỗi tên đã đủ hiểu chưa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Hộp cơm 3 ngăn giữ nhiệt 1,2 lít có túi cho người đi làm”. 30 ký tự đầu: “Hộp cơm 3 ngăn giữ nhiệt 1,2 l”, đủ hiểu. Đã bỏ “cao cấp, chính hãng, giá rẻ, hot”.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đặt tên theo cách gọi trong kho. Cách sửa: theo cách khách gõ.",
+    "Đổi tên mỗi ngày. Cách sửa: đợi ít nhất 14 ngày mới có số để so."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Bỏ ngay."
     },
     {
-     "text": "Giúp dễ tìm hơn",
+     "text": "Vẫn nên giữ, vì cụm từ đó giúp nhiều người tìm thấy sản phẩm hơn",
      "ok": false,
      "why": "Khách sẽ khiếu nại."
     }

@@ -1,6 +1,6 @@
 {
  "id": "vd06",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 6,
  "title": "Viết lời thoại vừa với số giây",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tự đo tốc độ: đọc 100 chữ mất bao nhiêu giây.",
     "Tính số chữ cho thời lượng cần.",
-    "Đọc to, bấm giờ, cắt câu dài."
+    "Đọc to, bấm giờ, cắt câu dài.",
+    "Ghi tốc độ đọc của bạn vào tờ thông tin shop, dán vào mọi yêu cầu viết lời thoại."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Tôi đọc 100 chữ hết [SỐ] giây. Viết lời thoại [SỐ] giây cho {san_pham} với ý chính: [GHI]. Trình bày phép tính số chữ tối đa, chừa 10% cho chỗ nghỉ. Mỗi câu dưới 12 chữ, mỗi câu một ý. Cuối cùng đếm số chữ từng câu và đánh dấu câu nên bỏ nếu còn dài.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Đọc 100 chữ hết 32 giây, tức khoảng 3,1 chữ mỗi giây. Video 20 giây trừ 10% nghỉ còn 18 giây, tối đa 56 chữ. Bản đầu 71 chữ, bỏ hai câu dẫn, còn 54 chữ, đọc thử 19 giây.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đo khi đọc thầm. Cách sửa: phải đọc thành tiếng như lúc quay.",
+    "Viết số bằng chữ số rồi đếm thiếu. Cách sửa: 289.000 đọc thành nhiều tiếng, hãy đếm theo cách đọc."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Đây là phần khách cần."
     },
     {
-     "text": "Tăng tốc giọng nói thật nhanh",
+     "text": "Giữ nguyên lời và tăng tốc giọng nói lên cho vừa với hình",
      "ok": false,
      "why": "Khó nghe."
     }

@@ -1,6 +1,6 @@
 {
  "id": "vd34",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 34,
  "title": "Quay sản phẩm có chuyển động đẹp",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn chuyển động cho thấy một thông tin.",
     "Làm chậm và đều tay.",
-    "Lặp ba lần để chọn."
+    "Lặp ba lần để chọn.",
+    "Hỏi: “Bỏ chuyển động này đi, khách mất thông tin gì?”. Không mất gì thì bỏ."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Bóp mép cốc silicone rồi thả, bật lại: độ mềm. Lật đáy: thấy chân chống trượt. Đặt cạnh lon nước: cỡ. Gõ nhẹ: âm thanh. Bốn chuyển động, 12 giây, không cần lời.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Xoay sản phẩm liên tục cho đẹp. Cách sửa: mỗi chuyển động phải trả lời một câu hỏi.",
+    "Tay run khi làm chậm. Cách sửa: tựa cổ tay lên mép bàn."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Xoay sản phẩm quá nhanh. Người xem mất gì?",
    "options": [
     {
-     "text": "Không mất gì vì trông năng động",
+     "text": "Không mất gì cả, vì xoay nhanh trông năng động và hiện đại hơn",
      "ok": false,
      "why": "Khách không thấy được hàng."
     },

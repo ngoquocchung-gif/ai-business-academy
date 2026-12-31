@@ -1,6 +1,6 @@
 {
  "id": "fz32",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 32,
  "title": "Mời khách giới thiệu bạn bè",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn quyền lợi bạn trả được lâu dài.",
     "Viết điều kiện trong ba câu.",
-    "Ghi sổ ai giới thiệu ai."
+    "Ghi sổ ai giới thiệu ai.",
+    "Chọn thời điểm mời: ngay sau khi khách nhắn khen. Đó là lúc họ thật lòng muốn giới thiệu."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Chị giới thiệu bạn mua lần đầu: cả hai được giảm 30.000đ. Tính khi đơn giao thành công. Không giới hạn số bạn.” Lãi mỗi đơn 90.000đ, 10 đơn tốn 600.000đ quyền lợi, vẫn lãi 300.000đ.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Khách quên báo ai giới thiệu. Cách sửa: hỏi một câu khi nhận đơn đầu.",
+    "Hứa rồi trả chậm. Cách sửa: trả trong ngày đơn giao xong."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Có nên thưởng cho người giới thiệu của người giới thiệu?",
    "options": [
     {
-     "text": "Nên, nếu số tiền nhỏ",
+     "text": "Nên làm, miễn là số tiền thưởng ở các tầng sau đủ nhỏ",
      "ok": false,
      "why": "Cách vận hành vẫn có vấn đề."
     },

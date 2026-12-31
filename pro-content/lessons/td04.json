@@ -1,6 +1,6 @@
 {
  "id": "td04",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 4,
  "title": "Viết công thức bảng tính bằng AI",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tả cột, dòng bắt đầu, kết quả mong muốn.",
     "Đưa vài dòng ví dụ kèm đáp án.",
-    "Thử với ô trống, số âm."
+    "Thử với ô trống, số âm.",
+    "Nhờ AI giải thích lại công thức bằng một câu. Bạn không hiểu câu đó thì chưa nên dùng."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Lãi từng dòng: =(D2−E2)*C2. Tổng theo món: =SUMIF(B:B,\"Áo\",F:F). Thử ba dòng: 2 áo lãi 30 nghìn mỗi cái, 1 mũ lãi 15, 3 áo lãi 30: tổng áo 150 nghìn, khớp tính tay. Ô trống được bỏ qua, không báo lỗi.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Công thức đúng nhưng báo lỗi dấu phẩy. Cách sửa: đổi sang dấu chấm phẩy theo cài đặt vùng.",
+    "Số nhập kèm chữ “đ”. Cách sửa: để số riêng, định dạng tiền trong bảng."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Công thức báo lỗi. Gửi gì cho AI?",
    "options": [
     {
-     "text": "“Không chạy”",
+     "text": "Câu “công thức này không chạy, sửa giúp mình nhanh với”",
      "ok": false,
      "why": "Không biết lỗi ở đâu."
     },

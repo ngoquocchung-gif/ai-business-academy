@@ -1,6 +1,6 @@
 {
  "id": "tk35",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 35,
  "title": "Quản lý nhiều sản phẩm trên kênh",
@@ -23,7 +23,8 @@
    "bullets": [
     "Xếp món theo lãi, tỷ lệ hoàn, độ dễ làm nội dung.",
     "Chọn một chủ lực, hai hỗ trợ.",
-    "Ẩn món hết hàng."
+    "Ẩn món hết hàng.",
+    "Đưa món chủ lực lên đầu giỏ hàng và vào video ghim trong suốt 30 ngày đó."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Danh sách món trên kênh: [TÊN, ĐƠN 30 NGÀY, LÃI, HOÀN %, SỐ VIDEO]. Chọn 1 món chủ lực, 2 món hỗ trợ cho 30 ngày tới, giải thích bằng số. Phân bổ 20 video cho 3 món. Chỉ ra món nên tạm ẩn và lý do. Nếu {san_pham} không phải lựa chọn tốt nhất thì nói thẳng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Nồi: 62 đơn, lãi 61.000, hoàn 3%. Đèn: 80 đơn, lãi 18.000, hoàn 14%. Chủ lực: nồi, 12 video. Hỗ trợ: muỗng, tô, mỗi món 4 video. Ẩn đèn tới khi sửa xong mô tả gây nhầm công suất.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chọn theo số đơn. Cách sửa: nhân số đơn với lãi, trừ hàng hoàn.",
+    "Tháng nào cũng đổi chủ lực. Cách sửa: giữ ít nhất 30 ngày để có số liệu."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Bán thêm sẽ thêm hàng hoàn."
     },
     {
-     "text": "Có, vì bán chạy",
+     "text": "Có, vì món bán chạy nhất thì nên được đẩy mạnh thêm nữa",
      "ok": false,
      "why": "Lãi có thể âm."
     }

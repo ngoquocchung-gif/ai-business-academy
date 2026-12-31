@@ -1,6 +1,6 @@
 {
  "id": "fz09",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 9,
  "title": "Chạy quảng cáo Facebook với ngân sách nhỏ",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tính số tiền tối đa chịu được cho một đơn.",
     "Đặt giới hạn tổng và ngày dừng.",
-    "Ghi đơn thật từ từng mẫu."
+    "Ghi đơn thật từ từng mẫu.",
+    "Đặt giới hạn tổng ngay trong cài đặt, đừng chỉ nhớ trong đầu. Xem lại mỗi sáng một lần."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Giúp tôi lên kế hoạch thử quảng cáo cho {san_pham}. Giá bán {gia}, lãi trước quảng cáo mỗi đơn [SỐ], ngân sách tối đa [SỐ], khu vực [GHI]. Tính mức chi tối đa cho một đơn mà không lỗ. Đề xuất 2 mẫu khác một yếu tố, số liệu cần ghi, điều kiện dừng. Không hứa kết quả; nhắc tôi xem chính sách quảng cáo hiện hành.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Lãi trước quảng cáo 90.000đ, muốn giữ 40.000đ, vậy tối đa 50.000đ mỗi đơn. Ngân sách 500.000đ, cần ít nhất 10 đơn. Dừng khi chi 250.000đ mà chưa có 3 đơn. Hai mẫu chỉ khác câu mở.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Nhìn “giá mỗi tin nhắn” rồi mừng. Cách sửa: tính giá mỗi đơn thật.",
+    "Quên trừ đơn hoàn. Cách sửa: trừ trước khi kết luận lãi lỗ."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Tin nhắn rẻ chưa chắc đúng khách."
     },
     {
-     "text": "Tăng gấp đôi ngân sách",
+     "text": "Tăng gấp đôi ngân sách, vì tin nhắn đang rẻ thì nên tận dụng",
      "ok": false,
      "why": "Tốn gấp đôi cho vấn đề cũ."
     },

@@ -1,6 +1,6 @@
 {
  "id": "nd24",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 24,
  "title": "Viết chú thích ảnh không thừa",
@@ -23,7 +23,8 @@
    "bullets": [
     "Nhìn ảnh, viết ra điều ai cũng thấy.",
     "Gạch bỏ những điều đó.",
-    "Thêm thông tin về kích thước, cảm giác, cách dùng."
+    "Thêm thông tin về kích thước, cảm giác, cách dùng.",
+    "Che ảnh, đọc chú thích. Rồi che chú thích, nhìn ảnh. Hai thứ phải bổ sung cho nhau."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Ảnh cho thấy: [TẢ ẢNH]. Viết 6 chú thích dưới 30 chữ cho {san_pham}, không nhắc lại thứ đã thấy trong ảnh. Mỗi chú thích thêm một loại thông tin: số đo, cảm giác khi dùng, mẹo, lý do chọn góc chụp, câu hỏi, giá. Đánh dấu chú thích nào cần tôi xác nhận số liệu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Ảnh: cốc trên bàn gỗ. Chú thích số đo: “Cao 9 cm, đầy là 280 ml.” Cảm giác: “Quai lọt hai ngón tay, cầm nóng không bỏng.” Mẹo: “Tráng nước ấm trước khi rót trà.” Hai câu đầu cần bạn đo lại.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chú thích dài hơn 30 chữ. Cách sửa: chuyển phần dư vào bài viết.",
+    "Câu nào cũng khen đẹp. Cách sửa: mỗi chú thích một thông tin mới."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Thêm điều ảnh không cho biết."
     },
     {
-     "text": "“Áo xanh treo trên móc”",
+     "text": "“Chiếc áo màu xanh đang được treo ngay ngắn trên móc gỗ”",
      "ok": false,
      "why": "Ảnh đã nói rồi."
     },

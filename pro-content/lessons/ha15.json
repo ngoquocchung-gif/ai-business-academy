@@ -1,6 +1,6 @@
 {
  "id": "ha15",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 15,
  "title": "Sửa màu cho giống hàng thật",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đặt tờ giấy trắng cạnh sản phẩm khi chụp.",
     "Chỉnh tới khi giấy trông trắng.",
-    "So ảnh với hàng thật dưới ánh sáng ban ngày."
+    "So ảnh với hàng thật dưới ánh sáng ban ngày.",
+    "Lưu thông số vừa chỉnh và áp dụng cho các ảnh chụp cùng buổi, cùng chỗ."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Ảnh {san_pham} đính kèm có tờ giấy trắng làm chuẩn. Cho biết ảnh đang ám màu gì và mức độ. Hướng dẫn tôi chỉnh bằng ứng dụng ảnh trên điện thoại theo thứ tự: cân bằng trắng, độ sáng, độ bão hòa; ghi nên tăng hay giảm. Không tự đổi màu sản phẩm thành phiên bản khác. Viết câu lưu ý về màu cho khách.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Ảnh ám vàng vừa phải. Kéo cân bằng trắng về phía xanh khoảng một phần tư, tăng sáng nhẹ, không tăng bão hòa.” Giấy đã trắng, áo từ vàng mơ về đúng màu kem. Câu lưu ý: “Kem nhạt, gần màu sữa, không ngả vàng.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chỉnh theo trí nhớ về màu. Cách sửa: cầm hàng thật cạnh màn hình.",
+    "Màn hình đang bật chế độ dịu mắt. Cách sửa: tắt trước khi chỉnh."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Giảm bớt sai lệch dù không hết hẳn."
     },
     {
-     "text": "Không, vì đằng nào cũng lệch",
+     "text": "Không cần nữa, vì đằng nào khách cũng thấy màu khác nhau",
      "ok": false,
      "why": "Ảnh ám nặng sẽ gây đổi trả."
     },

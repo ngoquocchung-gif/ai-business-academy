@@ -1,6 +1,6 @@
 {
  "id": "sh12",
- "version": 1,
+ "version": 2,
  "courseId": "shopee",
  "order": 12,
  "title": "Đóng gói đơn đúng và nhanh",
@@ -23,7 +23,8 @@
    "bullets": [
     "Xếp hàng theo mã dễ thấy.",
     "Tách người lấy và người kiểm nếu đông.",
-    "Chụp ảnh hoặc quay đơn giá trị cao."
+    "Chụp ảnh hoặc quay đơn giá trị cao.",
+    "Đếm lỗi mỗi 100 đơn và ghi lên bảng ở chỗ gói. Con số nhìn thấy được sẽ tự giảm."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Thiết kế quy trình đóng gói cho [SỐ] đơn mỗi ngày, [SỐ] người, món chính {san_pham}. Từng bước ghi việc, dụng cụ, lỗi hay gặp, cách chặn lỗi, thời gian. Vẽ sơ đồ bàn làm việc bằng chữ. Thêm danh sách kiểm 5 điểm trước khi dán. Tính số đơn tối đa mỗi giờ. Có cách xử lý đơn gấp và hàng dễ vỡ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Lấy hàng theo phiếu, đặt vào khay. Đọc to: mã, phân loại, số lượng. Chụp ảnh khay cùng phiếu. Gói, lắc thử, dán. 12 đơn mỗi giờ. Hai loại dễ nhầm dán nhãn xanh và cam, để cách nhau một kệ.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Gói xong mới dán phiếu cho cả loạt. Cách sửa: làm trọn từng đơn.",
+    "Đọc thầm khi kiểm. Cách sửa: đọc thành tiếng, mắt nhìn hàng chứ không nhìn phiếu."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Khiến lỗi khó xảy ra ngay từ đầu."
     },
     {
-     "text": "Nhắc nhân viên cẩn thận hơn",
+     "text": "Nhắc nhân viên phải cẩn thận và tập trung hơn khi lấy hàng",
      "ok": false,
      "why": "Mệt là lại nhầm."
     },

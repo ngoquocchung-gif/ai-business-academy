@@ -1,6 +1,6 @@
 {
  "id": "nd01",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 1,
  "title": "Viết câu mở đầu từ một tình huống thật",
@@ -23,7 +23,8 @@
    "bullets": [
     "Nhớ lại lúc khách cần món này nhất.",
     "Viết thành một cảnh có thời gian hoặc nơi chốn.",
-    "Cắt còn dưới 15 chữ."
+    "Cắt còn dưới 15 chữ.",
+    "Đọc câu mở rồi hỏi: “Lúc đó khách đang đứng ở đâu?”. Không trả lời được thì cảnh chưa rõ."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Cho shop bán áo thấm hút: “9 giờ sáng, xe buýt, tay vịn mà ngại giơ lên.” Cho shop bán nồi: “7 giờ tối, cơm chín mà canh chưa sôi.” Cả hai đều có giờ, có nơi, chưa nhắc tên hàng.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Cảnh quá hiếm gặp. Cách sửa: chọn việc xảy ra ít nhất mỗi tuần.",
+    "Câu hỏi “Bạn có mệt mỏi không?”. Cách sửa: đổi thành hành động nhìn thấy được."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Câu nào là tình huống?",
    "options": [
     {
-     "text": "“Sản phẩm chất lượng cho mọi nhà”",
+     "text": "“Sản phẩm chất lượng cao dành cho mọi gia đình Việt”",
      "ok": false,
      "why": "Không có cảnh nào."
     },

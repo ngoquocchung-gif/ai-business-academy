@@ -1,6 +1,6 @@
 {
  "id": "ha05",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 5,
  "title": "Đặt sản phẩm vào bối cảnh sử dụng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn nơi khách thật sự dùng món này.",
     "Tối đa ba vật phụ có liên quan.",
-    "Kiểm tra tỷ lệ so với vật xung quanh."
+    "Kiểm tra tỷ lệ so với vật xung quanh.",
+    "Ghi luôn kích thước thật vào prompt và chú thích ảnh, kể cả khi tỷ lệ đã đúng."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Đặt {san_pham} từ ảnh đính kèm vào cảnh: {boi_canh}. Cảnh phù hợp nhà hoặc cửa hàng phổ biến ở Việt Nam, sáng tự nhiên, tối đa 3 vật phụ. Kích thước thật của sản phẩm: [DÀI x RỘNG x CAO], giữ đúng tỷ lệ với bàn ghế. Giữ nguyên {giu_nguyen}. Không thêm phụ kiện khiến khách tưởng được tặng kèm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Bình 22 cm đặt trên bàn bếp cạnh thớt và rổ rau. Đo trên ảnh: bình cao gần bằng chiều rộng thớt 24 cm, hợp lý. AI lần đầu thêm hộp quà, shop yêu cầu bỏ.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Bếp kiểu nước ngoài sang trọng. Cách sửa: tả rõ “bếp căn hộ Việt Nam, tủ gỗ sáng, bàn đá nhỏ”.",
+    "Quá nhiều đồ đẹp. Cách sửa: tối đa ba vật phụ."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Phải ghi số đo và làm lại."
     },
     {
-     "text": "Trông ấn tượng nên giữ",
+     "text": "Giữ lại, vì sản phẩm trông to và ấn tượng hơn hẳn các shop khác",
      "ok": false,
      "why": "Khách nhận hàng sẽ thất vọng."
     }

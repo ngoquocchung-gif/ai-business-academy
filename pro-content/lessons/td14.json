@@ -1,6 +1,6 @@
 {
  "id": "td14",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 14,
  "title": "Thử luồng tự động an toàn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tạo dữ liệu thử gồm ca đúng, thiếu, trùng.",
     "Gửi kết quả về tài khoản của mình.",
-    "Bật cho nhóm nhỏ trước."
+    "Bật cho nhóm nhỏ trước.",
+    "Xem nhật ký mỗi sáng trong tuần đầu, sau đó mỗi tuần một lần. Máy chạy im lặng không có nghĩa là chạy đúng."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập kế hoạch thử cho luồng tự động: [MÔ TẢ]. Tạo 10 ca thử với dữ liệu giả: bình thường, thiếu ô, sai định dạng, trùng, ký tự tiếng Việt, số lớn, ngoài giờ. Mỗi ca ghi kết quả mong đợi. Viết các bước bật dần, cách tắt khẩn cấp, nhật ký cần lưu, người được báo khi lỗi. Tiêu chí để dùng thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Ca 4: trùng số điện thoại, mong đợi chỉ gửi một tin, thực tế gửi hai: chưa đạt. Ca 7: tên có dấu, đạt. Sửa, thử lại đủ 10 ca. Bật cho 5 khách quen, hai ngày sau mới bật hết. Nút tắt: Lan và chủ shop đều biết.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chỉ thử ca bình thường. Cách sửa: lỗi nằm ở ca thiếu, trùng, sai.",
+    "Thử bằng số điện thoại khách thật. Cách sửa: dùng số của mình."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Phải dừng được ngay."
     },
     {
-     "text": "Để tiết kiệm điện",
+     "text": "Để tiết kiệm điện và dữ liệu mạng khi shop không có khách",
      "ok": false,
      "why": "Không phải lý do."
     }

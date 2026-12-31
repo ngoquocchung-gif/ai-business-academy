@@ -1,6 +1,6 @@
 {
  "id": "vd22",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 22,
  "title": "Quay món ăn, đồ uống cho thật ngon",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chuẩn bị máy trước khi món xong.",
     "Quay cận, chuyển động chậm.",
-    "Giữ đúng phần bán ra."
+    "Giữ đúng phần bán ra.",
+    "Tắt quạt và máy hút mùi 30 giây khi quay cận để bắt được tiếng thật, rồi bật lại ngay."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lên 6 cảnh quay cho [MÓN], mỗi cảnh dưới 4 giây, nhấn vào chuyển động: rót, cắt, bốc hơi, trộn. Ghi góc, hướng sáng, thời điểm quay trong quá trình làm, âm thanh nên thu. Sắp thành video 18 giây có giá {gia} ở giây [SỐ]. Không dùng mẹo làm giả món ăn và không tăng lượng so với phần bán.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Cảnh: nước dùng chan vào tô (3 giây, sáng từ sau), gắp bún kéo cao, bẻ đôi chả nghe giòn, ớt rơi. Giá hiện ở giây 14. Quay trong lúc làm tô thật cho khách, không làm lại.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Hơi nước làm mờ ống kính. Cách sửa: đặt máy lệch sang bên, lau giữa các cảnh.",
+    "Bật nhạc che hết tiếng món ăn. Cách sửa: để tiếng thật lớn, nhạc rất nhỏ."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Gây khó chịu."
     },
     {
-     "text": "Không cần âm thanh nào",
+     "text": "Không cần âm thanh nào cả, vì người xem thường tắt tiếng khi lướt",
      "ok": false,
      "why": "Mất một phần hấp dẫn."
     },

@@ -1,6 +1,6 @@
 {
  "id": "ha28",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 28,
  "title": "Phục hồi ảnh cũ của shop",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tìm ảnh gốc dung lượng lớn nhất.",
     "Chỉnh sáng, cắt khung trước khi dùng AI.",
-    "Không dùng nếu sản phẩm hiện nay đã khác."
+    "Không dùng nếu sản phẩm hiện nay đã khác.",
+    "Ghi năm chụp vào tên tệp. Mỗi quý rà một lần xem hàng trong ảnh còn đúng mẫu không."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Đánh giá ảnh cũ đính kèm của {san_pham}: vấn đề về sáng, nhiễu, nét, màu, khung hình. Phân loại phần chỉnh được an toàn và phần cần đoán. Chỉ thực hiện phần an toàn: tăng sáng nhẹ, giảm nhiễu, cắt khung [TỶ LỆ]. Không vẽ lại chữ, nhãn hoặc chi tiết đã mất. Liệt kê những gì đã thay đổi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Chỉnh an toàn: tăng sáng 20%, giảm nhiễu nhẹ, cắt 4:5. Cần đoán: chữ trên nhãn đã mờ, không chỉnh.” Mười ảnh cũ: dùng lại 3, gỡ 4 vì đổi bao bì, 3 ảnh chụp lại.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Làm nét quá tay khiến bề mặt như nhựa. Cách sửa: chỉnh ít, so với bản gốc.",
+    "Dùng ảnh lưu từ tin nhắn đã bị nén. Cách sửa: tìm tệp gốc trong máy."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Mỗi ngày thêm một khách hiểu nhầm."
     },
     {
-     "text": "Nhờ AI đổi bao bì trong ảnh",
+     "text": "Nhờ AI đổi phần bao bì trong ảnh cũ thành mẫu mới cho nhanh",
      "ok": false,
      "why": "Dễ sai chi tiết nhãn mới."
     },

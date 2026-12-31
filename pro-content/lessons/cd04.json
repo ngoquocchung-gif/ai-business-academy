@@ -1,6 +1,6 @@
 {
  "id": "cd04",
- "version": 1,
+ "version": 2,
  "courseId": "chot_don",
  "order": 4,
  "title": "Xử lý mặc cả lịch sự",
@@ -23,7 +23,8 @@
    "bullets": [
     "Biết giá sàn của mình.",
     "Đổi nhượng bộ lấy điều gì đó.",
-    "Từ chối nhẹ nhàng khi hết khả năng."
+    "Từ chối nhẹ nhàng khi hết khả năng.",
+    "Viết giá sàn và nhượng bộ được phép cạnh từng món để người phụ bán trả lời thống nhất."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Giá sàn 640.000. “Giá này em giữ giúp mình ạ. Nếu lấy hai cái em bớt 60.000 vì gửi chung một chuyến.” Lãi còn 115.000 mỗi cái. Lần ba: “Em hết cách rồi chị ơi, chị cứ suy nghĩ, giá này vẫn vậy ngày mai ạ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Nói “lỗ rồi chị” khi không đúng. Cách sửa: chỉ nói “đây là mức em giữ được”.",
+    "Bớt mà không đổi lấy gì. Cách sửa: đổi lấy số lượng, thời gian hoặc cách nhận."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Khách xin giảm lần thứ ba. Nên?",
    "options": [
     {
-     "text": "Giảm tiếp",
+     "text": "Giảm thêm một chút nữa cho khách vui, vì họ đã hỏi tới ba lần",
      "ok": false,
      "why": "Khách sẽ mặc cả mãi."
     },

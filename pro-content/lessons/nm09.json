@@ -1,6 +1,6 @@
 {
  "id": "nm09",
- "version": 1,
+ "version": 2,
  "courseId": "nhap_mon",
  "order": 9,
  "title": "Đưa bảng giá và mô tả hàng cho AI đọc",
@@ -23,7 +23,8 @@
    "bullets": [
     "Mỗi món một dòng, cột cách nhau bằng dấu gạch đứng.",
     "Ghi đơn vị tính, ngày cập nhật và tình trạng còn hàng.",
-    "Hỏi thử ba câu đã biết đáp án để xem AI đọc đúng chưa."
+    "Hỏi thử ba câu đã biết đáp án để xem AI đọc đúng chưa.",
+    "Mỗi lần giá đổi, dán lại cả bảng mới. Đừng chỉ nhắn “áo tăng 10k”, vì AI dễ lẫn giá cũ."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Đây là bảng hàng của shop, cập nhật ngày [NGÀY]:\nTên | Giá | Còn hàng | Ghi chú\n[DÁN TỪNG DÒNG]\nNhiệm vụ: 1) Nhắc lại có bao nhiêu món và món nào thiếu thông tin. 2) Trả lời câu hỏi của khách chỉ dựa vào bảng. 3) Không có trong bảng thì nói “cần hỏi lại shop”. Câu hỏi đầu tiên: [CÂU HỎI]\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "AI trả lời: “Bảng có 10 món. Thiếu giá: khăn lụa. Dưới 200.000đ còn hàng: áo phông trơn 145.000đ, mũ vải 90.000đ. Khách hỏi túi da: cần hỏi lại shop, không có trong bảng.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Ghi giá “145k-160k tùy size” trong một ô. Cách sửa: tách mỗi size một dòng.",
+    "Quên cập nhật món đã hết. Cách sửa: sửa cột Còn hàng trước, rồi mới hỏi AI."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Thà chậm một chút còn hơn báo sai giá."
     },
     {
-     "text": "Đoán giá theo món tương tự",
+     "text": "Đoán một mức giá gần đúng dựa theo món tương tự trong bảng",
      "ok": false,
      "why": "Khách sẽ bắt bẻ khi shop báo giá khác."
     },

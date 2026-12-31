@@ -1,6 +1,6 @@
 {
  "id": "fz12",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 12,
  "title": "Xử lý bình luận tiêu cực",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đọc lại sau 5 phút nếu đang bực.",
     "Xác định đúng sai bằng đơn hàng.",
-    "Trả lời công khai ngắn, xử lý riêng."
+    "Trả lời công khai ngắn, xử lý riêng.",
+    "Ghi vào sổ: chuyện gì, nguyên nhân, đã sửa gì. Ba lần cùng một nguyên nhân thì phải đổi quy trình."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Bình luận chê: “[DÁN, CHE TÊN]”. Sự thật tôi đã kiểm tra: [GHI]. Viết 3 câu trả lời công khai dưới 40 chữ cho 3 trường hợp: shop sai, khách hiểu nhầm, chưa rõ. Kèm tin nhắn riêng tiếp theo. Không đổ lỗi, không đòi xóa bình luận, không tiết lộ thông tin đơn hàng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Shop sai: “Đúng là màu ngoài đời đậm hơn ảnh. Shop xin lỗi, đã nhắn chị để đổi, và tối nay thay ảnh mới.” Hôm sau, dưới bình luận: “Shop đã đổi xong và thay ảnh rồi ạ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dán ảnh đoạn chat riêng để chứng minh mình đúng. Cách sửa: không bao giờ, dù mình đúng.",
+    "Trả lời lúc đang giận. Cách sửa: viết nháp, đợi 5 phút."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Phần xử lý công khai cũng có giá trị."
     },
     {
-     "text": "Bắt xóa mới hoàn tiền",
+     "text": "Yêu cầu khách xóa bình luận xong thì shop mới chuyển tiền hoàn lại",
      "ok": false,
      "why": "Đây là ép buộc."
     },

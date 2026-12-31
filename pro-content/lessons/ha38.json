@@ -1,6 +1,6 @@
 {
  "id": "ha38",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 38,
  "title": "Tạo ảnh cho khách theo từng nhu cầu",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn hai nhóm khách có lý do mua khác nhau.",
     "Đổi bối cảnh và câu chữ, giữ nguyên sản phẩm.",
-    "Theo dõi riêng từng ảnh."
+    "Theo dõi riêng từng ảnh.",
+    "Thêm chữ khác nhau vào lời mời, ví dụ nhắn BÀN hoặc nhắn QUÀ, để biết tin đến từ ảnh nào."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Hai nhóm khách của {san_pham}: nhóm 1 [LÝ DO MUA], nhóm 2 [LÝ DO MUA]. Với mỗi nhóm, đề xuất một ảnh gồm: bối cảnh, vật phụ, thời điểm trong ngày, tiêu đề dưới 7 chữ, điều cần tránh. Sản phẩm giữ nguyên {giu_nguyen}. Không dùng khuôn mẫu về giới tính, vùng miền hay nghề nghiệp.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Nhóm 1 “tự dùng mỗi ngày”: bình trên bàn làm việc, 8 giờ sáng, “Đủ nước tới trưa”. Nhóm 2 “mua tặng”: bình cạnh thiệp viết tay, “Quà cô giáo dùng mỗi ngày”. Tin hỏi gói quà: ảnh hai 9, ảnh một 1.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đổi cả giá lẫn ưu đãi giữa hai ảnh. Cách sửa: chỉ đổi bối cảnh và chữ.",
+    "Vẽ nhóm khách theo định kiến. Cách sửa: tả theo việc họ cần làm."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Khách nói họ cần gì khi nhắn."
     },
     {
-     "text": "Tổng lượt thích của trang",
+     "text": "Tổng số lượt thích và lượt theo dõi của cả trang trong tuần đó",
      "ok": false,
      "why": "Không biết đến từ ảnh nào."
     }

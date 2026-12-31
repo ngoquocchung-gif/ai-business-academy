@@ -1,6 +1,6 @@
 {
  "id": "sp14",
- "version": 1,
+ "version": 2,
  "courseId": "san_pham",
  "order": 14,
  "title": "Cải tiến sản phẩm bằng phản hồi sau mua",
@@ -23,7 +23,8 @@
    "bullets": [
     "Hỏi sau khi khách đã dùng đủ lâu.",
     "Phân loại: sản phẩm, đóng gói, hướng dẫn, kỳ vọng.",
-    "Sửa thứ rẻ mà nhiều người gặp trước."
+    "Sửa thứ rẻ mà nhiều người gặp trước.",
+    "Sau khi sửa, đếm lại phản hồi đó trong 30 ngày tiếp theo. Không giảm thì cách sửa chưa trúng."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "An toàn, tách riêng: 1 khách báo ổ cắm nóng, dừng bán ngay để kiểm. Hướng dẫn khó hiểu: 8 lần, in lại tờ mới, 60.000đ. Màu nhạt: 3 lần, chụp lại ảnh. Báo khách: “Góp ý của chị giúp em sửa tờ hướng dẫn rồi ạ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Hỏi ngay hôm nhận hàng. Cách sửa: đợi khách dùng đủ lâu.",
+    "Sửa theo người nói to nhất. Cách sửa: sửa theo số lần và mức ảnh hưởng."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Phản hồi nào phải xử lý trước mọi thứ khác?",
    "options": [
     {
-     "text": "Phản hồi của khách mua nhiều nhất",
+     "text": "Phản hồi của khách mua nhiều nhất, vì họ mang lại doanh thu lớn",
      "ok": false,
      "why": "An toàn không phụ thuộc giá trị đơn hàng."
     },

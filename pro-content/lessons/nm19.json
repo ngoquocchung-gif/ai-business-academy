@@ -1,6 +1,6 @@
 {
  "id": "nm19",
- "version": 1,
+ "version": 2,
  "courseId": "nhap_mon",
  "order": 19,
  "title": "Kiểm tra bản quyền ảnh và chữ trước khi đăng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Ghi nguồn của từng ảnh, nhạc và đoạn chữ.",
     "Đọc điều khoản nơi bạn lấy, chú ý mục dùng để bán hàng.",
-    "Không rõ nguồn thì thay bằng đồ tự làm."
+    "Không rõ nguồn thì thay bằng đồ tự làm.",
+    "Tạo thư mục “Đã được phép”, chỉ lấy ảnh và nhạc đăng bài từ đó."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Giúp tôi lập bảng kiểm tra trước khi đăng. Nội dung gồm: [LIỆT KÊ ẢNH, NHẠC, CHỮ VÀ NGUỒN]. Bảng gồm: tài liệu, nguồn, ai tạo ra, tôi có bằng chứng được dùng để bán hàng chưa, rủi ro, cách thay thế. Đánh dấu logo thương hiệu, gương mặt người thật, nhân vật nổi tiếng và nhạc phổ biến. Đây là danh sách để tôi tự kiểm tra, không phải tư vấn pháp lý.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Ảnh bìa: tự chụp, được dùng. Nhạc nền: lấy từ video khác, chưa có bằng chứng, thay bằng nhạc trong kho cho phép bán hàng. Ảnh khách mặc: có tin nhắn đồng ý ngày 12, lưu lại ảnh chụp tin đó.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Nghĩ “ảnh trên Google là miễn phí”. Cách sửa: Google chỉ tìm ảnh, quyền thuộc về người tạo.",
+    "Dùng nhạc hot cho tài khoản bán hàng. Cách sửa: kiểm tra mục nhạc dành cho kinh doanh của nền tảng."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Đổi vài chi tiết không tự biến nó thành của bạn."
     },
     {
-     "text": "Được, nếu ghi nguồn",
+     "text": "Được, miễn là ghi rõ nguồn và tên shop kia ở cuối bài đăng của mình",
      "ok": false,
      "why": "Ghi nguồn không thay cho sự cho phép."
     },

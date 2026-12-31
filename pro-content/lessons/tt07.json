@@ -1,6 +1,6 @@
 {
  "id": "tt07",
- "version": 1,
+ "version": 2,
  "courseId": "thi_truong",
  "order": 7,
  "title": "Phân nhóm khách theo lý do mua",
@@ -23,7 +23,8 @@
    "bullets": [
     "Xem 20 đơn gần nhất, ghi lý do mua nếu biết.",
     "Đặt tên nhóm theo việc khách cần làm.",
-    "Viết một câu mở đầu riêng cho mỗi nhóm."
+    "Viết một câu mở đầu riêng cho mỗi nhóm.",
+    "Thêm một câu hỏi vào lúc nhận đơn: “Mình mua dùng hay tặng ạ?”. Sau một tháng bạn có dữ liệu thật."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Cần gấp cho tối nay”: 7 đơn, chọn vì giao nhanh, bỏ đi nếu trả lời chậm, câu mở “Tối nay có tiệc mà chưa có quà?”. “Mua tặng mà sợ chọn sai”: 9 đơn, cần đổi được, câu mở “Không biết cỡ của bạn ấy?”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chia tới tám nhóm. Cách sửa: shop nhỏ chỉ chăm được hai tới bốn nhóm.",
+    "Đoán lý do mua khi không biết. Cách sửa: ghi “chưa rõ”, lần sau hỏi khách một câu."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Tên nhóm nào giúp bạn làm nội dung tốt hơn?",
    "options": [
     {
-     "text": "“Nữ, 25 đến 34”",
+     "text": "“Khách nữ từ 25 đến 34 tuổi, sống ở thành phố, thu nhập khá”",
      "ok": false,
      "why": "Trong nhóm này có nhiều lý do mua khác nhau."
     },

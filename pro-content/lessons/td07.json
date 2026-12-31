@@ -1,6 +1,6 @@
 {
  "id": "td07",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 7,
  "title": "Tính điểm hòa vốn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Cộng chi phí cố định.",
     "Tính lãi gộp mỗi món.",
-    "Chia và làm tròn lên."
+    "Chia và làm tròn lên.",
+    "Dán số món mỗi ngày ở chỗ làm việc. Nhìn một cái biết hôm nay đã qua điểm hòa vốn chưa."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Cố định 9.000.000đ, lãi mỗi món 60.000: 150 món mỗi tháng, bán 26 ngày thì khoảng 6 món mỗi ngày. Giảm giá 5% trên 200.000: lãi còn 50.000, cần 180 món. Giá ảnh hưởng mạnh hơn bạn tưởng.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Quên tiền công, tiền mạng, khấu hao. Cách sửa: cộng đủ rồi mới chia.",
+    "Nhiều món lãi khác nhau mà dùng một con số. Cách sửa: lấy lãi trung bình theo tỷ lệ bán."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Chi phí cố định 9 triệu, lãi mỗi món 60 nghìn. Cần bán?",
    "options": [
     {
-     "text": "90 món",
+     "text": "90 món, vì 9 triệu chia cho 100 nghìn rồi trừ đi phần chi phí",
      "ok": false,
      "why": "Chưa đủ, chỉ được 5,4 triệu."
     },

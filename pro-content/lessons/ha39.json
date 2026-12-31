@@ -1,6 +1,6 @@
 {
  "id": "ha39",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 39,
  "title": "Nhờ AI góp ý ảnh như người mua khó tính",
@@ -23,7 +23,8 @@
    "bullets": [
     "Gửi cả bộ ảnh theo đúng thứ tự khách xem.",
     "Hỏi về điều còn thiếu, không hỏi đẹp hay xấu.",
-    "Chụp bổ sung hai điều quan trọng nhất."
+    "Chụp bổ sung hai điều quan trọng nhất.",
+    "Đối chiếu với tin nhắn khách: ba câu hỏi về hình dáng nhiều nhất đã có ảnh trả lời chưa?"
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Bạn là người định mua {san_pham} giá {gia} và chỉ có bộ ảnh đính kèm để quyết định. Đi lần lượt từng ảnh: bạn biết thêm điều gì, còn nghi ngờ gì. Cuối cùng liệt kê 5 điều chưa thấy, xếp theo mức ảnh hưởng tới quyết định, và ảnh cần chụp để trả lời. Không chấm điểm thẩm mỹ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Ảnh 1 biết hình dáng. Ảnh 2, 3 không biết thêm gì. Chưa thấy: mặt sau, lót trong, độ dày, lúc đang đeo, hộp đựng.” Shop thay ảnh 2, 3 bằng mặt sau và lúc đang đeo.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Hỏi “ảnh có đẹp không”. Cách sửa: hỏi “còn thiếu gì để dám mua”.",
+    "Bổ sung thêm mà không bớt. Cách sửa: thay ảnh trùng ý bằng ảnh mới."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Đây là thông tin khách có quyền xem."
     },
     {
-     "text": "Nhờ AI vẽ mặt sau",
+     "text": "Nhờ AI vẽ mặt sau theo mô tả, vì tem nào nhìn cũng gần giống nhau",
      "ok": false,
      "why": "Tem giả là sai nghiêm trọng."
     },

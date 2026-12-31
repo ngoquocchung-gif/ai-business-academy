@@ -1,6 +1,6 @@
 {
  "id": "vp05",
- "version": 1,
+ "version": 2,
  "courseId": "viet_prompt",
  "order": 5,
  "title": "Chia việc lớn thành từng bước nhỏ",
@@ -23,7 +23,8 @@
    "bullets": [
     "Viết ra các bước bạn vẫn làm bằng tay.",
     "Mỗi lượt chỉ giao một bước.",
-    "Duyệt kết quả từng bước rồi mới đi tiếp."
+    "Duyệt kết quả từng bước rồi mới đi tiếp.",
+    "Ở mỗi bước chỉ trả lời một câu: “Chọn góc 4, bỏ ý giá rẻ”. Ngắn mà rõ là đủ."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Chúng ta sẽ làm một bài bán hàng qua 4 bước, bạn chỉ làm một bước rồi dừng chờ tôi. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}.\nBước 1: đưa 6 góc nhìn khác nhau, mỗi góc một câu. Bước 2: tôi chọn, bạn viết dàn ý 4 dòng. Bước 3: viết bài 120 chữ. Bước 4: tự soát theo giá, thông tin thật và lời mời. Bắt đầu bước 1.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Bước 1 ra 6 góc. Bạn chọn góc 4: “đồ ăn trưa để tới 12 giờ vẫn ấm”. Bước 2 ra dàn ý: cảnh hộp cơm nguội, hộp giữ nhiệt, thử đo lúc 12 giờ, mời hỏi cỡ. Tới bước 3 mới viết bài.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "AI làm luôn bốn bước. Cách sửa: nhắc “dừng, quay lại bước 1”.",
+    "Duyệt qua loa bước đầu. Cách sửa: mất nhiều công sửa ở bước cuối."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Góc nhìn sai thì viết hay cũng không dùng được."
     },
     {
-     "text": "Để AI nghỉ",
+     "text": "Để AI có thời gian nghỉ và xử lý kỹ hơn cho bước kế tiếp",
      "ok": false,
      "why": "AI không cần nghỉ."
     }

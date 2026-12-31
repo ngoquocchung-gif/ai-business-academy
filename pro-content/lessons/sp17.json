@@ -1,6 +1,6 @@
 {
  "id": "sp17",
- "version": 1,
+ "version": 2,
  "courseId": "san_pham",
  "order": 17,
  "title": "Bán hàng đặt trước một cách minh bạch",
@@ -23,7 +23,8 @@
    "bullets": [
     "Hỏi nhà cung cấp ngày giao xấu nhất.",
     "Viết điều kiện hủy và hoàn tiền.",
-    "Hẹn ngày cập nhật dù chưa có tin mới."
+    "Hẹn ngày cập nhật dù chưa có tin mới.",
+    "Giới hạn số lượng nhận đặt theo mức bạn hoàn tiền nổi nếu cả lô bị hủy."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Soạn thông báo nhận đặt trước {san_pham}. Thời gian giao [SỚM NHẤT ĐẾN MUỘN NHẤT], tiền cọc [SỐ], điều kiện hủy [GHI], cách hoàn tiền [GHI]. Viết ngắn, đặt điều kiện quan trọng lên đầu. Kèm 3 tin cập nhật: đang đúng tiến độ, bị trễ, không có hàng. Với tin trễ, cho khách chọn chờ tiếp hoặc nhận lại tiền.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Hàng CHƯA có sẵn, giao từ 14 đến 20 ngày. Cọc 50.000đ. Hủy trước ngày 5: hoàn đủ trong 2 ngày. Trễ quá 20 ngày: chị chọn chờ hoặc nhận lại tiền.” Tin ngày 10: “Hàng đang ở kho trung chuyển, vẫn đúng hẹn ạ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dùng tiền cọc vào việc khác. Cách sửa: giữ riêng để hoàn được ngay.",
+    "Chỉ nhắn khi có tin tốt. Cách sửa: cập nhật đúng ngày hẹn, kể cả chưa có gì mới."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Giao sớm thì khách vui, giao trễ thì mất tin."
     },
     {
-     "text": "Ngày sớm nhất có thể",
+     "text": "Ngày sớm nhất có thể, để khách thấy nhanh và quyết định đặt ngay",
      "ok": false,
      "why": "Chỉ cần một trục trặc là trễ hẹn."
     }

@@ -1,6 +1,6 @@
 {
  "id": "tk08",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 8,
  "title": "Lên lịch livestream TikTok hằng tuần",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn khung giờ bạn rảnh cố định.",
     "Đặt chủ đề từng buổi.",
-    "Thử bốn tuần rồi xem số."
+    "Thử bốn tuần rồi xem số.",
+    "Ghi lịch vào phần giới thiệu kênh và nhắc trong video trước buổi phát một ngày."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập lịch livestream 4 tuần cho {san_pham}, mỗi tuần [SỐ] buổi, mỗi buổi [SỐ] phút. Mỗi buổi có chủ đề, món chính, 3 nội dung có ích, việc chuẩn bị. Xoay vòng để không lặp. Có buổi dự phòng khi thiếu người xem. Đề xuất cách thử hai khung giờ và số cần ghi. Không khẳng định giờ nào chắc chắn đông.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Thứ Ba 20 giờ: nấu ba món một nồi. Chủ nhật 9 giờ: trả lời câu hỏi. Hai tuần đầu mỗi khung hai buổi, ghi người xem cao nhất, bình luận, đơn. Tuần 4 giữ khung tốt hơn.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Mỗi tuần phát một giờ khác nhau. Cách sửa: giữ cố định ít nhất bốn tuần.",
+    "Buổi nào cũng cùng nội dung. Cách sửa: mỗi buổi một câu hỏi chính."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Đều đặn lâu dài tốt hơn bùng lên rồi tắt."
     },
     {
-     "text": "Cố thêm",
+     "text": "Cố thêm vài tuần nữa, vì càng phát nhiều thì càng nhiều người xem",
      "ok": false,
      "why": "Giọng và chất lượng giảm dần."
     }

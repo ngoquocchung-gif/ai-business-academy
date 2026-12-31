@@ -1,6 +1,6 @@
 {
  "id": "sp25",
- "version": 1,
+ "version": 2,
  "courseId": "san_pham",
  "order": 25,
  "title": "Tổng kết: hồ sơ quyết định cho một sản phẩm mới",
@@ -23,7 +23,8 @@
    "bullets": [
     "Gom điểm chấm, giá vốn, kết quả thử, phản hồi khách.",
     "Viết lý do nên làm và không nên làm.",
-    "Đặt số lượng đầu tiên và ngưỡng dừng."
+    "Đặt số lượng đầu tiên và ngưỡng dừng.",
+    "Đưa hồ sơ cho người hay phản đối bạn nhất đọc trước. Trả lời được họ thì hãy nhập."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Nhập 30 cái túi giữ nhiệt. Ủng hộ: 14 khách hỏi, mẫu đạt sau 7 ngày. Chống lại: hai nơi gần đó đã bán, mùa mưa ít đi picnic. Tăng: bán 20 trong 21 ngày. Dừng: dưới 10. Xem lại ngày 28.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Viết hồ sơ sau khi đã đặt hàng. Cách sửa: lúc đó chỉ còn là lời bào chữa.",
+    "Ngưỡng dừng “nếu bán chậm”. Cách sửa: phải là một con số và một ngày."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Phần “bằng chứng chống lại” để trống có ổn không?",
    "options": [
     {
-     "text": "Ổn, vậy là món tốt",
+     "text": "Hoàn toàn ổn, vì điều đó chứng tỏ đây là một món rất tốt để nhập",
      "ok": false,
      "why": "Món nào cũng có điểm yếu."
     },

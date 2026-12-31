@@ -1,6 +1,6 @@
 {
  "id": "cd28",
- "version": 1,
+ "version": 2,
  "courseId": "chot_don",
  "order": 28,
  "title": "Xử lý khi AI hoặc nhân viên trả lời sai",
@@ -23,7 +23,8 @@
    "bullets": [
     "Liên hệ khách ngay khi phát hiện.",
     "Nói thẳng chỗ sai.",
-    "Áp dụng nguyên tắc xử lý thống nhất."
+    "Áp dụng nguyên tắc xử lý thống nhất.",
+    "Tìm chỗ sinh ra lỗi: bảng giá cũ, mẫu tin chưa sửa. Sửa nguồn rồi mới sửa từng cuộc chat."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Em báo nhầm: quạt đứng 690.000đ, không phải 590.000đ. Em xin lỗi chị. Chị đã đặt cọc nên em giữ giá 590.000 cho đơn này ạ.” Nguyên tắc: đã cọc thì giữ giá nếu lệch dưới 100.000đ, hơn nữa thì hỏi chủ shop.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Im lặng mong khách không để ý. Cách sửa: báo ngay khi phát hiện.",
+    "Mỗi người xử lý một kiểu. Cách sửa: viết nguyên tắc trước khi có chuyện."
+   ]
+  },
+  {
    "type": "choice",
    "title": "“Do chatbot trả lời, không phải shop” là câu trả lời thế nào?",
    "options": [
     {
-     "text": "Hợp lý",
+     "text": "Hợp lý, vì chatbot trả lời tự động nên shop không kiểm soát được",
      "ok": false,
      "why": "Khách không quan tâm ai gõ."
     },

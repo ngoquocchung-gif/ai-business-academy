@@ -1,6 +1,6 @@
 {
  "id": "td40",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 40,
  "title": "Tổng kết: hệ thống vận hành cho shop nhỏ",
@@ -23,7 +23,8 @@
    "bullets": [
     "Gom tài liệu đã làm trong khóa.",
     "Bỏ thứ không ai dùng.",
-    "Đặt người giữ và ngày xem lại."
+    "Đặt người giữ và ngày xem lại.",
+    "Ba tháng sau thử nghỉ trọn một ngày. Số lần bị gọi chính là thước đo của hệ thống."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Mục lục: Bán (tư vấn 5 bước), Giao (gói gốm), Khách (bảng lỗi), Kho (nhóm A), Tiền (sổ thu chi), An toàn (quyền, sao lưu). Thiếu: Giao khi mưa. Nghỉ nửa ngày: chỉ một câu phải gọi hỏi, đã bổ sung.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Gom 40 tài liệu vì tiếc. Cách sửa: chỉ giữ thứ đã dùng trong tháng.",
+    "Không ai chịu trách nhiệm cập nhật. Cách sửa: mỗi tài liệu một người giữ, một ngày xem lại."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Dấu hiệu nào cho thấy hệ thống hoạt động tốt?",
    "options": [
     {
-     "text": "Có rất nhiều tài liệu",
+     "text": "Có rất nhiều tài liệu, quy trình và biểu mẫu cho từng công việc",
      "ok": false,
      "why": "Nhiều chưa chắc được dùng."
     },

@@ -1,6 +1,6 @@
 {
  "id": "nd02",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 2,
  "title": "Đổi đặc điểm thành lợi ích khách cảm nhận được",
@@ -23,7 +23,8 @@
    "bullets": [
     "Ghi 5 đặc điểm có thật.",
     "Hỏi “thì sao?” hai lần cho mỗi điểm.",
-    "Bỏ lợi ích không chứng minh được."
+    "Bỏ lợi ích không chứng minh được.",
+    "Ghi bằng chứng cần chụp ngay cạnh câu viết. Chưa có bằng chứng thì chưa đăng câu đó."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Đáy phẳng | không lật khi đặt xuống | rót một tay được | “Bế con vẫn rót được cốc nước” | video rót một tay. Thép dày 0,5 mm | lâu móp | quá đà nếu viết “dùng cả đời”.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dừng ở “tiện lợi, thoải mái”. Cách sửa: hỏi thêm một lần “tiện ở việc gì?”.",
+    "Mỗi bài nhồi năm lợi ích. Cách sửa: mỗi bài chỉ một."
+   ]
+  },
+  {
    "type": "choice",
    "title": "“Nặng 200 gram, nhẹ như không” nên viết tiếp thế nào?",
    "options": [
     {
-     "text": "“Trọng lượng tối ưu”",
+     "text": "“Trọng lượng được tối ưu cho trải nghiệm sử dụng cả ngày”",
      "ok": false,
      "why": "Vẫn là đặc điểm."
     },

@@ -1,6 +1,6 @@
 {
  "id": "vd21",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 21,
  "title": "Chọn khung hình cho từng nơi đăng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Xem kích thước hiện hành từng nơi.",
     "Giữ nội dung chính ở giữa.",
-    "Xuất riêng, không đăng bản có dấu của nơi khác."
+    "Xuất riêng, không đăng bản có dấu của nơi khác.",
+    "Khi quay, dán hai miếng băng mờ lên màn hình đánh dấu ô vuông ở giữa."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Tôi quay video dọc 9:16 về {san_pham} và muốn đăng ở: {kenh}. Lập bảng gồm nơi đăng, tỷ lệ tôi đã tra: [GHI], vùng dễ bị nút che, phần cần chỉnh lại, độ dài đề xuất và lý do. Chỉ cách đặt chữ để không phải làm lại. Mục nào tôi chưa tra thì để trống, đừng tự điền.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "capcut"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Quay dọc, túi nằm trong ô vuông giữa hình, chữ ở nửa trên. Bản dọc: đăng nguyên. Bản vuông: cắt hai đầu, vẫn đủ túi và chữ. Mục “thời lượng tối đa của kênh B” để trống vì chưa tra.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Tải video từ kênh này về đăng kênh khác còn nguyên dấu. Cách sửa: xuất từ bản dựng gốc.",
+    "Chữ ở sát đáy. Cách sửa: để chừa một phần năm phía dưới."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Chữ đã dính vào hình thì khó sửa."
     },
     {
-     "text": "Vì nền tảng cấm chữ",
+     "text": "Vì phần lớn nền tảng hiện nay cấm đăng video có chữ trên hình",
      "ok": false,
      "why": "Không cấm."
     },

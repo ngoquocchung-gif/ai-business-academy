@@ -1,6 +1,6 @@
 {
  "id": "vp14",
- "version": 1,
+ "version": 2,
  "courseId": "viet_prompt",
  "order": 14,
  "title": "Cho AI thang điểm để chấm giống bạn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn tối đa bốn tiêu chí.",
     "Tả mức 1, 3 và 5 bằng ví dụ.",
-    "Chấm thử hai bài bạn đã biết hay dở."
+    "Chấm thử hai bài bạn đã biết hay dở.",
+    "Chấm hai bài bạn đã biết kết quả trước. Điểm ngược với thực tế thì sửa thang, đừng sửa bài."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Chấm bài dưới đây theo thang điểm của tôi, không dùng thang riêng.\nMở đầu: 5 = nói đúng tình huống khách, 3 = có liên quan, 1 = bài nào cũng dùng được.\nBằng chứng: 5 = có chi tiết kiểm tra được, 3 = mô tả chung, 1 = chỉ khen.\nLời mời: 5 = một việc rõ ràng, 3 = mơ hồ, 1 = không có.\nBài: [DÁN BÀI]\nVới mỗi mục, trích câu làm căn cứ rồi mới cho điểm. Đề xuất một sửa đổi tăng điểm nhiều nhất.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Mở đầu 2/5, căn cứ “Chào cả nhà, shop có hàng mới”. Bằng chứng 4/5, căn cứ “nặng 210 gram, cân trên hình”. Lời mời 5/5. Sửa tăng điểm nhiều nhất: đổi câu mở thành cảnh xách túi nặng đi chợ.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Thang điểm chỉ ghi “tốt, khá”. Cách sửa: mỗi mức phải có ví dụ câu thật.",
+    "Quá sáu tiêu chí. Cách sửa: giữ ba tới bốn, bỏ tiêu chí ít ảnh hưởng."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Không có mốc thì AI hay cho điểm cao."
     },
     {
-     "text": "Bảo AI khó tính hơn",
+     "text": "Bảo AI chấm khó tính hơn, nghiêm khắc hơn và đừng nể nang gì cả",
      "ok": false,
      "why": "Có thể giúp nhưng vẫn không có mốc chung."
     }

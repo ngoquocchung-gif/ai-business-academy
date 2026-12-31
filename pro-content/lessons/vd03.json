@@ -1,6 +1,6 @@
 {
  "id": "vd03",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 3,
  "title": "Dựng bảng cảnh quay cho người không chuyên",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chia kịch bản thành cảnh dưới 6 giây.",
     "Mỗi cảnh ghi góc máy và hành động.",
-    "Gom cảnh cùng chỗ để quay liền."
+    "Gom cảnh cùng chỗ để quay liền.",
+    "In bảng cảnh hoặc mở trên máy khác, quay xong cảnh nào gạch cảnh đó."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Chuyển kịch bản sau thành bảng cảnh quay: [DÁN KỊCH BẢN]. Cột: số cảnh, giây, góc máy, hành động, lời, đồ cần có. Quay một mình bằng điện thoại, có hoặc không có giá đỡ: [GHI]. Sau đó sắp lại theo thứ tự quay nhanh nhất và ghi 2 cảnh dự phòng quay thêm để dễ dựng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Cảnh 1: cận đáy nồi, 3 giây. Cảnh 2: nam châm hút, 4 giây. Cảnh 3: đặt lên bếp, đèn sáng, 5 giây. Quay theo thứ tự 1, 2 (cùng bàn), rồi 3 (ở bếp). Dự phòng: tay lau nồi, nước sôi. Xong trong 14 phút.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Cảnh dài 15 giây khó cắt. Cách sửa: mỗi cảnh dưới 6 giây.",
+    "Quên quay khoảng dư. Cách sửa: bấm máy trước hai giây, tắt sau hai giây."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Thứ tự được sắp lại khi dựng."
     },
     {
-     "text": "Để người xem bất ngờ",
+     "text": "Để tạo sự bất ngờ cho người xem khi các cảnh nối vào nhau",
      "ok": false,
      "why": "Người xem không biết thứ tự quay."
     },

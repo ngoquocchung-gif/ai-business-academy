@@ -1,6 +1,6 @@
 {
  "id": "ha22",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 22,
  "title": "Tạo nhiều phiên bản ảnh để thử nghiệm",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chỉ đổi một yếu tố giữa hai ảnh.",
     "Dùng cùng chữ, cùng thời gian.",
-    "Định trước bao lâu thì kết luận."
+    "Định trước bao lâu thì kết luận.",
+    "Lưu cả ảnh thua kèm lý do đoán. Danh sách này giúp bạn khỏi thử lại điều cũ."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập kế hoạch thử 2 ảnh cho {san_pham} trên {kenh}. Yếu tố thay đổi: [NỀN, GÓC, CÓ NGƯỜI HAY KHÔNG]. Giữ nguyên: chữ, giá, giờ đăng, ngân sách [SỐ]. Ghi số cần theo dõi, thời gian thử, điều kiện để kết luận, cách ghi bảng. Nêu 3 lý do khiến kết quả có thể sai dù chênh lệch lớn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Nền gỗ: 3.100 lượt xem, 22 tin nhắn. Nền xám: 2.900 lượt, 13 tin. Chạy 7 ngày, cùng 19 giờ 30. Kết luận: nền gỗ có vẻ tốt hơn, thử lại một lần với món khác cho chắc.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dừng thử khi mới có 5 tin. Cách sửa: đặt trước số tin tối thiểu.",
+    "Nhìn lượt thích. Cách sửa: đếm tin nhắn đúng nhu cầu."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Số không cho biết nguyên nhân."
     },
     {
-     "text": "Được, nếu cùng số chữ",
+     "text": "Được, miễn là hai bài có phần chữ dài bằng nhau và cùng một giá",
      "ok": false,
      "why": "Vẫn khác thời điểm."
     },

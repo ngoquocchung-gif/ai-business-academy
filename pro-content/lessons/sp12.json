@@ -1,6 +1,6 @@
 {
  "id": "sp12",
- "version": 1,
+ "version": 2,
  "courseId": "san_pham",
  "order": 12,
  "title": "Soạn tin đàm phán với nhà cung cấp",
@@ -23,7 +23,8 @@
    "bullets": [
     "Ghi điều bạn cần nhất và điều nhường được.",
     "Chuẩn bị số liệu đặt hàng.",
-    "Đưa một đề nghị chính, một phương án dự phòng."
+    "Đưa một đề nghị chính, một phương án dự phòng.",
+    "Chốt xong, nhắn lại tóm tắt: số lượng, giá, ngày giao, đổi lỗi. Xin họ trả lời “đúng”."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Soạn tin nhắn thương lượng với nhà cung cấp {san_pham}. Quan hệ: [MỚI / ĐÃ MUA BAO LÂU]. Tôi cần: [MỤC TIÊU]. Tôi có thể đổi lại: [CAM KẾT CHẮC CHẮN LÀM ĐƯỢC]. Viết 2 bản dưới 100 chữ, lịch sự và rõ con số. Kèm 3 câu trả lời nếu họ từ chối. Không dọa bỏ đi, không bịa có nơi khác giá thấp hơn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Anh ơi, ba tháng qua em lấy đều 100 cái, đúng hạn thanh toán. Tháng tới em lấy 150, mong anh chia hai đợt giao cách nhau 10 ngày. Nếu khó quá thì anh cho em đổi hàng lỗi trong 7 ngày được không ạ?”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Xin năm thứ một lúc. Cách sửa: một đề nghị chính, một dự phòng.",
+    "Hứa tăng số lượng cho được giá. Cách sửa: chỉ hứa điều đã có tiền và có khách."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Bị hỏi lại sẽ mất uy tín."
     },
     {
-     "text": "Im lặng cho họ sốt ruột",
+     "text": "Im lặng vài ngày cho họ sốt ruột rồi quay lại trả giá lần nữa",
      "ok": false,
      "why": "Dễ làm hỏng quan hệ lâu dài."
     }

@@ -1,6 +1,6 @@
 {
  "id": "td19",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 19,
  "title": "Giao việc và theo dõi không soi mói",
@@ -23,7 +23,8 @@
    "bullets": [
     "Nói kết quả, hạn, tiêu chí.",
     "Hỏi họ hiểu thế nào.",
-    "Hẹn một điểm kiểm tra."
+    "Hẹn một điểm kiểm tra.",
+    "Khi trễ hạn, hỏi trước: “Vướng ở đâu?”. Nhiều lần lỗi nằm ở lời giao việc."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Trước 15 giờ, xếp lại kệ gốm: bình cao ở dưới, chén ở ngang tầm mắt, mỗi món một nhãn giá quay ra ngoài. Em tự chọn cách bày màu. Thiếu nhãn thì nhắn chị lúc 14 giờ.” Người nhận nhắc lại đúng ba ý.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Giao xong đứng chỉnh từng chút. Cách sửa: hẹn một điểm kiểm tra rồi để yên.",
+    "Hỏi “hiểu chưa?”. Cách sửa: hỏi “em sẽ bắt đầu từ đâu?”."
+   ]
+  },
+  {
    "type": "choice",
    "title": "“Làm đẹp cái kệ nhé” thiếu gì?",
    "options": [
     {
-     "text": "Lời khen",
+     "text": "Một lời khen ở phía trước để người nhận việc có thêm động lực",
      "ok": false,
      "why": "Có thì tốt nhưng không làm rõ việc."
     },

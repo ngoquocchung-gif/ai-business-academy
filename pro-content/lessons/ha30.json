@@ -1,6 +1,6 @@
 {
  "id": "ha30",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 30,
  "title": "Viết mô tả ảnh cho người khó nhìn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Nói vật chính trước.",
     "Thêm chi tiết giúp quyết định mua.",
-    "Chép chữ quan trọng có trong ảnh."
+    "Chép chữ quan trọng có trong ảnh.",
+    "Nhắm mắt nghe người khác đọc mô tả rồi vẽ lại. Vẽ gần giống là mô tả đã tốt."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết mô tả thay thế cho ảnh đính kèm của {san_pham}, dưới 125 ký tự. Nói vật chính, đặc điểm nhìn thấy, bối cảnh. Không bắt đầu bằng “hình ảnh của”, không khen, không đoán chất liệu. Nếu ảnh có chữ về giá hoặc điều kiện thì chép đủ. Sau đó viết một bản dài 40 chữ cho phần mô tả sản phẩm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Ngắn: “Rổ tre tròn đường kính 28 cm, quai mây, đựng năm quả cam trên bàn gỗ. Giá 95.000đ.” (82 ký tự). Bật trình đọc màn hình nghe thử: hiểu được cỡ, hình dáng và giá.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Để trống hoặc để tên tệp IMG_2034. Cách sửa: viết ít nhất vật chính và cỡ.",
+    "Chép cả bài quảng cáo vào. Cách sửa: chỉ tả điều thấy trong ảnh."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Cho biết hình dáng và độ lớn."
     },
     {
-     "text": "“Ảnh túi rất đẹp”",
+     "text": "“Hình ảnh một chiếc túi rất đẹp, sang trọng và chất lượng”",
      "ok": false,
      "why": "Không giúp hình dung."
     },

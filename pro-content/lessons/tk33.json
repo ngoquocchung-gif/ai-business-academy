@@ -1,6 +1,6 @@
 {
  "id": "tk33",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 33,
  "title": "Bán hàng theo mùa trên TikTok",
@@ -23,7 +23,8 @@
    "bullets": [
     "Xem số bán cùng kỳ.",
     "Quay trước, đăng dần.",
-    "Đặt giới hạn đơn mỗi ngày theo sức đóng gói."
+    "Đặt giới hạn đơn mỗi ngày theo sức đóng gói.",
+    "Sau mùa, ghi số bán từng tuần và ngày hết hàng. Năm sau bạn không phải đoán nữa."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập kế hoạch mùa cao điểm [TÊN MÙA] cho {san_pham}: còn [SỐ] tuần, tồn [SỐ], đóng gói tối đa [SỐ] đơn mỗi ngày. Lịch gồm quay, đăng, live, nhập thêm, hạn chót nhận đơn. Tính số đơn tối đa giao kịp. Viết thông báo khi quá tải, thông báo hạn chót. Có phương án khi hàng về trễ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Còn 5 tuần, gói tối đa 40 đơn mỗi ngày, giao kịp tới ngày 22: tối đa 40 × 18 ngày = 720 đơn. Kho có 500, cần nhập thêm 220 trước ngày 5. Thông báo: “Đơn sau 16 giờ ngày 22 giao sau lễ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Bắt đầu quay khi mùa đã tới. Cách sửa: quay trước ít nhất hai tuần.",
+    "Chỉ lo có đơn, quên sức gói. Cách sửa: tính giới hạn mỗi ngày trước."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Giao trễ hàng loạt gây hại lâu dài."
     },
     {
-     "text": "Nhận hết rồi tính",
+     "text": "Cứ nhận hết đơn rồi tính, vì cả năm chỉ có một mùa cao điểm",
      "ok": false,
      "why": "Khách hủy và khiếu nại."
     },

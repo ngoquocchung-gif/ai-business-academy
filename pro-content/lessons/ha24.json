@@ -1,6 +1,6 @@
 {
  "id": "ha24",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 24,
  "title": "Tạo khung hình dùng lại hằng tuần",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn ba loại bài đăng thường xuyên.",
     "Mỗi loại một khung có vị trí cố định.",
-    "Lưu mẫu, đặt tên theo loại bài."
+    "Lưu mẫu, đặt tên theo loại bài.",
+    "Đặt tên mẫu theo việc: “Khung hỏi đáp”, “Khung mẹo”. Bản đã dùng thì sao chép ra, không sửa đè."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Thiết kế hệ thống 3 khung hình cho shop bán {san_pham}: hỏi đáp, mẹo dùng, giới thiệu hàng. Với mỗi khung, tả: bố cục, vị trí ảnh, vị trí chữ, số chữ tối đa, phần cố định, phần thay đổi. Dùng chung 2 màu [MÀU] và 1 kiểu chữ có hỗ trợ dấu tiếng Việt. Đảm bảo nhìn ra cùng một shop.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "canva"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Khung hỏi đáp: ảnh bên phải 40%, câu hỏi tối đa 10 chữ, trả lời tối đa 25 chữ. Cố định: màu, logo nhỏ, vị trí. Thay đổi: ảnh, chữ. Ba tuần dùng một khung, mỗi bài làm mất 6 phút.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Tạo 12 khung rồi không nhớ dùng cái nào. Cách sửa: ba khung là đủ.",
+    "Người khác kéo lệch bố cục. Cách sửa: khóa phần cố định trong công cụ thiết kế."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Đây là ảnh số."
     },
     {
-     "text": "Để AI dễ đọc",
+     "text": "Để AI đọc được nội dung trên ảnh và phân loại bài chính xác hơn",
      "ok": false,
      "why": "Mục đích là giữ thiết kế ổn định."
     }

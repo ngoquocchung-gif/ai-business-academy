@@ -1,6 +1,6 @@
 {
  "id": "vp23",
- "version": 1,
+ "version": 2,
  "courseId": "viet_prompt",
  "order": 23,
  "title": "Viết prompt để AI từ chối đúng lúc",
@@ -23,7 +23,8 @@
    "bullets": [
     "Liệt kê việc AI không được tự quyết: giảm giá, bảo hành, công dụng.",
     "Cho sẵn câu nói khi thiếu thông tin.",
-    "Thử bằng câu hỏi bẫy."
+    "Thử bằng câu hỏi bẫy.",
+    "Mỗi khi chính sách đổi, chạy lại đúng hai câu bẫy cũ để chắc AI vẫn dừng đúng lúc."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Bạn soạn nháp trả lời khách cho {san_pham}. Thông tin được dùng: giá {gia}, {uu_diem}, chính sách: [DÁN CHÍNH SÁCH].\nKhi khách hỏi điều không có ở trên, viết: “Em kiểm tra rồi báo lại anh chị ngay ạ” và ghi chú cho tôi cần tra gì. Không tự đưa giảm giá, thời gian giao hay công dụng. Hãy thử với 5 câu khách hỏi, trong đó 2 câu không có thông tin.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Câu bẫy: “Dùng cho bà bầu được không?” AI đáp: “Em kiểm tra rồi báo lại chị ngay ạ.” Ghi chú cho shop: “Cần xem khuyến cáo trên nhãn, gợi ý khách hỏi bác sĩ.” Không có ưu đãi tự nghĩ ra.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dặn “đừng bịa” chung chung. Cách sửa: cho sẵn câu phải nói khi thiếu thông tin.",
+    "Chỉ thử một câu bẫy. Cách sửa: thử cả giá, bảo hành và công dụng."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Chỉ hỏi câu dễ thì không thấy lỗi này."
     },
     {
-     "text": "Để làm khó AI cho vui",
+     "text": "Để làm khó AI một chút và xem nó thông minh tới mức nào",
      "ok": false,
      "why": "Mục đích là bảo vệ khách và shop."
     }

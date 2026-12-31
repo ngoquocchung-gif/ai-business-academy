@@ -1,6 +1,6 @@
 {
  "id": "tt17",
- "version": 1,
+ "version": 2,
  "courseId": "thi_truong",
  "order": 17,
  "title": "Tìm lý do khách không mua",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn khách đã hỏi nhưng không mua trong 30 ngày.",
     "Hỏi một câu, cho sẵn vài lựa chọn.",
-    "Cảm ơn rồi dừng, không chào bán lại."
+    "Cảm ơn rồi dừng, không chào bán lại.",
+    "Với câu “thiếu thông tin”, tự đọc lại đoạn chat để tìm câu shop chưa trả lời."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Chị ơi, em không mời mua đâu ạ. Em xin một góp ý: lần trước chị chưa lấy vì 1 giá, 2 chưa hợp, 3 thiếu thông tin, 4 mua nơi khác, 5 chưa cần?” Khách nhắn “3”. Shop: “Dạ em cảm ơn chị, em sẽ bổ sung ạ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Hỏi xong gửi luôn mã giảm giá. Cách sửa: bạn đã hứa không mời mua, hãy giữ lời.",
+    "Hỏi mọi người cùng một ngày. Cách sửa: hỏi 3 người mỗi ngày để kịp đọc kỹ."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Khách trả lời “giá cao”. Bạn đáp lại thế nào?",
    "options": [
     {
-     "text": "Giải thích vì sao giá đúng",
+     "text": "Giải thích kỹ cho khách hiểu vì sao mức giá đó hoàn toàn xứng đáng",
      "ok": false,
      "why": "Tranh luận làm người sau ngại góp ý."
     },

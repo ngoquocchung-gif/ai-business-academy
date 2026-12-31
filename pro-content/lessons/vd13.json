@@ -1,6 +1,6 @@
 {
  "id": "vd13",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 13,
  "title": "Quay so sánh hai phiên bản",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn một phép thử an toàn, lặp lại được.",
     "Giữ nguyên ánh sáng, góc, lực tay.",
-    "Nói loại nào hợp với ai."
+    "Nói loại nào hợp với ai.",
+    "Ghi điều kiện thử ở phần mô tả để ai cũng làm lại được."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Phép thử: nhỏ 10 giọt nước, chờ 30 giây. Loại A thấm, loại B đọng thành giọt. Lời kết: “Cần thấm mồ hôi thì chọn A. Hay đi mưa nhỏ thì chọn B. Phép thử này không nói loại nào bền hơn.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đổ mạnh tay hơn cho loại muốn chê. Cách sửa: dùng cùng dụng cụ đong.",
+    "Thử một lần rồi quay. Cách sửa: thử ba lần trước, chỉ quay khi kết quả ổn định."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Đổ nước lên hai loại vải một lần rồi kết luận “bền hơn”. Sai ở đâu?",
    "options": [
     {
-     "text": "Nên đổ nhiều nước hơn",
+     "text": "Nên đổ thật nhiều nước hơn nữa thì kết luận mới chắc chắn",
      "ok": false,
      "why": "Vẫn không đo độ bền."
     },

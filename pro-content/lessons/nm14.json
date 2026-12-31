@@ -1,6 +1,6 @@
 {
  "id": "nm14",
- "version": 1,
+ "version": 2,
  "courseId": "nhap_mon",
  "order": 14,
  "title": "Viết lại một nội dung theo ba giọng khác nhau",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn một đoạn 3 đến 4 câu đã đúng thông tin.",
     "Yêu cầu ba giọng, giữ nguyên dữ kiện.",
-    "Đọc to, chọn một bản và ghi lại đặc điểm của giọng đó."
+    "Đọc to, chọn một bản và ghi lại đặc điểm của giọng đó.",
+    "Dán mô tả giọng 40 chữ vào tờ thông tin shop ở bài trước, để mọi bài sau dùng chung."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết lại đoạn sau thành 3 bản: A) như bạn thân nhắn tin, B) như người có nghề giải thích, C) ngắn gọn, dí dỏm nhẹ. Giữ nguyên mọi dữ kiện và giá.\nĐoạn gốc: [DÁN ĐOẠN]\nSau mỗi bản, nêu 3 đặc điểm của giọng: độ dài câu, cách xưng hô, loại từ dùng. Cuối cùng viết một mô tả giọng dưới 40 chữ để tôi dùng lại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "A: “Trưa nắng chạy xe mà áo dày thì khổ lắm bà ơi.” B: “Vải mỏng, dệt thưa ở lưng nên thoát hơi nhanh hơn.” C: “Áo này nhẹ tới mức hay bị để quên.” Mô tả giọng được chọn: câu dưới 15 chữ, xưng mình, có một chi tiết đời thường.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chọn giọng hài cho món cần tin cậy như đồ cho bé. Cách sửa: để hài ở câu mở, phần an toàn nói nghiêm túc.",
+    "Mỗi ngày một giọng. Cách sửa: dùng một giọng ít nhất một tháng."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Đổi giọng chỉ được đổi cách nói."
     },
     {
-     "text": "Giọng hài thì sai số chút cũng được",
+     "text": "Giọng hài thì được phép nói quá một chút, kể cả sai số cũng không sao",
      "ok": false,
      "why": "Khách sẽ đòi mua theo giá đã đăng."
     }

@@ -1,6 +1,6 @@
 {
  "id": "nd40",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 40,
  "title": "Tổng kết: bộ bài một tháng cho shop",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn 12 ý từ ngân hàng ý tưởng.",
     "Viết trước bốn bài.",
-    "Đặt ngày xem số liệu."
+    "Đặt ngày xem số liệu.",
+    "Cuối tháng giữ ba bài tốt nhất vào thư mục mẫu. Đó là bài mẫu cho AI ở tháng sau."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Tuần 1: thứ Ba hỏi đáp “đo cỡ”, thứ Năm hậu trường “loại 2 món”, Chủ nhật bài bán. Chất liệu cần: ảnh thước dây, ảnh món lỗi. Danh sách soát: giá, tên, lời hứa, bằng chứng, lời mời, bản quyền ảnh.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Xếp đủ 12 bài nhưng chưa có ảnh. Cách sửa: ghi ngày chụp vào lịch.",
+    "Lịch cứng, có chuyện mới không chen vào được. Cách sửa: để trống hai ô mỗi tháng."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Tuần hai bạn bận, lỡ hai bài. Nên làm gì?",
    "options": [
     {
-     "text": "Đăng bốn bài trong một ngày",
+     "text": "Đăng bù bốn bài trong cùng một ngày để vẫn đủ kế hoạch tháng",
      "ok": false,
      "why": "Khách thấy dồn dập."
     },

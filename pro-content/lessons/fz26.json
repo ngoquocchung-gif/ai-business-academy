@@ -1,6 +1,6 @@
 {
  "id": "fz26",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 26,
  "title": "Hợp tác với người có ảnh hưởng nhỏ",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đọc bình luận, đừng chỉ nhìn số theo dõi.",
     "Viết thỏa thuận: việc, tiền, hạn, quyền dùng hình.",
-    "Yêu cầu công khai hợp tác."
+    "Yêu cầu công khai hợp tác.",
+    "Sau hợp tác, đếm số khách nhắc tên người đó khi nhắn tin. Đó là căn cứ để làm tiếp hay dừng."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Soạn tin mời hợp tác gửi [NGƯỜI SÁNG TẠO] về {san_pham}, dưới 90 chữ, nêu vì sao hợp với người theo dõi của họ, việc đề nghị, quyền lợi [GHI], cho phép nêu cả điểm chưa thích. Kèm bảng thỏa thuận: nội dung, hạn, số lần sửa, quyền sử dụng, cách ghi hợp tác, cách trả tiền.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Chào bạn, mình thích video bạn đi làm bếp cả ngày, người xem của bạn cũng hay hỏi đau chân. Mình gửi một đôi mang thử hai tuần, trả 800.000đ cho một video, chê cũng được, nhớ ghi hợp tác. Bạn thấy sao?”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chọn theo số theo dõi. Cách sửa: đọc 30 bình luận xem có phải khách mình.",
+    "Thỏa thuận miệng. Cách sửa: ghi việc, hạn, tiền, quyền dùng video."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Lời khen theo yêu cầu gây hiểu nhầm."
     },
     {
-     "text": "Có, vì mình trả tiền",
+     "text": "Có, vì mình đã trả tiền nên họ cần nói tốt cho sản phẩm của mình",
      "ok": false,
      "why": "Bạn trả cho công việc, không trả cho lời nói dối."
     }

@@ -1,6 +1,6 @@
 {
  "id": "vp27",
- "version": 1,
+ "version": 2,
  "courseId": "viet_prompt",
  "order": 27,
  "title": "Dùng AI phản biện kế hoạch của bạn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Trình bày kế hoạch kèm số tiền và thời hạn.",
     "Xin phản biện, không xin nhận xét chung.",
-    "Với mỗi rủi ro, định sẵn dấu hiệu để dừng."
+    "Với mỗi rủi ro, định sẵn dấu hiệu để dừng.",
+    "Viết ngưỡng dừng trước khi bắt đầu, đưa cho người khác giữ. Lúc đang tiếc tiền rất khó dừng."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Đóng vai người góp vốn thận trọng, phản biện kế hoạch sau: [MỤC TIÊU, SỐ TIỀN, THỜI GIAN, CÁCH LÀM]. Nêu 5 giả định mà kế hoạch đang dựa vào, giả định nào sai thì thiệt hại lớn nhất, cách thử nhỏ trước với chi phí thấp. Cho mỗi rủi ro một dấu hiệu cảnh báo và ngưỡng dừng để tôi điền số. Không khen, không kết luận thay tôi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Giả định nguy hiểm nhất: “bán 100 cái trong 30 ngày”. Phép thử: nhập 15 cái, bán 10 ngày. Dấu hiệu cảnh báo: dưới 4 đơn sau ngày thứ năm. Ngưỡng dừng: không nhập thêm nếu dưới 8 đơn.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "AI chỉ phản biện nhẹ nhàng. Cách sửa: yêu cầu nêu con số thiệt hại cho từng giả định.",
+    "Nghe phản biện rồi nản. Cách sửa: mục đích là tìm phép thử rẻ, không phải tìm cớ bỏ."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Kế hoạch nào cũng có rủi ro."
     },
     {
-     "text": "Bỏ qua vì đã quyết",
+     "text": "Bỏ qua các rủi ro đó, vì mình đã quyết tâm và bỏ công chuẩn bị rồi",
      "ok": false,
      "why": "Bạn mất cơ hội sửa trước khi chi tiền."
     }

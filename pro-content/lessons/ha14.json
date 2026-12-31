@@ -1,6 +1,6 @@
 {
  "id": "ha14",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 14,
  "title": "Viết prompt tả ánh sáng và góc máy",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tả theo thứ tự: chủ thể, nền, sáng, góc, khung.",
     "Dùng từ quan sát được.",
-    "Mỗi lần chỉ đổi một yếu tố."
+    "Mỗi lần chỉ đổi một yếu tố.",
+    "Xem lại một ảnh bạn thích và tập tả bằng sáu phần trên. Vài lần là quen."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết lại mô tả ảnh mơ hồ sau thành prompt rõ: “[MÔ TẢ CỦA TÔI]”. Áp dụng cho {san_pham}. Cấu trúc: chủ thể và phần phải giữ nguyên, nền, hướng và độ mềm của sáng, độ cao góc máy, tỷ lệ khung, khoảng trống, điều không được có. Đưa 3 phiên bản chỉ khác hướng sáng để tôi so.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Ảnh bình gốm sang trọng” thành: “Bình gốm trắng, giữ nguyên miệng bình không đều. Nền xám đậm. Sáng mềm từ trái. Máy ngang tầm. Khung 4:5. Trống phía trên một phần ba. Không hoa, không chữ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đổi năm yếu tố một lần. Cách sửa: không biết yếu tố nào làm ảnh đẹp.",
+    "Trộn từ tiếng Anh nghe được trên mạng. Cách sửa: tiếng Việt cụ thể vẫn cho kết quả tốt."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Không tả được điều gì nhìn thấy."
     },
     {
-     "text": "“Sáng từ bên trái”",
+     "text": "“Ánh sáng chiếu từ phía bên trái của sản phẩm”",
      "ok": false,
      "why": "Cụ thể và kiểm tra được."
     }

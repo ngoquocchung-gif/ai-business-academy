@@ -1,6 +1,6 @@
 {
  "id": "nd35",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 35,
  "title": "Viết bài giới thiệu hàng mới có lý do",
@@ -23,7 +23,8 @@
    "bullets": [
     "Ghi tiêu chí bạn dùng để chọn.",
     "Kể món bị loại và lý do.",
-    "Nói ai nên đợi thêm."
+    "Nói ai nên đợi thêm.",
+    "Chụp cả món bị loại, chỉ đúng chỗ chưa đạt, che nhãn hiệu. Ảnh này làm bài đáng tin hẳn."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết bài 120 chữ giới thiệu hàng mới {san_pham}. Quá trình chọn: đã xem [SỐ] mẫu, loại vì [LÝ DO], chọn vì {uu_diem}. Kể như đang nói với khách quen. Có một câu nói ai chưa cần mua. Không dùng “hot trend”, “về hàng rồi cả nhà ơi”. Kết bằng lời mời: “{loi_moi}”.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Em xem ba mẫu đèn. Mẫu một đẹp nhưng công tắc ở chân cắm, với không tới. Mẫu hai nóng sau 20 phút. Mẫu này còn lại, 210.000đ, chỉ có một mức sáng. Ai cần chỉnh nhiều mức thì khoan mua nhé.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Kể lý do loại nghe như nói xấu nơi khác. Cách sửa: chỉ nói điều kiểm tra được, không nêu tên hãng.",
+    "Hàng chưa về đã đăng. Cách sửa: chờ có hàng trong tay để chụp thật."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Cho thấy bạn đã chọn kỹ."
     },
     {
-     "text": "“Hàng mới về siêu xinh”",
+     "text": "“Hàng mới vừa về siêu xinh, cả nhà nhanh tay kẻo hết nha”",
      "ok": false,
      "why": "Không nói vì sao đáng mua."
     }

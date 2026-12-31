@@ -1,6 +1,6 @@
 {
  "id": "tt01",
- "version": 1,
+ "version": 2,
  "courseId": "thi_truong",
  "order": 1,
  "title": "Vẽ chân dung khách từ tin nhắn có sẵn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Lấy 30 tin gần nhất, che tên và số điện thoại.",
     "Nhờ AI nhóm theo lý do mua và điều lo.",
-    "Đếm số tin ở mỗi nhóm, đọc lại câu gốc."
+    "Đếm số tin ở mỗi nhóm, đọc lại câu gốc.",
+    "Chọn nỗi lo đứng đầu và trả lời ngay trong bài đăng kế tiếp. Tuần sau đếm lại số tin hỏi câu đó."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "30 tin: sợ sai cỡ 11, hỏi giặt máy 8, mua tặng 6, khác 5. Trích: “Mình 52 ký mặc M có rộng không shop?” Tả nhóm đông nhất: “Người mua lần đầu, chưa từng thử, cần chắc về cỡ hơn là về giá.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chỉ lấy tin của khách đã mua. Cách sửa: lấy cả người hỏi rồi im.",
+    "Đặt tên nhóm theo ý mình trước. Cách sửa: để AI nhóm xong mới đặt tên."
+   ]
+  },
+  {
    "type": "choice",
    "title": "30 tin nhắn cho bạn biết chắc điều gì?",
    "options": [
     {
-     "text": "Toàn bộ thị trường muốn gì",
+     "text": "Toàn bộ khách trên thị trường đang muốn gì ở món hàng này",
      "ok": false,
      "why": "Người không nhắn tin nằm ngoài mẫu này."
     },

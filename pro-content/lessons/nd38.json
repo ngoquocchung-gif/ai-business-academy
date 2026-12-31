@@ -1,6 +1,6 @@
 {
  "id": "nd38",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 38,
  "title": "Dùng phép so sánh đời thường để giải thích",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn một thông số khách hay hỏi lại.",
     "Tìm vật quen có kích thước hoặc cảm giác gần giống.",
-    "Kiểm tra bằng cách đặt hai thứ cạnh nhau."
+    "Kiểm tra bằng cách đặt hai thứ cạnh nhau.",
+    "Đặt hai vật cạnh nhau, chụp một ảnh. Ảnh này dùng được cho cả bài đăng lẫn trả lời khách."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Khách khó hiểu các thông số sau của {san_pham}: [LIỆT KÊ]. Với mỗi thông số, đưa 3 cách so sánh bằng vật hoặc việc quen thuộc ở Việt Nam, dưới 15 chữ. Ghi độ chính xác: gần đúng, chỉ gợi cảm giác, hoặc dễ gây hiểu nhầm. Luôn giữ con số gốc bên cạnh.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Dung tích 1,2 lít, chừng bốn cốc uống trà đá” (gần đúng, đã rót thử). “Vải 180 gsm, dày như áo phông đồng phục” (gợi cảm giác). “Cứng như thép”: dễ gây hiểu nhầm, bỏ.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "So với vật khách không quen. Cách sửa: dùng thứ có trong bếp hoặc trong túi.",
+    "Bỏ luôn con số. Cách sửa: giữ số gốc bên cạnh so sánh."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Dễ hiểu không được đánh đổi bằng sai."
     },
     {
-     "text": "“Dày như ba tờ giấy” khi đã đo",
+     "text": "“Dày bằng ba tờ giấy in”, sau khi shop đã dùng thước để đo",
      "ok": false,
      "why": "Cụ thể và kiểm tra được."
     }

@@ -1,6 +1,6 @@
 {
  "id": "tk26",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 26,
  "title": "Chuẩn bị tinh thần và giọng nói khi live",
@@ -23,7 +23,8 @@
    "bullets": [
     "Khởi động giọng 3 phút.",
     "Viết từ khóa thay cho lời đầy đủ.",
-    "Sắp đoạn ít nói xen giữa."
+    "Sắp đoạn ít nói xen giữa.",
+    "Phát thử 5 phút ở chế độ riêng tư. Phần lớn sự hồi hộp hết sau vài phút đầu."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Từ khóa dán cạnh máy: 6 phút, một người, dây 70, rửa nhanh, đổi 7 ngày. Câu mở dễ nói: “Hôm nay mình nấu thử ba thứ trong một nồi.” Nghỉ giọng: để nồi sôi, quay cận 30 giây có tiếng nước.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Uống nước đá ngay trước giờ phát. Cách sửa: uống nước ấm, từng ngụm.",
+    "Cố nói liên tục. Cách sửa: sắp sẵn đoạn cho hình nói thay."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Quên lời giữa buổi phát. Cách tốt?",
    "options": [
     {
-     "text": "Đọc to phần giới thiệu từ đầu",
+     "text": "Đọc lại thật to toàn bộ phần giới thiệu từ đầu để lấy lại bình tĩnh",
      "ok": false,
      "why": "Người đang xem sẽ chán."
     },

@@ -1,6 +1,6 @@
 {
  "id": "vp17",
- "version": 1,
+ "version": 2,
  "courseId": "viet_prompt",
  "order": 17,
  "title": "Tách sự thật, suy đoán và ý kiến",
@@ -23,7 +23,8 @@
    "bullets": [
     "Yêu cầu dán nhãn từng ý.",
     "Với suy đoán, hỏi cách kiểm chứng.",
-    "Ra quyết định từ phần đã có dữ liệu."
+    "Ra quyết định từ phần đã có dữ liệu.",
+    "Viết quyết định kèm lý do một câu. Hai tuần sau xem lại, bạn biết mình đoán đúng hay sai."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Dựa trên dữ liệu: [DÁN SỐ LIỆU HOẶC TÌNH HÌNH], phân tích vì sao [VẤN ĐỀ]. Mỗi ý bắt đầu bằng một nhãn: [CÓ TRONG DỮ LIỆU], [SUY ĐOÁN] hoặc [Ý KIẾN]. Với suy đoán, ghi việc nhỏ tôi làm trong 3 ngày để kiểm tra. Không gộp hai loại trong một câu. Kết thúc bằng điều chưa thể kết luận.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“[CÓ TRONG DỮ LIỆU] Tin nhắn giảm từ 40 còn 22 sau ngày 10. [SUY ĐOÁN] Do ảnh bìa mới. Kiểm tra: đăng lại ảnh cũ 3 ngày. [Ý KIẾN] Nên giữ giá. Chưa kết luận: ảnh hưởng của mùa mưa.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "AI dán nhãn dữ liệu cho điều nó suy ra. Cách sửa: yêu cầu trích đúng dòng số liệu.",
+    "Kiểm tra ba suy đoán một lúc. Cách sửa: chọn cái rẻ nhất, làm trước."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Một việc nhỏ biến phỏng đoán thành dữ liệu."
     },
     {
-     "text": "Giảm giá ngay",
+     "text": "Giảm giá ngay hôm nay để thử, vì khách nào cũng thích giá thấp hơn",
      "ok": false,
      "why": "Bạn mất lãi vì một điều chưa kiểm tra."
     }

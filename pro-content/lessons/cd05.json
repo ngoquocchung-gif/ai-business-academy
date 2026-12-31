@@ -1,6 +1,6 @@
 {
  "id": "cd05",
- "version": 1,
+ "version": 2,
  "courseId": "chot_don",
  "order": 5,
  "title": "Giúp khách đang phân vân",
@@ -23,7 +23,8 @@
    "bullets": [
     "Hỏi bằng hai đến ba lựa chọn.",
     "Giải quyết đúng điều đó.",
-    "Tôn trọng nếu khách cần thời gian."
+    "Tôn trọng nếu khách cần thời gian.",
+    "Khách hỏi người nhà thì gửi một tin tóm tắt để họ chuyển tiếp: món, giá, lý do chọn, cách đổi."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Khách nhắn “{lo_ngai}” khi xem {san_pham}. Viết cuộc trò chuyện 6 lượt giúp tìm ra điều vướng, không gây áp lực. Đưa 3 nhánh: vướng thông tin, vướng giá, chưa cần. Mỗi nhánh có câu trả lời và câu kết để khách thoải mái quay lại. Không dùng “chốt nhé”, “còn suất cuối”. Dữ kiện: [CHÍNH SÁCH].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Mình còn lăn tăn về tiếng ồn, giá hay thời gian giao ạ?” “Tiếng ồn.” “Em quay 10 giây lúc bật số 1 cạnh điện thoại nhé.” Gửi video. “Chị nghe thử rồi mai trả lời em cũng được ạ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "“Chị cần thêm thông tin gì không?”. Cách sửa: đưa sẵn hai tới ba lựa chọn.",
+    "Trả lời mọi điều trừ điều khách lo. Cách sửa: dừng lại hỏi cho đúng."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Giúp khách làm bước tiếp theo."
     },
     {
-     "text": "“Mua có tí mà phải hỏi”",
+     "text": "“Món này có mấy trăm nghìn thôi mà chị cũng phải hỏi người nhà ạ?”",
      "ok": false,
      "why": "Thiếu tôn trọng."
     }

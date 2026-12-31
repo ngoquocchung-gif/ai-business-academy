@@ -1,6 +1,6 @@
 {
  "id": "tk17",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 17,
  "title": "Đặt hoa hồng cho người giới thiệu",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tính mức tối đa chịu được.",
     "Thử với năm người trước.",
-    "Hỗ trợ mẫu và thông tin đúng."
+    "Hỗ trợ mẫu và thông tin đúng.",
+    "Xem lại video của từng người trong 48 giờ đầu. Sai thông tin thì sửa ngay khi còn ít người xem."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập phương án hoa hồng cho {san_pham}. Giá {gia}, lãi trước hoa hồng [SỐ], tỷ lệ hoàn [SỐ %]. So 3 mức: thấp, vừa, cao; tính lãi còn lại ở 20, 100, 500 đơn. Viết thư mời người sáng tạo dưới 90 chữ, bộ thông tin sản phẩm đúng để họ dùng, điều không được nói. Có điều kiện xem lại sau 30 ngày.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Lãi trước hoa hồng 61.400đ. Mức 5%: còn 48.450. 10%: 35.500. 15%: 22.550. Chọn 10% cho năm người đầu, xem lại sau 30 ngày. Điều không được nói: “chống dính vĩnh viễn”, “tiết kiệm điện nhất”.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đặt cao để hút người rồi hạ đột ngột. Cách sửa: bắt đầu vừa phải, báo trước khi đổi.",
+    "Mời xong để họ tự mò. Cách sửa: gửi tài liệu một trang."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Khách sẽ trách cả shop."
     },
     {
-     "text": "Kệ vì bán được hàng",
+     "text": "Để yên, vì nhờ cách nói đó mà sản phẩm đang bán được nhiều hơn",
      "ok": false,
      "why": "Rủi ro khiếu nại và vi phạm."
     }

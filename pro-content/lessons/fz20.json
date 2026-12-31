@@ -1,6 +1,6 @@
 {
  "id": "fz20",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 20,
  "title": "Tạo và quản lý nhóm Zalo khách hàng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Hỏi từng người trước khi mời.",
     "Đặt lịch gửi tin và nội quy.",
-    "Đưa chuyện riêng sang tin nhắn riêng."
+    "Đưa chuyện riêng sang tin nhắn riêng.",
+    "Mỗi quý hỏi nhóm một câu: “Mọi người muốn giữ gì, bỏ gì?” rồi làm theo điều được nhắc nhiều nhất."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập nội quy và lịch 4 tuần cho nhóm Zalo khách mua {san_pham}. Nội quy dưới 80 chữ gồm lịch gửi tin, việc được và không được làm, cách rời nhóm. Lịch mỗi tuần 2 nội dung có ích. Soạn câu nhắc nhẹ khi có người quảng cáo, khi tranh cãi, khi hỏi chuyện đơn hàng riêng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Shop gửi tin thứ Ba và thứ Sáu lúc 19 giờ. Thứ Năm 20 giờ hỏi đáp. Không quảng cáo, không gửi địa chỉ hay số điện thoại vào nhóm. Rời nhóm lúc nào cũng được ạ.” 37 chữ.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Ai chào buổi sáng cũng làm máy kêu. Cách sửa: đề nghị thả biểu tượng thay vì nhắn.",
+    "Đăng ưu đãi mỗi ngày. Cách sửa: giữ đúng lịch hai lần một tuần."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Bảo vệ thông tin của họ."
     },
     {
-     "text": "Trả lời luôn cho nhanh",
+     "text": "Trả lời luôn trong nhóm cho nhanh, vì toàn là khách quen với nhau",
      "ok": false,
      "why": "Người khác thấy hết."
     }

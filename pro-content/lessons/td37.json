@@ -1,6 +1,6 @@
 {
  "id": "td37",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 37,
  "title": "Chuẩn bị phương án khi có sự cố",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn năm sự cố dễ xảy ra.",
     "Viết việc làm trong giờ đầu.",
-    "Để tờ phương án ở nơi dễ thấy."
+    "Để tờ phương án ở nơi dễ thấy.",
+    "Chuẩn bị ngay hôm nay một thứ: kênh liên hệ thứ hai với khách, phòng khi mất tài khoản chính."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Chủ vắng 3 ngày. Giờ đầu: Lan mở bảng đơn, gửi đơn đỏ. Ngày đầu: báo khách sỉ. Người gọi: [TÊN, SỐ]. Không làm: nhận đơn mới trên 10 món. Tin: ‘Shop đang ít người, đơn gửi chậm một ngày ạ.’”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chỉ mình biết mật khẩu, nơi để hàng. Cách sửa: ghi cho một người tin cậy theo cách an toàn.",
+    "Viết xong chưa thử. Cách sửa: diễn tập nửa ngày."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Tài khoản bán hàng bị khóa. Việc đầu tiên?",
    "options": [
     {
-     "text": "Trả tiền cho người lạ hứa mở khóa",
+     "text": "Trả tiền cho người nhận mở khóa tài khoản nhanh ở trên mạng",
      "ok": false,
      "why": "Dễ bị lừa."
     },

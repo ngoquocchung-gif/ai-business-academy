@@ -1,6 +1,6 @@
 {
  "id": "sp23",
- "version": 1,
+ "version": 2,
  "courseId": "san_pham",
  "order": 23,
  "title": "Ghi nhật ký sản phẩm để học từ mỗi lần nhập",
@@ -23,7 +23,8 @@
    "bullets": [
     "Trước khi nhập, ghi lý do và số dự đoán.",
     "Sau 60 ngày, ghi số thật.",
-    "Tìm kiểu đoán nào hay sai."
+    "Tìm kiểu đoán nào hay sai.",
+    "Dán ba quy tắc ở nơi bạn hay đặt hàng. Trước mỗi lần nhập, đọc lại một lượt."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Phân tích nhật ký nhập hàng: [MÓN, LÝ DO NHẬP, DỰ ĐOÁN, THỰC BÁN, LÃI, BÀI HỌC]. Tìm: lý do nhập nào thường dẫn tới kết quả tốt, tôi hay đoán cao hay thấp, món nào sai nhiều nhất và có thể vì sao. Tách nhận định đủ dữ liệu với phỏng đoán. Viết 3 quy tắc nhập hàng cho lần tới, mỗi quy tắc một câu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Ba lần đoán: nhập theo trào lưu đoán 50 bán 14, nhập vì khách hỏi đoán 20 bán 34, nhập vì được giảm giá đoán 40 bán 19. Quy tắc: “Chỉ nhập khi có ít nhất 5 khách hỏi trong một tháng.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Ghi lại sau khi biết kết quả. Cách sửa: ghi trước khi chuyển tiền.",
+    "Chỉ ghi lần thành công. Cách sửa: lần sai mới dạy nhiều nhất."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Ghi trước mới biết mình đoán đúng hay sai."
     },
     {
-     "text": "Để khoe khi đoán đúng",
+     "text": "Để sau này khoe với mọi người là mình đoán thị trường rất giỏi",
      "ok": false,
      "why": "Mục đích là học."
     }

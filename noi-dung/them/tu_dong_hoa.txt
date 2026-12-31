@@ -1,0 +1,200 @@
+## 1
+Q: Nhận tin 2 phút, chép vào sổ 3, chép sang bảng 3, viết phiếu giao 4, soát 1, gói 6. Địa chỉ bị chép ba lần, sai 4 trên 50 đơn. Bỏ sổ, in phiếu từ bảng: bớt 7 phút mỗi đơn.
+L: Vẽ theo cách “đáng lẽ phải làm” => đi theo một đơn thật và ghi điều xảy ra. // Vẽ cả shop một lần => chọn một quy trình đau nhất.
+B: Hỏi người làm bước đó: “Chỗ nào em hay phải làm lại?”. Họ biết rõ hơn sơ đồ.
+S: 1|Nên mua sớm, vì phần mềm sẽ tự sắp xếp mọi thứ vào đúng chỗ
+## 2
+Q: Viết mô tả hàng: tốn giờ 4, dễ kiểm 5, hậu quả 2: AI soạn, mình duyệt. Hoàn tiền: hậu quả 5: giữ cho người. Đếm lượt thích mỗi ngày: nên bỏ. Bắt đầu với mô tả hàng và phân loại tin nhắn.
+L: Giao AI việc mình cũng không biết làm => chọn việc bạn kiểm tra được đúng sai. // Bắt đầu với việc khó nhất => bắt đầu với việc lặp nhiều, sai ít hại.
+B: Ghi số phút trước khi giao cho AI. Không có con số này thì sau không biết mình có lợi không.
+S: 2|Soạn bản nháp đầu tiên cho bài đăng giới thiệu hàng mới về
+## 3
+Q: Cột: mã, ngày đặt, món, số lượng, tổng, hẹn giao, trạng thái, người làm. Còn lại = hẹn giao − hôm nay. Còn 1 ngày: vàng. Dưới 0: đỏ. Sáng mở ra thấy hai dòng đỏ, xử lý trước tiên.
+L: 22 cột nên không ai điền => dưới 10 cột. // Xóa đơn đã giao => chuyển trạng thái, lọc ẩn đi để còn dữ liệu.
+B: Dùng thử song song với cách cũ ba ngày rồi mới bỏ sổ giấy.
+S: 1|Bảng trông phong phú hơn, vì mỗi người có cách diễn đạt riêng
+## 4
+Q: Lãi từng dòng: =(D2−E2)*C2. Tổng theo món: =SUMIF(B:B,"Áo",F:F). Thử ba dòng: 2 áo lãi 30 nghìn mỗi cái, 1 mũ lãi 15, 3 áo lãi 30: tổng áo 150 nghìn, khớp tính tay. Ô trống được bỏ qua, không báo lỗi.
+L: Công thức đúng nhưng báo lỗi dấu phẩy => đổi sang dấu chấm phẩy theo cài đặt vùng. // Số nhập kèm chữ “đ” => để số riêng, định dạng tiền trong bảng.
+B: Nhờ AI giải thích lại công thức bằng một câu. Bạn không hiểu câu đó thì chưa nên dùng.
+S: 1|Câu “công thức này không chạy, sửa giúp mình nhanh với”
+## 5
+Q: Đầu ngày 2.000.000. Thu 1.450.000 tiền mặt, 2.100.000 chuyển khoản. Chi nhập 900.000, gói 60.000. Chủ rút 300.000. Tiền mặt phải còn 2.190.000, đếm được 2.170.000, lệch 20.000: quên ghi tiền gửi xe.
+L: Trộn tiền mặt và chuyển khoản => hai cột riêng thì mới đối chiếu được. // Để cuối tuần ghi một lần => ghi ngay, mỗi lần 10 giây.
+B: Ghi khoản lệch vào dòng “chưa rõ” thay vì sửa số cho khớp. Lệch lặp lại sẽ lộ ra nguyên nhân.
+S: 1|Không sao cả, vì tiền của shop cũng chính là tiền của mình
+## 6
+Q: Doanh thu 82 triệu, trừ hàng trả 3, vốn 46, phí bán 9, quảng cáo 7, cố định 11: lãi 6 triệu, 7,3%. Tháng trước 9 triệu. Đổi nhiều nhất: quảng cáo tăng từ 3 lên 7 triệu mà đơn chỉ tăng 5%.
+L: Quên công của chính mình => ghi thêm một dòng để biết shop có nuôi nổi bạn không. // Tính tiền nhập cả lô vào một tháng => chỉ tính vốn của hàng đã bán.
+B: Chọn một khoản để hỏi “vì sao” tới cùng. Một khoản mỗi tháng là đủ.
+S: 2|Gần đúng, vì bán online thì hầu như không tốn thêm chi phí nào
+## 7
+Q: Cố định 9.000.000đ, lãi mỗi món 60.000: 150 món mỗi tháng, bán 26 ngày thì khoảng 6 món mỗi ngày. Giảm giá 5% trên 200.000: lãi còn 50.000, cần 180 món. Giá ảnh hưởng mạnh hơn bạn tưởng.
+L: Quên tiền công, tiền mạng, khấu hao => cộng đủ rồi mới chia. // Nhiều món lãi khác nhau mà dùng một con số => lấy lãi trung bình theo tỷ lệ bán.
+B: Dán số món mỗi ngày ở chỗ làm việc. Nhìn một cái biết hôm nay đã qua điểm hòa vốn chưa.
+S: 1|90 món, vì 9 triệu chia cho 100 nghìn rồi trừ đi phần chi phí
+## 8
+Q: Số dư 12 triệu. Tuần 3 còn 9. Tuần 5 trả tiền hàng 15 triệu, chỉ thu chắc 4: âm 2 triệu. Xử lý từ hôm nay: xin trả hai đợt, thu sớm một khoản đại lý, lùi mua kệ, giảm nhập món chậm.
+L: Tính tiền sàn sẽ về như tiền đã có => xếp vào khoản dự kiến, ghi ngày trễ nhất. // Lập một lần rồi thôi => cập nhật mỗi sáng thứ Hai, 10 phút.
+B: Đặt mức an toàn bằng ít nhất hai tuần chi phí bắt buộc. Dưới mức đó thì dừng mọi khoản chưa gấp.
+S: 1|Không thể, vì có lãi nghĩa là tiền thu về nhiều hơn tiền chi ra
+## 9
+Q: “Gói bình gốm. 1. Lót giấy tổ ong đáy hộp, dày hai lớp. Đạt khi ấn không chạm đáy. 2. Quấn bình ba vòng. 3. Chèn bốn góc. Đạt khi lắc không nghe tiếng. Hỏi lại khi: bình có vết nứt.” Người mới làm đúng ở đơn thứ ba.
+L: Viết “gói cẩn thận” => viết dấu hiệu đạt nhìn hoặc nghe được. // Chủ shop đứng cạnh nhắc khi thử => im lặng và ghi câu họ hỏi.
+B: Chụp một ảnh đạt và một ảnh chưa đạt dán cạnh nhau. Hai ảnh thay được nửa trang chữ.
+S: 1|Người làm thử còn kém, cần đào tạo thêm rồi mới giao việc
+## 10
+Q: Đóng cửa: 1. Đơn hẹn mai đã gói. 2. Tin mức 1 trả lời hết. 3. Tiền khớp. 4. Món dưới mức đặt lại đã ghi. 5. Rút điện bếp. 6. Khóa hai cửa. Sáu dòng, 7 phút.
+L: Ghi “kiểm tra kho” chung chung => “đếm 5 món bán chạy, ghi vào bảng”. // Đánh dấu một lượt cuối ngày => đánh dấu ngay khi làm xong từng việc.
+B: Mỗi tháng hỏi: dòng nào chưa từng bắt được lỗi? Thay bằng sự cố mới gặp.
+S: 1|Danh sách càng dài thì càng chắc chắn không bỏ sót việc nào
+## 11
+Q: “Thứ Hai 8:30: Đếm 5 món bán chạy, mở bảng Kho, nhập cột D. Người: Lan.” “Ngày 25: Gom hóa đơn vào thư mục Tháng này.” “Mỗi quý: Xem ai còn quyền vào tài khoản.” Mỗi ngày nhiều nhất hai lời nhắc.
+L: Nhắc đúng ngày hết hạn => nhắc trước đủ thời gian để làm. // Quá nhiều chuông nên tắt hết => tối đa ba mỗi ngày.
+B: Lời nhắc bị bỏ qua hai lần liền thì đổi giờ, đổi người hoặc xóa.
+S: 1|“Kiểm kho nhé, đừng quên, việc này rất quan trọng đấy”
+## 12
+Q: Câu 1: món (chọn). 2: màu (chọn). 3: số lượng (số, 1–20). 4: ngày nhận (lịch). 5: số điện thoại (10 chữ số). 6: ghi chú. Mở đầu: “Shop dùng thông tin này để giao đơn, xóa sau 6 tháng.” Thử nhập chữ vào ô số: bị chặn đúng.
+L: Hỏi thêm “cho biết” => mỗi câu phải có người dùng tới câu trả lời. // Không thử trên điện thoại => phần lớn khách điền bằng điện thoại.
+B: Khóa cột dữ liệu gốc, xử lý ở trang khác. Sửa nhầm dòng của khách rất khó lấy lại.
+S: 2|Khách sẽ không điền được, vì điện thoại không gõ được số
+## 13
+Q: “Khi: có dòng mới trong bảng đặt trước. Nếu: ô số điện thoại đủ và còn suất. Thì: tạo tin nháp, đánh dấu ‘chờ duyệt’. Lỗi: thiếu số thì báo Lan. Đã gửi thì ghi giờ, lần sau bỏ qua.” Chạy tay ba ngày, thêm một điều kiện.
+L: Quên trường hợp thiếu dữ liệu => viết “nếu trống thì sao” cho từng ô. // Cho máy gửi thẳng tới khách ngay ngày đầu => để người duyệt trước.
+B: Vẽ luồng trên một tờ giấy và giải thích cho người khác. Họ hỏi chỗ nào là chỗ thiếu điều kiện.
+S: 1|Gửi thêm một tin tự động nữa để xin lỗi vì đã gửi trùng
+## 14
+Q: Ca 4: trùng số điện thoại, mong đợi chỉ gửi một tin, thực tế gửi hai: chưa đạt. Ca 7: tên có dấu, đạt. Sửa, thử lại đủ 10 ca. Bật cho 5 khách quen, hai ngày sau mới bật hết. Nút tắt: Lan và chủ shop đều biết.
+L: Chỉ thử ca bình thường => lỗi nằm ở ca thiếu, trùng, sai. // Thử bằng số điện thoại khách thật => dùng số của mình.
+B: Xem nhật ký mỗi sáng trong tuần đầu, sau đó mỗi tuần một lần. Máy chạy im lặng không có nghĩa là chạy đúng.
+S: 1|Để tiết kiệm điện và dữ liệu mạng khi shop không có khách
+## 15
+Q: 20 món. 4 món đầu chiếm 71% giá trị: nhóm A, đếm mỗi tuần. 6 món tiếp 21%: B, hai tuần một lần. 10 món 8%: C, mỗi tháng. Ngoại lệ: ốc chân bàn rẻ nhưng thiếu thì không giao được bàn, xếp A.
+L: Chia theo giá một món => chia theo tiền bán được. // Chia một lần dùng cả năm => chia lại mỗi quý vì món bán chạy thay đổi.
+B: Đếm nhóm A trước giờ mở cửa, khi chưa có hàng ra vào. Con số mới đáng tin.
+S: 1|Rất tốt cho mọi shop, vì đếm nhiều thì số liệu càng chính xác
+## 16
+Q: Bán 5 mỗi ngày, cao nhất 9. Hàng về lâu nhất 7 ngày. Mức đặt lại: 5 × 7 + dự phòng 15 = 50. Còn 46: đặt hôm nay. Nhập 70 cái mỗi hai tuần, vốn 3,5 triệu, trong giới hạn 4 triệu.
+L: Dùng thời gian về nhanh nhất => dùng lần lâu nhất gần đây. // Nhập đủ số tối thiểu để được giảm => so với số tuần phải giữ hàng.
+B: Sau mỗi lần hết hàng, ghi số ngày hết và số khách hỏi. Hai con số này giúp chỉnh mức dự phòng.
+S: 1|Nhập ngay, vì giảm 5% trên cả lô là một khoản tiền không nhỏ
+## 17
+Q: “Tìm người gói hàng, 8–12 giờ, thứ Hai tới thứ Bảy, [LƯƠNG] mỗi giờ. Việc: soát đơn, gói gốm, bê thùng 8 ký. Vất vả: đứng gần như cả buổi. Thử 3 ngày có trả công.” Bài thử: gói một bình trong 5 phút.
+L: Ghi “lương thỏa thuận” => ghi khoảng cụ thể, đỡ mất thời gian đôi bên. // Hỏi chuyện gia đình, hôn nhân => chỉ hỏi điều liên quan tới việc.
+B: Báo kết quả cho cả người không được chọn. Người ở gần có thể là khách hoặc lần sau sẽ hợp.
+S: 1|Hợp lý, vì người bán hàng cần có ngoại hình để thu hút khách
+## 18
+Q: Ngày 1: cầm từng món, học 10 câu khách hỏi. Ngày 2: gói 8 đơn có người xem. Ngày 3: trả lời tin nháp, mình duyệt. Ngày 4: tự gói. Ngày 5: tự trả lời câu cơ bản. Cuối ngày hỏi: “Chỗ nào còn lăn tăn?”
+L: Dạy hết trong buổi sáng => mỗi ngày một kỹ năng. // Khen chung “tốt lắm” => khen đúng việc: “em đọc to phiếu trước khi gói, rất chắc”.
+B: Nhờ người mới sửa tài liệu hướng dẫn cuối tuần. Mắt mới thấy những chỗ bạn đã quen bỏ qua.
+S: 2|Làm thay luôn việc đó cho nhanh, để người mới đứng xem là được
+## 19
+Q: “Trước 15 giờ, xếp lại kệ gốm: bình cao ở dưới, chén ở ngang tầm mắt, mỗi món một nhãn giá quay ra ngoài. Em tự chọn cách bày màu. Thiếu nhãn thì nhắn chị lúc 14 giờ.” Người nhận nhắc lại đúng ba ý.
+L: Giao xong đứng chỉnh từng chút => hẹn một điểm kiểm tra rồi để yên. // Hỏi “hiểu chưa?” => hỏi “em sẽ bắt đầu từ đâu?”.
+B: Khi trễ hạn, hỏi trước: “Vướng ở đâu?”. Nhiều lần lỗi nằm ở lời giao việc.
+S: 1|Một lời khen ở phía trước để người nhận việc có thêm động lực
+## 20
+Q: 0–3: số tuần rồi. 3–10: vì sao 6 đơn vỡ? Quyết định: thêm lớp lót đáy. 10–15: ba việc: Lan mua giấy tổ ong (thứ Ba), Tí thử thả 10 lần (thứ Tư), chủ sửa hướng dẫn (thứ Năm). Thông báo nghỉ lễ gửi tin nhắn.
+L: Bàn sang chuyện khác => ghi vào danh sách “để sau”. // Kết thúc bằng “cả nhà cố gắng nhé” => đọc lại việc, người, hạn.
+B: Mở đầu cuộc họp sau bằng ba việc cũ: xong hay chưa. Chỉ riêng thói quen này đã làm việc xong nhiều hơn.
+S: 1|Vẫn họp như thường lệ để giữ thói quen và không khí của nhóm
+## 21
+Q: “412 dòng, từ 1/1 tới 31/1, tổng 78.450.000đ, 6 ô trống, 2 dòng trùng mã.” Bạn xác nhận. “Mua cùng ấm trà: chén 41 lần, khay 12. Cách tính: đếm mã đơn có cả hai. Giới hạn: chỉ một tháng, có Tết.”
+L: “Phân tích giúp tôi” => hỏi ba câu cụ thể. // Tin biểu đồ đẹp => chọn một dòng bất kỳ, tự tính lại.
+B: Yêu cầu AI nêu cách tính cho mỗi con số. Không giải thích được thì không dùng.
+S: 1|Vẫn dùng phần phân tích còn lại, vì sai lệch chắc là không lớn
+## 22
+Q: “Đơn trễ: 3 (đỏ khi trên 2) → xem lịch gói. Lãi tuần 2,1 triệu (xanh). Tin chờ quá 1 giờ: 9 (vàng). Hàng hoàn 2%. Món dưới mức đặt lại: 4.” Năm số, vừa một màn hình điện thoại.
+L: Lấy ngưỡng trên mạng => lấy trung bình bốn tuần của mình làm mốc. // Đỏ mà không ai làm gì => ghi sẵn việc cần làm cạnh con số.
+B: Mỗi quý bỏ một số không ai nhìn và thử một số mới. Bảng sống là bảng được dùng.
+S: 2|Số lãi hằng tuần, vì con số này lên xuống thất thường khó theo dõi
+## 23
+Q: Người gói: bảng đơn “xem”, kho “sửa”, tiền “không”. Người trả lời tin: trang bán “trả lời tin”, không “quản trị”. Đã gỡ: tài khoản thợ chụp ảnh cũ. Khi nghỉ việc: gỡ quyền trong ngày, đổi mật khẩu chung.
+L: Đưa mật khẩu chủ cho tiện => tạo quyền riêng cho từng người. // Gửi mật khẩu qua tin nhắn => dùng chức năng chia sẻ của trình quản lý mật khẩu.
+B: Rà bảng quyền mỗi quý cùng lời nhắc trên lịch. Quyền thừa luôn tích lại theo thời gian.
+S: 1|Vẫn nên giữ như vậy cho tiện, vì shop chỉ có vài người quen
+## 24
+Q: Bảng đơn: mất là dừng bán, sao mỗi ngày, nơi 1 đám mây, nơi 2 ổ cứng cất ở nhà. Ảnh gốc: mỗi tháng. Thử khôi phục ngày 3: mở được, thiếu trang tháng 12, đã sửa cài đặt.
+L: Hai bản cùng nằm trong một máy => phải ở hai nơi khác nhau. // Sao lưu cả dữ liệu khách mà không khóa => đặt mật khẩu cho bản sao.
+B: Ghi các bước khôi phục ra giấy. Lúc mất máy, bạn không mở được tệp hướng dẫn nằm trong máy đó.
+S: 2|Chỉ tốn thêm chỗ lưu trữ, ngoài ra không có rủi ro nào đáng kể
+## 25
+Q: Tiêu đề: “Đơn 1024 thiếu 6 chén, nhờ gửi bù trước thứ Tư”. Thân: “Chào anh, đơn 1024 nhận ngày 3 thiếu 6 chén trắng, ảnh kiểm hàng đính kèm. Nhờ anh gửi bù trước thứ Tư hoặc trừ vào đơn sau. Em cần biết trước 17 giờ mai để báo khách.”
+L: Kể dài rồi mới nói cần gì => đề nghị nằm trong ba câu đầu. // Nói “đính kèm” mà quên tệp => đính tệp trước khi viết.
+B: Đọc lại ba thứ: tên người nhận, con số, tệp. Đợi một phút rồi hãy gửi nếu đang bực.
+S: 2|“GẤP!!! Mong anh chị phản hồi ngay giúp em ạ, em cảm ơn”
+## 26
+Q: “20 ảnh đã chỉnh, giao ngày 15, 2 triệu, trả 50% trước. Sửa tối đa hai lượt. Shop được đăng trang và sàn trong 2 năm. Hủy trước ngày 10: hoàn cọc. Trễ quá 5 ngày: giảm 10%.” Hai bên nhắn “đồng ý”.
+L: Chỉ ghi chuyện vui, tránh nói chuyện hủy => hỏi “nếu… thì sao” ngay từ đầu. // Dùng bản AI soạn làm hợp đồng cho khoản lớn => nhờ người có chuyên môn xem.
+B: Lưu tin nhắn xác nhận cùng bản tóm tắt. Có thay đổi thì viết bản mới, ghi ngày, xin xác nhận lại.
+S: 1|Không cần, vì ghi ra giấy là đang thiếu tin tưởng bạn bè mình
+## 27
+Q: Phần mềm chỉnh ảnh 180.000 mỗi tháng, ba tháng mở hai lần: bỏ. Hai gói lưu trữ trùng nhau: bỏ một, 60.000. Hộp có in hình 2.000 mỗi cái, khách không nhắc: thử hộp trơn 30 ngày. Giữ lớp lót chống vỡ.
+L: Cắt quảng cáo trước tiên vì là khoản lớn => xem khoản đó mang về bao nhiêu lãi. // Hủy rồi không kiểm tra => xem sao kê tháng sau.
+B: Ghi ngày gia hạn của mọi gói đăng ký vào lịch, nhắc trước 5 ngày.
+S: 1|Gói phần mềm đã ba tháng nay không có ai trong shop mở ra dùng
+## 28
+Q: “Ưu tiên 1: hàng vỡ từ 6% xuống 2%, chủ shop, tuần đầu đổi lót hộp. 2: thay ảnh 10 món. 3: 24 video. Không làm quý này: mở sàn mới, nhập đồ gỗ, đổi logo.” Nguồn lực: 25 giờ mỗi tuần, vừa đủ.
+L: Danh sách “không làm” để trống => ghi ít nhất ba việc hấp dẫn mà bạn gác lại. // Mục tiêu “tốt hơn” => có số đầu và số cuối quý.
+B: Có ý tưởng mới giữa quý thì ghi vào danh sách quý sau, trừ khi nó thay hẳn một ưu tiên.
+S: 1|Shop đang có tham vọng lớn và sẵn sàng phát triển trong quý này
+## 29
+Q: Thứ Hai: 8–10 giờ viết mô tả (lúc tỉnh nhất), 10–11 gói, chiều trả tin, trống 15–16 giờ. Tổng việc 46 giờ, chỉ có 38: AI đề nghị dời sửa kệ và báo cáo tháng. Ba việc chính: ảnh, đơn sỉ, đối soát.
+L: Ước lượng lạc quan => nhân 1,5 cho việc chưa làm bao giờ. // Không có giờ nghỉ => xếp giờ nghỉ trước, việc sau.
+B: Tối Chủ nhật so tuần rồi: việc nào luôn bị dời? Giao cho người khác, chia nhỏ hoặc bỏ.
+S: 1|Đó là một lịch rất năng suất, chỉ cần cố gắng làm đúng theo
+## 30
+Q: Cố định: thông tin shop, điều kiện đổi lỗi. Chỗ điền: [TÊN KHÁCH], [MÓN], [SỐ LƯỢNG], [HẠN GIÁ: ví dụ 20/3]. Soát: tên, tổng tiền, ngày, còn dấu ngoặc vuông nào không. Tệp: “Mau-bao-gia_2026-03”.
+L: Sửa từ báo giá đã gửi khách khác => luôn mở mẫu trống. // Ai cũng sửa mẫu gốc => để chế độ chỉ xem, sao chép ra dùng.
+B: Trước khi gửi, tìm ký tự “[” trong tệp. Còn dấu nào là còn chỗ chưa điền.
+S: 1|Nhắc mọi người phải cẩn thận hơn khi sửa từ bản báo giá cũ
+## 31
+Q: Gốc: “Hàng về trễ xíu cũng được”. AI hỏi: “trễ xíu là mấy ngày?” Viết lại: “Giao chậm tối đa 3 ngày vẫn chấp nhận.” Dịch ngược khớp. Ngày viết “5 March 2026”. Bảng số lượng để nguyên số.
+L: Dùng thành ngữ, tiếng lóng => câu ngắn, nghĩa đen. // Dịch điều khoản thanh toán rồi ký luôn => nhờ người thạo ngôn ngữ đó đọc lại.
+B: Kết tin bằng ba câu hỏi đánh số. Đối tác trả lời theo số, ít bị bỏ sót hơn.
+S: 1|Vì cách viết đó thiếu giờ phút nên đối tác không biết lúc nào
+## 32
+Q: “IMG_0412.jpg” thành “binh-trang_goc_2026-03_01.jpg”. Thử 5 tệp trên bản sao, xem trước đúng, chạy 120 tệp. Hai tên trùng được thêm số. Hoàn tác: bảng tên cũ, tên mới đã lưu.
+L: Chạy lệnh ngay trên thư mục gốc => luôn sao chép trước. // Tên có dấu làm lỗi ở máy khác => dùng chữ không dấu và gạch nối.
+B: So số tệp trước và sau. Thiếu dù chỉ một tệp cũng dừng lại tìm rồi mới làm tiếp.
+S: 1|Chạy luôn, vì đoạn lệnh đó do AI viết nên thường không có lỗi
+## 33
+Q: Vấn đề: chép đơn tay 40 phút mỗi ngày. Tiêu chí: còn dưới 15 phút, không sai đơn nào, xuất được ra bảng tính. Sau 14 ngày: 12 phút, sai 0, xuất được. Chi phí năm 1,8 triệu, đổi lấy khoảng 140 giờ. Đáng mua.
+L: Mua gói năm để được giảm ngay từ đầu => trả theo tháng trong lúc thử. // Thử không có tiêu chí => viết ba tiêu chí trước khi đăng ký.
+B: Thử luôn việc hủy hoặc xuất dữ liệu trong thời gian dùng thử, đừng đợi tới lúc cần rời đi.
+S: 2|Công ty nào làm ra công cụ và đã hoạt động được bao nhiêu năm
+## 34
+Q: “Được: soạn bài, tóm tin đã che tên. Cần duyệt: giá, chính sách, ảnh sản phẩm. Không được: dán danh sách khách, trả lời chuyện an toàn, tạo đánh giá. Khi lỡ dán: dừng, xóa, báo chủ shop trong ngày, không bị phạt vì báo.”
+L: Quy định toàn chữ “cấm” => kèm cách làm đúng và ví dụ. // Người lỡ sai thì giấu => nói rõ báo sớm không bị trách.
+B: Dùng năm tình huống thật để hỏi đáp trong 15 phút. Tình huống nào mỗi người trả lời một kiểu thì viết lại quy định đó.
+S: 1|Bỏ qua lần này, vì việc đã xong và danh sách cũng đã xóa rồi
+## 35
+Q: Gửi nhầm 5 lần. Vì sao? Lấy sai hộp. Vì sao? Hai hộp giống nhau. Vì sao để cạnh? Kệ xếp theo ngày nhập. Bằng chứng: 5/5 lần là cặp đó. Sửa: tách kệ, nhãn khác màu. 14 ngày sau: 0 lần.
+L: Dừng ở “do vội” => hỏi vì sao lúc vội thì sai được. // Đoán rồi tin luôn => mỗi câu trả lời phải có bằng chứng.
+B: Chọn cách sửa làm lỗi khó xảy ra trước, rồi mới tới cách nhắc nhở. Nhắc nhở mất tác dụng rất nhanh.
+S: 1|Đúng rồi, chỉ cần thay người khác vào vị trí đó là lỗi sẽ hết
+## 36
+Q: Danh sách tháng: hóa đơn nhập (nhà cung cấp, trước ngày 3), sao kê (ngân hàng, ngày 2), báo cáo sàn (tải ngày 5), phiếu chi. Tệp: “2026-02_hoa-don-nhap_01”. Khoản chưa rõ: 450.000đ ngày 17, không có giấy.
+L: Gom giấy tờ lúc sắp hết hạn => mỗi tuần 10 phút bỏ vào thư mục tháng. // Hỏi AI mức thuế rồi tự nộp => hỏi kế toán hoặc cơ quan thuế.
+B: Ghi câu trả lời của kế toán kèm ngày. Quy định có thể đổi nên năm sau hỏi lại.
+S: 2|Hỏi lại AI thêm một lần nữa, nếu vẫn trả lời giống vậy thì dùng
+## 37
+Q: “Chủ vắng 3 ngày. Giờ đầu: Lan mở bảng đơn, gửi đơn đỏ. Ngày đầu: báo khách sỉ. Người gọi: [TÊN, SỐ]. Không làm: nhận đơn mới trên 10 món. Tin: ‘Shop đang ít người, đơn gửi chậm một ngày ạ.’”
+L: Chỉ mình biết mật khẩu, nơi để hàng => ghi cho một người tin cậy theo cách an toàn. // Viết xong chưa thử => diễn tập nửa ngày.
+B: Chuẩn bị ngay hôm nay một thứ: kênh liên hệ thứ hai với khách, phòng khi mất tài khoản chính.
+S: 1|Trả tiền cho người nhận mở khóa tài khoản nhanh ở trên mạng
+## 38
+Q: Làm tay 41, 38, 44 phút. Dùng AI: soạn 3, soát 6, sửa 7, tổng 16. Mỗi tháng 20 bài, tiết kiệm khoảng 8 giờ. Chất lượng ngang nhau theo ba tiêu chí. Riêng trả lời khiếu nại: AI chậm hơn, làm tay.
+L: Chỉ đo lúc AI viết => tính cả soát và sửa. // Đo một lần => ít nhất ba lần mỗi cách.
+B: Dùng thời gian tiết kiệm vào một việc cụ thể, như gọi 5 khách cũ. Không định trước thì nó tự biến mất.
+S: 2|Bỏ bớt bước soát lại để tận dụng được tốc độ soạn của AI
+## 39
+Q: “Việc: mua giấy tổ ong, người Lan, hạn chưa nói. Ý: chụp bình cạnh cửa sổ. Hỏi: anh Tư giao thứ mấy? Nghi nghe nhầm: ‘năm chục’ là 50 cái hay 50.000 đồng?”
+L: Nói một mạch ba phút => mỗi ghi chú dưới 30 giây, một ý. // Gom xong không xóa bản ghi => xóa bản có thông tin khách.
+B: Đặt nhắc 20 giờ để gom mỗi tối. Để qua ba ngày bạn sẽ không hiểu mình đã nói gì.
+S: 2|Đọc sai đi một chữ số trong số điện thoại rồi dán vào cho AI
+## 40
+Q: Mục lục: Bán (tư vấn 5 bước), Giao (gói gốm), Khách (bảng lỗi), Kho (nhóm A), Tiền (sổ thu chi), An toàn (quyền, sao lưu). Thiếu: Giao khi mưa. Nghỉ nửa ngày: chỉ một câu phải gọi hỏi, đã bổ sung.
+L: Gom 40 tài liệu vì tiếc => chỉ giữ thứ đã dùng trong tháng. // Không ai chịu trách nhiệm cập nhật => mỗi tài liệu một người giữ, một ngày xem lại.
+B: Ba tháng sau thử nghỉ trọn một ngày. Số lần bị gọi chính là thước đo của hệ thống.
+S: 1|Có rất nhiều tài liệu, quy trình và biểu mẫu cho từng công việc

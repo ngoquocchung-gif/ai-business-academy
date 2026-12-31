@@ -1,6 +1,6 @@
 {
  "id": "cd09",
- "version": 1,
+ "version": 2,
  "courseId": "chot_don",
  "order": 9,
  "title": "Báo hết hàng mà không mất khách",
@@ -23,7 +23,8 @@
    "bullets": [
     "Báo ngay khi biết.",
     "Cho ba lựa chọn: chờ, đổi, hoàn tiền.",
-    "Không đẩy món khác xa nhu cầu."
+    "Không đẩy món khác xa nhu cầu.",
+    "Tìm lý do hết hàng mà không biết: quên trừ kho, bán hai kênh. Sửa ngay trong ngày."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết tin báo hết {san_pham} cho 3 tình huống: khách mới hỏi, đã đặt chưa trả tiền, đã trả tiền. Mỗi tin dưới 55 chữ gồm xin lỗi ngắn, tình trạng thật, lựa chọn, hạn phản hồi. Ngày có lại: [GHI HOẶC CHƯA RÕ]. Món thay thế: [GHI], nêu điểm khác. Với khách đã trả tiền, hoàn tiền phải là lựa chọn rõ ràng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Đã trả tiền: “Em xin lỗi, quạt trắng vừa hết do em đếm nhầm. Chị chọn giúp em: hoàn đủ 725.000đ trong hôm nay, đổi màu đen cùng giá, hoặc chờ, em chưa có ngày chắc chắn. Em đợi chị tới 18 giờ ạ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đẩy món thay thế trước, giấu lựa chọn hoàn tiền. Cách sửa: đặt hoàn tiền lên đầu với khách đã trả.",
+    "Hẹn “mai có” cho qua. Cách sửa: nói chưa biết ngày."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Trung thực và có hẹn."
     },
     {
-     "text": "“Mai có ạ”",
+     "text": "“Dạ mai có ạ”, để khách yên tâm chờ thêm rồi mình tính tiếp",
      "ok": false,
      "why": "Dễ thất hứa."
     },

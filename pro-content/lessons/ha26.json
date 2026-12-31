@@ -1,6 +1,6 @@
 {
  "id": "ha26",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 26,
  "title": "Tạo ảnh đại diện nhận ra ngay",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn một hình hoặc một chữ cái.",
     "Thu nhỏ còn bằng móng tay để thử.",
-    "Dùng thống nhất trên mọi kênh."
+    "Dùng thống nhất trên mọi kênh.",
+    "Nhờ một người nhắn tin cho shop rồi chụp màn hình danh sách của họ. Đó là chỗ ảnh này sống mỗi ngày."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Ý chọn: hình ấm trà trắng trên nền xanh đậm, chiếm 75% vòng tròn. Ở cỡ 40 điểm ảnh vẫn thấy vòi và quai. Ảnh cũ có tên shop chữ nhỏ, chỉ còn là vệt mờ.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dùng ảnh sản phẩm nhiều chi tiết. Cách sửa: cắt cận hoặc chọn một món đơn giản.",
+    "Đổi ảnh mỗi tháng. Cách sửa: khách khó nhận ra trong danh sách tin nhắn."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Logo có dòng khẩu hiệu 8 chữ. Dùng làm ảnh đại diện được không?",
    "options": [
     {
-     "text": "Phóng to khẩu hiệu",
+     "text": "Phóng to phần khẩu hiệu lên để khách vẫn đọc được 8 chữ đó",
      "ok": false,
      "why": "Biểu tượng bị mất chỗ."
     },

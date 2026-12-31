@@ -1,6 +1,6 @@
 {
  "id": "vd04",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 4,
  "title": "Quay tay không rung bằng điện thoại",
@@ -23,7 +23,8 @@
    "bullets": [
     "Dựa máy vào vật cứng hoặc khép khuỷu tay sát người.",
     "Di chuyển vật thay vì di chuyển máy.",
-    "Quay mỗi cảnh dư hai giây đầu cuối."
+    "Quay mỗi cảnh dư hai giây đầu cuối.",
+    "Bật khung lưới, canh mép bàn song song mép hình trước khi bấm quay."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Cho tôi hướng dẫn quay 5 kiểu cảnh ổn định cho {san_pham} khi không có chân máy: đặt cố định, trượt ngang ngắn, từ trên xuống, tay cầm vật, đi chậm lại gần. Mỗi kiểu ghi: cách đặt máy bằng đồ trong nhà, cách di chuyển, lỗi hay gặp, dùng cho thông tin nào. Ưu tiên an toàn cho máy.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Máy dựa vào chồng sách, tay xoay hộp chậm một vòng 5 giây: hình đứng yên. Cảnh từ trên xuống: gác máy giữa hai ghế cao, có thun giữ chặt. Ba kiểu dùng tốt: cố định, từ trên xuống, tay cầm vật.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đi theo sản phẩm bằng tay duỗi. Cách sửa: khép khuỷu tay vào sườn, bước ngắn.",
+    "Kê máy cheo leo trên thành chậu nước. Cách sửa: ưu tiên chỗ thấp, chắc."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Zoom càng xa càng rung rõ."
     },
     {
-     "text": "Chạy theo sản phẩm",
+     "text": "Cầm máy chạy theo sản phẩm thật nhanh để người xem không kịp thấy",
      "ok": false,
      "why": "Hình sẽ giật."
     },

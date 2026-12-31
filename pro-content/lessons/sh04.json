@@ -1,6 +1,6 @@
 {
  "id": "sh04",
- "version": 1,
+ "version": 2,
  "courseId": "shopee",
  "order": 4,
  "title": "Đặt phân loại sản phẩm không gây nhầm",
@@ -23,7 +23,8 @@
    "bullets": [
     "Dùng tên khách hiểu.",
     "Gắn ảnh riêng cho từng phân loại.",
-    "Tự đặt thử để kiểm tra giá và ảnh."
+    "Tự đặt thử để kiểm tra giá và ảnh.",
+    "Tự đặt thử bằng điện thoại, chụp lại màn hình thanh toán để xem tên và ảnh có khớp không."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Cũ: “Mẫu A”, “Mẫu B”. Mới: “1,2L ba ngăn”, “0,8L hai ngăn”. Mỗi loại một ảnh có số ngăn. Câu chọn: “Ăn nhiều hoặc có canh thì lấy 1,2L.” Đơn đặt nhầm giảm từ 6 xuống 1 trong hai tuần.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Tên phân loại bị cắt trên điện thoại. Cách sửa: đưa điểm khác nhau lên đầu.",
+    "Hết hàng nhưng vẫn cho chọn. Cách sửa: tắt phân loại đó."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Thêm phân loại “túi đựng 5.000đ” để hiện giá thấp nhất?",
    "options": [
     {
-     "text": "Nên, có nhiều lượt bấm hơn",
+     "text": "Nên thêm, vì giá hiển thị thấp sẽ có nhiều người bấm vào xem hơn",
      "ok": false,
      "why": "Người bấm sẽ bỏ đi."
     },

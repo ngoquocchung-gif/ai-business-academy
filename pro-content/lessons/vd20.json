@@ -1,6 +1,6 @@
 {
  "id": "vd20",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 20,
  "title": "Viết tiêu đề và mô tả cho video",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đưa từ khách hay tìm vào câu đầu.",
     "Mô tả thêm thông tin video chưa nói.",
-    "Dùng ít thẻ, đúng nội dung."
+    "Dùng ít thẻ, đúng nội dung.",
+    "Gõ cụm chính vào ô tìm kiếm. Gợi ý hiện ra gần giống là bạn đang dùng đúng lời của khách."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Video của tôi: [TÓM TẮT NỘI DUNG], về {san_pham}. Viết 5 tiêu đề dưới 60 ký tự, có cụm khách có thể tìm; 2 mô tả dưới 150 ký tự; 4 thẻ đúng nội dung. Ghi cụm từ tìm kiếm mà bạn phỏng đoán và nói rõ đó là phỏng đoán. Không dùng thẻ đang nổi mà không liên quan.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Giặt giày vải không ố vàng: 3 bước”. Mô tả: “Dùng bàn chải mềm, giấy trắng bọc khi phơi. Áp dụng cho vải canvas, không dùng cho da lộn.” Cụm phỏng đoán: “giặt giày vải bị ố”.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Tiêu đề chỉ có tên món. Cách sửa: thêm việc khách muốn làm.",
+    "20 thẻ. Cách sửa: ba tới năm thẻ đúng nội dung."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Họ lướt nhanh và không mua."
     },
     {
-     "text": "Tăng đơn",
+     "text": "Giúp video lên xu hướng và từ đó tăng số đơn hàng mỗi ngày",
      "ok": false,
      "why": "Lượt xem sai người không tạo đơn."
     }

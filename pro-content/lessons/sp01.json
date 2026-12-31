@@ -1,6 +1,6 @@
 {
  "id": "sp01",
- "version": 1,
+ "version": 2,
  "courseId": "san_pham",
  "order": 1,
  "title": "Tìm ý tưởng sản phẩm từ chuyện khách than phiền",
@@ -23,7 +23,8 @@
    "bullets": [
     "Gom 20 lời than phiền từ tin nhắn và đánh giá.",
     "Đếm chuyện nào lặp lại.",
-    "Với chuyện đứng đầu, nghĩ ba cách giải quyết từ rẻ tới đắt."
+    "Với chuyện đứng đầu, nghĩ ba cách giải quyết từ rẻ tới đắt.",
+    "Quay lại đúng khách đã than và đưa cách giải quyết. Họ là người thử công tâm nhất."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Nhóm 1 “khó rửa đáy bình” 9 lần. Cách rẻ: gửi mẹo dùng gạo và nước ấm. Cách vừa: kèm cọ dài. Cách tốn: nhập bình miệng rộng. Shop thử cách rẻ trước, 5 khách thì 3 người thấy ổn.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Nhảy ngay tới nhập hàng mới. Cách sửa: thử đổi cách dùng hoặc thêm hướng dẫn trước.",
+    "Gom lời than của người chưa mua. Cách sửa: tách riêng với người đã dùng."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Ý tưởng nào nên thử trước?",
    "options": [
     {
-     "text": "Ý mới lạ nhất",
+     "text": "Ý mới lạ nhất, chưa nơi nào có, vì sẽ tạo được khác biệt lớn",
      "ok": false,
      "why": "Lạ chưa chắc có người cần."
     },

@@ -9,7 +9,7 @@ L: Cho điểm theo cảm tình rồi mới tìm lý do => ghi căn cứ trướ
 B: Hỏi thêm một câu cho món đứng đầu: “Nếu ế, tôi bán hết bằng cách nào?”. Không trả lời được thì nhập thật ít.
 S: 2|Ghi trong bài đăng là “hàng xách tay” để khách tự hiểu và tự chịu
 ## 3
-Q: 100 cái × 42.000 = 4.200.000. Chở 300.000, bao bì 350.000, ảnh và mẫu 200.000. Tổng 5.050.000 chia 95 cái bán được = 53.158đ. Cao hơn giá nhập 26%.
+Q: 100 cái × 42.000 = 4.200.000. Chở 300.000, bao bì 350.000, ảnh và mẫu 200.000. Tổng 5.050.000 chia 95 cái bán được = 53.158đ. Cao hơn giá nhập khoảng 27%.
 L: Quên tiền xe đi lấy hàng và công gói => thêm cả hai, dù là công của mình. // Chia chi phí ảnh cho một lô => ảnh dùng nhiều lô thì chia theo số món dự kiến bán.
 B: Tính lại mỗi khi giá nhập hoặc phí chở đổi. Ghi ngày tính cạnh con số.
 S: 1|100 món, vì đó là số lượng ghi trên hóa đơn nhập hàng

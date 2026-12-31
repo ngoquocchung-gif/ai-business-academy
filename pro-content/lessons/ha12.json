@@ -1,6 +1,6 @@
 {
  "id": "ha12",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 12,
  "title": "Làm ảnh cận cảnh chi tiết",
@@ -23,7 +23,8 @@
    "bullets": [
     "Hỏi khách hay kiểm tra chỗ nào khi cầm hàng.",
     "Lại gần hoặc cắt từ ảnh nét, hạn chế zoom số.",
-    "Không dùng AI để thêm chi tiết."
+    "Không dùng AI để thêm chi tiết.",
+    "Đặt ảnh cận ngay sau ảnh chính. Khách soi kỹ sẽ thấy câu trả lời trước khi phải hỏi."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Khách mua {san_pham} thường soi kỹ những chi tiết nào? Đề xuất 5 ảnh cận, mỗi ảnh gồm: chi tiết, lý do khách quan tâm, hướng sáng, khoảng cách, chú thích dưới 12 chữ. Chỉ ra chi tiết nào nên chụp cả khi chưa hoàn hảo để khách biết trước. Không đề xuất chỉnh sửa làm thay đổi bề mặt thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Năm ảnh cận: đường chỉ đáy, khóa, mép gấp, mặt trong, tem. Ảnh mặt trong lộ chỉ thừa 2 mm, chú thích: “Chỉ thừa ở mặt trong, shop cắt trước khi gửi.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Máy lấy nét vào nền phía sau. Cách sửa: chạm vào đúng chi tiết trên màn hình.",
+    "Quá gần nên mờ. Cách sửa: lùi lại, chụp rồi cắt."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Khách hiểu trước sẽ không cho là hàng lỗi."
     },
     {
-     "text": "Xóa bằng AI",
+     "text": "Xóa bằng AI, vì đó chỉ là chi tiết nhỏ và không ảnh hưởng gì",
      "ok": false,
      "why": "Khách sẽ thấy vết đó khi nhận hàng."
     },

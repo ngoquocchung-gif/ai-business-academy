@@ -1,6 +1,6 @@
 {
  "id": "vd17",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 17,
  "title": "Gắn nhãn khi dùng hình do AI tạo",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đọc quy định hiện hành của nền tảng.",
     "Liệt kê cảnh nào do AI tạo.",
-    "Bật nhãn và ghi một câu rõ ràng."
+    "Bật nhãn và ghi một câu rõ ràng.",
+    "Tạo bảng theo dõi: video nào có AI, phần nào, đã gắn nhãn chưa. Khi quy định đổi, bạn sửa rất nhanh."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Video của tôi có các phần do AI tạo hoặc chỉnh: [LIỆT KÊ]. Quy định nền tảng tôi vừa xem ngày [NGÀY]: [DÁN]. Lập bảng: phần, có làm người xem hiểu nhầm là thật không, có cần nhãn theo quy định trên không, câu ghi chú đề xuất dưới 15 chữ. Phần nào chưa rõ thì ghi để tôi hỏi thêm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Cảnh hiên mưa: AI tạo, giống thật, cần nhãn. Giọng đọc: AI, quy định dán ngày 9 có nhắc, cần nhãn. Cảnh sản phẩm: quay thật. Ghi chú: ‘Cảnh mở do AI tạo, sản phẩm quay thật.’”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Ghi chú ở cuối phần mô tả bị ẩn. Cách sửa: đặt ở dòng đầu hoặc trên hình.",
+    "Dựa vào quy định nghe kể. Cách sửa: mở trang quy định, ghi ngày xem."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Đọc quy định đang áp dụng."
     },
     {
-     "text": "Không, chỉ hình mới tính",
+     "text": "Không, vì các quy định hiện nay chỉ áp dụng cho phần hình ảnh",
      "ok": false,
      "why": "Nhiều quy định gồm cả âm thanh."
     }

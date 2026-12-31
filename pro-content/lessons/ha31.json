@@ -1,6 +1,6 @@
 {
  "id": "ha31",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 31,
  "title": "Tạo bộ ảnh theo quy định của sàn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tìm trang quy định ảnh hiện hành và ghi ngày.",
     "Lập danh sách ảnh cần có.",
-    "Kiểm tra chữ, khung, thông tin liên hệ trên ảnh."
+    "Kiểm tra chữ, khung, thông tin liên hệ trên ảnh.",
+    "Sau khi đăng, xem trang bán bằng tài khoản khác trên điện thoại. Ảnh có thể bị cắt khác lúc bạn tải lên."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Danh sách: 1 ảnh bìa nền trắng, không chữ (theo quy định dán ngày 6). 2 mặt sau. 3 cận khóa. 4 thước đo. 5 đang dùng. 6 trong hộp. 7 hỏi đáp đổi cỡ. Ảnh 7 bị nhắc bỏ số điện thoại.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dùng một bộ ảnh cho mọi sàn. Cách sửa: mỗi sàn có quy định riêng, soát từng nơi.",
+    "Ảnh bìa khác món sẽ giao. Cách sửa: ảnh bìa phải đúng phiên bản mặc định."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Vì sao phải ghi ngày xem quy định?",
    "options": [
     {
-     "text": "Để nộp cho sàn",
+     "text": "Để nộp lại cho sàn làm bằng chứng khi tài khoản bị kiểm tra",
      "ok": false,
      "why": "Không cần nộp."
     },

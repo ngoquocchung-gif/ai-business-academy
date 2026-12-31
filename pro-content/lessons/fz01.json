@@ -1,6 +1,6 @@
 {
  "id": "fz01",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 1,
  "title": "Hoàn thiện trang Facebook bán hàng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Mở trang bằng tài khoản lạ và xem trong 10 giây.",
     "Bổ sung giới thiệu, giờ, địa chỉ, nút nhắn tin.",
-    "Ghim bài trả lời câu hỏi hay gặp nhất."
+    "Ghim bài trả lời câu hỏi hay gặp nhất.",
+    "Xem trang bằng điện thoại ở chế độ khách, vì bố cục khác với màn hình quản trị của bạn."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Giới thiệu mới: “Giày bệt cho người đứng cả ngày. Từ 320.000đ. Trả lời 8–21 giờ.” (63 ký tự). Bài ghim: “Lần đầu mua, đo chân thế nào?” Người lạ trả lời đúng 5 câu sau 10 giây.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Phần giới thiệu là câu châm ngôn. Cách sửa: ghi bán gì, cho ai, giá từ bao nhiêu.",
+    "Giờ trả lời ghi 24/7. Cách sửa: ghi giờ thật."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Bài ghim tốt nhất nên là gì?",
    "options": [
     {
-     "text": "Bài nhiều lượt thích nhất",
+     "text": "Bài có nhiều lượt thích nhất để khách thấy shop được yêu mến",
      "ok": false,
      "why": "Có thể không nói về việc mua hàng."
     },

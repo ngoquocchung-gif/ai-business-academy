@@ -1,6 +1,6 @@
 {
  "id": "tk13",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 13,
  "title": "Viết chữ trên màn hình cho video TikTok",
@@ -23,7 +23,8 @@
    "bullets": [
     "Mỗi cảnh tối đa một cụm chữ.",
     "Đặt chữ tránh vùng nút.",
-    "Để đủ lâu cho người đọc chậm."
+    "Để đủ lâu cho người đọc chậm.",
+    "Xem bản nháp ngay trong màn hình trước khi đăng để thấy đúng vùng bị giao diện che."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "capcut"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Lời: “Mì sôi trong sáu phút, đủ một người.” Chữ: “6 phút | 1 người”, giây 4 tới 7, đặt phía trên. 4 chữ trong 3 giây, đọc kịp. Chữ “Dây 70 cm” dời từ mép dưới lên giữa vì bị nút che.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chữ chép y lời nói. Cách sửa: chữ chỉ giữ con số và từ khóa.",
+    "Chữ nhảy theo từng tiếng. Cách sửa: để yên cả cụm cho dễ đọc."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Chữ hiện 1 giây cho 9 chữ. Vấn đề?",
    "options": [
     {
-     "text": "Người xem sẽ xem lại",
+     "text": "Không sao, ai muốn đọc thì sẽ tự xem lại video thêm một lần nữa",
      "ok": false,
      "why": "Phần lớn lướt đi."
     },

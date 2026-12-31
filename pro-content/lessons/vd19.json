@@ -1,6 +1,6 @@
 {
  "id": "vd19",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 19,
  "title": "Lập loạt video nhiều tập",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn câu hỏi lớn chia được 5 đến 7 phần.",
     "Đặt khung mở và kết cố định.",
-    "Quay trước hai tập."
+    "Quay trước hai tập.",
+    "Ghi dữ liệu mỗi ngày ngay từ ngày 1. Quên chụp thì không quay lại được."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Tập 1: “Ngày đầu mang giày mới, đau ở đâu?” Tập 3: “Đi mưa một lần.” Tập 6: “Đế mòn bao nhiêu sau 7 ngày?” Câu mở cố định: “Đôi giày này, ngày thứ…” Tập 6 cần ảnh đế ngày 1 để so.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Hứa 30 tập rồi bỏ giữa chừng. Cách sửa: bắt đầu với 5 tới 6 tập.",
+    "Tập sau chỉ hiểu khi xem tập trước. Cách sửa: nhắc lại bối cảnh trong ba giây."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Tập 3 cần kết quả chưa xảy ra. Nên làm gì?",
    "options": [
     {
-     "text": "Quay kết quả giả định trước",
+     "text": "Quay trước với kết quả dự đoán, sau này sai thì đính chính",
      "ok": false,
      "why": "Người xem bị lừa."
     },

@@ -1,6 +1,6 @@
 {
  "id": "fz15",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 15,
  "title": "Thiết lập Zalo cho việc bán hàng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tách việc riêng và việc bán nếu có thể.",
     "Điền thông tin, giờ làm việc.",
-    "Xem tính năng hiện có trong ứng dụng, vì hay thay đổi."
+    "Xem tính năng hiện có trong ứng dụng, vì hay thay đổi.",
+    "Nhờ người chưa kết bạn tìm shop bằng số điện thoại và cho bạn xem họ thấy gì."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập danh sách kiểm tra khi dùng Zalo để bán {san_pham}: ảnh đại diện, tên hiển thị, giới thiệu, danh mục hàng, tin nhắn nhanh, giờ trả lời, quyền riêng tư, sao lưu. Mỗi mục viết nội dung mẫu cho shop tôi. Không khẳng định vị trí nút hoặc gói phí; hãy ghi điều tôi cần tự xem trong ứng dụng hoặc trang chính thức.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Tên: “Giày Bệt Nhà May”. Giới thiệu: “Giày cho người đứng nhiều, 8–21 giờ”. Tin nhanh: phí gửi, đo chân, đổi cỡ. Quyền riêng tư: người lạ chỉ xem được bài bán. Điều cần tự xem: giới hạn tin nhắn hiện tại của tài khoản.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Tên “Hương Hương” khách tìm không ra. Cách sửa: tên có từ chỉ món bán.",
+    "Tin chỉ nằm trong một điện thoại. Cách sửa: xem cách sao lưu trong ứng dụng."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Nhiều người từng gửi nhầm tin."
     },
     {
-     "text": "Khách không mua",
+     "text": "Khách sẽ không mua, vì họ chỉ tin những tài khoản doanh nghiệp",
      "ok": false,
      "why": "Không phải vấn đề chính."
     }

@@ -1,6 +1,6 @@
 {
  "id": "tk10",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 10,
  "title": "Trả lời câu hỏi khi livestream",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đọc lại câu hỏi.",
     "Trả lời trong 20 giây.",
-    "Câu cần thông tin riêng thì mời nhắn tin."
+    "Câu cần thông tin riêng thì mời nhắn tin.",
+    "Ghi câu chưa trả lời được vào giấy, giữ đúng hẹn ngày hôm sau. Người xem để ý điều này."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Bạn hỏi nấu cơm được không. Được, nhưng phải canh lửa, dễ khê đáy, mình cho xem đáy nồi hôm qua nè.” (kèm cận cảnh). Câu chưa biết: “Thay dây dài hơn được không, mình hỏi hãng rồi trả lời dưới video tối mai.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Trả lời mà không đọc lại câu hỏi. Cách sửa: người khác không hiểu bạn đang nói gì.",
+    "Trả lời một người suốt ba phút. Cách sửa: 20 giây rồi mời nhắn tin."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Không biết câu trả lời khi đang phát. Nói gì?",
    "options": [
     {
-     "text": "Đoán đại một câu",
+     "text": "Đoán một câu trả lời hợp lý để buổi phát không bị ngắt quãng",
      "ok": false,
      "why": "Sai trước nhiều người."
     },

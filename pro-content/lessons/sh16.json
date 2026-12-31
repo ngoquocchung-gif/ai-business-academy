@@ -1,6 +1,6 @@
 {
  "id": "sh16",
- "version": 1,
+ "version": 2,
  "courseId": "shopee",
  "order": 16,
  "title": "Trả lời chat trên sàn nhanh và đủ",
@@ -23,7 +23,8 @@
    "bullets": [
     "Trả lời câu hỏi trước.",
     "Thêm một thông tin giúp quyết định.",
-    "Không dẫn khách ra ngoài sàn."
+    "Không dẫn khách ra ngoài sàn.",
+    "Xem lại 10 cuộc chat không ra đơn. Câu cuối cùng trước khi khách im thường là chỗ cần sửa."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Còn không?” đáp: “Dạ còn loại 1,2L, đặt trước 15 giờ gửi trong hôm nay ạ. Mình mang cơm có canh không để em chỉ loại?” 23 chữ. Đánh dấu: phải xem kho trước khi gửi mẫu này.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Trả lời “dạ còn ạ” rồi im. Cách sửa: thêm một thông tin và một câu hỏi.",
+    "Gửi số điện thoại, đường dẫn ngoài. Cách sửa: trái quy định của nhiều sàn."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Khách rủ mua ngoài sàn cho rẻ. Trả lời?",
    "options": [
     {
-     "text": "Đồng ý vì đỡ phí",
+     "text": "Đồng ý, vì cả shop lẫn khách đều tiết kiệm được một khoản phí",
      "ok": false,
      "why": "Mất bảo vệ của sàn."
     },

@@ -1,6 +1,6 @@
 {
  "id": "vp22",
- "version": 1,
+ "version": 2,
  "courseId": "viet_prompt",
  "order": 22,
  "title": "Kiểm soát độ dài bằng khung có sẵn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Viết khung bằng nhiệm vụ của từng câu.",
     "Đặt số chữ tối đa cho mỗi câu.",
-    "Thử với ba sản phẩm để xem khung có gượng không."
+    "Thử với ba sản phẩm để xem khung có gượng không.",
+    "Che câu 3 rồi đọc lại. Bài vẫn đủ sức thuyết phục thì câu 3 chưa phải bằng chứng."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết theo đúng khung này, mỗi câu một dòng. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}.\nCâu 1 (dưới 14 chữ): tình huống của khách, không nhắc tên hàng. Câu 2 (dưới 18 chữ): món hàng giải quyết ra sao. Câu 3 (dưới 18 chữ): một chi tiết kiểm tra được. Câu 4 (dưới 16 chữ): giá và việc khách cần làm. Viết 3 phiên bản khác tình huống.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Mưa ba ngày, giày phơi chưa khô. / Túi hút ẩm nhét vừa mũi giày. / Mỗi túi 150 gram, phơi nắng dùng lại. / Cặp 59.000đ, nhắn cỡ giày cho shop.” Bốn dòng, dưới 40 chữ.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Câu 1 nhắc luôn tên hàng nên giống quảng cáo. Cách sửa: để câu 1 chỉ nói tình huống.",
+    "Dùng khung cho mọi bài. Cách sửa: mỗi tuần xen một bài kể chuyện không theo khung."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Ngắn mà không thuyết phục thì vô ích."
     },
     {
-     "text": "Không sao nếu có ảnh",
+     "text": "Không sao cả, miễn là có một tấm ảnh sản phẩm thật đẹp đi kèm",
      "ok": false,
      "why": "Ảnh giúp, nhưng chữ vẫn nên nêu chi tiết thật."
     },

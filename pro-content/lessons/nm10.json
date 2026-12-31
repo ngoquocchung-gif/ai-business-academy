@@ -1,6 +1,6 @@
 {
  "id": "nm10",
- "version": 1,
+ "version": 2,
  "courseId": "nhap_mon",
  "order": 10,
  "title": "Những thông tin khách hàng không nên dán vào AI",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tìm tên đầy đủ, số điện thoại, địa chỉ, tài khoản và ảnh giấy tờ.",
     "Thay bằng Khách A, [SỐ], [ĐỊA CHỈ].",
-    "Chỉ giữ chi tiết cần cho câu trả lời, ví dụ khu vực giao hoặc nhu cầu."
+    "Chỉ giữ chi tiết cần cho câu trả lời, ví dụ khu vực giao hoặc nhu cầu.",
+    "Tạo sẵn ba ký hiệu dùng chung cho cả shop: Khách A, [SỐ], [ĐỊA CHỈ]. Ai làm cũng che giống nhau."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Trước: “Chị Lan 0912…, số 12 Lê Lợi, đơn 5521 chưa tới.” Sau: “Khách A, nội thành, đặt thứ Hai, hẹn thứ Tư, nay thứ Năm chưa nhận.” Bản sau vẫn đủ để AI viết lời xin lỗi và hẹn giờ.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Che trong chữ nhưng gửi kèm ảnh chụp còn số điện thoại. Cách sửa: gửi chữ thay cho ảnh.",
+    "Che nửa số như 0912xxx678. Cách sửa: thay hẳn bằng [SỐ]."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Muốn nhờ AI trả lời khách phàn nàn giao chậm, cần dán gì?",
    "options": [
     {
-     "text": "Toàn bộ ảnh chụp màn hình đơn hàng",
+     "text": "Toàn bộ ảnh chụp màn hình đơn hàng để AI nắm được đầy đủ sự việc",
      "ok": false,
      "why": "Ảnh thường có số điện thoại và địa chỉ của khách."
     },

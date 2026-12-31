@@ -1,6 +1,6 @@
 {
  "id": "sh18",
- "version": 1,
+ "version": 2,
  "courseId": "shopee",
  "order": 18,
  "title": "Trang trí gian hàng để dễ tìm món",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đặt tên mục bằng lời khách.",
     "Mỗi mục đủ món còn hàng.",
-    "Kiểm tra trên điện thoại."
+    "Kiểm tra trên điện thoại.",
+    "Đặt món dễ chọn nhất cho người mới ở vị trí đầu của mục đầu tiên."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Sắp xếp gian hàng có [SỐ] món: [DÁN TÊN]. Khách chính: {khach}. Đề xuất tối đa 6 mục theo nhu cầu, thứ tự hiển thị, 4 món đầu mỗi mục, ảnh đầu trang gồm chữ dưới 8 chữ. Chỉ ra món nằm nhiều mục và món không hợp mục nào. Lên lịch soát hàng hết và ảnh hết hạn mỗi tuần.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Mục: “Mang cơm đi làm”, “Cho bé đi học”, “Đi chơi xa”, “Phụ kiện thay thế”. Bỏ mục “Khác” 14 món, chia lại hết. Người thử tìm ron thay trong 9 giây.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đặt tên mục theo mã hoặc theo hãng. Cách sửa: theo việc khách cần làm.",
+    "Món hết hàng nằm đầu mục. Cách sửa: soát mỗi tuần, đẩy xuống hoặc ẩn."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Không ai bấm vào mục không rõ nghĩa."
     },
     {
-     "text": "Đổi tên thành “Sản phẩm hay”",
+     "text": "Đổi tên mục đó thành “Sản phẩm hay” để khách tò mò bấm vào",
      "ok": false,
      "why": "Vẫn không rõ."
     },

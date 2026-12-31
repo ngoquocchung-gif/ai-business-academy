@@ -1,6 +1,6 @@
 {
  "id": "sp15",
- "version": 1,
+ "version": 2,
  "courseId": "san_pham",
  "order": 15,
  "title": "Viết hướng dẫn sử dụng ai cũng làm theo được",
@@ -23,7 +23,8 @@
    "bullets": [
     "Nhờ người chưa biết dùng làm thử trước mặt bạn.",
     "Viết bước tại chỗ họ khựng lại.",
-    "Thử lại với người thứ hai."
+    "Thử lại với người thứ hai.",
+    "Gắn mã quét dẫn tới video 40 giây trên tờ hướng dẫn, cho người thích xem hơn đọc."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết hướng dẫn sử dụng {san_pham} cho người lần đầu dùng, từ ghi chú của tôi: [DÁN]. Tối đa 6 bước, mỗi bước một hành động dưới 15 chữ và một gợi ý hình minh họa. Thêm mục “Hay làm sai” 3 dòng, mục “Dừng lại và liên hệ khi”. Phần cảnh báo an toàn phải theo đúng nhà sản xuất: [DÁN CẢNH BÁO GỐC], không rút gọn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“1. Tháo nắp, bỏ miếng nhựa trong. 2. Đổ nước tới vạch 400. 3. Vặn nắp nghe tiếng tách.” Hay làm sai: quên miếng nhựa. Dừng lại và liên hệ khi: có mùi khét. Người thử thứ hai làm xong trong 2 phút.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Người viết đã quá quen nên bỏ sót bước. Cách sửa: để người mới làm, bạn chỉ nhìn.",
+    "Chữ nhỏ dày đặc. Cách sửa: mỗi bước một ảnh thật."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Phần an toàn không được rút."
     },
     {
-     "text": "Thay bằng “dùng cẩn thận”",
+     "text": "Thay bằng một câu ngắn “vui lòng sử dụng cẩn thận” cho dễ nhớ",
      "ok": false,
      "why": "Khách không biết phải tránh gì."
     }

@@ -1,6 +1,6 @@
 {
  "id": "fz14",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 14,
  "title": "Chụp và đăng tin Facebook trong ngày",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn ba thời điểm trong ngày.",
     "Mỗi tin một thông tin.",
-    "Trả lời người nhắn từ tin trước."
+    "Trả lời người nhắn từ tin trước.",
+    "Tin nào nhiều người trả lời thì viết thành bài hôm sau, vì đã biết khách quan tâm."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Sáng: ảnh thùng hàng mở, “Size 36 về lại”. Trưa: “Giặt máy được không? Được, chế độ nhẹ”. Chiều: “Chốt đơn hôm nay lúc 16 giờ”. Mỗi tin dưới 2 phút, có 4 người trả lời tin trưa.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đăng 12 tin liền. Cách sửa: ba tin rải trong ngày.",
+    "Tin nhắc bài mới mà không nói bài gì. Cách sửa: ghi một câu cho biết đáng xem ở đâu."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Tin nào hợp với dạng biến mất sau 24 giờ?",
    "options": [
     {
-     "text": "Hướng dẫn sử dụng đầy đủ",
+     "text": "Hướng dẫn sử dụng đầy đủ từng bước để khách tiện mở ra xem lại",
      "ok": false,
      "why": "Nên đăng thành bài."
     },

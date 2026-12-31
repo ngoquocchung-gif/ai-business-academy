@@ -1,6 +1,6 @@
 {
  "id": "vd30",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 30,
  "title": "Quay thử thách nhỏ có ích",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn việc làm xong trong 1 phút.",
     "Nói luật rõ, không tốn tiền.",
-    "Hỏi phép trước khi đăng lại bài của khách."
+    "Hỏi phép trước khi đăng lại bài của khách.",
+    "Tự làm đủ năm ngày trước và đăng cùng mọi người. Shop không làm thì ít ai làm theo."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Thiết kế một thử thách 3 đến 5 ngày liên quan {san_pham}, an toàn, dưới 2 phút mỗi ngày, người chưa mua cũng tham gia được. Gồm luật 3 dòng, video mở đầu 20 giây, cách tham gia, lời xin phép đăng lại. Nếu có quà: điều kiện, cách chọn, ngày công bố. Nhắc tôi kiểm tra quy định khuyến mại và quy định nền tảng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“5 ngày bàn làm việc gọn: mỗi ngày bỏ 3 món. Chụp trước và sau, che giấy tờ riêng. Không cần mua gì. Shop bốc ngẫu nhiên 2 bạn tặng khay gỗ, công bố 20 giờ Chủ nhật, quay lại lúc bốc.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Luật dài cả trang. Cách sửa: ba dòng, ai cũng nhắc lại được.",
+    "Đăng lại bài của khách mà chưa hỏi. Cách sửa: nhắn xin phép từng người."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Nên chọn cách công bằng và minh bạch hơn."
     },
     {
-     "text": "Không có rủi ro",
+     "text": "Không có rủi ro gì, vì đây là cách công bằng và phổ biến nhất",
      "ok": false,
      "why": "Rất hay xảy ra tranh cãi."
     },

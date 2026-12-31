@@ -1,6 +1,6 @@
 {
  "id": "fz28",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 28,
  "title": "Lên chương trình ưu đãi trung thực",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tính lãi sau ưu đãi.",
     "Viết điều kiện trong ba dòng.",
-    "Kết thúc đúng ngày đã hứa."
+    "Kết thúc đúng ngày đã hứa.",
+    "Sau chương trình, so tổng lãi với tuần thường. Nhiều đơn hơn mà lãi thấp hơn thì lần sau đổi hình thức."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Giảm 30.000đ: lãi còn 60.000. Tặng tất 12.000đ: còn 78.000. Miễn phí gửi 25.000đ: còn 65.000. Chọn tặng tất. “Từ 5 tới 8/3, 60 đôi tất, hết tất là hết quà. Giá giày không đổi 320.000đ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Quên cộng phí khi bán nhiều hơn. Cách sửa: tính lãi trên từng đơn trước.",
+    "Gia hạn “vì khách yêu cầu”. Cách sửa: kết thúc đúng ngày."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Ưu đãi “chỉ hôm nay” nhưng ngày nào cũng có. Hậu quả?",
    "options": [
     {
-     "text": "Bán được đều hơn",
+     "text": "Bán được đều hơn mỗi ngày, vì khách luôn thấy có ưu đãi đang chờ",
      "ok": false,
      "why": "Chỉ trong thời gian ngắn."
     },

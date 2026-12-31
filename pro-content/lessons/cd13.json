@@ -1,6 +1,6 @@
 {
  "id": "cd13",
- "version": 1,
+ "version": 2,
  "courseId": "chot_don",
  "order": 13,
  "title": "Giữ bình tĩnh trước khách nóng giận",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đọc hết, chưa trả lời ngay khi đang bực.",
     "Nhắc lại vấn đề bằng lời trung tính.",
-    "Hẹn giờ và giữ hẹn."
+    "Hẹn giờ và giữ hẹn.",
+    "Khi bị xúc phạm: “Em muốn giúp xong đơn này. Mình trao đổi về đơn hàng nhé ạ.” Tiếp tục nữa thì chuyển cho chủ shop."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Khách: “LỪA ĐẢO À???” Đáp: “Đơn quạt của chị hẹn hôm qua mà chưa tới, em hiểu chị đang bực. Em gọi bên giao ngay và báo lại chị lúc 10 giờ 15.” 10 giờ 14: “Đơn đang ở bưu cục quận, chiều nay giao ạ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Xin lỗi năm lần mà không có việc làm. Cách sửa: một lời xin lỗi, một việc, một giờ hẹn.",
+    "Trễ giờ đã hẹn. Cách sửa: chưa có tin mới vẫn phải nhắn đúng giờ."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Câu nào dễ làm khách nóng hơn?",
    "options": [
     {
-     "text": "“Em kiểm tra và báo lại lúc 10 giờ”",
+     "text": "“Em đang kiểm tra đơn và sẽ báo lại cho mình đúng 10 giờ ạ”",
      "ok": false,
      "why": "Có việc và có hẹn."
     },

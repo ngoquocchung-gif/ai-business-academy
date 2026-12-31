@@ -1,6 +1,6 @@
 {
  "id": "tk24",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 24,
  "title": "Tạo ưu đãi riêng cho buổi live",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn ưu đãi tính được chi phí.",
     "Đặt trên hệ thống đúng thời gian.",
-    "Hết thì dừng thật."
+    "Hết thì dừng thật.",
+    "Ghi lại cách kiểm tra khách nào được quà để người gói hàng không bỏ sót."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Đề xuất 5 ưu đãi cho buổi livestream {san_pham}, chi phí tối đa mỗi đơn [SỐ]. Mỗi ưu đãi ghi chi phí, điều kiện, cách kiểm tra khách đã nhận, câu công bố dưới 25 chữ. Tính khi có 10 và 50 đơn. Không tăng giá trước rồi giảm, không nói số lượng còn lại nếu không khớp kho.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Tặng muỗng gỗ 6.000đ cho 30 đơn đầu trong buổi, đã đặt đúng 30 suất trên hệ thống. 10 đơn tốn 60.000, 30 đơn 180.000. Hết suất thì nói: “Muỗng hết rồi, giá nồi vẫn như thường ngày.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Quên trừ chi phí quà vào lãi. Cách sửa: tính trước cho 10 và 50 đơn.",
+    "Hết giờ lại kéo dài. Cách sửa: dừng đúng lúc đã nói."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Chỉ nói đúng số suất ưu đãi đã đặt."
     },
     {
-     "text": "Được, ai cũng nói vậy",
+     "text": "Vẫn nói được, vì buổi live nào cũng cần tạo cảm giác khẩn trương",
      "ok": false,
      "why": "Vẫn là nói sai."
     },

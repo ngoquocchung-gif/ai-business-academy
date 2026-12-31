@@ -1,6 +1,6 @@
 {
  "id": "vd38",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 38,
  "title": "Phát lại nội dung tốt theo góc mới",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn video có nhiều đơn hoặc tin nhắn.",
     "Giữ câu hỏi, đổi ví dụ và cảnh mở.",
-    "Đăng cách nhau vài tuần."
+    "Đăng cách nhau vài tuần.",
+    "Đọc bình luận của video cũ. Câu hỏi còn bỏ ngỏ ở đó chính là góc cho bản mới."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Video cũ: “Nồi này dùng bếp từ được không?” 11 đơn. Bản mới: người hỏi là mẹ chồng, thử bằng nam châm tủ lạnh, thêm thông tin đáy dưới 12 cm có thể không nhận. Đăng sau 5 tuần.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chỉ đổi nhạc và tiêu đề. Cách sửa: phải có thông tin hoặc ví dụ mới.",
+    "Cho rằng đã biết chắc vì sao video cũ tốt. Cách sửa: mỗi bản mới chỉ đổi một phần để học."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Đăng lại y nguyên video cũ mỗi tuần thì sao?",
    "options": [
     {
-     "text": "Bị cấm",
+     "text": "Tài khoản sẽ bị khóa ngay, vì nền tảng cấm đăng lại nội dung cũ",
      "ok": false,
      "why": "Không nhất thiết, nhưng kém hấp dẫn."
     },

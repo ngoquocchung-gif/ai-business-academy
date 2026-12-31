@@ -1,6 +1,6 @@
 {
  "id": "cd17",
- "version": 1,
+ "version": 2,
  "courseId": "chot_don",
  "order": 17,
  "title": "Bán cho khách mua số lượng lớn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Hỏi mục đích, số lượng, ngày cần.",
     "Tính lãi từng bậc.",
-    "Ghi báo giá có hạn hiệu lực."
+    "Ghi báo giá có hạn hiệu lực.",
+    "Với đơn đầu, đề nghị giao lô nhỏ trước. Hai bên cùng xem cách làm việc của nhau."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Soạn báo giá sỉ {san_pham}. Giá vốn [SỐ], chi phí mỗi đơn lớn [SỐ], lãi tối thiểu [SỐ], sức cung cấp [SỐ] mỗi tuần. Đề xuất 3 bậc giá, trình bày phép tính. Viết 5 câu hỏi cần biết trước, tin gửi báo giá dưới 80 chữ, mục điều kiện: cọc, giao, lỗi, hủy, hạn hiệu lực. Chỉ ra dấu hiệu lừa đảo hay gặp ở đơn lớn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "20–49 cái: 640.000, lãi 95.000. 50–99: 615.000, lãi 70.000. Từ 100: 595.000, lãi 50.000. “Cọc 30%, giao 7–10 ngày, đổi lỗi trong 7 ngày, giá đến hết 20/3.” Dấu hiệu lạ: không hỏi giá, giục giao, đòi chuyển phí cho bên thứ ba.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Báo giá miệng rồi khách nhớ khác. Cách sửa: gửi bằng chữ, có ngày hết hạn.",
+    "Giảm theo số lượng mà quên phí chở, công kiểm. Cách sửa: tính lãi lại từng bậc."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Đơn lớn thì rủi ro lớn."
     },
     {
-     "text": "Giao hết để giữ khách",
+     "text": "Giao hết ngay để giữ khách, vì đơn lớn như vậy rất hiếm khi có",
      "ok": false,
      "why": "Có thể mất trắng."
     }

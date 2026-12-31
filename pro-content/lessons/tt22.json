@@ -1,6 +1,6 @@
 {
  "id": "tt22",
- "version": 1,
+ "version": 2,
  "courseId": "thi_truong",
  "order": 22,
  "title": "Dự đoán nhu cầu bằng số liệu cũ",
@@ -23,7 +23,8 @@
    "bullets": [
     "Lấy số bán theo tháng, đánh dấu tháng bất thường.",
     "Tính trung bình và khoảng thấp đến cao.",
-    "Cuối tháng so lại với thực tế."
+    "Cuối tháng so lại với thực tế.",
+    "Cuối tháng ghi dự đoán cạnh thực tế. Sau bốn lần, bạn biết mình hay đoán cao hay thấp."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Số bán: 31, 28, 35, 90, 33, 30. Tháng thứ tư có đơn sỉ 60. Trung bình bỏ tháng đó: 31. Dự đoán 26 tới 38. Hàng về 7 ngày, nhập 35 cái là vừa.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dùng trung bình khi hàng từng hết giữa tháng. Cách sửa: ghi số ngày hết hàng, vì số bán thấp giả.",
+    "Quên đổi mùa. Cách sửa: so với cùng tháng năm trước nếu có."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Chỉ có hai tháng số liệu thì nên làm gì?",
    "options": [
     {
-     "text": "Nhân đôi tháng trước",
+     "text": "Lấy số tháng trước nhân đôi, vì tháng sau thường sẽ tốt hơn",
      "ok": false,
      "why": "Chưa có căn cứ cho mức tăng đó."
     },

@@ -1,6 +1,6 @@
 {
  "id": "vd25",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 25,
  "title": "Tối ưu video bằng điểm người xem rời đi",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tìm giây rơi mạnh nhất.",
     "Xem cảnh và lời ở giây đó.",
-    "Làm bản mới chỉ sửa chỗ đó."
+    "Làm bản mới chỉ sửa chỗ đó.",
+    "Ghi điều đã học thành một câu, ví dụ “không giới thiệu shop trước giây 10”, dán vào mẫu kịch bản."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Giây 0: 100%, giây 3: 71%, giây 6: 38%, giây 20: 25%. Rơi mạnh nhất từ giây 3 tới 6, đúng câu “Shop mình thành lập từ…”. Bản mới bỏ câu đó, giây 6 còn 58%.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Sửa phần cuối trong khi người xem rời ở đầu. Cách sửa: sửa từ chỗ rơi sớm nhất.",
+    "So hai video khác chủ đề. Cách sửa: so bản cũ và bản sửa của cùng một ý."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Rơi mạnh ngay giây thứ 2. Sửa gì?",
    "options": [
     {
-     "text": "Lời mời cuối video",
+     "text": "Lời mời mua hàng và thông tin liên hệ ở những giây cuối video",
      "ok": false,
      "why": "Họ chưa xem tới đó."
     },

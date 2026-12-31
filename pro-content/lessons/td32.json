@@ -1,6 +1,6 @@
 {
  "id": "td32",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 32,
  "title": "Xử lý tệp hàng loạt với AI hướng dẫn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Sao chép dữ liệu ra thư mục thử.",
     "Tả quy tắc và ví dụ trước, sau.",
-    "Chạy thử năm tệp rồi mới chạy hết."
+    "Chạy thử năm tệp rồi mới chạy hết.",
+    "So số tệp trước và sau. Thiếu dù chỉ một tệp cũng dừng lại tìm rồi mới làm tiếp."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Hướng dẫn tôi [ĐỔI TÊN/GỘP/TÁCH] [SỐ] tệp loại [GHI] trên [WINDOWS/MAC/ĐIỆN THOẠI]. Quy tắc: [VÍ DỤ TRƯỚC, SAU]. Ưu tiên cách có sẵn, không cần cài thêm. Nếu dùng lệnh, giải thích từng dòng, có chế độ xem trước, không xóa hay ghi đè tệp gốc. Nêu cách hoàn tác, xử lý tên trùng và dấu tiếng Việt.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“IMG_0412.jpg” thành “binh-trang_goc_2026-03_01.jpg”. Thử 5 tệp trên bản sao, xem trước đúng, chạy 120 tệp. Hai tên trùng được thêm số. Hoàn tác: bảng tên cũ, tên mới đã lưu.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chạy lệnh ngay trên thư mục gốc. Cách sửa: luôn sao chép trước.",
+    "Tên có dấu làm lỗi ở máy khác. Cách sửa: dùng chữ không dấu và gạch nối."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Lệnh sai có thể làm mất tệp."
     },
     {
-     "text": "Chạy vì AI viết",
+     "text": "Chạy luôn, vì đoạn lệnh đó do AI viết nên thường không có lỗi",
      "ok": false,
      "why": "Bạn chịu hậu quả."
     }

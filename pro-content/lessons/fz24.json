@@ -1,6 +1,6 @@
 {
  "id": "fz24",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 24,
  "title": "Tạo mẫu trả lời nhanh cho câu hỏi lặp lại",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đếm mười câu hỏi lặp nhiều nhất.",
     "Viết mẫu có một chỗ điền riêng.",
-    "Đổi mẫu khi giá, chính sách thay đổi."
+    "Đổi mẫu khi giá, chính sách thay đổi.",
+    "Nghe lại chính mình: mẫu nào bạn luôn phải sửa trước khi gửi thì viết lại mẫu đó."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Từ 10 câu hỏi hay gặp về {san_pham}: [DÁN], viết mẫu trả lời dưới 40 chữ. Mỗi mẫu có ít nhất một chỗ điền viết hoa để cá nhân hóa, một câu hỏi tiếp. Đặt phím tắt 3 đến 5 chữ dễ nhớ. Đánh dấu mẫu có giá, thời gian, chính sách để tôi soát mỗi tháng. Dữ kiện: [CHÍNH SÁCH].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Phím “phi”: “Dạ về [TỈNH] phí 30.000đ, khoảng [SỐ] ngày ạ. Mình cần trước ngày nào không?” Phím “doi”: “Đổi cỡ trong 7 ngày, còn tem ạ.” Cả hai đánh dấu soát ngày 1 hằng tháng.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Gửi quên thay chỗ điền [TỈNH]. Cách sửa: đọc lại một giây trước khi bấm gửi.",
+    "Mẫu nào cũng dài. Cách sửa: dưới 40 chữ."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Cần lịch soát giá và chính sách."
     },
     {
-     "text": "Khách biết là mẫu",
+     "text": "Khách phát hiện ra đó là câu trả lời soạn sẵn nên cảm thấy buồn",
      "ok": false,
      "why": "Có thể nhưng ít hại hơn sai giá."
     },

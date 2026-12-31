@@ -1,6 +1,6 @@
 {
  "id": "nd25",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 25,
  "title": "Viết bài dài có sức giữ người đọc",
@@ -23,7 +23,8 @@
    "bullets": [
     "Viết dàn ý bằng bốn câu hỏi của khách.",
     "Mỗi phần trả lời một câu.",
-    "Đặt câu chuyển ở cuối phần."
+    "Đặt câu chuyển ở cuối phần.",
+    "Chỉ đọc các tiêu đề phụ từ trên xuống. Hiểu được 70% bài thì cấu trúc đã tốt."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Bốn câu hỏi: “Dùng cho việc gì? Cỡ nào vừa bếp nhà tôi? Rửa có cực không? Bao lâu phải thay?” Câu dẫn cuối phần hai: “Chọn đúng cỡ rồi, việc khiến nhiều người bỏ nồi lại là khâu rửa.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Mở bài bằng 80 chữ dẫn dắt. Cách sửa: trả lời câu hỏi đầu tiên ngay.",
+    "Tiêu đề phụ kiểu “Giới thiệu”. Cách sửa: viết thành câu hỏi hoặc câu trả lời."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Khi nào nên viết dài?",
    "options": [
     {
-     "text": "Khi muốn trông chuyên nghiệp",
+     "text": "Khi muốn trang trông chuyên nghiệp và có chiều sâu hơn đối thủ",
      "ok": false,
      "why": "Dài không tự làm bài chuyên nghiệp."
     },

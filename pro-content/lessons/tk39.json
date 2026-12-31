@@ -1,6 +1,6 @@
 {
  "id": "tk39",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 39,
  "title": "Chăm sóc người theo dõi thành khách quen",
@@ -23,7 +23,8 @@
    "bullets": [
     "Ghi người hay hỏi và chủ đề họ quan tâm.",
     "Trả lời tên câu hỏi trong video mới.",
-    "Cho họ góp ý chủ đề sau."
+    "Cho họ góp ý chủ đề sau.",
+    "Giữ danh sách 10 người hay bình luận và chủ đề họ thích, chỉ ghi tên hiển thị công khai."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Thiết kế 4 tuần chăm sóc người theo dõi kênh {san_pham} mà không giảm giá liên tục. Mỗi tuần gồm một nội dung theo yêu cầu, một câu hỏi xin ý kiến, một lần báo lại kết quả, một cách cảm ơn không tốn tiền. Viết lời mẫu ngắn. Kèm số cần theo dõi: người xem quay lại, bình luận có câu hỏi, đơn mua lại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Tuần 1: làm video theo câu “hầm xương được không”. Tuần 2: hỏi “quay món gì tiếp?”. Tuần 3: báo kết quả bình chọn. Tuần 4: cảm ơn ba người hỏi nhiều nhất trong video. Bình luận có câu hỏi tăng từ 12 lên 21.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chỉ trả lời người khen. Cách sửa: trả lời câu hỏi khó trước.",
+    "Kéo ai cũng vào nhắn tin riêng. Cách sửa: trả lời công khai để nhiều người cùng biết."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Người theo dõi thấy mình được lắng nghe."
     },
     {
-     "text": "Tặng quà mỗi ngày",
+     "text": "Tặng quà cho người theo dõi mỗi ngày để họ luôn nhớ tới kênh",
      "ok": false,
      "why": "Shop khó kham nổi."
     },

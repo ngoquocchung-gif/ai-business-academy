@@ -5,6 +5,7 @@ Mỗi bài trong noi-dung/bai/<khóa>.txt:
 # Tiêu đề          M: mục tiêu        V: ví dụ thực tế      B: bước 1 // bước 2 // bước 3
 P: prompt          H: câu hỏi         + đáp án đúng => vì sao   - đáp án sai => vì sao (2 dòng)
 T: bài tập         C: tiêu chí 1 // 2 // 3                   K: công cụ (bỏ trống là chatgpt)
+Phần bổ sung từng bài (kết quả mẫu, lỗi hay gặp, bước thêm, đáp án sai viết lại) nằm trong noi-dung/them/<khóa>.txt.
 @SP trong prompt là dòng thông tin sản phẩm của người học."""
 import difflib, hashlib, json, os, re, sys
 G = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); N = G + '/noi-dung/'; A = G + '/app/src/main/assets/content/'; R = G + '/pro-content/'

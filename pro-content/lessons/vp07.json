@@ -1,6 +1,6 @@
 {
  "id": "vp07",
- "version": 1,
+ "version": 2,
  "courseId": "viet_prompt",
  "order": 7,
  "title": "Gán vai để có góc nhìn khác",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn vai có lý do riêng: khách khó tính, người giao hàng, người lần đầu mua.",
     "Cho vai đó biết nơi họ thấy bài.",
-    "Lấy câu hỏi, đừng lấy lời khen."
+    "Lấy câu hỏi, đừng lấy lời khen.",
+    "Chỉ chọn điều hai vai cùng thắc mắc để sửa trước. Sửa hết một lượt sẽ khó biết điều nào giúp."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Khách bận: dừng ở câu 2 vì chưa thấy giá. Người từng mua hớ: nghi ngờ câu “hàng loại một”, muốn thấy ảnh đường may. Người mua tặng: chưa biết có gói quà không. Ba việc sửa: thêm giá, ảnh cận, dòng gói quà.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Ba vai nói giống nhau. Cách sửa: cho mỗi vai một chuyện đã trải qua.",
+    "Đăng lời của vai như khách khen. Cách sửa: đó là đánh giá giả, tuyệt đối không dùng."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Ý kiến từ vai do AI đóng dùng để làm gì?",
    "options": [
     {
-     "text": "Làm phản hồi khách để đăng",
+     "text": "Đăng lên trang như lời nhận xét, vì nội dung nghe rất giống khách thật",
      "ok": false,
      "why": "Đó là đánh giá giả."
     },

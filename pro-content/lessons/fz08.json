@@ -1,6 +1,6 @@
 {
  "id": "fz08",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 8,
  "title": "Livestream Facebook lần đầu",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chia 20 phút thành bốn phần.",
     "Thử mạng, tiếng, ánh sáng trước.",
-    "Nhắc lại cho người vào sau mỗi 5 phút."
+    "Nhắc lại cho người vào sau mỗi 5 phút.",
+    "Xem lại 5 phút đầu ngay hôm sau. Ghi một điều sửa cho buổi tới, chỉ một điều."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Phút 0–5: “Tối nay mình bẻ cong đế ba đôi xem đôi nào gãy.” 5–10: bẻ thử, cận đế. 10–15: đo chân, trả lời câu hỏi. 15–20: nhắc giá, cách đặt, tóm tắt. Không ai bình luận thì tự hỏi, tự trả lời câu khách hay hỏi.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đọc giá liên tục từ đầu. Cách sửa: cho xem một việc thật trước.",
+    "Không để ý bình luận. Cách sửa: nhờ một người đọc giúp, hoặc dừng mỗi 5 phút để đọc."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Phát 5 phút mà chưa có bình luận. Làm gì?",
    "options": [
     {
-     "text": "Nhờ người giả đặt hàng",
+     "text": "Nhờ người quen giả làm khách đặt hàng để không khí sôi động hơn",
      "ok": false,
      "why": "Đơn ảo là lừa người xem."
     },

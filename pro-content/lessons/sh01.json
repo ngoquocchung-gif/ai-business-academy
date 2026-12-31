@@ -1,6 +1,6 @@
 {
  "id": "sh01",
- "version": 1,
+ "version": 2,
  "courseId": "shopee",
  "order": 1,
  "title": "Chuẩn bị trước khi mở gian hàng trên sàn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đọc điều kiện mở gian trên trang chính thức.",
     "Chọn 5 món có sẵn hàng.",
-    "Đóng thử một đơn từ đầu tới cuối."
+    "Đóng thử một đơn từ đầu tới cuối.",
+    "Đặt lịch một ngày cố định mỗi tuần để đọc thông báo của sàn. Bỏ sót thông báo hay dẫn tới mất phí."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Chạy thử đơn giả: lấy hàng 3 phút, soát 1, gói 5, in phiếu 6 vì máy in lỗi, chụp ảnh 1. Phát hiện thiếu hộp cỡ nhỏ. Câu cần tra: “Hàng của mình cần giấy tờ gì?” Mở gian với 5 món.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Mở gian rồi mới tìm hộp, băng dính. Cách sửa: gói thử trước.",
+    "Đăng món chưa có trong kho. Cách sửa: chỉ đăng hàng đang cầm trong tay."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Nên mở gian với bao nhiêu món?",
    "options": [
     {
-     "text": "Càng nhiều càng tốt",
+     "text": "Đăng càng nhiều món càng tốt để gian hàng trông đầy đặn ngay từ đầu",
      "ok": false,
      "why": "Dễ hết hàng và sai mô tả."
     },

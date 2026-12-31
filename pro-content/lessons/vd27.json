@@ -1,6 +1,6 @@
 {
  "id": "vd27",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 27,
  "title": "Viết video giải quyết phân vân trước khi mua",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn một điều phân vân.",
     "Nêu nó bằng lời khách.",
-    "Cho xem cách khách tự kiểm tra."
+    "Cho xem cách khách tự kiểm tra.",
+    "Đếm số tin hỏi về nỗi lo này trước và sau khi đăng. Giảm thì ghim video lên đầu trang."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết kịch bản 28 giây xử lý điều phân vân: “{lo_ngai}”. Bảng gồm giây, hình, lời, chữ. Phần giữa phải cho thấy cách khách tự kiểm tra hoặc chính sách thật: [GHI]. Phần cuối nêu trường hợp chưa nên mua {san_pham}. Không dùng lời trấn an chung, không tạo sợ hãi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "claude"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Sợ mua nệm về nằm đau lưng? Em nằm thử thế này: nằm ngửa, luồn tay dưới thắt lưng. Lọt vừa bàn tay là ổn, lọt cả nắm tay là nệm cứng quá với bạn. Đang đau lưng điều trị thì hỏi bác sĩ trước nhé.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dọa hậu quả để khách sợ. Cách sửa: chỉ nêu điều cần kiểm tra.",
+    "Nói cách kiểm tra mà không làm mẫu. Cách sửa: làm luôn trên hình."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Bớt được đơn dễ đổi trả."
     },
     {
-     "text": "Không có lợi",
+     "text": "Không có lợi gì, vì nói như vậy chỉ khiến mình mất thêm khách mua",
      "ok": false,
      "why": "Nhiều khách đánh giá cao sự thẳng thắn."
     }

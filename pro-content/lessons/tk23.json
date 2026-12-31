@@ -1,6 +1,6 @@
 {
  "id": "tk23",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 23,
  "title": "Trưng bày hàng khi phát trực tiếp",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đặt máy ngang ngực, thấy tay và hàng.",
     "Tối đa năm món trên bàn.",
-    "Kiểm tra trên điện thoại khác."
+    "Kiểm tra trên điện thoại khác.",
+    "Chụp ảnh bàn sau khi sắp xong. Buổi sau dựng lại theo ảnh chỉ mất vài phút."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Vẽ bằng lời sơ đồ bàn livestream rộng [KÍCH THƯỚC] cho {san_pham} và [SỐ] món phụ. Ghi vị trí máy, đèn, hàng chính, bảng thông tin, nước uống, sổ ghi, người phụ. Có cách đổi món nhanh trong 5 giây. Kèm danh sách kiểm tra 10 phút trước giờ phát gồm tiếng, sáng, pin, mạng, giá.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Bàn 1,2 m: nồi ở giữa, tô và lon nước bên trái để so cỡ, bảng giá phía sau bên phải, nước uống ngoài khung. Máy ngang ngực. Đổi món: người phụ đưa từ dưới lên, 4 giây.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đèn hắt lên bảng giá làm trắng xóa. Cách sửa: đặt bảng hơi nghiêng.",
+    "Dây điện vắt ngang chỗ tay làm. Cách sửa: dán dây xuống bàn, tránh nước."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Cất bớt, đưa ra từng món."
     },
     {
-     "text": "Shop nhiều hàng",
+     "text": "Shop có rất nhiều hàng nên người xem sẽ thấy yên tâm và thích thú",
      "ok": false,
      "why": "Có thể nhưng khó tập trung."
     }

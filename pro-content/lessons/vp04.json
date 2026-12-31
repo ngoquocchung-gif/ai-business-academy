@@ -1,6 +1,6 @@
 {
  "id": "vp04",
- "version": 1,
+ "version": 2,
  "courseId": "viet_prompt",
  "order": 4,
  "title": "Yêu cầu trình bày bảng, danh sách hay đoạn văn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Nghĩ xem kết quả sẽ dán vào đâu.",
     "Bảng để so sánh, danh sách để làm theo, đoạn văn để đăng.",
-    "Ghi rõ tên cột hoặc số mục."
+    "Ghi rõ tên cột hoặc số mục.",
+    "Dán thử vào đúng ứng dụng sẽ dùng, gửi cho chính mình rồi xem trên điện thoại."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Bảng: “Nắp vặn | bỏ túi không đổ | video dốc ngược chai”. Danh sách: “Dốc ngược không rỉ”. Đoạn văn: “Chai này em dốc ngược thử rồi, không rỉ giọt nào. Chị để chung túi laptop cũng yên tâm hơn ạ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Xin bảng rồi dán vào Zalo bị vỡ. Cách sửa: tin nhắn luôn xin đoạn văn.",
+    "Bảng 7 cột không đọc nổi trên điện thoại. Cách sửa: tối đa 3 cột."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Cần gửi cho khách qua tin nhắn. Chọn cách nào?",
    "options": [
     {
-     "text": "Bảng nhiều cột",
+     "text": "Bảng nhiều cột, vì khách nhìn vào sẽ thấy đầy đủ mọi thông tin",
      "ok": false,
      "why": "Khó đọc trên điện thoại."
     },

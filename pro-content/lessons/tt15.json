@@ -1,6 +1,6 @@
 {
  "id": "tt15",
- "version": 1,
+ "version": 2,
  "courseId": "thi_truong",
  "order": 15,
  "title": "Hiểu hành trình từ lúc thấy tới lúc mua",
@@ -23,7 +23,8 @@
    "bullets": [
     "Vẽ các bước khách đi qua.",
     "Ghi số người ở mỗi bước trong 30 ngày.",
-    "Sửa bước rơi nhiều nhất trước."
+    "Sửa bước rơi nhiều nhất trước.",
+    "Chọn khâu bạn tự sửa được trong tuần. Khâu xem bài phụ thuộc nền tảng, khâu trả lời thì nằm trong tay bạn."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Dựa trên số liệu 30 ngày: xem [SỐ], nhắn tin [SỐ], được tư vấn [SỐ], chốt [SỐ], mua lại [SỐ] của {san_pham}, hãy tính tỷ lệ qua từng bước, chỉ ra bước rơi nhiều nhất. Với bước đó, nêu 5 nguyên nhân có thể và cách kiểm tra từng nguyên nhân trong một tuần. Không kết luận nguyên nhân khi chưa kiểm tra.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Xem 4.200, nhắn 84 (2%), được tư vấn 80 (95%), chốt 18 (22%), mua lại 3 (17%). Rơi nhiều nhất tính theo khâu của shop: từ tư vấn tới chốt. Kiểm tra: đọc 10 đoạn chat dừng giữa chừng, ghi câu cuối.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "So tỷ lệ của mình với con số nghe trên mạng. Cách sửa: so với tháng trước của chính mình.",
+    "Sửa ba khâu cùng lúc. Cách sửa: không biết khâu nào có tác dụng."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Khâu tư vấn đang tốt, chỗ hẹp nằm phía trước."
     },
     {
-     "text": "Kịch bản chốt đơn",
+     "text": "Kịch bản chốt đơn, vì chốt đơn luôn là khâu quan trọng nhất",
      "ok": false,
      "why": "Khâu này đã làm tốt."
     },

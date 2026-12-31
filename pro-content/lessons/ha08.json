@@ -1,6 +1,6 @@
 {
  "id": "ha08",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 8,
  "title": "Làm ảnh trước và sau trung thực",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đánh dấu vị trí máy và sản phẩm.",
     "Giữ nguyên ánh sáng, góc, khoảng cách.",
-    "Ghi thời gian và những gì đã làm."
+    "Ghi thời gian và những gì đã làm.",
+    "Đánh dấu chân máy và vị trí hàng bằng băng dính ngay ở lần chụp đầu tiên."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Kiểm tra cặp ảnh trước và sau tôi đính kèm về {san_pham}. Liệt kê mọi khác biệt không do sản phẩm: ánh sáng, góc, khoảng cách, tư thế, màu. Cho biết cặp ảnh có so sánh công bằng không. Viết chú thích dưới 30 chữ gồm thời gian, điều kiện. Nhắc tôi nếu loại hàng này có quy định riêng về ảnh trước và sau.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Trước” chụp 8 giờ, “sau” chụp 17 giờ, bóng đổ khác hướng, máy gần hơn chừng 10 cm. Kết luận: chưa công bằng, chụp lại. Chú thích đạt: “Cùng góc bàn, cùng giờ, cách nhau 7 ngày, chỉ lau bằng khăn này.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Trước bừa bộn, sau vừa sạch vừa thêm hoa. Cách sửa: chỉ để khác biệt do sản phẩm tạo ra.",
+    "Dùng ảnh trước sau của nơi khác. Cách sửa: luôn là ảnh của mình."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Khác biệt có thể đến từ ánh sáng."
     },
     {
-     "text": "Được, vì trông đẹp hơn",
+     "text": "Được, vì ảnh sáng hơn sẽ giúp khách thấy rõ kết quả hơn",
      "ok": false,
      "why": "Đẹp hơn nhưng gây hiểu nhầm."
     }

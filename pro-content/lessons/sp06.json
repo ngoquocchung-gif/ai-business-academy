@@ -1,6 +1,6 @@
 {
  "id": "sp06",
- "version": 1,
+ "version": 2,
  "courseId": "san_pham",
  "order": 6,
  "title": "Viết phiếu thông tin chuẩn cho mỗi món",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đo và cân lại món thật.",
     "Ghi điều khách hay hỏi kèm câu trả lời.",
-    "Ghi rõ điều chưa biết để hỏi nhà cung cấp."
+    "Ghi rõ điều chưa biết để hỏi nhà cung cấp.",
+    "Mỗi khi khách hỏi điều chưa có trong phiếu, thêm vào ngay. Sau một tháng, phiếu trả lời được gần hết câu hỏi."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập phiếu thông tin cho {san_pham}. Tôi sẽ cung cấp: [SỐ ĐO, CHẤT LIỆU, XUẤT XỨ, CÁCH DÙNG]. Bố cục: thông số, trong hộp có gì, hợp với ai, không hợp với ai, bảo quản, câu hỏi thường gặp, giấy tờ. Ô trống ghi “hỏi nhà cung cấp” và soạn sẵn câu hỏi gửi họ. Không viết lời quảng cáo trong phiếu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Bình 500 ml, cao 22,5 cm, nặng 310 g (cân ngày 4). Hợp: đi làm, đi học. Không hợp: nước có ga, trẻ dưới 3 tuổi tự mở. Hỏi nhà cung cấp: ron nắp mua rời ở đâu?”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chép số từ trang nhà cung cấp. Cách sửa: đo lại, ghi ngày đo.",
+    "Mỗi bài đăng sửa số một kiểu. Cách sửa: sửa trên phiếu trước, rồi mới sửa bài."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Người không hợp mà mua thì dễ thất vọng."
     },
     {
-     "text": "Có, nên bỏ",
+     "text": "Có, nên bỏ mục này đi để khỏi làm khách phân vân trước khi mua",
      "ok": false,
      "why": "Khách sẽ tự phát hiện sau khi mua."
     },

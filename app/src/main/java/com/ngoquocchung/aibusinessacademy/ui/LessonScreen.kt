@@ -91,6 +91,13 @@ private fun Running(u: Ui, vm: MainViewModel, l: Lesson, n: Int, close: () -> Un
                 when (s.type) {
                     "intro" -> Intro(u, l, s)
                     "guide" -> s.bullets.forEachIndexed { i, b -> Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) { T("${i + 1}", style = type.titleLarge, color = hue.link); T(u.fill(b), Modifier.weight(1f), type.bodyLarge) } }
+                    "sample" -> {
+                        Card { T(u.fill(s.example), style = type.bodyLarge) }
+                        if (s.bullets.isNotEmpty()) Card(color = hue.tip) {
+                            T(s.tip, style = type.titleMedium)
+                            s.bullets.forEach { T(u.fill(it), Modifier.padding(top = 6.dp)) }
+                        }
+                    }
                     "form" -> { ProductFields(u, vm); if (s.tip.isNotEmpty()) Card(color = hue.tip) { T("Mẹo: " + u.fill(s.tip)) } }
                     "prompt" -> {
                         if (s.bullets.isNotEmpty()) Chips(s.bullets, maxOf(picked, 0)) { picked = it }

@@ -1,6 +1,6 @@
 {
  "id": "fz31",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 31,
  "title": "Viết bài tin tức ngành theo cách của shop",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đọc bài gốc từ nguồn đáng tin.",
     "Tách sự kiện và ý kiến của bạn.",
-    "Viết điều khách nên làm."
+    "Viết điều khách nên làm.",
+    "Nếu tin thay đổi, sửa ngay đầu bài và ghi ngày sửa, đừng lặng lẽ xóa."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Từ ngày 15, đơn vị giao hàng X đổi phí gửi tỉnh (nguồn: trang chính thức, xem ngày 10). Đơn dưới 1 ký tăng 3.000đ. Bạn cần làm gì: không cần làm gì, shop chịu phần tăng tới hết tháng. Chưa rõ: vùng đảo.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chép tiêu đề giật gân. Cách sửa: viết lại bằng điều khách cần biết.",
+    "Trộn ý kiến vào tin. Cách sửa: mở câu riêng “Theo shop thì…”."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Tin chỉ thấy trên một trang lạ. Đăng không?",
    "options": [
     {
-     "text": "Đăng kèm “nghe nói”",
+     "text": "Đăng kèm hai chữ “nghe nói” để shop không phải chịu trách nhiệm",
      "ok": false,
      "why": "Vẫn là lan truyền tin chưa kiểm chứng."
     },

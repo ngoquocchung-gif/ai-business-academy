@@ -1,6 +1,6 @@
 {
  "id": "vp25",
- "version": 1,
+ "version": 2,
  "courseId": "viet_prompt",
  "order": 25,
  "title": "Viết yêu cầu tính toán để AI ít nhầm",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đưa số có đơn vị rõ ràng.",
     "Yêu cầu công thức, phép tính rồi mới ra kết quả.",
-    "Tự bấm máy một dòng để đối chiếu."
+    "Tự bấm máy một dòng để đối chiếu.",
+    "Nhớ rằng phí tính theo phần trăm sẽ đổi khi giá đổi. Đây là chỗ AI và người đều hay nhầm."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Lãi = 189.000 − 95.000 − 17.000 − 4.000 − 12.000 − 20.000 = 41.000đ. Giảm giá 10%: giá còn 170.100, phí sàn giảm theo, lãi còn khoảng 23.800đ.” Bấm máy lại đúng.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Quên hàng hoàn và công gói. Cách sửa: thêm hai dòng này vào mọi bảng lãi.",
+    "Để AI làm tròn giữa chừng. Cách sửa: chỉ làm tròn ở kết quả cuối."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Cách nào phát hiện AI tính sai dễ nhất?",
    "options": [
     {
-     "text": "Hỏi “có chắc không”",
+     "text": "Hỏi lại “bạn có chắc không?” rồi xem AI có đổi kết quả không",
      "ok": false,
      "why": "AI có thể đổi ý dù ban đầu đúng."
     },

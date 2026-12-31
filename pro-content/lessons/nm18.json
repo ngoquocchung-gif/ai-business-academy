@@ -1,6 +1,6 @@
 {
  "id": "nm18",
- "version": 1,
+ "version": 2,
  "courseId": "nhap_mon",
  "order": 18,
  "title": "Dùng gói miễn phí sao cho đủ",
@@ -23,7 +23,8 @@
    "bullets": [
     "Ghi những việc AI bạn làm trong ba ngày.",
     "Gộp việc cùng một sản phẩm vào một prompt.",
-    "Việc nặng như tạo ảnh thì chuẩn bị kỹ yêu cầu trước khi gửi."
+    "Việc nặng như tạo ảnh thì chuẩn bị kỹ yêu cầu trước khi gửi.",
+    "Giới hạn miễn phí của từng công cụ hay thay đổi. Xem thông báo ngay trong ứng dụng, đừng dựa vào con số nghe kể."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Làm một lượt các việc sau cho cùng một sản phẩm, đánh số rõ để tôi chép từng phần. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}.\n1) 5 tiêu đề dưới 12 chữ. 2) Bài đăng 90 chữ. 3) Bản rút gọn 30 chữ cho tin nhắn. 4) Ba câu trả lời cho câu hỏi “{hoi_tu_van}”. 5) Hai ý ảnh chụp bằng điện thoại. Trước khi viết, hỏi tôi tối đa 3 câu nếu thiếu thông tin quan trọng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Một lần gửi ra đủ: 5 tiêu đề, bài 88 chữ, tin nhắn 27 chữ, 3 câu trả lời, 2 ý ảnh. Trước đó AI hỏi đúng hai câu: “Shop có đổi size không?” và “Giao mấy ngày?”.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Gộp ba sản phẩm vào một yêu cầu làm AI lẫn giá. Cách sửa: mỗi lần gộp chỉ một sản phẩm.",
+    "Dùng lượt tạo ảnh để thử lung tung. Cách sửa: viết rõ nền, góc, tỷ lệ trước khi gửi."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Bạn trả tiền cho nhu cầu đo được."
     },
     {
-     "text": "Ngay từ ngày đầu cho chắc",
+     "text": "Trả phí ngay từ ngày đầu để chắc chắn không bao giờ bị hết lượt giữa chừng",
      "ok": false,
      "why": "Bạn chưa biết mình cần tính năng nào."
     },

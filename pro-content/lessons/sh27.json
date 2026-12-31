@@ -1,6 +1,6 @@
 {
  "id": "sh27",
- "version": 1,
+ "version": 2,
  "courseId": "shopee",
  "order": 27,
  "title": "Theo dõi giá thị trường trên sàn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn năm nơi cùng loại hàng.",
     "Ghi giá sau voucher mỗi tuần.",
-    "Chỉ đổi giá khi có lý do và còn lãi."
+    "Chỉ đổi giá khi có lý do và còn lãi.",
+    "Viết trước giá sàn của từng món. Khi có cuộc đua giá, bạn chỉ cần nhìn con số đó."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Bảng giá tôi ghi hằng tuần của {san_pham}: [NƠI BÁN, GIÁ, VOUCHER, PHÍ GỬI, NGÀY]. Tính giá khách thật sự trả, xu hướng, khoảng giá phổ biến. So với giá sàn của tôi [SỐ]. Đưa 3 lựa chọn: giữ giá và giải thích, đổi gói, giảm có thời hạn; tính lãi từng lựa chọn. Không đề xuất thỏa thuận giá với nơi bán khác.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Giá khách thật sự trả: nơi A 169.000 + 0 phí; B 155.000 + 22.000 = 177.000; shop mình 175.000. Nơi C giảm còn 149.000 trong hai ngày rồi trở lại. Quyết định: giữ giá, thêm dòng “tặng ron dự phòng”.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chỉ so giá niêm yết. Cách sửa: cộng phí gửi, trừ voucher.",
+    "Mỗi ngày đổi giá theo người khác. Cách sửa: khách quen mất tin, xem mỗi tuần một lần."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Bán lỗ để theo giá rất khó bền."
     },
     {
-     "text": "Giảm thấp hơn nữa",
+     "text": "Giảm giá thấp hơn nữa trong vài ngày để giữ khách không đi mất",
      "ok": false,
      "why": "Lỗ nặng hơn."
     },

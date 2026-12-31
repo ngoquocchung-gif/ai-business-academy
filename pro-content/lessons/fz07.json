@@ -1,6 +1,6 @@
 {
  "id": "fz07",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 7,
  "title": "Tạo nhóm khách hàng thân thiết",
@@ -23,7 +23,8 @@
    "bullets": [
     "Viết mục đích và năm nội quy.",
     "Mời người muốn tham gia, không tự thêm.",
-    "Chuẩn bị nội dung bốn tuần đầu."
+    "Chuẩn bị nội dung bốn tuần đầu.",
+    "Nhờ hai khách quen mở lời trong tuần đầu. Người khác sẽ dễ lên tiếng hơn."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Nhóm người mang giày của shop. Hỏi cách giữ giày, xem hàng trước hai ngày, góp ý mẫu mới. Shop trả lời trước 21 giờ.” 15 người đầu là khách mua từ hai lần. Nên đóng nếu ba tuần liền không ai hỏi gì.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Nhóm chỉ có shop đăng. Cách sửa: mỗi tuần một câu hỏi khách trả lời được.",
+    "Tranh cãi trong nhóm. Cách sửa: nhắc nội quy, chuyển sang nhắn riêng."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Tự thêm 500 khách vào nhóm có tốt không?",
    "options": [
     {
-     "text": "Tốt, nhóm đông ngay",
+     "text": "Tốt, vì nhóm đông ngay từ đầu trông uy tín hơn trong mắt người mới",
      "ok": false,
      "why": "Đông nhưng không ai nói chuyện."
     },

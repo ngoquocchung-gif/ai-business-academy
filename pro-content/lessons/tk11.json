@@ -1,6 +1,6 @@
 {
  "id": "tk11",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 11,
  "title": "Xử lý người phá và bình luận xấu khi live",
@@ -23,7 +23,8 @@
    "bullets": [
     "Phân biệt góp ý, hiểu nhầm, quấy phá.",
     "Có người phụ lọc bình luận.",
-    "Đặt giới hạn cho mỗi lần đáp lại."
+    "Đặt giới hạn cho mỗi lần đáp lại.",
+    "Thống nhất với người phụ một ký hiệu tay cho “ẩn” và một cho “chặn”, để bạn không phải nói trên sóng."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Hàng dỏm” đáp: “Bạn gặp lỗi gì kể mình nghe, mình soi luôn trên hình.” Không trả lời thì đi tiếp. “Chỗ kia rẻ hơn” đáp: “Bạn so giúp mình dung tích với bảo hành nhé, rẻ hơn thật thì mua bên đó cũng được.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Để người phá dẫn dắt buổi phát. Cách sửa: đáp một lần, tối đa 20 giây.",
+    "Chặn luôn người góp ý thẳng. Cách sửa: chỉ chặn khi xúc phạm hoặc phá liên tục."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Có người xúc phạm liên tục. Nên?",
    "options": [
     {
-     "text": "Tắt buổi phát",
+     "text": "Tắt buổi phát ngay để tránh ảnh hưởng tới hình ảnh của kênh",
      "ok": false,
      "why": "Thiệt cho những người đang quan tâm."
     },

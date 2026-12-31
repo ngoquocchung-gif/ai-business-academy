@@ -1,6 +1,6 @@
 {
  "id": "fz02",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 2,
  "title": "Phân biệt trang cá nhân, trang bán và nhóm",
@@ -23,7 +23,8 @@
    "bullets": [
     "Viết mục đích từng nơi trong một câu.",
     "Chọn loại bài phù hợp.",
-    "Không dán cùng một bài khắp nơi."
+    "Không dán cùng một bài khắp nơi.",
+    "Trên trang cá nhân, cứ năm bài thì tối đa một bài nhắc tới hàng bán."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Tôi có [TRANG CÁ NHÂN, TRANG BÁN, NHÓM] và [SỐ PHÚT] phút mỗi ngày cho {san_pham}. Đề xuất vai trò từng nơi, 3 loại nội dung hợp, 2 điều không nên làm, cách dẫn khách từ nơi này sang nơi kia mà không làm phiền. Nếu thời gian không đủ, chỉ ra nơi nên tạm dừng và giải thích.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Trang cá nhân: “Hôm nay lần đầu tự tay loại nguyên một thùng.” Trang bán: thông số, giá, chính sách. Nhóm: “Ai mang size 37 rồi cho mình hỏi…”. Chỉ có 40 phút mỗi ngày nên tạm dừng nhóm.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dán cùng bài cho ba nơi. Cách sửa: đổi góc kể theo người đọc.",
+    "Mở đủ ba nơi rồi bỏ hoang. Cách sửa: làm tốt một nơi trước."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Trang cá nhân là nơi người ta theo dõi bạn."
     },
     {
-     "text": "Đăng nhiều hơn cho quen",
+     "text": "Đăng đều hơn nữa để mọi người quen dần với việc mình bán hàng",
      "ok": false,
      "why": "Họ sẽ bỏ theo dõi."
     }

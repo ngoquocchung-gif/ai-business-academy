@@ -1,6 +1,6 @@
 {
  "id": "fz19",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 19,
  "title": "Dùng nhật ký Zalo như một cửa hàng nhỏ",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đăng tối đa một bài mỗi ngày.",
     "Viết như nói với người quen.",
-    "Trả lời mọi bình luận."
+    "Trả lời mọi bình luận.",
+    "Bình luận qua lại với bài của khách một cách thật lòng. Quan hệ không chỉ là họ xem bài của bạn."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết 7 bài nhật ký Zalo cho người bán {san_pham}, khách phần lớn là người quen. Mỗi bài dưới 60 chữ, giọng đời thường, chỉ 2 bài nhắc sản phẩm. Chất liệu thật: [GHI CHUYỆN TRONG TUẦN]. Ghi ảnh nên chụp. Không dùng ngôn ngữ quảng cáo, không đăng ảnh chuyển khoản hay đơn hàng của khách.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Thứ Hai: “Trời mưa, giày phơi hai hôm chưa khô, nhét giấy báo vào mũi giày nha mọi người.” Thứ Năm: ảnh con ngồi xếp hộp giúp mẹ (không lộ mặt). Thứ Bảy: “Size 36 về, ai cần nhắn em.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Bảy bài đều là ảnh hàng. Cách sửa: năm bài đời thường, hai bài bán.",
+    "Than ế để được thương. Cách sửa: khách quen sẽ ngại, hãy kể việc đang làm."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Rủi ro lớn hơn lợi ích."
     },
     {
-     "text": "Nên, nếu che tên",
+     "text": "Nên đăng, chỉ cần che tên và số tài khoản của khách là an toàn",
      "ok": false,
      "why": "Vẫn không cần thiết và khó tin."
     },

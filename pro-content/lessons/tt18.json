@@ -1,6 +1,6 @@
 {
  "id": "tt18",
- "version": 1,
+ "version": 2,
  "courseId": "thi_truong",
  "order": 18,
  "title": "So sánh kênh bán trước khi mở thêm",
@@ -23,7 +23,8 @@
    "bullets": [
     "Ghi khách hiện tới từ đâu.",
     "Tra phí trên trang chính thức của từng kênh.",
-    "Tính giờ làm và lãi mỗi đơn."
+    "Tính giờ làm và lãi mỗi đơn.",
+    "Thử kênh mới bằng nội dung sẵn có trước khi làm riêng. Tốn ít công mà vẫn biết khách có ở đó không."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "So sánh việc mở thêm kênh [TÊN KÊNH] cho {san_pham}. Dữ liệu: kênh hiện có {kenh}, giờ rảnh mỗi tuần [SỐ], phí tôi tra được ngày [NGÀY]: [SỐ], lãi hiện tại mỗi đơn [SỐ]. Lập bảng: khách có ở đó không, loại nội dung cần làm, giờ mỗi tuần, phí, rủi ro. Kết thúc bằng phép thử 30 ngày và điều kiện dừng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Kênh mới: khách có mặt (3 khách từng nhắc), cần video hằng tuần, 6 giờ mỗi tuần, phí 9% theo trang chính thức ngày 12. Lãi còn 28.000đ một đơn. Dừng nếu dưới 10 đơn sau 30 ngày.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chỉ tính phí, quên giờ làm. Cách sửa: quy giờ ra tiền như thuê người.",
+    "Chép phí từ bài viết cũ. Cách sửa: mở trang chính thức, ghi ngày xem."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Thêm kênh sẽ thêm khách bị bỏ quên."
     },
     {
-     "text": "Có, càng nhiều càng tốt",
+     "text": "Có, càng nhiều kênh càng tốt vì khách sẽ thấy shop ở khắp nơi",
      "ok": false,
      "why": "Phục vụ kém ở nhiều nơi thì hại hơn."
     },

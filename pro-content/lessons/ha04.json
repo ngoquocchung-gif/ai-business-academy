@@ -1,6 +1,6 @@
 {
  "id": "ha04",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 4,
  "title": "Tạo nền đơn sắc hợp với màu sản phẩm",
@@ -23,7 +23,8 @@
    "bullets": [
     "Xem sản phẩm sáng hay tối.",
     "Thử ba nền: tương phản, cùng tông, trung tính.",
-    "Thu nhỏ ảnh còn cỡ con tem để so."
+    "Thu nhỏ ảnh còn cỡ con tem để so.",
+    "Xem ảnh ở chế độ đen trắng. Sản phẩm vẫn tách khỏi nền thì độ tương phản đã đủ."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Tạo 3 phiên bản nền đơn sắc cho {san_pham} trong ảnh đính kèm: tương phản, cùng tông, xám trung tính. Giữ nguyên {giu_nguyen}. Bóng đổ mềm đúng hướng sáng của ảnh gốc, không họa tiết, không chữ. Khung vuông, sản phẩm chiếm khoảng 70% chiều cao. Ghi tên màu nền của từng ảnh để tôi dùng lại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Đèn trắng trên nền xanh rêu: 5/5 người thấy trước. Nền be: 1/5. Xám trung tính: 3/5. Shop ghi lại “xanh rêu đậm, bóng mềm phía phải” để dùng cho cả bộ.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Màu nền hắt lên sản phẩm trắng làm sai màu. Cách sửa: đặt sản phẩm xa nền hơn hoặc chọn xám.",
+    "Mỗi món một màu nền. Cách sửa: tối đa hai màu cho cả gian hàng."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Sở thích không cho biết khách thấy rõ không."
     },
     {
-     "text": "Chọn màu đang thịnh",
+     "text": "Chọn màu đang thịnh hành nhất năm nay để ảnh trông hợp thời",
      "ok": false,
      "why": "Có thể chìm mất sản phẩm."
     },

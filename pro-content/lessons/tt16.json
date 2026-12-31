@@ -1,6 +1,6 @@
 {
  "id": "tt16",
- "version": 1,
+ "version": 2,
  "courseId": "thi_truong",
  "order": 16,
  "title": "Theo dõi xu hướng mà không chạy theo mọi thứ",
@@ -23,7 +23,8 @@
    "bullets": [
     "Ghi xu hướng kèm ngày bạn thấy.",
     "Chấm bằng ba câu hỏi cố định.",
-    "Chỉ làm thử một nội dung nhỏ."
+    "Chỉ làm thử một nội dung nhỏ.",
+    "Đặt giới hạn: mỗi tuần tối đa một nội dung theo xu hướng, phần còn lại trả lời câu khách hỏi."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Trào lưu ‘một ngày không điện thoại’, thấy ngày 3. Khách mẹ trẻ có quan tâm. Gắn với bộ đồ chơi gỗ không gượng. Còn chừng một tuần, phỏng đoán. Kết luận: làm một video 20 giây, quay tại nhà.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Thấy muộn vẫn cố làm. Cách sửa: quá hai tuần thì bỏ.",
+    "Dùng nhạc hay hình của người khác. Cách sửa: tự quay, chọn nhạc được phép cho tài khoản bán hàng."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Xu hướng rất nổi nhưng chẳng liên quan hàng của bạn. Làm gì?",
    "options": [
     {
-     "text": "Làm vì đang nổi",
+     "text": "Vẫn làm, vì đang nổi thì kiểu gì cũng có thêm người biết tới shop",
      "ok": false,
      "why": "Bạn tốn công kéo về người không mua."
     },

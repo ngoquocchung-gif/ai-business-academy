@@ -1,6 +1,6 @@
 {
  "id": "td20",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 20,
  "title": "Họp ngắn 15 phút hiệu quả",
@@ -23,7 +23,8 @@
    "bullets": [
     "Gửi chủ đề từ trước.",
     "Mỗi mục có số phút.",
-    "Chốt việc, người, hạn."
+    "Chốt việc, người, hạn.",
+    "Mở đầu cuộc họp sau bằng ba việc cũ: xong hay chưa. Chỉ riêng thói quen này đã làm việc xong nhiều hơn."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập chương trình họp 15 phút cho [SỐ] người ở shop bán {san_pham}. Vấn đề cần bàn: [DÁN]. Tách mục cần quyết định, cần góp ý, chỉ cần thông báo; mục thông báo chuyển thành tin nhắn. Ghi phút, người dẫn. Sau họp, tôi sẽ dán ghi chú để bạn làm biên bản: quyết định, việc, người, hạn, điều chưa rõ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "0–3: số tuần rồi. 3–10: vì sao 6 đơn vỡ? Quyết định: thêm lớp lót đáy. 10–15: ba việc: Lan mua giấy tổ ong (thứ Ba), Tí thử thả 10 lần (thứ Tư), chủ sửa hướng dẫn (thứ Năm). Thông báo nghỉ lễ gửi tin nhắn.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Bàn sang chuyện khác. Cách sửa: ghi vào danh sách “để sau”.",
+    "Kết thúc bằng “cả nhà cố gắng nhé”. Cách sửa: đọc lại việc, người, hạn."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Tiết kiệm thời gian cho mọi người."
     },
     {
-     "text": "Vẫn họp cho đủ",
+     "text": "Vẫn họp như thường lệ để giữ thói quen và không khí của nhóm",
      "ok": false,
      "why": "Mọi người dần chán."
     }

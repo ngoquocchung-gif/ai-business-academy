@@ -310,7 +310,7 @@ H: Bạn bè làm chung có cần ghi thỏa thuận?
 T: Viết bản tóm tắt cho một hợp tác đang có.
 C: Có trường hợp hủy // Có lịch trả tiền // Hai bên xác nhận bằng chữ
 
-# Phân tích đối tượng chi phí để cắt giảm
+# Xem lại chi phí và cắt đúng chỗ
 M: Cắt khoản ít giá trị mà không hại khách
 V: Shop bỏ hai phần mềm không dùng, giữ lớp chống sốc cho {san_pham}.
 B: Xếp chi phí từ lớn tới nhỏ. // Hỏi: bỏ đi khách có thấy khác không. // Thử cắt một khoản trong 30 ngày.

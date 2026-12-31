@@ -1,6 +1,6 @@
 {
  "id": "sh28",
- "version": 1,
+ "version": 2,
  "courseId": "shopee",
  "order": 28,
  "title": "Dùng AI phân tích hàng trăm đánh giá",
@@ -23,7 +23,8 @@
    "bullets": [
     "Xuất hoặc chép đánh giá, bỏ tên khách.",
     "Chia lô, giữ nguyên câu.",
-    "Kiểm tra tay 20 dòng AI phân loại."
+    "Kiểm tra tay 20 dòng AI phân loại.",
+    "Làm lại sau ba tháng với cùng nhóm phân loại để biết lời chê nào đã giảm."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "200 dòng, tổng khớp. Khen giữ ấm 74, khen gọn 31. Chê nắp chặt 26, hướng dẫn khó hiểu 19, hộp móp 8. Việc nên làm: in hướng dẫn mở nắp. Kiểm tay 20 dòng, đúng 18, hai dòng mỉa mai bị xếp nhầm là khen.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dán 200 dòng một lần. Cách sửa: chia lô 50 dòng, cộng lại.",
+    "Tin tuyệt đối vào phân loại. Cách sửa: AI hay hiểu nhầm câu mỉa mai, kiểm tay một phần."
+   ]
+  },
+  {
    "type": "choice",
    "title": "AI phân loại 200 dòng nhưng tổng chỉ có 187. Nên?",
    "options": [
     {
-     "text": "Bỏ qua vì gần đủ",
+     "text": "Bỏ qua được, vì 187 trên 200 dòng là gần đủ để kết luận rồi",
      "ok": false,
      "why": "Có thể sót đúng lỗi nghiêm trọng."
     },

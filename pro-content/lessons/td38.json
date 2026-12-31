@@ -1,6 +1,6 @@
 {
  "id": "td38",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 38,
  "title": "Đo thời gian tiết kiệm nhờ AI",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đo cách cũ ba lần.",
     "Đo cách mới, tính cả soát và sửa.",
-    "So chất lượng bằng cùng tiêu chí."
+    "So chất lượng bằng cùng tiêu chí.",
+    "Dùng thời gian tiết kiệm vào một việc cụ thể, như gọi 5 khách cũ. Không định trước thì nó tự biến mất."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Làm tay 41, 38, 44 phút. Dùng AI: soạn 3, soát 6, sửa 7, tổng 16. Mỗi tháng 20 bài, tiết kiệm khoảng 8 giờ. Chất lượng ngang nhau theo ba tiêu chí. Riêng trả lời khiếu nại: AI chậm hơn, làm tay.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chỉ đo lúc AI viết. Cách sửa: tính cả soát và sửa.",
+    "Đo một lần. Cách sửa: ít nhất ba lần mỗi cách."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Soạn 2 phút nhưng sửa 45 phút. Kết luận?",
    "options": [
     {
-     "text": "Bỏ soát để nhanh hơn",
+     "text": "Bỏ bớt bước soát lại để tận dụng được tốc độ soạn của AI",
      "ok": false,
      "why": "Tăng rủi ro."
     },

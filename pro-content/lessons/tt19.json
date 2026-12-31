@@ -1,6 +1,6 @@
 {
  "id": "tt19",
- "version": 1,
+ "version": 2,
  "courseId": "thi_truong",
  "order": 19,
  "title": "Đo thương hiệu bằng lời khách nhắc tới bạn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Hỏi khách quay lại: anh chị kể về shop thế nào?",
     "Gom từ lặp lại.",
-    "So với điều bạn đang nói về mình."
+    "So với điều bạn đang nói về mình.",
+    "Đổi câu giới thiệu ở trang bán, tin chào và chữ ký cùng một ngày để khách nghe một điều duy nhất."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Trả lời kỹ” 6 lần, “gói cẩn thận” 4 lần, “giao nhanh” 2 lần. Shop đang tự nhận “giá tốt nhất”. Câu mới: “Hỏi gì cũng được trả lời kỹ, chưa hợp thì shop nói luôn.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Biến lời khách thành ngoặc kép khi chưa xin phép. Cách sửa: chỉ dùng ý, hoặc xin phép trước.",
+    "Hỏi “shop em tốt chỗ nào?”. Cách sửa: hỏi “chị kể với bạn về shop thế nào?”"
+   ]
+  },
+  {
    "type": "choice",
    "title": "Bạn tự nhận “rẻ nhất”, khách lại nhớ “tư vấn kỹ”. Nên nói gì?",
    "options": [
     {
-     "text": "Giữ “rẻ nhất”",
+     "text": "Vẫn giữ “rẻ nhất”, vì ai mua hàng cũng quan tâm tới giá đầu tiên",
      "ok": false,
      "why": "Khó chứng minh và dễ bị so giá."
     },

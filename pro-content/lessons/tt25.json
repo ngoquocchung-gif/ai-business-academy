@@ -1,6 +1,6 @@
 {
  "id": "tt25",
- "version": 1,
+ "version": 2,
  "courseId": "thi_truong",
  "order": 25,
  "title": "Tổng kết: ra một quyết định từ nghiên cứu",
@@ -23,7 +23,8 @@
    "bullets": [
     "Viết ba lựa chọn khả thi.",
     "So theo bằng chứng, chi phí, khả năng quay lại nếu sai.",
-    "Chọn một và ghi ngày xem lại."
+    "Chọn một và ghi ngày xem lại.",
+    "Nói quyết định cho một người khác. Hẹn họ hỏi bạn đúng ngày xem lại."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Giúp tôi ra quyết định từ hồ sơ thị trường: [DÁN HỒ SƠ]. Đề xuất 3 lựa chọn cho 30 ngày tới. So sánh theo: bằng chứng ủng hộ, bằng chứng chống lại, chi phí, quay lại dễ hay khó. Hỏi tôi một câu quan trọng nhất trước khi khuyên. Cuối cùng soạn phiếu quyết định gồm việc làm, số đo, ngày xem lại, để tôi tự chọn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Phiếu: “Tập trung nhóm sợ sai cỡ. Làm: bảng cỡ, một video đo, sửa tin chào. Số đo: tin hỏi cỡ giảm từ 11 còn 6. Bằng chứng ngược: nhóm mua tặng cũng đông. Xem lại ngày 30.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Quyết định xong vẫn làm cả ba hướng. Cách sửa: cất hai hướng kia kèm ngày xét lại.",
+    "Không có số đo. Cách sửa: viết “biết là đúng khi con số nào đổi”."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Cảm giác không phải bằng chứng."
     },
     {
-     "text": "Chờ nghiên cứu thêm mãi",
+     "text": "Chờ nghiên cứu thêm cho thật chắc chắn rồi mới bắt đầu làm",
      "ok": false,
      "why": "Không thử thì không có dữ liệu mới."
     },

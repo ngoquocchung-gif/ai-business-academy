@@ -1,6 +1,6 @@
 {
  "id": "sp11",
- "version": 1,
+ "version": 2,
  "courseId": "san_pham",
  "order": 11,
  "title": "Chọn phiên bản để không bị loạn hàng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Xếp phiên bản theo số bán và lãi.",
     "Hỏi lý do trước khi bỏ một phiên bản.",
-    "Giữ một phiên bản dễ chọn cho người mới."
+    "Giữ một phiên bản dễ chọn cho người mới.",
+    "Đặt phiên bản dễ chọn nhất lên đầu danh sách, ghi “hợp với người mua lần đầu”."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Phân tích các phiên bản của {san_pham}: [TÊN, SỐ BÁN 90 NGÀY, LÃI, TỒN KHO]. Xếp vào 4 nhóm: giữ, theo dõi, bán hết rồi dừng, cần thêm dữ liệu. Chỉ ra phiên bản bán ít nhưng khách quan trọng hay mua. Viết hướng dẫn chọn dưới 50 chữ giúp khách phân biệt các phiên bản còn lại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Giữ: đen, be (71% số bán). Theo dõi: xanh rêu. Bán hết rồi dừng: cam, tím. Cần thêm dữ liệu: cỡ XL, vì mới về 3 tuần. Hướng dẫn chọn: “Mua lần đầu, chọn đen cỡ M. Vai rộng thì lên L.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Bỏ cỡ lớn vì bán ít. Cách sửa: hỏi xem nhóm khách đó có mua lại đều không.",
+    "Nhìn số bán mà quên lãi. Cách sửa: xếp theo cả hai."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Quá nhiều lựa chọn khiến khách hoãn mua."
     },
     {
-     "text": "Cần thêm phiên bản",
+     "text": "Cần nhập thêm phiên bản mới để ai cũng tìm được món ưng ý",
      "ok": false,
      "why": "Sẽ rối hơn."
     }

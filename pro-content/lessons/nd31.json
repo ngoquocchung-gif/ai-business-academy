@@ -1,6 +1,6 @@
 {
  "id": "nd31",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 31,
  "title": "Viết kịch bản nói cho người ngại máy quay",
@@ -23,7 +23,8 @@
    "bullets": [
     "Ghi âm bạn giải thích như với bạn bè.",
     "Chuyển thành chữ, giữ từ quen miệng.",
-    "Chia ý thành các câu ngắn có chỗ nghỉ."
+    "Chia ý thành các câu ngắn có chỗ nghỉ.",
+    "Đặt ảnh một khách quen cạnh ống kính và nói với người đó, đừng nói với máy."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Đây là lời tôi nói tự nhiên về {san_pham}: [DÁN BẢN CHÉP LỜI]. Sắp lại thành kịch bản nói 30 giây, giữ từ quen miệng của tôi, câu dưới 12 chữ, dấu gạch chéo ở chỗ nghỉ. Bỏ ý lặp. Đưa thêm bản chỉ có 5 từ khóa để tôi liếc thay vì đọc. Không biến thành văn viết.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Cái ghế này á / em cho mẹ em ngồi trước rồi / Mẹ em nói lưng đỡ mỏi nhưng ghế hơi thấp / nên ai cao trên mét bảy / thì khoan mua nha.” Bản từ khóa: mẹ ngồi thử, đỡ mỏi, hơi thấp, cao 1m70, khoan mua.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Học thuộc từng chữ. Cách sửa: chỉ nhớ năm từ khóa rồi nói.",
+    "Quay 20 lần cho hoàn hảo. Cách sửa: lần thứ hai hoặc thứ ba thường tự nhiên nhất."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Càng khó nghe."
     },
     {
-     "text": "Thêm từ hoa mỹ",
+     "text": "Thêm vài từ hoa mỹ để câu nói nghe cuốn hút và có cảm xúc hơn",
      "ok": false,
      "why": "Càng xa cách nói thật."
     },

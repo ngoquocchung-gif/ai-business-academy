@@ -1,6 +1,6 @@
 {
  "id": "cd19",
- "version": 1,
+ "version": 2,
  "courseId": "chot_don",
  "order": 19,
  "title": "Tạo kịch bản tư vấn cho người phụ bán",
@@ -23,7 +23,8 @@
    "bullets": [
     "Ghi lại ba cuộc tư vấn tốt nhất của bạn.",
     "Rút thành năm bước.",
-    "Cho người mới luyện với AI."
+    "Cho người mới luyện với AI.",
+    "Ngồi cạnh người mới trong 10 khách đầu. Ghi câu họ lúng túng, bổ sung vào hướng dẫn ngay tối đó."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Bước 2 “Hiểu nhu cầu”: mục tiêu biết phòng rộng bao nhiêu, cần êm hay mát. Gợi ý hỏi hai câu. Chuyển bước khi khách nói “đúng rồi”. Tự quyết: gửi ảnh, bớt tối đa 20.000đ. Phải hỏi: hoàn tiền, đơn trên 10 cái.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đưa 12 trang chữ cho người mới. Cách sửa: năm bước trên một trang, còn lại luyện tập.",
+    "Chỉ dạy câu nói. Cách sửa: dạy cả lý do để họ tự ứng biến."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Người mới gặp câu không có trong hướng dẫn. Nên dặn?",
    "options": [
     {
-     "text": "Tự nghĩ ra câu trả lời",
+     "text": "Cứ tự nghĩ ra câu trả lời hợp lý nhất để khách không phải chờ",
      "ok": false,
      "why": "Dễ hứa điều không có."
     },

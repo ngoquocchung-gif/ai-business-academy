@@ -1,6 +1,6 @@
 {
  "id": "ha23",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 23,
  "title": "Kiểm tra ảnh AI trước khi đăng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đặt ảnh AI cạnh hàng thật.",
     "Soát chi tiết, chữ, logo, bóng, tỷ lệ.",
-    "Nhờ người thứ hai xem lại."
+    "Nhờ người thứ hai xem lại.",
+    "Đếm bằng tay những thứ đếm được: nút, quai, lỗ, ngăn. AI hay sai số lượng nhất."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "So hai ảnh đính kèm: ảnh 1 là hàng thật, ảnh 2 do AI chỉnh. Lập bảng khác biệt theo: hình dáng, màu, số chi tiết, chữ và logo, chất liệu, tỷ lệ, bóng đổ, vật thêm vào. Mỗi mục ghi giống, khác hoặc không chắc. Kết luận có mục nào khiến người mua hiểu sai về {san_pham} không. Đừng nhận xét đẹp xấu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Bảng: số nút: thật 5, AI 4, khác. Màu: giống. Logo: chữ “a” biến thành “o”, khác. Bóng: giống. Kết luận: có hai điểm khiến khách hiểu sai, không dùng.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Soát khi đã yêu thích tấm ảnh. Cách sửa: nhờ người chưa thấy ảnh soát trước.",
+    "Chỉ soát ảnh bìa. Cách sửa: soát mọi ảnh, kể cả ảnh trang trí có sản phẩm."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "AI có thể bỏ sót khác biệt nhỏ."
     },
     {
-     "text": "Đăng luôn",
+     "text": "Đăng luôn, vì AI so từng điểm ảnh nên chính xác hơn mắt người",
      "ok": false,
      "why": "Người chịu trách nhiệm là bạn."
     }

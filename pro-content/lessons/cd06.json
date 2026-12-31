@@ -1,6 +1,6 @@
 {
  "id": "cd06",
- "version": 1,
+ "version": 2,
  "courseId": "chot_don",
  "order": 6,
  "title": "Nhắn lại khách đã im lặng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Xem lại điều khách hỏi lần cuối.",
     "Gửi một thông tin có ích.",
-    "Dừng sau hai lần không trả lời."
+    "Dừng sau hai lần không trả lời.",
+    "Gắn nhãn “đã nhắn hai lần” để không ai trong shop nhắn thêm lần ba."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Khách hỏi [NỘI DUNG] về {san_pham}, im lặng [SỐ] ngày. Viết 3 tin theo dõi khác nhau dưới 40 chữ, mỗi tin có một thông tin mới hoặc hữu ích, dễ từ chối. Đề xuất thời điểm và số lần tối đa, giải thích. Viết tin cuối khép lại nhẹ nhàng. Không hỏi “sao không trả lời”, không làm khách thấy có lỗi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Ngày 2: “Hôm trước chị hỏi tiếng ồn, em quay lại lúc ban đêm cho dễ nghe ạ.” Ngày 6: “Em đo phòng 12 m2 thì số 1 là đủ mát. Chưa cần thì mình bỏ qua giúp em nhé.” Sau đó dừng.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "“Chị ơi sao rồi ạ?”. Cách sửa: mỗi lần nhắn phải có thông tin mới.",
+    "Nhắn lúc 23 giờ. Cách sửa: nhắn trong giờ khách từng trả lời."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Tôn trọng cũng là chăm sóc."
     },
     {
-     "text": "Nhắn mỗi ngày",
+     "text": "Nhắn đều mỗi ngày một tin cho tới khi khách trả lời có hoặc không",
      "ok": false,
      "why": "Bị chặn."
     },

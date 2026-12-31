@@ -1,6 +1,6 @@
 {
  "id": "ha29",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 29,
  "title": "Tạo ảnh cho sản phẩm số hoặc dịch vụ",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tìm vật thể hiện kết quả: bản in, phòng đã dọn, lịch hẹn.",
     "Chụp quá trình thật.",
-    "Che thông tin khách trong ảnh."
+    "Che thông tin khách trong ảnh.",
+    "Xin phép khách trước khi chụp trong nhà họ, gửi ảnh cho họ xem trước khi đăng."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Tôi bán dịch vụ [TẢ DỊCH VỤ], giá {gia}. Đề xuất 6 ảnh có thể tự chụp để khách hình dung: 2 ảnh kết quả, 2 ảnh quá trình, 1 ảnh dụng cụ, 1 ảnh so sánh công bằng. Mỗi ảnh ghi cảnh, góc, thông tin cần che, chú thích dưới 15 chữ. Tránh ảnh bắt tay, bóng đèn, biểu đồ đi lên.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Dịch vụ dọn nhà: ảnh bếp sau khi xong, ảnh đang chà khe gạch, ảnh hộp dụng cụ, ảnh tờ nghiệm thu đã che tên. Chú thích: “14 mục, khách đánh dấu từng mục trước khi trả tiền.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Lấy ảnh có sẵn trên mạng người mẫu cười. Cách sửa: chụp việc thật dù kém đẹp.",
+    "Quên số nhà, biển số xe trong nền. Cách sửa: soát bốn góc ảnh trước khi đăng."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Thông tin khách không được lộ."
     },
     {
-     "text": "Đăng vì chữ nhỏ",
+     "text": "Cứ đăng bình thường, vì chữ trên màn hình khá nhỏ, khó đọc được",
      "ok": false,
      "why": "Phóng to vẫn đọc được."
     }

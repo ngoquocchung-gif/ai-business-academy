@@ -1,6 +1,6 @@
 {
  "id": "cd10",
- "version": 1,
+ "version": 2,
  "courseId": "chot_don",
  "order": 10,
  "title": "Giao hàng trễ và cách báo trước",
@@ -23,7 +23,8 @@
    "bullets": [
     "Theo dõi đơn có nguy cơ mỗi sáng.",
     "Báo lý do ngắn, ngày mới.",
-    "Cập nhật lại đúng hẹn."
+    "Cập nhật lại đúng hẹn.",
+    "Với đơn cho dịp đặc biệt, hỏi ngày cần từ lúc đặt và gửi sớm hơn hai ngày."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "8 giờ: “Đơn quạt của chị trễ một ngày do kho xếp nhầm chuyến, lỗi bên em. Ngày mới: thứ Bảy, buổi sáng. Chị chờ hay để em hoàn tiền ạ?” Tối thứ Sáu: “Quạt đã lên xe, sáng mai tới ạ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chỉ báo khi khách hỏi. Cách sửa: mỗi sáng xem đơn quá hạn dự kiến.",
+    "Hứa giờ chính xác. Cách sửa: hứa buổi, báo lại khi gần tới."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Nên báo trễ lúc nào?",
    "options": [
     {
-     "text": "Khi khách hỏi",
+     "text": "Khi khách nhắn tin hỏi, để tránh làm họ lo lắng không cần thiết",
      "ok": false,
      "why": "Khách đã chờ và lo."
     },

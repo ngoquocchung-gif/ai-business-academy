@@ -1,9 +1,9 @@
 {
  "id": "td27",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 27,
- "title": "Phân tích đối tượng chi phí để cắt giảm",
+ "title": "Xem lại chi phí và cắt đúng chỗ",
  "goal": "Cắt khoản ít giá trị mà không hại khách",
  "outcome": "Cắt một khoản và theo dõi 30 ngày",
  "minutes": 10,
@@ -12,7 +12,7 @@
  "steps": [
   {
    "type": "intro",
-   "title": "Phân tích đối tượng chi phí để cắt giảm",
+   "title": "Xem lại chi phí và cắt đúng chỗ",
    "body": "Ví dụ thực tế trước khi bắt đầu:",
    "example": "Shop bỏ hai phần mềm không dùng, giữ lớp chống sốc cho {san_pham}."
   },
@@ -23,7 +23,8 @@
    "bullets": [
     "Xếp chi phí từ lớn tới nhỏ.",
     "Hỏi: bỏ đi khách có thấy khác không.",
-    "Thử cắt một khoản trong 30 ngày."
+    "Thử cắt một khoản trong 30 ngày.",
+    "Ghi ngày gia hạn của mọi gói đăng ký vào lịch, nhắc trước 5 ngày."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Danh sách chi phí 3 tháng: [DÁN]. Phân nhóm: khách cảm nhận được, giữ shop hoạt động, có thể thay, có thể bỏ. Tìm khoản trùng, khoản tự gia hạn, khoản tăng bất thường. Đề xuất 5 việc tiết kiệm, ghi số tiền, rủi ro, cách thử. Không đề xuất cắt an toàn, chất lượng tối thiểu, nghĩa vụ thuế hay lương.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Phần mềm chỉnh ảnh 180.000 mỗi tháng, ba tháng mở hai lần: bỏ. Hai gói lưu trữ trùng nhau: bỏ một, 60.000. Hộp có in hình 2.000 mỗi cái, khách không nhắc: thử hộp trơn 30 ngày. Giữ lớp lót chống vỡ.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Cắt quảng cáo trước tiên vì là khoản lớn. Cách sửa: xem khoản đó mang về bao nhiêu lãi.",
+    "Hủy rồi không kiểm tra. Cách sửa: xem sao kê tháng sau."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Cắt ở đây sẽ trả giá đắt hơn."
     },
     {
-     "text": "Phần mềm không ai mở",
+     "text": "Gói phần mềm đã ba tháng nay không có ai trong shop mở ra dùng",
      "ok": false,
      "why": "Nên xem để bỏ."
     },
@@ -58,7 +70,7 @@
    "type": "result",
    "title": "Làm bài tập và lưu lại",
    "body": "Cắt một khoản và theo dõi 30 ngày.",
-   "saveTitle": "Phân tích đối tượng chi phí để cắt giảm"
+   "saveTitle": "Xem lại chi phí và cắt đúng chỗ"
   },
   {
    "type": "checklist",

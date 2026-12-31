@@ -1,6 +1,6 @@
 {
  "id": "td01",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 1,
  "title": "Vẽ quy trình trước khi tự động hóa",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đi theo một đơn từ đầu tới cuối.",
     "Ghi bước, người làm, thời gian, công cụ.",
-    "Đánh dấu bước lặp và bước hay sai."
+    "Đánh dấu bước lặp và bước hay sai.",
+    "Hỏi người làm bước đó: “Chỗ nào em hay phải làm lại?”. Họ biết rõ hơn sơ đồ."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Nhận tin 2 phút, chép vào sổ 3, chép sang bảng 3, viết phiếu giao 4, soát 1, gói 6. Địa chỉ bị chép ba lần, sai 4 trên 50 đơn. Bỏ sổ, in phiếu từ bảng: bớt 7 phút mỗi đơn.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Vẽ theo cách “đáng lẽ phải làm”. Cách sửa: đi theo một đơn thật và ghi điều xảy ra.",
+    "Vẽ cả shop một lần. Cách sửa: chọn một quy trình đau nhất."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Quy trình đang lộn xộn. Nên mua phần mềm ngay?",
    "options": [
     {
-     "text": "Có, phần mềm sẽ sắp xếp giúp",
+     "text": "Nên mua sớm, vì phần mềm sẽ tự sắp xếp mọi thứ vào đúng chỗ",
      "ok": false,
      "why": "Phần mềm làm theo cái bạn đưa vào."
     },

@@ -29,7 +29,7 @@ data class Catalog(
 )
 @Serializable data class Day(val title: String, val detail: String, val uses: String, val channel: String)
 
-/** Một màn hình trong bài. [type]: intro, guide, form, prompt, choice, compare, timeline, chat, plan, result, checklist. */
+/** Một màn hình trong bài. [type]: intro, guide, form, prompt, sample, choice, compare, timeline, chat, plan, result, checklist. */
 @Serializable
 data class Step(
     val type: String, val title: String, val body: String = "", val example: String = "", val tip: String = "",

@@ -1,6 +1,6 @@
 {
  "id": "nd11",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 11,
  "title": "Viết cho người đọc lướt trên điện thoại",
@@ -23,7 +23,8 @@
    "bullets": [
     "Gửi bài cho chính mình và đọc trên điện thoại.",
     "Tách đoạn quá ba dòng.",
-    "Đưa ý quan trọng lên đầu dòng."
+    "Đưa ý quan trọng lên đầu dòng.",
+    "Đọc bài khi giảm độ sáng màn hình và cầm một tay. Đó là cách khách thật sự đọc."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Định dạng lại bài sau để đọc trên điện thoại: [DÁN BÀI]. Đoạn tối đa 2 câu, câu dưới 18 chữ, thông tin giá và liên hệ đứng riêng. Không thêm ý. Tối đa 2 biểu tượng, chỉ dùng khi giúp tìm thông tin. Sau đó viết lại riêng hai dòng đầu theo 3 cách để người lướt hiểu ngay bài nói gì.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Trước: một khối 96 chữ. Sau: “Hộp cơm ba ngăn, không lẫn mùi. / Ngăn canh có ron riêng, dốc ngược không rỉ. / Giá 165.000đ / Nhắn số người ăn, shop chỉ cỡ.” Người thử tìm ra giá trong 3 giây.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Xuống dòng sau mỗi chữ cho “nghệ”. Cách sửa: hai câu một đoạn là dễ đọc nhất.",
+    "Giá nằm giữa đoạn. Cách sửa: cho giá đứng riêng một dòng."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Nó làm dấu cho thông tin."
     },
     {
-     "text": "Khi đặt ở mọi dòng",
+     "text": "Khi đặt ở đầu mỗi dòng để cả bài trông sinh động hơn",
      "ok": false,
      "why": "Mọi thứ nổi bật nghĩa là không gì nổi bật."
     }

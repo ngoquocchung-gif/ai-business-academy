@@ -1,6 +1,6 @@
 {
  "id": "nm11",
- "version": 1,
+ "version": 2,
  "courseId": "nhap_mon",
  "order": 11,
  "title": "Lưu thông tin shop để khỏi nhập lại mỗi lần",
@@ -23,7 +23,8 @@
    "bullets": [
     "Ghi shop bán gì, bán cho ai, giao ở đâu.",
     "Ghi giọng văn kèm hai câu mẫu bạn từng viết.",
-    "Ghi chính sách và những điều không được hứa."
+    "Ghi chính sách và những điều không được hứa.",
+    "Dán tờ này rồi hỏi AI: “Bạn hiểu shop tôi thế nào?”. Câu nào AI hiểu sai thì sửa lại chính câu đó."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Giúp tôi viết tờ “Thông tin shop” tối đa 200 chữ để dán vào đầu mỗi cuộc trò chuyện với AI. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Kênh bán: {kenh}.\nHỏi tôi lần lượt từng câu về: khu vực giao, chính sách đổi trả, giọng văn, từ hay dùng, từ cần tránh, điều không được hứa. Khi đủ thông tin, trình bày thành các dòng ngắn có tiêu đề.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Shop Nắng, bán áo khoác nhẹ cho nữ văn phòng. Giao cả nước, nội thành trong ngày. Đổi size 7 ngày, còn tem. Giọng: thân, câu ngắn, xưng ‘mình’. Không hứa: chống nắng tuyệt đối, giao đúng giờ, giảm giá khi chưa hỏi chủ shop.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Viết “chất lượng, uy tín”. Cách sửa: đổi thành điều kiểm tra được như “đổi size 7 ngày”.",
+    "Tờ thông tin quá sáu tháng không sửa. Cách sửa: ghi ngày cập nhật ở dòng đầu."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "AI vừa có chất liệu vừa biết giới hạn."
     },
     {
-     "text": "Thật nhiều lời khen về shop",
+     "text": "Thật nhiều lời khen về shop để AI viết với giọng tự tin hơn",
      "ok": false,
      "why": "Lời khen không giúp AI viết cụ thể hơn."
     }

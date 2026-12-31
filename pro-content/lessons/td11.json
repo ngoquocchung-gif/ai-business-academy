@@ -1,6 +1,6 @@
 {
  "id": "td11",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 11,
  "title": "Tự động nhắc việc theo lịch",
@@ -23,7 +23,8 @@
    "bullets": [
     "Liệt kê việc theo ngày, tuần, tháng.",
     "Đặt nhắc sớm hơn hạn.",
-    "Ghi luôn cách làm trong lời nhắc."
+    "Ghi luôn cách làm trong lời nhắc.",
+    "Lời nhắc bị bỏ qua hai lần liền thì đổi giờ, đổi người hoặc xóa."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Từ các việc định kỳ của shop: [DÁN], lập lịch nhắc gồm tên, tần suất, thời điểm, nhắc trước bao lâu, người nhận, nội dung nhắc có sẵn đường dẫn hoặc bước đầu tiên. Gộp việc có thể làm cùng lúc. Loại lời nhắc không dẫn tới hành động. Tối đa 3 lời nhắc mỗi ngày. Kèm việc hằng quý hay bị quên.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Thứ Hai 8:30: Đếm 5 món bán chạy, mở bảng Kho, nhập cột D. Người: Lan.” “Ngày 25: Gom hóa đơn vào thư mục Tháng này.” “Mỗi quý: Xem ai còn quyền vào tài khoản.” Mỗi ngày nhiều nhất hai lời nhắc.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Nhắc đúng ngày hết hạn. Cách sửa: nhắc trước đủ thời gian để làm.",
+    "Quá nhiều chuông nên tắt hết. Cách sửa: tối đa ba mỗi ngày."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Biết làm gì và ở đâu."
     },
     {
-     "text": "“Kho!”",
+     "text": "“Kiểm kho nhé, đừng quên, việc này rất quan trọng đấy”",
      "ok": false,
      "why": "Phải nghĩ lại từ đầu."
     }

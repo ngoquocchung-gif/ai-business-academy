@@ -1,6 +1,6 @@
 {
  "id": "ha32",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 32,
  "title": "Dựng ảnh giải thích chính sách",
@@ -23,7 +23,8 @@
    "bullets": [
     "Rút chính sách thành ba câu hỏi.",
     "Mỗi ô một câu trả lời.",
-    "Giữ đủ mọi điều kiện quan trọng."
+    "Giữ đủ mọi điều kiện quan trọng.",
+    "Đưa ảnh cho người khác và hỏi một ca khó: “Giặt rồi mới thấy lỗi thì sao?”. Họ trả lời sai thì ảnh chưa đủ."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "canva"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Ô 1: “Đổi trong bao lâu? 7 ngày từ lúc nhận.” Ô 2: “Cần giữ gì? Còn tem, chưa giặt.” Ô 3: “Ai trả phí? Lỗi do shop: shop trả. Đổi ý: khách trả.” AI liệt kê ý chưa có: hàng giảm giá không đổi, phải đưa vào chú thích.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Bỏ ngoại lệ vì không vừa ô. Cách sửa: thêm dòng “xem ngoại lệ bên dưới”.",
+    "Đổi chính sách mà quên ảnh cũ. Cách sửa: ghi ngày áp dụng trên ảnh và gỡ bản cũ."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Rút “đổi trong 3 ngày nếu còn tem” thành “đổi trong 3 ngày”. Ổn không?",
    "options": [
     {
-     "text": "Ổn, nói sau cũng được",
+     "text": "Ổn, vì khi khách hỏi đổi thì shop sẽ giải thích thêm điều kiện",
      "ok": false,
      "why": "Nói sau là quá muộn."
     },

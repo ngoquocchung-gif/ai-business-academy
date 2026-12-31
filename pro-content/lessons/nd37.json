@@ -1,6 +1,6 @@
 {
  "id": "nd37",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 37,
  "title": "Viết bài phản hồi trung thực từ khách",
@@ -23,7 +23,8 @@
    "bullets": [
     "Xin phép đăng, hỏi có hiện tên không.",
     "Giữ nguyên câu, không sửa cho hay hơn.",
-    "Thêm hoàn cảnh sử dụng."
+    "Thêm hoàn cảnh sử dụng.",
+    "Làm một thư mục phản hồi đã xin phép: ngày, câu nguyên văn, được dùng ở đâu."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Chị M., dùng 2 tháng, nhà có mèo: ‘Ghế chắc, mà hộp dán băng keo gì gỡ muốn khóc.’ Shop: cảm ơn chị, từ tuần này shop đổi sang băng có mép xé.” Không sửa chữ nào của khách.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Cắt mất phần góp ý, chỉ đăng phần khen. Cách sửa: đăng cả hai hoặc không đăng.",
+    "Dùng ảnh chụp tin nhắn còn tên. Cách sửa: che tên, ảnh đại diện, số điện thoại."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Khách khen nhưng viết sai chính tả. Bạn làm gì?",
    "options": [
     {
-     "text": "Sửa cho đẹp và thêm vài lời khen",
+     "text": "Sửa lại cho đúng chính tả, tiện thể thêm vài lời khen cho hay",
      "ok": false,
      "why": "Đã thành lời không phải của khách."
     },

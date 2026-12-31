@@ -1,6 +1,6 @@
 {
  "id": "ha33",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 33,
  "title": "Lưu và đặt tên ảnh khoa học",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tách ba thư mục: gốc, đã chỉnh, đã đăng.",
     "Tên gồm món, loại ảnh, tháng.",
-    "Giữ ảnh gốc, không ghi đè."
+    "Giữ ảnh gốc, không ghi đè.",
+    "Nhờ người trong shop tìm một ảnh theo tên. Quá 30 giây thì quy tắc còn phức tạp."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Thiết kế cách đặt tên và thư mục ảnh cho shop bán {san_pham} và [SỐ] món khác, một đến hai người dùng. Quy tắc tên: ngắn, không dấu, có món, loại ảnh, tháng. Đưa 6 ví dụ, sơ đồ thư mục 3 cấp, cách ghi ảnh nào do AI chỉnh, lịch dọn mỗi tháng. Kèm cách đổi tên dần, không phải làm lại hết một lúc.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“binh-gom_nen-xam_2026-03_ai.jpg”, “binh-gom_goc_2026-03.jpg”. Thư mục: Ảnh > Bình gốm > Gốc, Đã chỉnh, Đã đăng. Dọn vào ngày cuối tháng, 15 phút.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Bắt đầu bằng việc đổi tên 2.000 ảnh cũ. Cách sửa: chỉ làm với ảnh mới, ảnh cũ mở tới đâu đổi tới đó.",
+    "Chỉ lưu trong điện thoại. Cách sửa: thêm một bản ở nơi khác."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Bản đã chỉnh thường mất chi tiết."
     },
     {
-     "text": "Để đầy bộ nhớ",
+     "text": "Để dành xem lại kỷ niệm, vì ảnh đã chỉnh luôn tốt hơn ảnh gốc",
      "ok": false,
      "why": "Có thể lưu ở nơi khác."
     },

@@ -1,6 +1,6 @@
 {
  "id": "td13",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 13,
  "title": "Hiểu tự động hóa bằng kích hoạt và hành động",
@@ -23,7 +23,8 @@
    "bullets": [
     "Viết: khi nào xảy ra, nếu điều kiện gì, thì làm gì.",
     "Nghĩ trường hợp lỗi.",
-    "Cho người duyệt ở bước quan trọng."
+    "Cho người duyệt ở bước quan trọng.",
+    "Vẽ luồng trên một tờ giấy và giải thích cho người khác. Họ hỏi chỗ nào là chỗ thiếu điều kiện."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Khi: có dòng mới trong bảng đặt trước. Nếu: ô số điện thoại đủ và còn suất. Thì: tạo tin nháp, đánh dấu ‘chờ duyệt’. Lỗi: thiếu số thì báo Lan. Đã gửi thì ghi giờ, lần sau bỏ qua.” Chạy tay ba ngày, thêm một điều kiện.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Quên trường hợp thiếu dữ liệu. Cách sửa: viết “nếu trống thì sao” cho từng ô.",
+    "Cho máy gửi thẳng tới khách ngay ngày đầu. Cách sửa: để người duyệt trước."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Luồng gửi tin cho khách bị chạy hai lần. Cần gì?",
    "options": [
     {
-     "text": "Gửi xin lỗi tự động lần ba",
+     "text": "Gửi thêm một tin tự động nữa để xin lỗi vì đã gửi trùng",
      "ok": false,
      "why": "Càng phiền."
     },

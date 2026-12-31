@@ -1,6 +1,6 @@
 {
  "id": "sp21",
- "version": 1,
+ "version": 2,
  "courseId": "san_pham",
  "order": 21,
  "title": "Kiểm tra ý tưởng sản phẩm riêng của shop",
@@ -23,7 +23,8 @@
    "bullets": [
     "Viết một câu: món này khác gì hàng có sẵn.",
     "Hỏi số đặt tối thiểu, phí mẫu, giấy tờ.",
-    "Chỉ đặt làm khi có đủ người đăng ký mua."
+    "Chỉ đặt làm khi có đủ người đăng ký mua.",
+    "Hỏi khách thử: “Nếu ngày mai không còn món này, chị tiếc điều gì?”. Không ai tiếc thì chưa nên đặt làm."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Tôi muốn làm phiên bản mang tên shop của {san_pham}, khác ở điểm: [ĐIỂM KHÁC]. Giúp tôi lập kế hoạch kiểm tra gồm: giả định cần đúng, cách thử từng giả định với tối đa [SỐ TIỀN], câu hỏi cho xưởng, giấy tờ và nhãn cần hỏi cơ quan phụ trách, số người đăng ký tối thiểu để đi tiếp. Chỉ ra bước nào không quay lại được.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Điểm khác: “túi có ngăn ướt tháo ra giặt được”. Thử: 10 mẫu, 900.000đ. 10 khách cũ dùng 2 tuần, 6 người hỏi mua thêm. Mức đi tiếp: 30 người đặt cọc. Bước không quay lại được: in bao bì.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "In tên lên hàng có sẵn rồi gọi là khác biệt. Cách sửa: khách so giá là thấy ngay, cần điểm khác dùng được.",
+    "Đặt theo số tối thiểu của xưởng. Cách sửa: tìm xưởng nhận ít trước, dù giá cao hơn."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Bạn bè hay khen để động viên."
     },
     {
-     "text": "Xưởng nói món này đang hot",
+     "text": "Xưởng nói món này đang rất hot, nhiều shop lớn đã đặt làm rồi",
      "ok": false,
      "why": "Xưởng có lợi khi bạn đặt nhiều."
     }

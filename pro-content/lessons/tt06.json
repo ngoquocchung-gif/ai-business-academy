@@ -1,6 +1,6 @@
 {
  "id": "tt06",
- "version": 1,
+ "version": 2,
  "courseId": "thi_truong",
  "order": 6,
  "title": "Đặt giá thử và đọc phản ứng của khách",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tính giá thấp nhất vẫn còn lãi.",
     "Thử hai cách trình bày trong hai tuần.",
-    "Ghi số người hỏi, số người mua, lãi mỗi đơn."
+    "Ghi số người hỏi, số người mua, lãi mỗi đơn.",
+    "Nếu có khách cũ hỏi vì sao giá khác, trả lời thật: shop đang thử gói mới tới ngày nào."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Giúp tôi thiết kế phép thử giá cho {san_pham}. Giá hiện tại {gia}, giá vốn và chi phí mỗi đơn: [SỐ]. Đề xuất 3 phép thử hợp pháp và minh bạch: gói kèm, mua hai món, phiên bản khác. Mỗi phép thử ghi: điều muốn biết, số liệu cần theo dõi, thời gian, khi nào dừng. Không gợi ý nâng giá rồi giảm giả.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Tuần 1 bán lẻ 189.000đ: 14 đơn, lãi mỗi đơn 46.000, tổng 644.000. Tuần 2 bán cặp 349.000đ: 9 đơn, lãi 88.000, tổng 792.000. Cặp lãi hơn, nhưng cần thử thêm vì tuần 2 có kỳ lương.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đổi giá và đổi ảnh cùng lúc. Cách sửa: chỉ đổi một thứ.",
+    "Kết luận sau ba đơn. Cách sửa: đặt trước số đơn tối thiểu, ví dụ 10 mỗi cách."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Đơn nhiều mà lãi ít có thể khiến bạn mệt hơn."
     },
     {
-     "text": "Số đơn",
+     "text": "Số đơn bán ra mỗi tuần, vì đơn càng nhiều thì shop càng phát triển",
      "ok": false,
      "why": "Số đơn không cho biết còn lại bao nhiêu tiền."
     },

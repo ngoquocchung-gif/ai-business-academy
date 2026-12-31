@@ -1,6 +1,6 @@
 {
  "id": "vd35",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 35,
  "title": "Đo hiệu quả video tới đơn hàng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Cho mỗi video một từ khóa hoặc câu hỏi riêng.",
     "Hỏi khách thấy shop ở đâu.",
-    "Ghi bảng mỗi tuần."
+    "Ghi bảng mỗi tuần.",
+    "Đặt từ khóa riêng cho video, ví dụ nhắn GIẶT. Bạn biết ngay tin đến từ đâu."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Phân tích bảng video: [TÊN, LƯỢT XEM, TỶ LỆ XEM HẾT, TIN NHẮN, ĐƠN, GIỜ LÀM]. Tính đơn trên 1.000 lượt xem và đơn trên giờ làm. Xếp hạng, tìm điểm chung của 3 video tốt nhất, nói rõ phần nào chỉ là phỏng đoán. Đề xuất 2 video nên làm tiếp và 1 kiểu nên dừng. Lưu ý đơn có thể đến sau nhiều ngày.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Giặt giày”: 900 xem, 14 tin, 6 đơn, 40 phút làm, tức 6,7 đơn mỗi 1.000 xem. “Nhảy vui”: 20.000 xem, 3 tin, 1 đơn, 90 phút. Làm tiếp hai video hướng dẫn, dừng kiểu nhảy.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Tính đơn trong ngày đăng. Cách sửa: theo dõi ít nhất 14 ngày.",
+    "Quên giờ làm. Cách sửa: ghi phút quay và dựng cho từng video."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Phải rõ mục tiêu mới đánh giá được."
     },
     {
-     "text": "Chắc chắn nên",
+     "text": "Chắc chắn nên, vì triệu lượt xem nghĩa là shop đang được yêu thích",
      "ok": false,
      "why": "Lượt xem không trả chi phí."
     }

@@ -1,6 +1,6 @@
 {
  "id": "td33",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 33,
  "title": "Đánh giá công cụ mới trước khi mua",
@@ -23,7 +23,8 @@
    "bullets": [
     "Viết vấn đề cần giải quyết.",
     "Đặt ba tiêu chí đạt.",
-    "Kiểm tra cách xuất dữ liệu và hủy."
+    "Kiểm tra cách xuất dữ liệu và hủy.",
+    "Thử luôn việc hủy hoặc xuất dữ liệu trong thời gian dùng thử, đừng đợi tới lúc cần rời đi."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Đánh giá công cụ [TÊN HOẶC LOẠI] cho vấn đề: [GHI]. Thông tin tôi lấy từ trang chính thức ngày [NGÀY]: [GIÁ, TÍNH NĂNG]. Lập bảng: có giải quyết đúng vấn đề, phút tiết kiệm, công học, dữ liệu lưu ở đâu, xuất ra được không, cách hủy, chi phí năm. Kế hoạch thử 14 ngày với 3 tiêu chí. Nêu cách làm không cần công cụ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Vấn đề: chép đơn tay 40 phút mỗi ngày. Tiêu chí: còn dưới 15 phút, không sai đơn nào, xuất được ra bảng tính. Sau 14 ngày: 12 phút, sai 0, xuất được. Chi phí năm 1,8 triệu, đổi lấy khoảng 140 giờ. Đáng mua.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Mua gói năm để được giảm ngay từ đầu. Cách sửa: trả theo tháng trong lúc thử.",
+    "Thử không có tiêu chí. Cách sửa: viết ba tiêu chí trước khi đăng ký."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Ít quan trọng."
     },
     {
-     "text": "Ai làm ra công cụ",
+     "text": "Công ty nào làm ra công cụ và đã hoạt động được bao nhiêu năm",
      "ok": false,
      "why": "Có ích nhưng không phải trước nhất."
     }

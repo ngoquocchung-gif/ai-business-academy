@@ -1,6 +1,6 @@
 {
  "id": "tt03",
- "version": 1,
+ "version": 2,
  "courseId": "thi_truong",
  "order": 3,
  "title": "Lập bảng so sánh ba đối thủ gần nhất",
@@ -23,7 +23,8 @@
    "bullets": [
     "Hỏi khách từng cân nhắc nơi nào.",
     "Mở trang công khai, tự ghi giá và chính sách kèm ngày.",
-    "Đưa số liệu cho AI xếp bảng, không để AI tự tìm hộ."
+    "Đưa số liệu cho AI xếp bảng, không để AI tự tìm hộ.",
+    "Hẹn cập nhật bảng mỗi tháng một lần, 20 phút. Chỉ sửa ô đã thay đổi."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập bảng so sánh từ dữ liệu tôi tự ghi ngày [NGÀY]: [DÁN DỮ LIỆU 3 NƠI BÁN VÀ SHOP TÔI]. Cột so sánh gồm giá, {tieu_chi_so}, cách tư vấn. Ô không có dữ liệu ghi “chưa biết”. Chỉ ra 2 điểm shop tôi hơn, 2 điểm thua, 2 điểm chưa ai nói rõ. Không chê bai nơi khác.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Phí giao: shop A ghi rõ, B không ghi, C chờ hỏi. Đổi cỡ: A 3 ngày, B chưa biết, shop mình 7 ngày. Điểm chưa ai nói rõ: thời gian giao tỉnh xa. Góc bài: “Giao về huyện mất mấy ngày?”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "So với thương hiệu lớn trong khi khách không cân nhắc họ. Cách sửa: hỏi khách “chị xem thêm ở đâu”.",
+    "Ghi cảm nhận “bên kia dở”. Cách sửa: chỉ ghi điều đọc được trên trang."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Có ngày thì biết lúc nào cần xem lại."
     },
     {
-     "text": "Để gửi cho khách xem",
+     "text": "Để gửi thẳng cho khách xem và chứng minh shop mình rẻ hơn hẳn",
      "ok": false,
      "why": "Bảng này dùng nội bộ."
     },

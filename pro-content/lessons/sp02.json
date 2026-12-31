@@ -1,6 +1,6 @@
 {
  "id": "sp02",
- "version": 1,
+ "version": 2,
  "courseId": "san_pham",
  "order": 2,
  "title": "Chấm điểm sản phẩm trước khi nhập",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn 6 tiêu chí như lãi, dễ giao, dễ hiểu, khách có sẵn.",
     "Đặt điều loại ngay, ví dụ thiếu giấy tờ.",
-    "Chấm bằng số liệu, ô thiếu thì đi tìm."
+    "Chấm bằng số liệu, ô thiếu thì đi tìm.",
+    "Hỏi thêm một câu cho món đứng đầu: “Nếu ế, tôi bán hết bằng cách nào?”. Không trả lời được thì nhập thật ít."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Hộp cơm điện: lãi 4, đóng gói 3, giải thích 5, đổi trả 2 (có dây điện), hợp khách 5, nguồn 4, tổng 23. Túi giữ nhiệt: 3, 5, 5, 5, 5, 4, tổng 27. Chọn túi, dù lãi mỗi cái thấp hơn.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Cho điểm theo cảm tình rồi mới tìm lý do. Cách sửa: ghi căn cứ trước, chấm sau.",
+    "Mọi tiêu chí nặng như nhau. Cách sửa: nhân đôi tiêu chí shop từng khổ nhất."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Món có lãi cao nhưng không có nguồn gốc rõ ràng?",
    "options": [
     {
-     "text": "Ghi “hàng xách tay” cho an toàn",
+     "text": "Ghi trong bài đăng là “hàng xách tay” để khách tự hiểu và tự chịu",
      "ok": false,
      "why": "Cách gọi không thay được hóa đơn, giấy tờ."
     },

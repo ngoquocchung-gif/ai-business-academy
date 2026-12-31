@@ -1,6 +1,6 @@
 {
  "id": "nd19",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 19,
  "title": "Viết lời giới thiệu shop trong ba câu",
@@ -23,7 +23,8 @@
    "bullets": [
     "Câu một: bán gì cho ai.",
     "Câu hai: khác ở điểm kiểm tra được.",
-    "Câu ba: bắt đầu bằng cách nào."
+    "Câu ba: bắt đầu bằng cách nào.",
+    "Đọc cho người không biết shop, đợi 10 giây rồi hỏi họ nhớ gì. Họ nhớ sai ý nào thì sửa ý đó."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Bên em bán giày bệt cho người đứng cả ngày. Mỗi đôi có ảnh lót giày bổ đôi để chị xem bên trong. Nhắn số giờ chị đứng mỗi ngày, em chỉ đôi hợp.” Người lạ nói lại đúng: “bán giày cho người phải đứng nhiều.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Câu hai ghi “tận tâm, uy tín”. Cách sửa: thay bằng điều khách kiểm tra được.",
+    "Cho rằng ai cũng là khách. Cách sửa: câu một phải có “cho ai”."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Câu “uy tín chất lượng” nên thay bằng gì?",
    "options": [
     {
-     "text": "“Uy tín số một”",
+     "text": "“Uy tín số một, được hàng nghìn khách hàng tin tưởng lựa chọn”",
      "ok": false,
      "why": "Càng khó chứng minh."
     },

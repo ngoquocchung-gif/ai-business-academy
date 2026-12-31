@@ -1,6 +1,6 @@
 {
  "id": "ha40",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 40,
  "title": "Tổng kết: bộ ảnh hoàn chỉnh cho một sản phẩm",
@@ -23,7 +23,8 @@
    "bullets": [
     "Lập danh sách và chụp trong một buổi.",
     "Chỉnh theo một công thức.",
-    "Soát từng ảnh với hàng thật."
+    "Soát từng ảnh với hàng thật.",
+    "Tuần sau so số câu khách hỏi về kích thước, màu, chất liệu với tuần trước. Giảm là bộ ảnh đang làm việc."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "90 phút: 20 phút dọn và dựng, 40 phút chụp (chính, cận, thước đo, các màu, đang dùng), 20 phút chỉnh nền hai ảnh bằng AI, 10 phút soát. Ảnh cận và ảnh thước đo giữ nguyên, không qua AI.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chụp xong mới nhớ thiếu ảnh thước đo. Cách sửa: in danh sách bảy ảnh, chụp tới đâu gạch tới đó.",
+    "Chỉnh mỗi ảnh một tông. Cách sửa: áp dụng một công thức cho cả bộ."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Ảnh nào tuyệt đối nên là ảnh chụp thật?",
    "options": [
     {
-     "text": "Nền trang trí",
+     "text": "Phần nền trang trí phía sau và các vật phụ đặt xung quanh",
      "ok": false,
      "why": "Có thể nhờ AI."
     },

@@ -1,6 +1,6 @@
 {
  "id": "tt04",
- "version": 1,
+ "version": 2,
  "courseId": "thi_truong",
  "order": 4,
  "title": "Đọc đánh giá công khai để tìm điều khách bực",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đọc đánh giá 2 và 3 sao, vì thường nêu lý do cụ thể.",
     "Ghi ý chính, không chép tên người viết.",
-    "Nhóm theo nguyên nhân: hàng, giao, tư vấn, kỳ vọng."
+    "Nhóm theo nguyên nhân: hàng, giao, tư vấn, kỳ vọng.",
+    "Tự hỏi: shop mình có đang mắc lỗi số một không? Mở lại 10 đơn gần nhất để kiểm tra."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Từ các ý tôi ghi lại khi đọc đánh giá công khai về nhóm hàng giống {san_pham}: [DÁN Ý ĐÃ TÓM TẮT], hãy nhóm theo nguyên nhân: chất lượng, sai mô tả, giao hàng, tư vấn, kỳ vọng quá cao. Mỗi nhóm nêu số lần, việc shop tôi làm được trong tuần này, việc cần tiền hoặc thời gian. Đánh dấu nhóm shop tôi cũng có thể mắc.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Sai mô tả 9 lần: “màu đậm hơn ảnh”. Giao hàng 6 lần: hộp móp. Kỳ vọng 3 lần. Làm trong tuần: chụp lại ảnh màu cạnh cửa sổ. Cần tiền: đổi hộp cứng.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đếm một người viết ba lần thành ba người. Cách sửa: mỗi người tính một.",
+    "Chỉ đọc ngành khác. Cách sửa: chọn món gần giống về giá và cách dùng."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Độ dài không phải lý do."
     },
     {
-     "text": "Để đem đi chê đối thủ",
+     "text": "Để có dẫn chứng đem đi so sánh và chê đối thủ trong bài đăng",
      "ok": false,
      "why": "Mục đích là cải thiện shop của bạn."
     },

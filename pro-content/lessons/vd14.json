@@ -1,6 +1,6 @@
 {
  "id": "vd14",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 14,
  "title": "Trả lời bình luận bằng video",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn câu hỏi nhiều người cùng quan tâm.",
     "Trả lời ngay câu đầu.",
-    "Cảm ơn, không tranh cãi."
+    "Cảm ơn, không tranh cãi.",
+    "Trả lời bằng chữ ngay dưới bình luận trước, rồi báo “shop quay cho dễ thấy nhé”."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Bình luận cần trả lời: “[DÁN]”. Viết video 15 đến 20 giây cho {san_pham}: đọc câu hỏi, trả lời ngay, một cảnh chứng minh, mời hỏi tiếp. Nếu bình luận chê, giữ giọng bình tĩnh, công nhận phần đúng. Đưa thêm bản trả lời bằng chữ dưới 30 chữ. Không trích tên hoặc ảnh người bình luận.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Có bạn hỏi: giặt máy có ra màu không? Có, lần đầu ra nhẹ. Đây là nước giặt lần một, đây là lần ba. Nên giặt riêng hai lần đầu nhé. Còn thắc mắc gì cứ hỏi tiếp.” 17 giây, không hiện tên người hỏi.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Trả lời kiểu mỉa mai để vui. Cách sửa: giữ giọng như đang nói với khách trước mặt.",
+    "Chờ một tuần mới trả lời. Cách sửa: quay trong hai ngày khi còn nhiều người theo dõi."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Người xem khác đánh giá qua cách bạn phản hồi."
     },
     {
-     "text": "Xóa bình luận",
+     "text": "Xóa bình luận đó đi trước khi có thêm nhiều người nhìn thấy",
      "ok": false,
      "why": "Dễ làm mọi chuyện căng hơn."
     }

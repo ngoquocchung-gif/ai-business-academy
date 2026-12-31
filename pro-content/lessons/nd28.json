@@ -1,6 +1,6 @@
 {
  "id": "nd28",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 28,
  "title": "Soát lỗi pháp lý và lời hứa quá mức",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tìm từ tuyệt đối: nhất, duy nhất, 100%, khỏi hẳn.",
     "Tìm công dụng sức khỏe, cam kết lợi nhuận.",
-    "Hỏi người có chuyên môn khi chưa chắc."
+    "Hỏi người có chuyên môn khi chưa chắc.",
+    "Lập danh sách từ cấm của riêng shop, dán vào mọi prompt viết bài."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Trị dứt mùi hôi” | công dụng chưa chứng minh | đổi thành “khử mùi giày sau một đêm trong thử nghiệm của shop, tùy loại giày”. “Rẻ nhất khu vực” | cần bằng chứng | đổi thành “giá 59.000đ”.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chỉ soát chữ, bỏ qua chữ trên ảnh và lời nói trong video. Cách sửa: soát cả ba.",
+    "Xin AI kết luận “có hợp pháp không”. Cách sửa: dùng AI để tìm câu nghi ngờ, còn quyết định thì hỏi người có chuyên môn."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Muốn dùng từ “số một”, cần gì?",
    "options": [
     {
-     "text": "Thêm “theo khách hàng của shop”",
+     "text": "Thêm phía sau cụm từ “theo đánh giá của khách hàng tại shop”",
      "ok": false,
      "why": "Vẫn cần bằng chứng."
     },

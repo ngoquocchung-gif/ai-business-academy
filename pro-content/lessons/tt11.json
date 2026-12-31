@@ -1,6 +1,6 @@
 {
  "id": "tt11",
- "version": 1,
+ "version": 2,
  "courseId": "thi_truong",
  "order": 11,
  "title": "Khảo sát nhanh bằng năm câu hỏi",
@@ -23,7 +23,8 @@
    "bullets": [
     "Viết quyết định cần đưa ra.",
     "Mỗi câu hỏi phải giúp quyết định đó.",
-    "Gửi cho người đã mua, nói rõ mất bao lâu."
+    "Gửi cho người đã mua, nói rõ mất bao lâu.",
+    "Tự làm khảo sát trên điện thoại và bấm giờ. Quá hai phút thì bỏ bớt một câu."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Soạn khảo sát 5 câu gửi khách từng mua {san_pham} để quyết định: [QUYẾT ĐỊNH]. Gồm 3 câu chọn, 1 câu xếp hạng, 1 câu mở. Với mỗi câu ghi: trả lời thế nào thì tôi sẽ làm gì. Viết lời mời dưới 35 chữ, nói rõ thời gian và tự nguyện. Bỏ câu hỏi về thông tin riêng không cần thiết.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Nếu có thêm cỡ nhỏ, bạn chọn cỡ nào cho lần mua tới?” Trên 60% chọn cỡ nhỏ thì nhập 20 cái thử. Dưới 30% thì bỏ ý tưởng. Lời mời: “Chị giúp em 5 câu, chừng 1 phút, không bắt buộc ạ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Hỏi “bạn thấy shop thế nào?”. Cách sửa: câu chung chung không ra quyết định.",
+    "Gửi cho cả người chưa từng mua. Cách sửa: tách riêng, vì họ trả lời theo tưởng tượng."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Câu đó chỉ làm khách mất thời gian."
     },
     {
-     "text": "Câu mở duy nhất",
+     "text": "Câu mở duy nhất, vì khách thường lười viết và khó tổng hợp lại",
      "ok": false,
      "why": "Câu mở cho bạn lời thật của khách."
     }

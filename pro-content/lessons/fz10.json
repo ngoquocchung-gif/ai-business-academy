@@ -1,6 +1,6 @@
 {
  "id": "fz10",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 10,
  "title": "Viết mẫu tin nhắn chào của trang",
@@ -23,7 +23,8 @@
    "bullets": [
     "Viết dưới 50 chữ, nói rõ đây là tin tự động.",
     "Cho ba lựa chọn hay gặp.",
-    "Cập nhật giờ khi nghỉ lễ."
+    "Cập nhật giờ khi nghỉ lễ.",
+    "Thử mỗi tháng một lần bằng tài khoản khác, bấm đủ từng lựa chọn."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Đây là tin tự động. Shop nghỉ tới 8 giờ sáng. Mình chọn: 1 hỏi giá, 2 tư vấn cỡ, 3 đơn đã đặt. Cần gấp thì nhắn GẤP, shop gọi lại sớm nhất.” 34 chữ, có lối gặp người thật.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chọn 1 xong lại ra một bảng lựa chọn khác. Cách sửa: trả lời thẳng, không bắt chọn tiếp.",
+    "Hết Tết vẫn còn tin nghỉ Tết. Cách sửa: ghi ngày tắt vào lịch."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Tin tự động nên giả làm người thật?",
    "options": [
     {
-     "text": "Nên cho thân thiện",
+     "text": "Nên giả làm người thật để khách thấy thân thiện và dễ nói chuyện hơn",
      "ok": false,
      "why": "Khách sẽ thấy bị lừa khi hỏi tiếp."
     },

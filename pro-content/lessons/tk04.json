@@ -1,6 +1,6 @@
 {
  "id": "tk04",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 4,
  "title": "Chọn sản phẩm liên kết để giới thiệu",
@@ -23,7 +23,8 @@
    "bullets": [
     "Lọc theo chủ đề kênh.",
     "Đọc đánh giá thấp, xem chính sách đổi trả.",
-    "Mua hoặc xin mẫu dùng thử."
+    "Mua hoặc xin mẫu dùng thử.",
+    "Mua thử bằng tài khoản thường để xem gói hàng và cách họ trả lời người lạ."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Nồi điện nhỏ: hợp kênh 5, dùng thật 5 (đã mua), dễ chứng minh 5, khiếu nại 3 (vài người than dây ngắn), hoa hồng 2. Tổng cao nhất dù hoa hồng thấp. Hỏi người bán: dây dài bao nhiêu cm?",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Lọc theo hoa hồng cao trước. Cách sửa: lọc theo việc bạn có dùng thật không trước.",
+    "Chỉ đọc đánh giá năm sao. Cách sửa: đọc hai và ba sao để biết điều cần báo trước."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Món hoa hồng rất cao nhưng nhiều đánh giá xấu. Nhận không?",
    "options": [
     {
-     "text": "Nhận vì tiền nhiều",
+     "text": "Vẫn nhận, vì hoa hồng cao thì chỉ cần bán được vài đơn là có lời",
      "ok": false,
      "why": "Mất người theo dõi còn đắt hơn."
     },

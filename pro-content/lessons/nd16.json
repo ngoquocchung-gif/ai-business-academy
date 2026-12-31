@@ -1,6 +1,6 @@
 {
  "id": "nd16",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 16,
  "title": "Viết bài nhắc khách cũ quay lại",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tính khoảng thời gian khách hay mua lại.",
     "Tặng một mẹo dùng trước.",
-    "Cho khách lựa chọn không nhận tin."
+    "Cho khách lựa chọn không nhận tin.",
+    "Ghi ngày cần nhắc ngay khi giao hàng. Đợi tới lúc nhớ ra thì thường đã muộn."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Ngày 7: “Bình lọc dùng ổn không chị? Tuần đầu nước hơi có mùi là bình thường, tráng thêm hai lần ạ.” Ngày 90: “Lõi lọc thường thay sau 3 tháng. Nhà mình ít người thì để thêm hai tuần cũng được. Không cần nhắc nữa thì chị nhắn DỪNG ạ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Gửi cùng một ngày cho mọi khách. Cách sửa: tính theo ngày từng người nhận hàng.",
+    "Nhắc mua khi khách còn nhiều. Cách sửa: tính theo lượng dùng."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Khi nào nhắc mua lại là hợp lý?",
    "options": [
     {
-     "text": "Mỗi ngày",
+     "text": "Mỗi ngày một tin ngắn, để khách không quên tên shop mình",
      "ok": false,
      "why": "Khách sẽ chặn."
     },

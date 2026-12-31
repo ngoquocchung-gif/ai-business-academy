@@ -1,6 +1,6 @@
 {
  "id": "nd32",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 32,
  "title": "Đo bài nào thật sự mang về khách",
@@ -23,7 +23,8 @@
    "bullets": [
     "Ghi mỗi bài một dòng: góc, lượt xem, tin nhắn, đơn.",
     "Hỏi khách mới thấy shop từ bài nào.",
-    "Mỗi tháng tìm hai góc tốt nhất."
+    "Mỗi tháng tìm hai góc tốt nhất.",
+    "Xem bảng vào một ngày cố định mỗi tháng, chỉ ra hai quyết định, không hơn."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Phân tích bảng bài đăng 30 ngày: [NGÀY, GÓC, LƯỢT XEM, TIN NHẮN, ĐƠN]. Tính tin nhắn trên 1.000 lượt xem và đơn trên tin nhắn. Tìm góc có hiệu quả hơn, nói rõ nếu số bài quá ít để kết luận. Đề xuất 3 bài tháng tới: lặp lại một góc tốt, sửa một góc yếu, thử một góc mới.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Góc hỏi đáp: 4 bài, 6.100 lượt xem, 31 tin nhắn, 9 đơn, tức 5 tin mỗi 1.000 lượt. Góc ảnh đẹp: 5 bài, 14.000 lượt, 8 tin, 1 đơn. Tháng tới: thêm hai bài hỏi đáp, bớt hai bài ảnh.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Không biết đơn từ bài nào. Cách sửa: hỏi khách một câu “chị thấy shop ở bài nào ạ?”.",
+    "Xóa bài ít thích. Cách sửa: xem số tin nhắn trước khi xóa."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Hai bài có thể tốt vì lý do khác."
     },
     {
-     "text": "Chỉ đăng góc đó từ nay",
+     "text": "Từ nay chỉ đăng góc đó, vì cả hai lần thử đều cho kết quả tốt",
      "ok": false,
      "why": "Quá sớm để dồn hết vào."
     }

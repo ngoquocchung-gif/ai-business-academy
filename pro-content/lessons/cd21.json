@@ -1,6 +1,6 @@
 {
  "id": "cd21",
- "version": 1,
+ "version": 2,
  "courseId": "chot_don",
  "order": 21,
  "title": "Thiết kế chatbot trả lời câu cơ bản",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn 10 câu có đáp án cố định.",
     "Viết điều kiện chuyển người thật.",
-    "Thử bằng câu viết sai chính tả."
+    "Thử bằng câu viết sai chính tả.",
+    "Mỗi tuần đọc 20 câu chatbot không hiểu. Thêm cách hỏi mới, đừng thêm tính năng mới."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Thiết kế kịch bản chatbot cho shop bán {san_pham}: 10 câu cơ bản kèm câu trả lời dưới 35 chữ, 5 cách khách có thể hỏi mỗi câu, điều kiện chuyển người thật (khiếu nại, hoàn tiền, hỏi hai lần chưa hiểu, thông tin nhạy cảm). Tin mở đầu nói rõ là trợ lý tự động. Viết 15 câu thử gồm câu sai chính tả, câu ngoài phạm vi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Mình là trợ lý tự động, biết trả lời giá, giờ mở cửa, đổi trả. Gõ NGƯỜI để gặp nhân viên.” Thử “quat may gio dong cua” không dấu: hiểu đúng. “Quạt bốc khói” chuyển người thật ngay, kèm tin khuyên rút điện.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Cho chatbot trả lời cả khiếu nại. Cách sửa: chuyển người ngay.",
+    "Khách bị hỏi vòng tròn. Cách sửa: tối đa hai lần không hiểu là chuyển."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Khách không phải lặp lại."
     },
     {
-     "text": "Hỏi tiếp tới khi hiểu",
+     "text": "Tiếp tục hỏi lại bằng nhiều cách khác nhau cho tới khi hiểu",
      "ok": false,
      "why": "Khách bỏ đi."
     },

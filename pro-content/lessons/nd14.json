@@ -1,6 +1,6 @@
 {
  "id": "nd14",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 14,
  "title": "Viết bài giá minh bạch",
@@ -23,7 +23,8 @@
    "bullets": [
     "Ghi giá rõ ràng ngay trong bài.",
     "Chọn ba phần tạo nên giá trị.",
-    "Nói luôn có lựa chọn rẻ hơn nếu có."
+    "Nói luôn có lựa chọn rẻ hơn nếu có.",
+    "Có phí nào ngoài giá, như phí giao hay phí lắp, thì ghi luôn dưới giá."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết bài nói về giá {gia} của {san_pham} cho {khach}. Nêu giá trong hai câu đầu, giải thích 3 thứ khách nhận được dựa trên {uu_diem} và chính sách [GHI], nói ai có thể chọn loại rẻ hơn. Dưới 120 chữ, không xin lỗi vì giá, không chê hàng rẻ, không so với ly cà phê.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Ghế này 890.000đ. Trong đó có: khung sắt sơn tĩnh điện, thay ốc miễn phí 12 tháng, chở tận nhà nội thành. Nếu bạn chỉ ngồi 30 phút mỗi ngày, ghế nhựa 250.000đ là đủ dùng.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Kể công nhọc nhằn để biện minh giá. Cách sửa: nói khách nhận được gì.",
+    "Ghi giá rồi thêm “giá này chỉ hôm nay” khi không đúng. Cách sửa: khách sẽ quay lại kiểm tra."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Nhiều khách bỏ đi vì ngại hỏi."
     },
     {
-     "text": "Nên, để có nhiều tin nhắn",
+     "text": "Nên viết vậy, vì khách phải nhắn tin thì shop mới có cơ hội tư vấn",
      "ok": false,
      "why": "Tin hỏi giá tốn công cho cả hai."
     }

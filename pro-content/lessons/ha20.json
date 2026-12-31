@@ -1,6 +1,6 @@
 {
  "id": "ha20",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 20,
  "title": "Tạo hình minh họa thay cho ảnh khó chụp",
@@ -23,7 +23,8 @@
    "bullets": [
     "Dùng hình vẽ cho quy trình, so sánh, khái niệm.",
     "Dùng ảnh thật cho sản phẩm khách sẽ nhận.",
-    "Chọn phong cách riêng, không nhại tác giả."
+    "Chọn phong cách riêng, không nhại tác giả.",
+    "Đưa hình cho người chưa biết dùng làm theo mà không có chữ. Khựng ở khung nào thì vẽ lại khung đó."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Vẽ hình minh họa đơn giản giải thích [QUY TRÌNH HOẶC Ý] liên quan {san_pham}. Phong cách nét đều, 3 màu, nền trơn, không chữ. Chia [SỐ] khung cùng bố cục, mỗi khung một hành động: [GHI]. Không bắt chước phong cách của họa sĩ hay nhân vật có sẵn. Hình phải nhìn rõ là tranh vẽ, không giống ảnh chụp.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Ba khung nét đơn: mở nắp, đổ nước tới vạch, vặn chặt. Cùng góc nhìn, màu xanh, trắng, xám. Dưới ghi “Hình minh họa, xem ảnh thật ở trang sau”.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "AI vẽ sai số chi tiết như hai quai thành một. Cách sửa: so từng khung với hàng thật.",
+    "Nét quá giống ảnh chụp. Cách sửa: yêu cầu nét phẳng, ít màu."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Họ cần ảnh chụp món sẽ nhận."
     },
     {
-     "text": "Khi giải thích cách dùng",
+     "text": "Khi muốn giải thích các bước dùng sản phẩm cho người mới",
      "ok": false,
      "why": "Hình vẽ rất hợp."
     }

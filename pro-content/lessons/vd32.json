@@ -1,6 +1,6 @@
 {
  "id": "vd32",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 32,
  "title": "Lên lịch quay gộp mỗi tuần",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn các video cùng bối cảnh.",
     "Chuẩn bị đồ, lời, pin, bộ nhớ từ hôm trước.",
-    "Quay cảnh khó khi còn khỏe."
+    "Quay cảnh khó khi còn khỏe.",
+    "Cuối buổi đổi tên từng cảnh hoặc đọc to số video đầu mỗi cảnh. Lúc dựng tìm rất nhanh."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập buổi quay gộp 90 phút cho [SỐ] video về {san_pham}: [DÁN Ý TƯỞNG]. Nhóm video theo vị trí máy và ánh sáng, sắp thứ tự quay, ghi phút cho từng phần, có nghỉ. Kèm danh sách chuẩn bị tối hôm trước và 3 cảnh dùng chung cho nhiều video. Chỉ ra video nào nên bỏ nếu trễ giờ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Nhóm bàn gói: video 1, 3, 5 (35 phút). Nhóm cửa sổ: 2, 4 (30 phút). Nghỉ 10 phút. Cảnh chung: tay mở hộp, kệ hàng, ký giấy giao. Trễ thì bỏ video 4. Tối trước: sạc hai máy, dọn 10 GB.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Quay 5 video cùng một áo rồi đăng liền. Cách sửa: mang hai áo đổi, hoặc quay tay không lộ người.",
+    "Hết pin giữa buổi. Cách sửa: cắm sạc khi đổi góc máy."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Giữ chất lượng các video còn lại."
     },
     {
-     "text": "Quay vội tất cả",
+     "text": "Quay thật nhanh tất cả cho kịp giờ, chỗ nào chưa đẹp thì dựng bù",
      "ok": false,
      "why": "Video nào cũng kém."
     }

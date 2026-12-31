@@ -1,6 +1,6 @@
 {
  "id": "fz34",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 34,
  "title": "Bảo vệ tài khoản bán hàng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Bật xác thực hai lớp.",
     "Rà người có quyền quản trị.",
-    "Sao lưu ảnh, mẫu tin, danh sách khách an toàn."
+    "Sao lưu ảnh, mẫu tin, danh sách khách an toàn.",
+    "Lưu mã dự phòng của xác thực hai lớp ở nơi an toàn ngoài điện thoại."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Hôm nay: bật hai lớp cho hai người quản trị, gỡ một người đã nghỉ. Mỗi tháng: xem danh sách thiết bị đăng nhập. Khi có người nghỉ: gỡ quyền trong ngày. Khi nghi bị chiếm: vào trang hỗ trợ chính thức, báo khách qua kênh khác.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chỉ một người giữ quyền. Cách sửa: thêm một người tin cậy phòng khi mất máy.",
+    "Bấm vào tin “trang của bạn sắp bị khóa”. Cách sửa: tự mở ứng dụng kiểm tra, không bấm đường dẫn."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Người phụ bán nghỉ việc. Việc nào làm ngay?",
    "options": [
     {
-     "text": "Để vài tháng rồi tính",
+     "text": "Để vài tháng nữa rồi tính, vì người đó vốn thân thiết và đáng tin",
      "ok": false,
      "why": "Rủi ro kéo dài."
     },

@@ -1,6 +1,6 @@
 {
  "id": "cd12",
- "version": 1,
+ "version": 2,
  "courseId": "chot_don",
  "order": 12,
  "title": "Nói không với yêu cầu ngoài khả năng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Nói không ngay câu đầu, kèm lý do ngắn.",
     "Đưa điều có thể làm.",
-    "Không xin lỗi quá nhiều."
+    "Không xin lỗi quá nhiều.",
+    "Lập danh sách ba điều shop không bao giờ làm, cả nhóm cùng thuộc, để không ai bị thuyết phục."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết câu từ chối cho 8 yêu cầu: giao quá gấp, giảm dưới giá sàn, đổi hàng đã hỏng do dùng sai, bán thiếu, viết hóa đơn sai, xin thông tin khách khác, tư vấn ngoài chuyên môn, làm hàng nhái. Mỗi câu dưới 35 chữ, có phần làm được nếu hợp lý. Với yêu cầu trái quy định, từ chối dứt khoát.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“30 phút thì em không giao kịp ạ. Mình ghé lấy ở cửa hàng thì 10 phút nữa em gói xong.” Hóa đơn sai: “Em chỉ xuất đúng số tiền mình trả thôi ạ, em không làm khác được.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "“Để em xem đã” rồi im. Cách sửa: nói không ngay để khách tìm cách khác.",
+    "Giải thích dài như phân bua. Cách sửa: một lý do, một phương án."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Làm sai gây hậu quả pháp lý."
     },
     {
-     "text": "Làm một lần cho vui lòng",
+     "text": "Làm giúp một lần cho khách vui lòng, vì họ là khách quen lâu năm",
      "ok": false,
      "why": "Rủi ro vẫn thuộc về bạn."
     },

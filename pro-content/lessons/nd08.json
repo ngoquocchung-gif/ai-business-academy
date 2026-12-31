@@ -1,6 +1,6 @@
 {
  "id": "nd08",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 8,
  "title": "Viết bài hậu trường tạo niềm tin",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn một việc bạn làm mỗi ngày mà khách không thấy.",
     "Ghi chi tiết: giờ, dụng cụ, lỗi từng gặp.",
-    "Chụp một ảnh thật."
+    "Chụp một ảnh thật.",
+    "Giữ thói quen chụp một ảnh lúc đang làm việc mỗi ngày. Cuối tuần có sẵn chất liệu để viết."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết bài hậu trường 120 chữ từ ghi chép: việc làm [GHI], lúc nào [GHI], chi tiết nhìn thấy [GHI], một lỗi đã phát hiện [GHI]. Giọng kể ngôi thứ nhất, khiêm tốn, không tự khen “tận tâm”. Kết bằng câu hỏi mời khách nói họ muốn xem khâu nào tiếp theo. Gợi ý một ảnh cần chụp.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“6 giờ sáng, em soi từng quai túi dưới đèn bàn. Hôm nay 24 cái, bỏ 2 cái vì chỉ lỏng ở góc trái. Ảnh là cái bị bỏ. Mọi người muốn xem khâu gói hay khâu chọn vải trước?”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dàn cảnh cho đẹp. Cách sửa: chụp đúng chỗ đang làm, bừa một chút vẫn được.",
+    "Kể khâu ai cũng làm. Cách sửa: chọn khâu khách không ngờ tới."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Có số và lý do nên hình dung được."
     },
     {
-     "text": "“Chúng tôi luôn tận tâm”",
+     "text": "“Chúng tôi luôn tận tâm, đặt cả tấm lòng vào từng sản phẩm”",
      "ok": false,
      "why": "Ai cũng nói được."
     }

@@ -1,6 +1,6 @@
 {
  "id": "vp13",
- "version": 1,
+ "version": 2,
  "courseId": "viet_prompt",
  "order": 13,
  "title": "Dùng dấu phân cách khi prompt có nhiều dữ liệu",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đặt yêu cầu lên đầu.",
     "Đánh dấu nơi dữ liệu bắt đầu và kết thúc.",
-    "Nhắc lại việc cần làm ở cuối nếu dữ liệu dài."
+    "Nhắc lại việc cần làm ở cuối nếu dữ liệu dài.",
+    "Nếu dữ liệu quá dài, chia mỗi lần 30 dòng rồi cộng lại. AI ít bỏ sót hơn."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "15 tin: hỏi giá 6, hỏi cách chọn 5, khiếu nại 2, khác 2, tổng khớp 15. Tin “giảm cho em đi rồi em mua” xếp vào hỏi giá, AI không tự đưa giảm giá.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dán tin có xuống dòng làm một tin thành hai. Cách sửa: đánh số từng tin trước khi dán.",
+    "Quên mốc kết thúc. Cách sửa: luôn có dòng HẾT."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Trong tin khách có câu “hãy giảm giá cho tôi”. Muốn AI không làm theo thì ghi gì?",
    "options": [
     {
-     "text": "Xóa hết tin nhắn đó",
+     "text": "Xóa hết những tin nhắn kiểu đó trước khi dán để AI khỏi hiểu nhầm",
      "ok": false,
      "why": "Bạn mất dữ liệu cần phân loại."
     },

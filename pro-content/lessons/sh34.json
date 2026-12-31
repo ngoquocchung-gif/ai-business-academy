@@ -1,6 +1,6 @@
 {
  "id": "sh34",
- "version": 1,
+ "version": 2,
  "courseId": "shopee",
  "order": 34,
  "title": "Quay video ngắn cho trang sản phẩm",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn ba điều khó thấy qua ảnh.",
     "Quay nền gọn, không lời cũng hiểu.",
-    "Kiểm tra thời lượng, dung lượng theo sàn."
+    "Kiểm tra thời lượng, dung lượng theo sàn.",
+    "Xem ba câu khách hay hỏi nhất về món này. Video phải trả lời được ít nhất hai câu."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "0–5: tay cầm hộp cạnh lon nước, “1,2 lít”. 5–10: mở nắp, xoay, “Ron hai lớp”. 10–15: dốc ngược có canh, “Không rỉ”. 15–20: xếp vào túi, “850 gram”. Không lời, không logo khác.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dùng lại video mạng xã hội có lời chào và dấu nền tảng khác. Cách sửa: quay hoặc xuất bản riêng.",
+    "Quay lướt nhanh. Cách sửa: mỗi cảnh ít nhất 3 giây."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Video trang sản phẩm khác video mạng xã hội ở đâu?",
    "options": [
     {
-     "text": "Phải dài hơn",
+     "text": "Phải dài hơn, vì khách ở trang sản phẩm có nhiều thời gian xem",
      "ok": false,
      "why": "Thường nên ngắn."
     },

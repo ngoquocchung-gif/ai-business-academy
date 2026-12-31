@@ -1,6 +1,6 @@
 {
  "id": "fz18",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 18,
  "title": "Gửi tin cho nhiều khách mà không làm phiền",
@@ -23,7 +23,8 @@
    "bullets": [
     "Lọc người đã đồng ý hoặc đã hỏi.",
     "Viết lý do họ nhận tin.",
-    "Ghi người từ chối và ngừng gửi."
+    "Ghi người từ chối và ngừng gửi.",
+    "Trước khi gửi, tự hỏi: “Người này có nhớ vì sao mình nhắn không?”. Không chắc thì đừng gửi."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết tin báo [NỘI DUNG] về {san_pham} cho nhóm khách: [LÝ DO HỌ Ở TRONG NHÓM]. Câu đầu nói vì sao họ nhận tin. Dưới 45 chữ, có câu từ chối dễ trả lời. Viết 2 phiên bản. Kèm quy tắc tần suất, cách ghi người từ chối, câu hỏi cần kiểm tra về quy định tin nhắn quảng cáo hiện hành.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Chị dặn em báo khi size 37 về lại. Hôm nay có 6 đôi, em giữ cho chị tới 20 giờ. Không cần nữa chị nhắn THÔI là em không báo nữa ạ.” Gửi 18 người: 7 mua, 3 nhắn THÔI, đã ghi lại.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Gửi một lần cho cả danh bạ. Cách sửa: chỉ gửi người đã nhờ hoặc đồng ý.",
+    "Tuần nào cũng gửi. Cách sửa: đặt giới hạn, ví dụ hai tin mỗi tháng."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Tôn trọng là cách giữ thiện cảm."
     },
     {
-     "text": "Gửi thêm một ưu đãi cuối",
+     "text": "Gửi thêm một ưu đãi cuối cùng thật tốt để họ suy nghĩ lại",
      "ok": false,
      "why": "Đã bị yêu cầu dừng."
     },

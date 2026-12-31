@@ -1,6 +1,6 @@
 {
  "id": "vp20",
- "version": 1,
+ "version": 2,
  "courseId": "viet_prompt",
  "order": 20,
  "title": "Nhờ AI đóng vai khách để luyện trả lời",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn một tình huống bạn hay lúng túng.",
     "Cho AI tính cách và điều khách giấu không nói ra.",
-    "Sau 6 lượt thì dừng, xin nhận xét."
+    "Sau 6 lượt thì dừng, xin nhận xét.",
+    "Chép câu trả lời tốt nhất vào mẫu trả lời nhanh, sửa cho đúng cách bạn nói."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Đóng vai khách đang quan tâm {san_pham} giá {gia}. Tính cách: lịch sự nhưng hay nghi ngờ. Điều lo thật sự: “{lo_ngai}”, chỉ nói ra khi tôi hỏi đúng. Mỗi lượt nhắn một đến hai câu như chat thật. Không khen, không tự chốt đơn. Khi tôi gõ DỪNG, thoát vai và nhận xét: câu tốt nhất, câu làm khách khó chịu, câu nên hỏi sớm hơn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Lượt 1 bạn đáp: “Hàng bên em tốt nhất rồi chị.” AI nhận xét: khách khó chịu vì chưa được trả lời. Lượt 2: “Chị lo nhất chỗ nào ạ, độ bền hay kích thước?” Khách mới nói ra điều lo thật.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "AI tốt bụng, chốt đơn quá sớm. Cách sửa: ghi rõ “không tự chốt đơn”.",
+    "Luyện quá dài thành mệt. Cách sửa: mỗi lượt 6 tin rồi dừng."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Luyện tập có ích khi rút ra được thay đổi cụ thể."
     },
     {
-     "text": "Để AI chấm bạn đạt hay trượt",
+     "text": "Để AI chấm xem mình đạt hay trượt rồi luyện lại từ đầu cho đủ điểm",
      "ok": false,
      "why": "Điểm số không giúp bạn nói tốt hơn."
     }

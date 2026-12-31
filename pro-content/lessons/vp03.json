@@ -1,6 +1,6 @@
 {
  "id": "vp03",
- "version": 1,
+ "version": 2,
  "courseId": "viet_prompt",
  "order": 3,
  "title": "Đặt giới hạn để bài không lan man",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đặt giới hạn đo được: số chữ, số câu, số ý.",
     "Liệt kê từ không dùng.",
-    "Yêu cầu AI tự đếm và báo lại."
+    "Yêu cầu AI tự đếm và báo lại.",
+    "Đặt giới hạn thấp hơn chỗ đăng một chút, ví dụ cần 100 chữ thì xin 85."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết lời giới thiệu cho kênh {kenh}. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}.\nGiới hạn: đúng 4 câu, tối đa 80 chữ, tối đa 1 biểu tượng cảm xúc, không dùng các từ: siêu phẩm, đỉnh cao, số một, cam kết 100%. Viết xong hãy tự đếm số chữ, số câu và báo phần nào vượt giới hạn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Bốn câu, 61 chữ, một biểu tượng. AI tự báo: “61 chữ, 4 câu, đạt.” Đếm tay ra 63 chữ, vẫn dưới 80, dùng được.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Tin số đếm của AI. Cách sửa: AI hay đếm lệch vài chữ, dán vào công cụ đếm khi giới hạn chặt.",
+    "Cấm quá nhiều từ. Cách sửa: giữ danh sách dưới 15 từ, bỏ từ ít gặp."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Mỗi người hiểu ngắn một kiểu."
     },
     {
-     "text": "“Đừng viết dở”",
+     "text": "“Đừng viết dở, đừng dài dòng, đừng giống quảng cáo quá”",
      "ok": false,
      "why": "Không nói được phải tránh điều gì."
     }

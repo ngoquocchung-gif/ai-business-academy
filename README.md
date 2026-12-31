@@ -8,7 +8,7 @@ App Android dạy người Việt dùng AI để kinh doanh: 5 bài miễn phí,
 
 ## Nội dung
 
-- `noi-dung/bai/`: bài PRO dạng chữ, mỗi khóa một tệp. `noi-dung/mau/`: mẫu prompt.
+- `noi-dung/bai/`: bài PRO dạng chữ, mỗi khóa một tệp. `noi-dung/them/`: kết quả mẫu, lỗi hay gặp và bước thêm của từng bài. `noi-dung/mau/`: mẫu prompt.
 - Sửa xong chạy `python3 noi-dung/dung.py`. Lệnh này kiểm tra đủ số lượng, bài trùng, đáp án, rồi tạo `pro-content/` để đưa lên máy chủ.
 
 Repo này công khai theo lựa chọn của chủ dự án, nên **ai cũng đọc được bài PRO tại đây**. Muốn giữ riêng thì chuyển repo sang riêng tư.

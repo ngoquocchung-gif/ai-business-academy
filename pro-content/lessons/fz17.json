@@ -1,6 +1,6 @@
 {
  "id": "fz17",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 17,
  "title": "Viết tin nhắn Zalo ngắn mà đủ",
@@ -23,7 +23,8 @@
    "bullets": [
     "Một tin một mục đích.",
     "Thông tin chính ở câu đầu.",
-    "Hỏi một câu."
+    "Hỏi một câu.",
+    "Đọc lại tin trên điện thoại. Phải cuộn mới hết nghĩa là còn dài."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Rút các tin nhắn sau cho Zalo: [DÁN 5 TIN DÀI]. Mỗi tin dưới 35 chữ, thông tin quan trọng ở câu đầu, một câu hỏi hoặc hành động. Giữ lịch sự, không viết tắt khó hiểu, không quá một biểu tượng. Tin nào cần chia làm hai thì giải thích vì sao. Áp dụng cho {san_pham}.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Trước, 74 chữ: “Dạ shop em xin chào chị, cảm ơn chị đã quan tâm…” Sau: “Size 37 còn 2 đôi ạ, 320.000đ, giao thứ Năm. Em giữ cho chị một đôi nhé?” 17 chữ, một câu hỏi.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Cắt cụt tới mức cộc lốc. Cách sửa: giữ một tiếng “dạ” hoặc “ạ” là đủ lịch sự.",
+    "Dồn giá, cỡ, phí, chính sách. Cách sửa: trả lời đúng điều khách vừa hỏi."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Gom lại thành một hoặc hai tin."
     },
     {
-     "text": "Thấy shop nhiệt tình",
+     "text": "Khách thấy shop nhiệt tình và quan tâm tới mình nhiều hơn",
      "ok": false,
      "why": "Thường ngược lại."
     }

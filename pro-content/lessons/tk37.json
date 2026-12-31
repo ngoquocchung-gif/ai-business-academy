@@ -1,6 +1,6 @@
 {
  "id": "tk37",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 37,
  "title": "Hỏi thăm người mua từ giỏ hàng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Hỏi sau khi hàng giao vài ngày, qua kênh nhắn tin của sàn.",
     "Hỏi về độ giống video.",
-    "Sửa video nếu nhiều người thấy khác."
+    "Sửa video nếu nhiều người thấy khác.",
+    "Ghi chú vào video cũ hoặc bình luận ghim: “Màu ngoài đời đậm hơn trong video một chút.”"
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "15 người trả lời: giống video 9, khác màu 4, tưởng to hơn 2. Sửa: quay lại màu dưới ánh sáng ban ngày, thêm cảnh đặt cạnh lon nước. Tin hỏi: “Nồi chị nhận có giống video không ạ? Khác chỗ nào chị nói giúp em.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Hỏi “chị hài lòng không?”. Cách sửa: hỏi có giống video không.",
+    "Hỏi qua số riêng của khách. Cách sửa: dùng nhắn tin trong sàn."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Nhiều người nói màu khác video. Làm gì trước?",
    "options": [
     {
-     "text": "Bảo khách chỉnh màn hình",
+     "text": "Hướng dẫn khách chỉnh lại màu sắc và độ sáng của màn hình điện thoại",
      "ok": false,
      "why": "Đẩy lỗi sang khách."
     },

@@ -614,7 +614,7 @@
   },
   {
    "id": "b_tt24",
-   "title": "Tìm nhà cung cấp và mối liên kết quanh khu vực",
+   "title": "Tìm cửa hàng cùng khách để hợp tác",
    "channel": "Bài học",
    "group": "Nghiên cứu",
    "template": "Gợi ý các loại cửa hàng hoặc người làm nghề có cùng khách với shop bán {san_pham} cho {khach} nhưng không cạnh tranh. Mỗi loại ghi: vì sao cùng khách, họ được gì, việc hợp tác nhỏ thử trong 2 tuần, điều cần thống nhất trước. Soạn tin nhắn làm quen dưới 60 chữ, không hứa doanh số.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
@@ -3431,7 +3431,7 @@
   },
   {
    "id": "b_td27",
-   "title": "Phân tích đối tượng chi phí để cắt giảm",
+   "title": "Xem lại chi phí và cắt đúng chỗ",
    "channel": "Bài học",
    "group": "Vận hành",
    "template": "Danh sách chi phí 3 tháng: [DÁN]. Phân nhóm: khách cảm nhận được, giữ shop hoạt động, có thể thay, có thể bỏ. Tìm khoản trùng, khoản tự gia hạn, khoản tăng bất thường. Đề xuất 5 việc tiết kiệm, ghi số tiền, rủi ro, cách thử. Không đề xuất cắt an toàn, chất lượng tối thiểu, nghĩa vụ thuế hay lương.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",

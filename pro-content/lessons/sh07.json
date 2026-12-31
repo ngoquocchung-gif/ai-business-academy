@@ -1,6 +1,6 @@
 {
  "id": "sh07",
- "version": 1,
+ "version": 2,
  "courseId": "shopee",
  "order": 7,
  "title": "Chọn từ khóa mà không đoán mò",
@@ -23,7 +23,8 @@
    "bullets": [
     "Ghi gợi ý từ ô tìm kiếm.",
     "Xem từ khóa trong số liệu gian hàng nếu có.",
-    "Thử thay một phần rồi so 14 ngày."
+    "Thử thay một phần rồi so 14 ngày.",
+    "Ghi lại từ khách dùng khi chat. Đó là nguồn từ khóa miễn phí và đúng nhất."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“hộp cơm văn phòng” 1.900 xem, 21 đơn: đưa lên tên. “hộp cơm trẻ em” 1.200 xem, 1 đơn: bỏ, vì hộp nặng không hợp trẻ. “túi giữ nhiệt” để ở mô tả. Thử 14 ngày, chỉ đổi tên.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Gắn từ khóa của món khác để được thấy. Cách sửa: khách vào rồi thoát, tốn chỗ.",
+    "Tin số lượt tìm do AI đưa ra. Cách sửa: chỉ dùng số của gian hàng."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Từ khóa có nhiều lượt xem nhưng không ra đơn. Vì sao?",
    "options": [
     {
-     "text": "Từ khóa chưa đủ hot",
+     "text": "Vì từ khóa đó chưa đủ hot, cần tìm từ có nhiều lượt xem hơn nữa",
      "ok": false,
      "why": "Đông rồi vẫn không mua."
     },

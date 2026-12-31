@@ -1,6 +1,6 @@
 {
  "id": "td16",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 16,
  "title": "Lập lịch nhập hàng hợp lý",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tính số bán trung bình mỗi ngày.",
     "Ghi thời gian hàng về lâu nhất.",
-    "Tính lượng nhập theo vốn cho phép."
+    "Tính lượng nhập theo vốn cho phép.",
+    "Sau mỗi lần hết hàng, ghi số ngày hết và số khách hỏi. Hai con số này giúp chỉnh mức dự phòng."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Bán 5 mỗi ngày, cao nhất 9. Hàng về lâu nhất 7 ngày. Mức đặt lại: 5 × 7 + dự phòng 15 = 50. Còn 46: đặt hôm nay. Nhập 70 cái mỗi hai tuần, vốn 3,5 triệu, trong giới hạn 4 triệu.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dùng thời gian về nhanh nhất. Cách sửa: dùng lần lâu nhất gần đây.",
+    "Nhập đủ số tối thiểu để được giảm. Cách sửa: so với số tuần phải giữ hàng."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Nhập nhiều được giảm 5% nhưng bán 6 tháng mới hết. Nên?",
    "options": [
     {
-     "text": "Nhập ngay vì rẻ",
+     "text": "Nhập ngay, vì giảm 5% trên cả lô là một khoản tiền không nhỏ",
      "ok": false,
      "why": "Có thể kẹt tiền."
     },

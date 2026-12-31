@@ -1,6 +1,6 @@
 {
  "id": "nd33",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 33,
  "title": "Lập ngân hàng ý tưởng cho cả tháng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chia bốn nhóm ý.",
     "Mỗi ý viết một câu mở và ghi ảnh cần chụp.",
-    "Gắn dấu ý nào làm được trong 10 phút."
+    "Gắn dấu ý nào làm được trong 10 phút.",
+    "Mỗi khi khách hỏi câu mới, thêm ngay vào ngân hàng. Như vậy danh sách không bao giờ cạn."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập ngân hàng 20 ý cho {san_pham} trên {kenh}, chia 4 nhóm: hỏi đáp, hậu trường, cách dùng, so sánh hoặc chọn mua. Chất liệu thật của tôi: [CÂU KHÁCH HỎI, CHUYỆN Ở SHOP]. Mỗi ý gồm câu mở đầu, chất liệu cần có, thời gian làm. Gạch bỏ ý trùng nhau. Đánh dấu 6 ý làm được dưới 10 phút.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Hỏi đáp: “Giặt máy có xù không?”, cần ảnh sau 5 lần giặt, 10 phút. Hậu trường: “Vì sao shop bỏ màu vàng?”, 15 phút. So sánh: “Vải này với vải áo mưa”, cần hai mẫu vải. Có 6 ý đánh dấu làm nhanh.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Ý chỉ có tiêu đề chung. Cách sửa: ghi luôn câu mở và ảnh cần có.",
+    "Lập xong không mở lại. Cách sửa: mỗi tối Chủ nhật chọn ba ý cho tuần mới."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Vấn đề càng nặng."
     },
     {
-     "text": "Thêm nhiều mã giảm giá",
+     "text": "Thêm nhiều mã giảm giá và ưu đãi để các bài bán bớt nhàm chán",
      "ok": false,
      "why": "Vẫn là bán."
     }

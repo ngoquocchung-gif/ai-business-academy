@@ -1,6 +1,6 @@
 {
  "id": "sh30",
- "version": 1,
+ "version": 2,
  "courseId": "shopee",
  "order": 30,
  "title": "Viết nội dung cho gian hàng quốc tế",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn một thị trường.",
     "Đổi đơn vị, cỡ, ổ cắm, cách gọi.",
-    "Nhờ người biết tiếng kiểm tra phần an toàn."
+    "Nhờ người biết tiếng kiểm tra phần an toàn.",
+    "Tính lại giá gồm phí gửi quốc tế, thuế nhập và hàng trả. Nhiều món hết lãi ngay ở bước này."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Dịch trang sản phẩm {san_pham} sang [NGÔN NGỮ] cho người mua ở [THỊ TRƯỜNG]: [DÁN]. Giữ nguyên thông số, đổi đơn vị và ghi cả hai. Dùng cách gọi phổ biến ở đó, đánh dấu từ bạn không chắc. Dịch ngược lại phần chính sách và cảnh báo sang tiếng Việt để tôi so. Liệt kê quy định nhập khẩu, nhãn mác cần hỏi nơi có thẩm quyền.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“1,2 L (40.6 fl oz)”. Từ chưa chắc: “ron” là “seal” hay “gasket”, đánh dấu hỏi người bản ngữ. Dịch ngược cảnh báo: “Không cho cả vỏ vào lò vi sóng” đúng nghĩa. Cần hỏi: quy định đồ tiếp xúc thực phẩm.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dịch máy rồi đăng luôn. Cách sửa: nhờ người đọc lại phần an toàn và chính sách.",
+    "Mở năm nước một lúc. Cách sửa: một thị trường trước."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Hữu ích khi bạn không biết ngôn ngữ đó."
     },
     {
-     "text": "Để bản dịch dài hơn",
+     "text": "Để bản dịch dài hơn, đầy đủ hơn và trông chuyên nghiệp hơn",
      "ok": false,
      "why": "Không phải mục đích."
     },

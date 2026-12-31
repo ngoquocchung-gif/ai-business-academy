@@ -1,6 +1,6 @@
 {
  "id": "td09",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 9,
  "title": "Viết quy trình để người khác làm được",
@@ -23,7 +23,8 @@
    "bullets": [
     "Quay màn hình hoặc quay tay khi làm.",
     "Viết từng bước kèm dấu hiệu đạt.",
-    "Cho người khác làm thử mà bạn không nhắc."
+    "Cho người khác làm thử mà bạn không nhắc.",
+    "Chụp một ảnh đạt và một ảnh chưa đạt dán cạnh nhau. Hai ảnh thay được nửa trang chữ."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Từ mô tả tôi nói tự nhiên về việc [TÊN VIỆC]: [DÁN], viết quy trình một trang. Gồm mục đích, khi nào làm, đồ cần có, các bước bắt đầu bằng động từ, dấu hiệu đạt từng bước, lỗi hay gặp, khi nào phải hỏi. Đánh dấu chỗ mô tả còn thiếu và hỏi tôi. Thêm ô ghi phiên bản, ngày, người chịu trách nhiệm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Gói bình gốm. 1. Lót giấy tổ ong đáy hộp, dày hai lớp. Đạt khi ấn không chạm đáy. 2. Quấn bình ba vòng. 3. Chèn bốn góc. Đạt khi lắc không nghe tiếng. Hỏi lại khi: bình có vết nứt.” Người mới làm đúng ở đơn thứ ba.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Viết “gói cẩn thận”. Cách sửa: viết dấu hiệu đạt nhìn hoặc nghe được.",
+    "Chủ shop đứng cạnh nhắc khi thử. Cách sửa: im lặng và ghi câu họ hỏi."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Câu hỏi là quà để sửa tài liệu."
     },
     {
-     "text": "Người đó kém",
+     "text": "Người làm thử còn kém, cần đào tạo thêm rồi mới giao việc",
      "ok": false,
      "why": "Tài liệu mới là thứ đang được thử."
     },

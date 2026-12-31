@@ -1,6 +1,6 @@
 {
  "id": "tk22",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 22,
  "title": "Làm chuỗi video cho người mới bắt đầu mua",
@@ -23,7 +23,8 @@
    "bullets": [
     "Sắp thứ tự như người mới học.",
     "Mỗi video một điều.",
-    "Gom vào danh sách phát nếu có."
+    "Gom vào danh sách phát nếu có.",
+    "Xem video nào có nhiều người lưu nhất. Đó là điều người mới cần, hãy đưa lên làm video ghim."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "V1: “Vì sao nồi to nấu mì dở?” V2: “Đo suất ăn bằng tô nhà bạn.” V3: “Ba lỗi làm cháy đáy.” V4: “Rửa trong 30 giây.” V5: “Khi nào nên mua, khi nào khỏi.” Chỉ V5 nhắc giỏ hàng.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Video 1 đã nói thông số. Cách sửa: bắt đầu từ chuyện người mới gặp mỗi ngày.",
+    "Đặt “phần 1/5” rồi không có phần 2. Cách sửa: quay trước ba video."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Vì sao chỉ video cuối nhắc mua?",
    "options": [
     {
-     "text": "Vì TikTok cấm",
+     "text": "Vì nền tảng cấm nhắc tới giỏ hàng trong những video đầu của chuỗi",
      "ok": false,
      "why": "Không phải lý do."
     },

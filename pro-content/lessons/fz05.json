@@ -1,6 +1,6 @@
 {
  "id": "fz05",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 5,
  "title": "Viết bài kéo người xem vào tin nhắn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Nghĩ xem khách nhận gì khi nhắn.",
     "Nói cần gửi thông tin nào.",
-    "Chuẩn bị câu trả lời trước khi đăng."
+    "Chuẩn bị câu trả lời trước khi đăng.",
+    "Đăng xong, tự nhắn bằng tài khoản khác để chắc tin chào và câu trả lời khớp với bài."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết 4 bài Facebook dưới 90 chữ mời {khach} nhắn tin về {san_pham}. Mỗi bài đổi một giá trị khác nhau: tư vấn chọn, bảng hướng dẫn, ảnh chụp cận theo yêu cầu, kiểm tra còn hàng. Ghi khách cần gửi gì và shop trả lời trong bao lâu: [GHI THỜI GIAN THẬT]. Soạn luôn tin trả lời đầu tiên cho từng bài.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Gửi số đo chân, shop chụp đúng đôi đó đặt cạnh thước cho bạn xem. Trả lời trong 30 phút, từ 8 tới 21 giờ.” Tin đầu tiên soạn sẵn: “Dạ em nhận số đo rồi, 15 phút nữa em gửi ảnh ạ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Mời nhắn tin khi bạn sắp bận cả buổi. Cách sửa: đăng lúc có người trực.",
+    "Khách nhắn xong lại hỏi từ đầu. Cách sửa: đọc điều họ đã gửi trước khi trả lời."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Giữ lời nhỏ tạo niềm tin."
     },
     {
-     "text": "Giữ lời hứa cho hấp dẫn",
+     "text": "Cứ giữ lời hứa 5 phút vì nghe hấp dẫn, khách sẽ thông cảm khi trễ",
      "ok": false,
      "why": "Khách chờ rồi bực."
     }

@@ -1,6 +1,6 @@
 {
  "id": "vd23",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 23,
  "title": "Quay phòng, nhà hoặc không gian",
@@ -23,7 +23,8 @@
    "bullets": [
     "Vẽ đường đi trước khi quay.",
     "Tránh góc quá rộng làm phòng to giả.",
-    "Quay cả chỗ chưa đẹp."
+    "Quay cả chỗ chưa đẹp.",
+    "Đo và ghi số ngay trên hình ở từng phòng. Người xem tự biết đồ của mình có vừa không."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết kịch bản đi một vòng 45 giây giới thiệu [KHÔNG GIAN], thông tin: [DIỆN TÍCH, HƯỚNG, TÌNH TRẠNG, GIÁ]. Sắp theo đường đi tự nhiên, mỗi điểm dừng ghi giây, điều cần nói, chi tiết cận. Có ít nhất một điểm hạn chế được nói thẳng. Nhắc cách đặt máy để không làm méo diện tích. Không lộ giấy tờ, số nhà nếu chủ chưa đồng ý.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Vào cửa là phòng khách 3,2 × 4 mét. Cửa sổ hướng tây, chiều nắng gắt, em nói trước. Bếp nhỏ, tủ lạnh trên 60 cm là không lọt. Phòng ngủ yên, em đứng im 5 giây cho mình nghe.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Lướt nhanh chỗ xấu. Cách sửa: dừng lại và nói thẳng.",
+    "Quay buổi tối bật hết đèn. Cách sửa: quay ban ngày để thấy sáng thật."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Khách đến xem sẽ không thất vọng."
     },
     {
-     "text": "Nên, trông rộng hơn",
+     "text": "Nên dùng, vì phòng trông rộng thì sẽ có nhiều người hẹn tới xem",
      "ok": false,
      "why": "Khách mất tin khi đến nơi."
     }

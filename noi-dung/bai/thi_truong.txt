@@ -274,7 +274,7 @@ H: Mục “điều chưa biết” để làm gì?
 T: Hoàn thành hồ sơ một trang và cho một người khác đọc rồi kể lại.
 C: Không quá một trang // Mỗi ý có nguồn // Có ngày cập nhật
 
-# Tìm nhà cung cấp và mối liên kết quanh khu vực
+# Tìm cửa hàng cùng khách để hợp tác
 M: Lập danh sách người có thể hợp tác vì cùng khách với bạn
 V: Shop bán {san_pham} nhờ tiệm gần đó đặt thẻ giới thiệu. Hai bên có cùng nhóm khách nhưng không bán cùng món.
 B: Nghĩ xem khách ghé đâu trước và sau khi mua hàng của bạn. // Lập danh sách 10 nơi trong bán kính bạn đi được. // Đề nghị một việc nhỏ, có lợi cho cả hai.

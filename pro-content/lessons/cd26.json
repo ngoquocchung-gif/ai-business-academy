@@ -1,6 +1,6 @@
 {
  "id": "cd26",
- "version": 1,
+ "version": 2,
  "courseId": "chot_don",
  "order": 26,
  "title": "Khôi phục khách từng thất vọng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chỉ liên hệ khi đã sửa thật.",
     "Nhắc đúng sự việc, nhận trách nhiệm.",
-    "Tôn trọng nếu họ không trả lời."
+    "Tôn trọng nếu họ không trả lời.",
+    "Khách vẫn giận thì trả lời một câu cảm ơn và dừng. Không phải ai cũng cần quay lại."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết tin cho khách từng gặp sự cố [GHI] với {san_pham} vào [THỜI GIAN], đã giải quyết bằng [GHI]. Điều shop đã thay đổi: [GHI]. Tin dưới 60 chữ, không biện minh, không mời mua trong tin đầu, có cách từ chối liên lạc. Viết câu trả lời cho 3 phản ứng: vui vẻ, vẫn giận, im lặng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Chị ơi, tháng trước quạt chị nhận bị gãy chân, lỗi do shop gói mỏng. Từ tuần rồi shop đổi hộp có khung giấy, đã thả thử 20 lần. Em nhắn để chị biết, không mời mua ạ. Chị không muốn nhận tin nữa thì nhắn THÔI giúp em.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Kèm mã giảm giá ngay tin đầu. Cách sửa: chỉ nói điều đã sửa.",
+    "Kể khó khăn của shop. Cách sửa: nói về trải nghiệm của khách."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Mời quay lại để gặp lỗi cũ thì mất hẳn."
     },
     {
-     "text": "Nhắn kèm giảm giá",
+     "text": "Nhắn kèm một mã giảm giá lớn để khách bỏ qua chuyện cũ",
      "ok": false,
      "why": "Giảm giá không sửa được lỗi."
     }

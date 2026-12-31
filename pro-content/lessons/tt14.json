@@ -1,6 +1,6 @@
 {
  "id": "tt14",
- "version": 1,
+ "version": 2,
  "courseId": "thi_truong",
  "order": 14,
  "title": "Kiểm tra ý tưởng bằng bài đăng thử",
@@ -23,7 +23,8 @@
    "bullets": [
     "Nói thật đây là ý tưởng, chưa có hàng.",
     "Đặt một hành động đo được.",
-    "Định trước con số đủ để đi tiếp."
+    "Định trước con số đủ để đi tiếp.",
+    "Nhắn lại cho từng người đã gửi từ khóa: “Bạn định dùng vào dịp nào?”. Câu trả lời quý hơn con số."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết bài thăm dò cho ý tưởng: [TẢ Ý TƯỞNG] liên quan {san_pham}. Bài phải nói rõ hàng chưa có, chưa nhận tiền, đang hỏi ý kiến. Mời khách nhắn “[TỪ KHÓA]” nếu muốn được báo. Viết 2 phiên bản khác lợi ích chính. Gợi ý cách đếm và bảng ghi kết quả trong 7 ngày.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Shop đang tính làm túi có ngăn giày riêng, chưa có hàng và chưa nhận tiền. Bạn nào thấy cần thì nhắn NGĂN GIÀY, làm được em báo.” Mức đặt trước: 25 tin trong 7 ngày. Kết quả 9 tin, nên hỏi thêm lý do.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Úp mở như sắp bán. Cách sửa: nói rõ ngay câu đầu là đang hỏi ý.",
+    "Đếm cả tin của người quen. Cách sửa: bỏ bạn bè, người nhà ra khỏi con số."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Nhắn tin tốn công hơn nên đáng tin hơn."
     },
     {
-     "text": "Ý tưởng thành công",
+     "text": "Ý tưởng đã thành công, vì nhiều lượt thích nghĩa là nhiều người muốn mua",
      "ok": false,
      "why": "Lượt thích dễ cho mà không tốn gì."
     }

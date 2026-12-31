@@ -1,0 +1,200 @@
+## 1
+Q: “Vốn 3 triệu, rảnh 1 giờ mỗi tối, chưa có hàng: thử tiếp thị liên kết. 14 ngày: dùng thật hai món, làm 6 video, ghi số người hỏi. Điều kiện tham gia: xem trang chính thức ngày 5, đã lưu đường dẫn.”
+L: Nghe kể thu nhập rồi bỏ việc => giữ việc chính, thử bằng giờ rảnh. // Làm cả hai cách một lúc => chọn một trong 14 ngày đầu.
+B: Trước khi bắt đầu, viết ra số tiền và số giờ tối đa bạn chấp nhận mất cho phép thử này.
+S: 1|Không, vì mình chỉ giới thiệu chứ không phải người giao hàng cho khách
+## 2
+Q: “Giúp người ở phòng trọ nấu ăn gọn trong 15 phút bằng một chiếc nồi.” 20 ý không cạn: món một nồi, rửa nhanh, để đồ ở đâu, mua gì trước. Ý “khuyến mãi mỗi ngày” chỉ nghĩ được 4 video, loại.
+L: Chọn chủ đề vì đang nổi => chọn điều bạn biết và quay được mỗi tuần. // Chủ đề quá rộng như “đời sống” => thêm “cho ai” và “bằng cách nào”.
+B: Đọc câu mô tả cho ba người. Họ nghĩ ngay tới một người quen nên xem kênh thì câu đã rõ.
+S: 1|Cứ mở kênh và đăng trước, tới lúc hết ý thì tìm cách khác sau
+## 3
+Q: “Nấu một nồi, 15 phút, cho phòng trọ.” (36 ký tự). Ghim: video giới thiệu, “3 món trong 15 phút”, trả lời “nồi nào không trào?”. Bỏ câu “mỗi ngày một món” vì chỉ quay nổi ba video mỗi tuần.
+L: Dòng giới thiệu là câu châm ngôn => nói người xem nhận được gì. // Ghim ba video bán hàng => ghim ba video có ích khác nhau.
+B: Đọc tên kênh qua điện thoại cho một người gõ lại. Gõ sai thì đổi tên khi kênh còn nhỏ.
+S: 2|Tên càng lạ càng tốt, vì người xem sẽ tò mò và nhớ lâu hơn
+## 4
+Q: Nồi điện nhỏ: hợp kênh 5, dùng thật 5 (đã mua), dễ chứng minh 5, khiếu nại 3 (vài người than dây ngắn), hoa hồng 2. Tổng cao nhất dù hoa hồng thấp. Hỏi người bán: dây dài bao nhiêu cm?
+L: Lọc theo hoa hồng cao trước => lọc theo việc bạn có dùng thật không trước. // Chỉ đọc đánh giá năm sao => đọc hai và ba sao để biết điều cần báo trước.
+B: Mua thử bằng tài khoản thường để xem gói hàng và cách họ trả lời người lạ.
+S: 1|Vẫn nhận, vì hoa hồng cao thì chỉ cần bán được vài đơn là có lời
+## 5
+Q: Nói ở giây 3: “Nồi này mình tự mua, bạn mua qua giỏ thì mình có hoa hồng.” Chữ trên hình: “Có hoa hồng”. Đã bật mục khai báo theo quy định xem ngày 9.
+L: Nói thật nhanh, thật nhỏ => nói rõ như khi nói giá. // Chỉ khai báo khi bị nhắc => đưa vào mẫu kịch bản, video nào cũng có.
+B: Đọc bình luận xem có ai hỏi “được trả tiền à?”. Còn người hỏi nghĩa là câu công khai chưa đủ dễ thấy.
+S: 1|Ổn, vì chỉ cần có ghi ở đâu đó trong phần mô tả là đã đủ
+## 6
+Q: “Mình dùng 9 ngày. Thích: nấu mì 6 phút, rửa một cái nồi. Chưa thích: dây 70 cm, phải kê gần ổ điện. Hợp phòng một người. Nhà ba người thì bỏ qua.” Lúc nói điểm chưa thích, máy quay cận sợi dây.
+L: Chê lấy lệ kiểu “chỉ tiếc là quá đẹp” => nói điều thật sự làm bạn bực. // Dùng một lần rồi quay => ghi chép ít nhất vài ngày.
+B: Ghim một bình luận cập nhật sau 30 ngày: còn dùng không, có gì hỏng chưa.
+S: 1|Vẫn gọi là đánh giá được, vì khi mở hộp mình cũng đã nhìn thấy sản phẩm
+## 7
+Q: Hướng dẫn: “Nồi vừa nấu nằm ở giỏ, bạn đo ổ điện nhà mình trước nhé.” So sánh: “Hai loại đều có trong giỏ, nhà một người lấy loại nhỏ.” Trả lời câu hỏi: “Dây dài 70 cm, đủ xa thì hãy mua.”
+L: Đang nói mẹo bỗng “mua ngay” => nối bằng thứ vừa cho xem trên hình. // Nhắc giỏ hàng ba lần trong 20 giây => một lần là đủ.
+B: Ghi số lần bấm giỏ của từng câu chuyển. Sau 10 video, giữ hai câu tốt nhất.
+S: 1|Có, nên bỏ lời nhắc đó đi để người xem không kịp nghĩ lại
+## 8
+Q: Thứ Ba 20 giờ: nấu ba món một nồi. Chủ nhật 9 giờ: trả lời câu hỏi. Hai tuần đầu mỗi khung hai buổi, ghi người xem cao nhất, bình luận, đơn. Tuần 4 giữ khung tốt hơn.
+L: Mỗi tuần phát một giờ khác nhau => giữ cố định ít nhất bốn tuần. // Buổi nào cũng cùng nội dung => mỗi buổi một câu hỏi chính.
+B: Ghi lịch vào phần giới thiệu kênh và nhắc trong video trước buổi phát một ngày.
+S: 1|Cố thêm vài tuần nữa, vì càng phát nhiều thì càng nhiều người xem
+## 9
+Q: Vòng 1 nấu mì, vòng 2 luộc trứng, vòng 3 nấu cháo, vòng 4 rửa nồi. Vòng nào cũng nhắc: giá, dây 70 cm, cách đặt. Báo sai giá thì nói ngay: “Mình nhầm, đúng là 259.000, bạn nào vừa đặt mình nhắn lại.”
+L: Viết nguyên văn 60 phút rồi đọc => chỉ gạch đầu dòng. // Vòng sau lặp y vòng trước => giữ khung, đổi ví dụ.
+B: Dán đồng hồ đếm vòng cạnh máy. Người mới live hay sa đà vào một câu chuyện quá 10 phút.
+S: 1|Để kéo dài thời gian phát cho đủ 60 phút như kế hoạch đã đặt
+## 10
+Q: “Bạn hỏi nấu cơm được không. Được, nhưng phải canh lửa, dễ khê đáy, mình cho xem đáy nồi hôm qua nè.” (kèm cận cảnh). Câu chưa biết: “Thay dây dài hơn được không, mình hỏi hãng rồi trả lời dưới video tối mai.”
+L: Trả lời mà không đọc lại câu hỏi => người khác không hiểu bạn đang nói gì. // Trả lời một người suốt ba phút => 20 giây rồi mời nhắn tin.
+B: Ghi câu chưa trả lời được vào giấy, giữ đúng hẹn ngày hôm sau. Người xem để ý điều này.
+S: 1|Đoán một câu trả lời hợp lý để buổi phát không bị ngắt quãng
+## 11
+Q: “Hàng dỏm” đáp: “Bạn gặp lỗi gì kể mình nghe, mình soi luôn trên hình.” Không trả lời thì đi tiếp. “Chỗ kia rẻ hơn” đáp: “Bạn so giúp mình dung tích với bảo hành nhé, rẻ hơn thật thì mua bên đó cũng được.”
+L: Để người phá dẫn dắt buổi phát => đáp một lần, tối đa 20 giây. // Chặn luôn người góp ý thẳng => chỉ chặn khi xúc phạm hoặc phá liên tục.
+B: Thống nhất với người phụ một ký hiệu tay cho “ẩn” và một cho “chặn”, để bạn không phải nói trên sóng.
+S: 2|Tắt buổi phát ngay để tránh ảnh hưởng tới hình ảnh của kênh
+## 12
+Q: Từ 30 bình luận: “dây dài bao nhiêu” 7 lần, “nấu cơm được không” 5, “tốn điện không” 4. Video tiếp theo quay thước dây đo dây nồi, 12 giây. Lời chê đúng ý: nắp nóng, đã báo người bán.
+L: Chọn câu hỏi hay nhất theo ý mình => chọn câu được hỏi nhiều nhất. // Trả lời số điện khi chưa đo => dùng ổ cắm có đồng hồ đo hoặc số trên nhãn.
+B: Khi đăng video trả lời, quay lại bình luận cũ và báo “mình làm rồi nhé”. Người hỏi thường quay lại xem.
+S: 1|Người xem không chịu chú ý theo dõi hết nội dung video trước khi hỏi
+## 13
+Q: Lời: “Mì sôi trong sáu phút, đủ một người.” Chữ: “6 phút | 1 người”, giây 4 tới 7, đặt phía trên. 4 chữ trong 3 giây, đọc kịp. Chữ “Dây 70 cm” dời từ mép dưới lên giữa vì bị nút che.
+L: Chữ chép y lời nói => chữ chỉ giữ con số và từ khóa. // Chữ nhảy theo từng tiếng => để yên cả cụm cho dễ đọc.
+B: Xem bản nháp ngay trong màn hình trước khi đăng để thấy đúng vùng bị giao diện che.
+S: 1|Không sao, ai muốn đọc thì sẽ tự xem lại video thêm một lần nữa
+## 14
+Q: “Kiểu quay lật tay đổi cảnh, thấy ngày 4. Người không biết xu hướng vẫn hiểu. Dùng để cho xem bếp trước và sau khi dọn. Âm thanh: chọn bản có trong thư viện kinh doanh. Làm, 12 giây.”
+L: Bám theo xu hướng đã nguội => quá hai tuần thì bỏ. // Diễn theo mà không ai hiểu bán gì => phải có một ý hữu ích.
+B: Đặt giới hạn 30 phút cho video theo xu hướng. Lâu hơn thì để dành công cho video trả lời khách.
+S: 1|Dùng luôn, vì nhiều kênh lớn cũng đang dùng thì chắc là an toàn
+## 15
+Q: Tên: “Nồi điện mini 1,2 lít nấu mì cho 1 người”. Điểm chính: “Dây dài 70 cm, cần ổ điện gần.” Ảnh còn thiếu: đáy nồi, cạnh lon nước. Câu cần giấy tờ: “chống dính an toàn”.
+L: Mô tả chép từ nhà cung cấp khác => viết từ hàng thật và câu khách hỏi. // Giấu nhược điểm => nói trước để bớt đơn hoàn.
+B: Mở trang bằng điện thoại khác, bấm giờ xem tìm thấy cỡ, giá, đổi trả trong 15 giây không.
+S: 1|Không có vấn đề gì, vì càng nhiều từ khóa thì càng dễ được tìm thấy
+## 16
+Q: Khách trả 259.000. Trừ vốn 150.000, phí 31.000, voucher 10.000, đóng gói 5.000, hoàn 4% × 40.000 = 1.600. Đơn thường còn 61.400đ. Đơn liên kết trả thêm 10% là 25.900, còn 35.500đ.
+L: Lấy phí của năm trước => tra lại, ghi ngày. // Bỏ quên đơn hoàn => tính trung bình trên mọi đơn.
+B: Đặt mức lãi tối thiểu mỗi đơn. Món nào xuống dưới mức đó hai tuần liền thì xem lại giá hoặc hoa hồng.
+S: 1|Số người theo dõi mới trong tháng đó có tăng cùng doanh thu không
+## 17
+Q: Lãi trước hoa hồng 61.400đ. Mức 5%: còn 48.450. 10%: 35.500. 15%: 22.550. Chọn 10% cho năm người đầu, xem lại sau 30 ngày. Điều không được nói: “chống dính vĩnh viễn”, “tiết kiệm điện nhất”.
+L: Đặt cao để hút người rồi hạ đột ngột => bắt đầu vừa phải, báo trước khi đổi. // Mời xong để họ tự mò => gửi tài liệu một trang.
+B: Xem lại video của từng người trong 48 giờ đầu. Sai thông tin thì sửa ngay khi còn ít người xem.
+S: 1|Để yên, vì nhờ cách nói đó mà sản phẩm đang bán được nhiều hơn
+## 18
+Q: “Mình thấy video bạn rửa nồi bằng nước mì, bình luận toàn người ở trọ hỏi thật. Shop mình bán nồi mini, gửi bạn một cái dùng 10 ngày, thích thì làm, chê cũng được. Hoa hồng 10%.” 38 chữ, nhắc đúng một video.
+L: Dán một tin cho 100 người => 5 tin riêng có kết quả tốt hơn. // Thấy triệu theo dõi là mời => đọc bình luận xem họ có giống khách mình.
+B: Ghi lý do từ chối của từng người. Ba người cùng nói một lý do thì sửa lời mời.
+S: 1|Có rất nhiều người yêu thích kênh này nên có thể mời ngay
+## 19
+Q: Trang tài liệu: “Nồi 1,2 lít, 600 W theo nhãn, dây 70 cm. Góc 1: nấu ba bữa. Góc 2: rửa trong 30 giây. Không được nói: tiết kiệm điện nhất, an toàn tuyệt đối. Khách hỏi khó: nhắn shop, trả lời trong 2 giờ.”
+L: Tài liệu toàn lời khen => dữ kiện và điểm yếu cần nói trước. // Không cập nhật khi đổi mẫu => ghi ngày và gửi lại bản mới.
+B: Hỏi người dùng tài liệu: “Chỗ nào làm bạn không dám nói?”. Bổ sung dữ kiện đúng chỗ đó.
+S: 1|Có, bắt đọc giống nhau thì hình ảnh của shop mới đồng bộ và chuyên nghiệp
+## 20
+Q: 8 mẫu × 185.000 = 1.480.000đ. Người 3: nhận ngày 6, hẹn 20, đăng 18, 4 đơn. Người 5: chưa đăng, đã nhắc một lần. Chi phí mẫu trên mỗi đơn mang về: 1.480.000 ÷ 11 đơn = khoảng 134.500đ.
+L: Gửi cho bất kỳ ai xin => trả lời ba câu: hợp khách, có dùng thật, hạn đăng. // Không ghi chi phí => mẫu cũng là tiền quảng cáo.
+B: Sau mỗi đợt, chỉ mời lại người giữ hẹn và nói đúng, kể cả khi họ mang về ít đơn.
+S: 1|Đăng bài nêu tên người đó để cảnh báo cho những shop khác biết
+## 21
+Q: Video 3: giữ 3 giây 68%, xem hết 41%, bấm sản phẩm 0,3%. Yếu ở lời mời. Sửa câu chuyển, giữ nguyên phần đầu, bấm lên 1,1%. Video 7 mới 90 lượt xem: chưa kết luận.
+L: Thấy ít đơn là quay lại toàn bộ => tìm bước rơi trước. // So với kênh khác => so với trung bình 10 video của mình.
+B: Tạo bảng năm cột và điền mỗi tối Chủ nhật. Một tháng sau bạn sẽ thấy phần nào mình hay yếu.
+S: 1|Ba giây đầu của video, vì đây là phần quan trọng nhất mọi video
+## 22
+Q: V1: “Vì sao nồi to nấu mì dở?” V2: “Đo suất ăn bằng tô nhà bạn.” V3: “Ba lỗi làm cháy đáy.” V4: “Rửa trong 30 giây.” V5: “Khi nào nên mua, khi nào khỏi.” Chỉ V5 nhắc giỏ hàng.
+L: Video 1 đã nói thông số => bắt đầu từ chuyện người mới gặp mỗi ngày. // Đặt “phần 1/5” rồi không có phần 2 => quay trước ba video.
+B: Xem video nào có nhiều người lưu nhất. Đó là điều người mới cần, hãy đưa lên làm video ghim.
+S: 1|Vì nền tảng cấm nhắc tới giỏ hàng trong những video đầu của chuỗi
+## 23
+Q: Bàn 1,2 m: nồi ở giữa, tô và lon nước bên trái để so cỡ, bảng giá phía sau bên phải, nước uống ngoài khung. Máy ngang ngực. Đổi món: người phụ đưa từ dưới lên, 4 giây.
+L: Đèn hắt lên bảng giá làm trắng xóa => đặt bảng hơi nghiêng. // Dây điện vắt ngang chỗ tay làm => dán dây xuống bàn, tránh nước.
+B: Chụp ảnh bàn sau khi sắp xong. Buổi sau dựng lại theo ảnh chỉ mất vài phút.
+S: 1|Shop có rất nhiều hàng nên người xem sẽ thấy yên tâm và thích thú
+## 24
+Q: Tặng muỗng gỗ 6.000đ cho 30 đơn đầu trong buổi, đã đặt đúng 30 suất trên hệ thống. 10 đơn tốn 60.000, 30 đơn 180.000. Hết suất thì nói: “Muỗng hết rồi, giá nồi vẫn như thường ngày.”
+L: Quên trừ chi phí quà vào lãi => tính trước cho 10 và 50 đơn. // Hết giờ lại kéo dài => dừng đúng lúc đã nói.
+B: Ghi lại cách kiểm tra khách nào được quà để người gói hàng không bỏ sót.
+S: 1|Vẫn nói được, vì buổi live nào cũng cần tạo cảm giác khẩn trương
+## 25
+Q: Đoạn 14:20–14:48: “Nấu cơm bị khê thì làm sao”. Thêm chữ dẫn: “Có bạn hỏi nấu cơm”. Cắt câu chào tên khách ở 14:31. Bỏ đoạn 32:10 vì nói giá đã hết. Năm đoạn dùng được cho cả tuần.
+L: Cắt giữa câu làm người xem không hiểu => thêm một dòng chữ nêu câu hỏi. // Giữ khoảng im lúc tìm hàng => cắt sạch khoảng lặng.
+B: Trong lúc live, nhờ người phụ ghi giờ mỗi khi có câu hỏi hay. Đỡ phải xem lại cả tiếng.
+S: 1|Đăng nguyên đoạn đó, vì người xem sẽ tự hiểu là giá của buổi live
+## 26
+Q: Từ khóa dán cạnh máy: 6 phút, một người, dây 70, rửa nhanh, đổi 7 ngày. Câu mở dễ nói: “Hôm nay mình nấu thử ba thứ trong một nồi.” Nghỉ giọng: để nồi sôi, quay cận 30 giây có tiếng nước.
+L: Uống nước đá ngay trước giờ phát => uống nước ấm, từng ngụm. // Cố nói liên tục => sắp sẵn đoạn cho hình nói thay.
+B: Phát thử 5 phút ở chế độ riêng tư. Phần lớn sự hồi hộp hết sau vài phút đầu.
+S: 2|Đọc lại thật to toàn bộ phần giới thiệu từ đầu để lấy lại bình tĩnh
+## 27
+Q: 62 phút, cao nhất 48 người ở phút 21 lúc rửa nồi, giảm ở phút 35 lúc nói về shop. 5 đơn, tức 4,8 đơn mỗi giờ. Giữ: rửa nồi. Bỏ: giới thiệu shop dài. Thử: mở đầu bằng rửa nồi.
+L: Chỉ nhớ cảm giác “hôm nay vắng” => chép số trước khi nghỉ. // Đổi năm thứ cho buổi sau => đổi một thứ.
+B: Nhắn cảm ơn người phụ và hỏi họ một câu: “Đoạn nào chị thấy mọi người im?”.
+S: 1|Đúng, nên bỏ hẳn nội dung đó và quay về kịch bản của buổi trước
+## 28
+Q: “Shop mở được 9 ngày, chưa có đánh giá nào. Đây là kho, đây là mình. Hàng lỗi mình đổi trong 7 ngày, phí mình chịu. Bạn mua đầu tiên giúp mình một câu: có điểm nào chưa ưng?” 20 giây.
+L: Mua đánh giá cho có => có thể mất gian hàng, và khách nhận ra. // Giấu chuyện mới mở => nói thẳng rồi đưa chính sách rõ.
+B: Chụp quy trình gói từng đơn đầu tiên. Mười ảnh thật có giá trị hơn mười lời khen.
+S: 2|Được, miễn là họ có đặt mua thật, còn dùng hay chưa thì không quan trọng
+## 29
+Q: “Nồi điện mini 1,2L nấu mì” (25 ký tự). 20 ký tự đầu: “Nồi điện mini 1,2L n”, vẫn hiểu. Bản hai cỡ: “Nồi mini 1,2L 1 người”, “Nồi mini 2L 3 người”. Không còn nhầm cỡ.
+L: Tên bắt đầu bằng mã hàng => đưa loại hàng lên đầu. // Hai phiên bản khác nhau ở chữ cuối => đặt điểm khác trong 20 ký tự đầu.
+B: Chụp màn hình giỏ hàng trên điện thoại nhỏ, nhờ người khác chỉ đúng món bạn gọi tên.
+S: 2|Một lời khen thật hấp dẫn để người xem chú ý tới món hàng
+## 30
+Q: Tin 1: “Shop nhận tin rồi ạ, em xem video đóng gói và trả lời trước 15 giờ.” Tin 2: “Đúng là thiếu nắp. Em gửi bù hôm nay, hoặc chị tạo yêu cầu trả hàng trên sàn, em duyệt ngay.” Tin 3: “Nắp đã giao ạ.”
+L: Hẹn mà không quay lại => đặt nhắc giờ ngay khi hứa. // Đòi khách quay lại từ lúc mở hộp khi lỗi đã rõ => dùng video đóng gói của mình để đối chiếu.
+B: Ghi mã đơn và lỗi vào sổ. Cùng một lỗi lần thứ ba thì sửa bước đóng gói.
+S: 1|Chuyển khoản riêng cho khách để giải quyết nhanh và tránh đánh giá xấu
+## 31
+Q: “‘An toàn tuyệt đối’ | rủi ro: khẳng định không có căn cứ | mục 3 phần đã dán | đổi: ‘tự ngắt khi cạn nước, theo hướng dẫn của hãng’.” “Nhạc nền: chưa đủ dữ kiện, cần tra thêm mục âm thanh.”
+L: Hỏi AI “quy định mới nhất là gì” => tự mở trang chính thức rồi dán vào. // Bị nhắc mà không ghi lại => lập sổ: ngày, video, lý do, cách sửa.
+B: Hẹn mỗi tháng một lần xem lại trang quy định, vì nền tảng cập nhật thường xuyên.
+S: 1|Đăng lại y nguyên video đó vào giờ khác, có thể lần này sẽ được duyệt
+## 32
+Q: Thứ Ba: video “Nồi này nấu cơm có khê không? Tối thứ Năm mình nấu trực tiếp.” Thứ Tư: đáy nồi bị khê lần trước. Thứ Năm, phút 2: nấu thật. Thứ Sáu, thứ Bảy: hai đoạn cắt. Người vào live gõ KHÊ là đến từ video.
+L: Hẹn mập mờ “có bất ngờ lớn” => hẹn trả lời đúng một câu hỏi. // Tới phút 50 mới trả lời => trả lời trong 5 phút đầu, nhắc lại ở mỗi vòng.
+B: Ghim câu hỏi chủ đề trong buổi live để người vào sau biết đang chờ điều gì.
+S: 1|Họ sẽ cố xem tới cuối để chờ, nhờ vậy buổi live giữ được nhiều người hơn
+## 33
+Q: Còn 5 tuần, gói tối đa 40 đơn mỗi ngày, giao kịp tới ngày 22: tối đa 40 × 18 ngày = 720 đơn. Kho có 500, cần nhập thêm 220 trước ngày 5. Thông báo: “Đơn sau 16 giờ ngày 22 giao sau lễ.”
+L: Bắt đầu quay khi mùa đã tới => quay trước ít nhất hai tuần. // Chỉ lo có đơn, quên sức gói => tính giới hạn mỗi ngày trước.
+B: Sau mùa, ghi số bán từng tuần và ngày hết hàng. Năm sau bạn không phải đoán nữa.
+S: 1|Cứ nhận hết đơn rồi tính, vì cả năm chỉ có một mùa cao điểm
+## 34
+Q: Cấu trúc: mở bằng kết quả hỏng, quay ngược lại nguyên nhân, sửa từng bước, cho xem kết quả đúng. Ý của shop: “Nồi cháy đen, vì sao?”, chuyện thật hôm thứ Bảy. Còn quá giống: câu kết, đã đổi.
+L: Lấy y câu mở nổi tiếng của họ => giữ ý “mở bằng lỗi”, tự viết câu mới. // Chỉ học một video => xem ba video của ba người để thấy nguyên tắc chung.
+B: Đặt hai video cạnh nhau. Người lạ nói “hai cái này giống nhau” thì đổi tiếp.
+S: 1|Mở đầu video bằng một câu hỏi mà người xem trong ngành này rất hay thắc mắc
+## 35
+Q: Nồi: 62 đơn, lãi 61.000, hoàn 3%. Đèn: 80 đơn, lãi 18.000, hoàn 14%. Chủ lực: nồi, 12 video. Hỗ trợ: muỗng, tô, mỗi món 4 video. Ẩn đèn tới khi sửa xong mô tả gây nhầm công suất.
+L: Chọn theo số đơn => nhân số đơn với lãi, trừ hàng hoàn. // Tháng nào cũng đổi chủ lực => giữ ít nhất 30 ngày để có số liệu.
+B: Đưa món chủ lực lên đầu giỏ hàng và vào video ghim trong suốt 30 ngày đó.
+S: 1|Có, vì món bán chạy nhất thì nên được đẩy mạnh thêm nữa
+## 36
+Q: Chọn ý 20 phút, viết 50, quay 100, dựng 125, soát 15, đăng và trả lời 90: tổng 6 giờ 40 phút. Chỉ có 6 giờ, vậy giảm còn 4 video. Tuần bận: 2 video một góc máy cùng 1 video dự phòng.
+L: Tính giờ theo lúc suôn sẻ => đo hai tuần thật rồi mới lên quy trình. // Dùng video dự phòng xong không quay bù => bù vào tuần sau.
+B: Tìm khâu tốn giờ nhất và chỉ cải tiến khâu đó trong tháng này.
+S: 1|Thức đêm vài hôm để vẫn làm đủ 5 video như kế hoạch ban đầu
+## 37
+Q: 15 người trả lời: giống video 9, khác màu 4, tưởng to hơn 2. Sửa: quay lại màu dưới ánh sáng ban ngày, thêm cảnh đặt cạnh lon nước. Tin hỏi: “Nồi chị nhận có giống video không ạ? Khác chỗ nào chị nói giúp em.”
+L: Hỏi “chị hài lòng không?” => hỏi có giống video không. // Hỏi qua số riêng của khách => dùng nhắn tin trong sàn.
+B: Ghi chú vào video cũ hoặc bình luận ghim: “Màu ngoài đời đậm hơn trong video một chút.”
+S: 1|Hướng dẫn khách chỉnh lại màu sắc và độ sáng của màn hình điện thoại
+## 38
+Q: Lời người bán: “Nấu siêu nhanh, bền trọn đời, tiết kiệm 50% điện.” Xác nhận được: nhanh (6 phút). Chỉ là lời người bán: tiết kiệm điện. Không nên nói: trọn đời. Lời mới: “10 ngày mình nấu 14 lần, chưa thử hầm xương.”
+L: Đọc y lời người bán gửi => chỉ giữ câu bạn đã tự kiểm tra. // Trả lời thay về bảo hành => dẫn tới trang chính sách của người bán.
+B: Lập mục “chưa thử” trong ghi chú từng món. Nói ra điều chưa thử làm phần còn lại đáng tin hơn.
+S: 1|“Yên tâm nha, món này được người bán bảo hành trọn đời, có lỗi gì họ cũng đổi mới cho bạn”
+## 39
+Q: Tuần 1: làm video theo câu “hầm xương được không”. Tuần 2: hỏi “quay món gì tiếp?”. Tuần 3: báo kết quả bình chọn. Tuần 4: cảm ơn ba người hỏi nhiều nhất trong video. Bình luận có câu hỏi tăng từ 12 lên 21.
+L: Chỉ trả lời người khen => trả lời câu hỏi khó trước. // Kéo ai cũng vào nhắn tin riêng => trả lời công khai để nhiều người cùng biết.
+B: Giữ danh sách 10 người hay bình luận và chủ đề họ thích, chỉ ghi tên hiển thị công khai.
+S: 1|Tặng quà cho người theo dõi mỗi ngày để họ luôn nhớ tới kênh
+## 40
+Q: “20 video, 4 live, trả lời 100% câu hỏi. Ngày 1: sửa hồ sơ, chọn 20 ý. Ngày 2: quay 4 video. Ngày 3: dựng 2, đăng 1. Đổi hướng nếu sau 12 video không ai hỏi câu nào.”
+L: Đặt mục tiêu số người theo dõi => đặt số việc bạn tự làm được. // Không có điều kiện đổi hướng => ghi trước khi bắt đầu.
+B: Ngày 30 viết ba câu khách hỏi nhiều nhất. Đó là tài sản lớn nhất của tháng đầu.
+S: 1|Có ít nhất một video đạt triệu lượt xem ngay trong tháng đầu tiên

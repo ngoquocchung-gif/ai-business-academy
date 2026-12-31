@@ -1,6 +1,6 @@
 {
  "id": "tk27",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 27,
  "title": "Tổng kết buổi live trong 15 phút",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chép số liệu ngay sau buổi.",
     "Ghi ba khoảnh khắc có phản ứng.",
-    "Chọn một thay đổi cho buổi sau."
+    "Chọn một thay đổi cho buổi sau.",
+    "Nhắn cảm ơn người phụ và hỏi họ một câu: “Đoạn nào chị thấy mọi người im?”."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Phân tích buổi live {san_pham}: thời lượng [SỐ], người xem theo từng mốc [DÁN], bình luận [SỐ], bấm sản phẩm [SỐ], đơn [SỐ], ghi chú [DÁN]. Tìm mốc tăng, mốc giảm và việc đang diễn ra lúc đó. Tính đơn trên giờ phát. Chọn 1 điều giữ, 1 điều bỏ, 1 điều thử. Không kết luận chắc từ một buổi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "62 phút, cao nhất 48 người ở phút 21 lúc rửa nồi, giảm ở phút 35 lúc nói về shop. 5 đơn, tức 4,8 đơn mỗi giờ. Giữ: rửa nồi. Bỏ: giới thiệu shop dài. Thử: mở đầu bằng rửa nồi.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chỉ nhớ cảm giác “hôm nay vắng”. Cách sửa: chép số trước khi nghỉ.",
+    "Đổi năm thứ cho buổi sau. Cách sửa: đổi một thứ."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Nhiều yếu tố cùng thay đổi."
     },
     {
-     "text": "Đúng, bỏ nội dung đó",
+     "text": "Đúng, nên bỏ hẳn nội dung đó và quay về kịch bản của buổi trước",
      "ok": false,
      "why": "Quá vội."
     },

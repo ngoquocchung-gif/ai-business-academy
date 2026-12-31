@@ -1,6 +1,6 @@
 {
  "id": "td36",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 36,
  "title": "Chuẩn bị số liệu làm việc với kế toán",
@@ -23,7 +23,8 @@
    "bullets": [
     "Hỏi kế toán cần gì và khi nào.",
     "Đặt thư mục theo tháng.",
-    "Ghi chú khoản chưa rõ."
+    "Ghi chú khoản chưa rõ.",
+    "Ghi câu trả lời của kế toán kèm ngày. Quy định có thể đổi nên năm sau hỏi lại."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập danh sách tài liệu shop bán {san_pham} cần chuẩn bị hằng tháng để trao đổi với kế toán hoặc cơ quan thuế. Gồm loại giấy tờ, lấy ở đâu, tên tệp mẫu, người phụ trách, hạn nội bộ. Soạn 8 câu hỏi cần hỏi về nghĩa vụ của tôi. Không khẳng định mức thuế hay hạn nộp, vì quy định có thể đã đổi; ghi nơi tra chính thức.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Danh sách tháng: hóa đơn nhập (nhà cung cấp, trước ngày 3), sao kê (ngân hàng, ngày 2), báo cáo sàn (tải ngày 5), phiếu chi. Tệp: “2026-02_hoa-don-nhap_01”. Khoản chưa rõ: 450.000đ ngày 17, không có giấy.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Gom giấy tờ lúc sắp hết hạn. Cách sửa: mỗi tuần 10 phút bỏ vào thư mục tháng.",
+    "Hỏi AI mức thuế rồi tự nộp. Cách sửa: hỏi kế toán hoặc cơ quan thuế."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Sai có thể bị phạt."
     },
     {
-     "text": "Hỏi AI lần nữa",
+     "text": "Hỏi lại AI thêm một lần nữa, nếu vẫn trả lời giống vậy thì dùng",
      "ok": false,
      "why": "Không phải nguồn chính thức."
     }

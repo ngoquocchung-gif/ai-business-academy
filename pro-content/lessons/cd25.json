@@ -1,6 +1,6 @@
 {
  "id": "cd25",
- "version": 1,
+ "version": 2,
  "courseId": "chot_don",
  "order": 25,
  "title": "Hỏi góp ý để cải thiện dịch vụ",
@@ -23,7 +23,8 @@
    "bullets": [
     "Hỏi về một bước cụ thể.",
     "Chỉ một câu mỗi lần.",
-    "Báo lại điều đã sửa."
+    "Báo lại điều đã sửa.",
+    "Dán góp ý đã sửa lên chỗ làm việc kèm ngày. Cả nhóm sẽ thấy hỏi khách là có ích."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Bước nào làm chị mất công nhất?” “Ổn em.” “Dạ, lúc lắp quạt chị có phải xem lại tờ giấy lần nào không?” “Có, chỗ chân đế.” Hai tuần sau: “Shop vẽ lại hình chân đế theo góp ý của chị rồi ạ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Gửi bảng 15 câu. Cách sửa: một câu mỗi lần.",
+    "Nghe góp ý rồi biện minh. Cách sửa: cảm ơn, ghi lại, hỏi thêm một câu."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Câu hỏi nào cho góp ý cụ thể?",
    "options": [
     {
-     "text": "“Shop phục vụ tốt không ạ?”",
+     "text": "“Chị thấy shop phục vụ có tốt và nhiệt tình không ạ?”",
      "ok": false,
      "why": "Hầu hết sẽ trả lời “tốt”."
     },

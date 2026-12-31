@@ -1,6 +1,6 @@
 {
  "id": "vp16",
- "version": 1,
+ "version": 2,
  "courseId": "viet_prompt",
  "order": 16,
  "title": "Ra lệnh cho AI viết như người Việt nói",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đọc to, gạch câu bạn không bao giờ nói ngoài đời.",
     "Thay danh từ trừu tượng bằng hành động.",
-    "Đưa AI ba câu bạn thật sự nói với khách."
+    "Đưa AI ba câu bạn thật sự nói với khách.",
+    "Đọc cho một người nhà nghe. Hỏi “câu nào nghe như quảng cáo?” rồi sửa đúng câu đó."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Gốc: “Không chỉ thời trang mà còn mang đến trải nghiệm thoải mái.” Mới: “Ngồi máy cả buổi, đứng lên quần không hằn nếp.” Cụm đã thay: trải nghiệm, không chỉ mà còn, thời thượng, nâng tầm, hoàn hảo.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Nhồi tiếng lóng cho “tự nhiên”. Cách sửa: dùng lời bạn nói với khách thật, không dùng lời người khác.",
+    "Câu quá cụt như điện tín. Cách sửa: xen một câu dài vừa."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Câu nào tự nhiên nhất?",
    "options": [
     {
-     "text": "“Mang đến trải nghiệm thoải mái vượt trội”",
+     "text": "“Mang đến trải nghiệm thoải mái vượt trội cho người mặc”",
      "ok": false,
      "why": "Nghe như bản dịch, không hình dung được."
     },

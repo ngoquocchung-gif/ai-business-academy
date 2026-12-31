@@ -29,6 +29,9 @@ class CoreTest {
             assertEquals(m.id, m.sha256, java.security.MessageDigest.getInstance("SHA-256").digest(text.toByteArray()).joinToString("") { "%02x".format(it) })
             val l = json.decodeFromString(Lesson.serializer(), text)
             assertEquals(m.id, l.id)
+            assertEquals(l.id, listOf("intro", "guide", "prompt", "sample", "choice", "result", "checklist"), l.steps.map { it.type })
+            assertTrue(l.id, l.steps[1].bullets.size >= 4 && l.steps[3].example.length > 60 && l.steps[3].bullets.isNotEmpty())
+            val o = l.steps[4].options; assertTrue("${l.id}: đáp án đúng dễ đoán", o.count { it.ok } == 1 && !o.maxBy { it.text.length }.ok)
             for (i in industries) for (s in l.steps) assertFalse("${l.id} ${i.id}", PromptEngine.fill(s.template + s.body, PromptEngine.vars(Profile(industry = i.id), i)).contains(Regex("\\{\\w+\\}")))
         }
         val all = json.decodeFromString(PromptPack.serializer(), File(pro, "prompts.json").readText()).prompts

@@ -1,6 +1,6 @@
 {
  "id": "sp13",
- "version": 1,
+ "version": 2,
  "courseId": "san_pham",
  "order": 13,
  "title": "Kiểm hàng khi nhận và ghi nhận lỗi",
@@ -23,7 +23,8 @@
    "bullets": [
     "Quay lúc mở kiện hàng.",
     "Đếm số lượng, kiểm mẫu theo tỷ lệ đã định.",
-    "Báo lỗi trong thời hạn đã thỏa thuận."
+    "Báo lỗi trong thời hạn đã thỏa thuận.",
+    "Ghi tỷ lệ lỗi từng lô vào một bảng. Ba lô liên tiếp tăng thì phải nói chuyện với nhà cung cấp."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Lô 12, nhận 100, đếm 100. Kiểm 15 cái: 2 lệch màu (nhẹ), 1 nứt nắp (nặng). Kết luận: kiểm hết phần nắp.” Tin gửi: “Em kiểm 100 cái, nứt nắp 6, ảnh kèm theo. Nhờ anh đổi trước thứ Sáu ạ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chỉ kiểm lớp trên cùng của thùng. Cách sửa: lấy ngẫu nhiên ở đáy, giữa, trên.",
+    "Quay mở kiện nhưng không thấy mã vận đơn. Cách sửa: quay mã trước rồi mới cắt băng."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Phát hiện lỗi sau khi đã gửi cho khách. Làm gì trước?",
    "options": [
     {
-     "text": "Chờ khách phàn nàn",
+     "text": "Chờ xem có ai phàn nàn không, vì có thể khách không để ý tới lỗi",
      "ok": false,
      "why": "Lúc đó họ đã bực."
     },

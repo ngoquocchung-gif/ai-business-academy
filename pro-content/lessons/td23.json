@@ -1,6 +1,6 @@
 {
  "id": "td23",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 23,
  "title": "Quản lý mật khẩu và quyền truy cập",
@@ -23,7 +23,8 @@
    "bullets": [
     "Lập danh sách tài khoản và người có quyền.",
     "Dùng trình quản lý mật khẩu, bật hai lớp.",
-    "Rà lại khi có người nghỉ."
+    "Rà lại khi có người nghỉ.",
+    "Rà bảng quyền mỗi quý cùng lời nhắc trên lịch. Quyền thừa luôn tích lại theo thời gian."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập bảng quyền truy cập cho shop có các vai trò [LIỆT KÊ] và công cụ [LIỆT KÊ]. Mỗi ô ghi: không, xem, sửa, quản trị, kèm lý do. Áp dụng nguyên tắc quyền tối thiểu. Viết quy trình khi có người mới, đổi việc, nghỉ việc, mất điện thoại. Lịch rà mỗi quý. Không yêu cầu hay ghi mật khẩu nào vào bảng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Người gói: bảng đơn “xem”, kho “sửa”, tiền “không”. Người trả lời tin: trang bán “trả lời tin”, không “quản trị”. Đã gỡ: tài khoản thợ chụp ảnh cũ. Khi nghỉ việc: gỡ quyền trong ngày, đổi mật khẩu chung.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đưa mật khẩu chủ cho tiện. Cách sửa: tạo quyền riêng cho từng người.",
+    "Gửi mật khẩu qua tin nhắn. Cách sửa: dùng chức năng chia sẻ của trình quản lý mật khẩu."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Dùng trình quản lý mật khẩu."
     },
     {
-     "text": "Tiện nên giữ",
+     "text": "Vẫn nên giữ như vậy cho tiện, vì shop chỉ có vài người quen",
      "ok": false,
      "why": "Rủi ro rất lớn."
     }

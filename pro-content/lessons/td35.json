@@ -1,6 +1,6 @@
 {
  "id": "td35",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 35,
  "title": "Phân tích nguyên nhân gốc của lỗi lặp lại",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tả lỗi bằng dữ kiện.",
     "Hỏi vì sao tới khi gặp điều sửa được.",
-    "Thay đổi quy trình, đo lại."
+    "Thay đổi quy trình, đo lại.",
+    "Chọn cách sửa làm lỗi khó xảy ra trước, rồi mới tới cách nhắc nhở. Nhắc nhở mất tác dụng rất nhanh."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lỗi lặp lại: [TẢ, SỐ LẦN, THỜI ĐIỂM]. Dẫn tôi hỏi “vì sao” từng bước, mỗi lần một câu, yêu cầu bằng chứng. Phân biệt nguyên nhân đã xác nhận và phỏng đoán. Không dừng ở “do người bất cẩn”. Khi tìm được, đề xuất 3 cách sửa: làm lỗi không thể xảy ra, phát hiện sớm, giảm hậu quả. Kèm cách đo trong 14 ngày.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Gửi nhầm 5 lần. Vì sao? Lấy sai hộp. Vì sao? Hai hộp giống nhau. Vì sao để cạnh? Kệ xếp theo ngày nhập. Bằng chứng: 5/5 lần là cặp đó. Sửa: tách kệ, nhãn khác màu. 14 ngày sau: 0 lần.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dừng ở “do vội”. Cách sửa: hỏi vì sao lúc vội thì sai được.",
+    "Đoán rồi tin luôn. Cách sửa: mỗi câu trả lời phải có bằng chứng."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Người khác cũng sẽ mắc."
     },
     {
-     "text": "Đúng, đổi người là xong",
+     "text": "Đúng rồi, chỉ cần thay người khác vào vị trí đó là lỗi sẽ hết",
      "ok": false,
      "why": "Lỗi vẫn còn đó."
     }

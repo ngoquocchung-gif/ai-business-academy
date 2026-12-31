@@ -29,7 +29,7 @@ L: Vùng trống có vân gỗ đậm làm chữ khó đọc => yêu cầu nền
 B: Làm một ảnh rồi thử đặt câu chữ dài nhất bạn hay dùng. Vừa thì lưu làm khung chuẩn.
 S: 1|Vì ảnh có chữ thường bị các nền tảng cấm hoặc giảm lượt hiển thị
 ## 7
-Q: “Khỏi lo rỉ nước” (chữ lớn, trên trái), “Nắp vặn hai lớp ron” (nhỏ hơn), “159.000đ” (góc dưới). 11 chữ. Người thử đọc hết trong 2 giây. Lỗi đã sửa: dòng quá sát làm mất dấu của chữ “Khỏi”.
+Q: “Khỏi lo rỉ nước” (chữ lớn, trên trái), “Nắp vặn hai lớp ron” (nhỏ hơn), “159.000đ” (góc dưới). 10 chữ. Người thử đọc hết trong 2 giây. Lỗi đã sửa: dòng quá sát làm mất dấu của chữ “Khỏi”.
 L: Kiểu chữ không có đủ dấu tiếng Việt => gõ thử “Ưu đãi dễ hiểu” trước khi chọn. // Chữ trắng trên nền sáng => thêm mảng màu đậm phía sau.
 B: Bản miễn phí của công cụ thiết kế là đủ. Lưu mẫu lại, lần sau chỉ thay chữ và ảnh.
 S: 2|Thêm một lớp nền mờ phía sau để cả 40 chữ đó đều dễ đọc hơn
@@ -144,7 +144,7 @@ L: Lấy ảnh có sẵn trên mạng người mẫu cười => chụp việc th
 B: Xin phép khách trước khi chụp trong nhà họ, gửi ảnh cho họ xem trước khi đăng.
 S: 1|Cứ đăng bình thường, vì chữ trên màn hình khá nhỏ, khó đọc được
 ## 30
-Q: Ngắn: “Rổ tre tròn đường kính 28 cm, quai mây, đựng năm quả cam trên bàn gỗ. Giá 95.000đ.” (89 ký tự). Bật trình đọc màn hình nghe thử: hiểu được cỡ, hình dáng và giá.
+Q: Ngắn: “Rổ tre tròn đường kính 28 cm, quai mây, đựng năm quả cam trên bàn gỗ. Giá 95.000đ.” (82 ký tự). Bật trình đọc màn hình nghe thử: hiểu được cỡ, hình dáng và giá.
 L: Để trống hoặc để tên tệp IMG_2034 => viết ít nhất vật chính và cỡ. // Chép cả bài quảng cáo vào => chỉ tả điều thấy trong ảnh.
 B: Nhắm mắt nghe người khác đọc mô tả rồi vẽ lại. Vẽ gần giống là mô tả đã tốt.
 S: 1|“Hình ảnh một chiếc túi rất đẹp, sang trọng và chất lượng”

@@ -1,6 +1,6 @@
 {
  "id": "cd15",
- "version": 1,
+ "version": 2,
  "courseId": "chot_don",
  "order": 15,
  "title": "Ghi thông tin khách vừa đủ",
@@ -23,7 +23,8 @@
    "bullets": [
     "Liệt kê điều thật sự dùng tới.",
     "Bỏ thông tin nhạy cảm.",
-    "Đặt hạn xóa."
+    "Đặt hạn xóa.",
+    "Mỗi tháng xóa khách quá hạn lưu. Sổ gọn thì tìm nhanh, mà rủi ro lộ dữ liệu cũng ít hơn."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Thiết kế sổ khách hàng tối giản cho shop bán {san_pham}. Đề xuất tối đa 8 cột, mỗi cột ghi mục đích, ai được xem, giữ bao lâu. Chỉ ra thông tin không nên lưu. Viết câu xin phép lưu thông tin dưới 30 chữ và cách xử lý khi khách muốn xóa. Nhắc tôi xem quy định bảo vệ dữ liệu cá nhân hiện hành.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Tám cột: tên gọi, kênh liên hệ, món đã mua, ngày, nhu cầu (“cần êm”), hẹn việc gì, đồng ý nhận tin, ngày xóa. Câu xin phép: “Em lưu nhu cầu của chị để tư vấn nhanh hơn lần sau, chị đồng ý không ạ?”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Ghi nhận xét “khó tính”. Cách sửa: ghi điều cần làm: “thích xem video trước”.",
+    "Ai cũng mở được sổ. Cách sửa: đặt mật khẩu, chỉ người bán xem."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Đây là thông tin nhạy cảm."
     },
     {
-     "text": "Có, để hỏi thăm",
+     "text": "Có, ghi lại để lần sau hỏi thăm sức khỏe cho khách thấy được quan tâm",
      "ok": false,
      "why": "Có thể làm khách khó chịu."
     },

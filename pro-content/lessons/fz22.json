@@ -1,6 +1,6 @@
 {
  "id": "fz22",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 22,
  "title": "Chuyển khách từ Facebook sang Zalo hợp lý",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chỉ mời khi Zalo giúp khách tiện hơn.",
     "Cho họ quyền ở lại.",
-    "Mang theo thông tin đã trao đổi."
+    "Mang theo thông tin đã trao đổi.",
+    "Ghi lý do khách chọn ở lại. Nhiều người ở lại thì phục vụ tốt ngay trên kênh đó."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết 5 câu mời khách hỏi {san_pham} chuyển từ Facebook sang Zalo, mỗi câu nêu một lợi ích thật: gửi ảnh nét, nhận báo hàng, gọi tư vấn, lưu bảo hành, gửi vị trí. Luôn cho lựa chọn ở lại. Kèm tin đầu tiên trên Zalo tóm tắt điều đã trao đổi để khách không phải kể lại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Ảnh ở đây hay bị mờ. Mình tiện thì qua Zalo em gửi ảnh nét, không thì em gửi tiếp ở đây cũng được ạ.” Tin đầu trên Zalo: “Em là shop giày. Chị đang xem size 37 màu kem, cần trước thứ Sáu.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Bắt để lại số mới báo giá. Cách sửa: báo giá ngay, mời đổi kênh sau.",
+    "Sang Zalo hỏi lại từ đầu. Cách sửa: chép tóm tắt mang theo."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Tóm tắt nên ngắn."
     },
     {
-     "text": "Vì Zalo bắt buộc",
+     "text": "Vì Zalo yêu cầu phải có nội dung tóm tắt ở tin nhắn đầu tiên",
      "ok": false,
      "why": "Không có quy định đó."
     },

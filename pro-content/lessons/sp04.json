@@ -1,6 +1,6 @@
 {
  "id": "sp04",
- "version": 1,
+ "version": 2,
  "courseId": "san_pham",
  "order": 4,
  "title": "Đặt giá bán theo giá trị và chi phí",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tính giá sàn từ chi phí.",
     "Ghi giá món thay thế khách đang dùng.",
-    "Chọn mức giữa và chuẩn bị lời giải thích."
+    "Chọn mức giữa và chuẩn bị lời giải thích.",
+    "Đọc to câu giải thích giá. Nếu bạn ngại nói, có thể giá trị thêm chưa đủ rõ."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Giá sàn: vốn 53.000 + phí 14.000 + lãi tối thiểu 20.000 = 87.000đ. Ba mức: 89.000 (vào nhanh), 109.000 (kèm hướng dẫn chọn), 129.000 (kèm đổi 15 ngày). Shop chọn 109.000đ.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Phí sàn tính theo phần trăm nhưng cộng như số cố định. Cách sửa: tính lại phí ở từng mức giá.",
+    "Đặt thấp để hút khách rồi khó tăng. Cách sửa: bắt đầu ở mức sống được."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Có nên ghi giá gốc cao rồi gạch đi nếu chưa từng bán giá đó?",
    "options": [
     {
-     "text": "Có, ai cũng làm",
+     "text": "Có thể ghi, vì hầu hết shop khác trên mạng đều đang làm như vậy",
      "ok": false,
      "why": "Người khác làm không khiến nó đúng."
     },

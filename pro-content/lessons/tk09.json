@@ -1,6 +1,6 @@
 {
  "id": "tk09",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 9,
  "title": "Viết kịch bản livestream 60 phút",
@@ -23,7 +23,8 @@
    "bullets": [
     "Viết vòng 15 phút.",
     "Đổi ví dụ ở mỗi vòng.",
-    "Chuẩn bị 10 câu hỏi để hỏi người xem."
+    "Chuẩn bị 10 câu hỏi để hỏi người xem.",
+    "Dán đồng hồ đếm vòng cạnh máy. Người mới live hay sa đà vào một câu chuyện quá 10 phút."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết kịch bản livestream 60 phút gồm 4 vòng cho {san_pham}, giá {gia}. Mỗi vòng có mở lại cho người mới, cho xem hàng, hỏi đáp, nhắc cách mua, một nội dung có ích khác nhau. Viết lời gợi ý dạng gạch đầu dòng, không viết nguyên văn. Kèm 10 câu hỏi tương tác, 5 câu nói khi vắng người, xử lý khi báo sai giá.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Vòng 1 nấu mì, vòng 2 luộc trứng, vòng 3 nấu cháo, vòng 4 rửa nồi. Vòng nào cũng nhắc: giá, dây 70 cm, cách đặt. Báo sai giá thì nói ngay: “Mình nhầm, đúng là 259.000, bạn nào vừa đặt mình nhắn lại.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Viết nguyên văn 60 phút rồi đọc. Cách sửa: chỉ gạch đầu dòng.",
+    "Vòng sau lặp y vòng trước. Cách sửa: giữ khung, đổi ví dụ."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Vòng ngắn giúp họ bắt kịp."
     },
     {
-     "text": "Để kéo dài thời gian",
+     "text": "Để kéo dài thời gian phát cho đủ 60 phút như kế hoạch đã đặt",
      "ok": false,
      "why": "Mục đích là cho người mới."
     },

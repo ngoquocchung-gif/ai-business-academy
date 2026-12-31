@@ -1,6 +1,6 @@
 {
  "id": "sp22",
- "version": 1,
+ "version": 2,
  "courseId": "san_pham",
  "order": 22,
  "title": "Chụp ảnh và mô tả lỗi của hàng giảm giá",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chụp toàn cảnh và cận cảnh lỗi dưới ánh sáng thật.",
     "Ghi lỗi có ảnh hưởng khi dùng không.",
-    "Ghi chính sách đổi trả riêng."
+    "Ghi chính sách đổi trả riêng.",
+    "Lưu tin nhắn khách xác nhận đã biết lỗi. Kèm một tờ ghi lỗi trong hộp để người nhà mở hàng cũng hiểu."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Bàn này xước 4 cm ở mặt trái, ảnh số 2 đặt cạnh đồng xu. Dùng bình thường, không ảnh hưởng độ chắc. Giá thường 650.000đ, bán 480.000đ vì vết xước. Không đổi vì lý do này. Chị xem ảnh 2 rồi nhắn ‘đồng ý’ giúp em ạ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chụp vết xước dưới ánh sáng làm mờ lỗi. Cách sửa: chụp nghiêng, sáng bên để lỗi hiện rõ.",
+    "Ghi “lỗi nhỏ không đáng kể”. Cách sửa: để khách tự đánh giá bằng số đo."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Lỗi nên ghi ở đâu?",
    "options": [
     {
-     "text": "Cuối tin, chữ nhỏ",
+     "text": "Cuối tin và viết ngắn gọn, để khách đọc hết các ưu điểm trước đã",
      "ok": false,
      "why": "Khách sẽ cho rằng bạn giấu."
     },

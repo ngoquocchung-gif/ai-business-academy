@@ -1,6 +1,6 @@
 {
  "id": "td08",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 8,
  "title": "Dự báo dòng tiền 8 tuần",
@@ -23,7 +23,8 @@
    "bullets": [
     "Ghi tiền chắc chắn vào, ra theo tuần.",
     "Tách khoản dự kiến.",
-    "Chuẩn bị cách xử lý tuần âm."
+    "Chuẩn bị cách xử lý tuần âm.",
+    "Đặt mức an toàn bằng ít nhất hai tuần chi phí bắt buộc. Dưới mức đó thì dừng mọi khoản chưa gấp."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập dự báo dòng tiền 8 tuần. Số dư hiện có [SỐ]. Khoản vào chắc chắn [NGÀY, SỐ], dự kiến [NGÀY, SỐ, MỨC CHẮC]. Khoản ra [NGÀY, SỐ]. Tính số dư cuối mỗi tuần theo hai trường hợp: chỉ khoản chắc và gồm khoản dự kiến. Đánh dấu tuần dưới mức an toàn [SỐ]. Đề xuất 4 cách xử lý sớm. Không đưa lời khuyên vay nợ cụ thể.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Số dư 12 triệu. Tuần 3 còn 9. Tuần 5 trả tiền hàng 15 triệu, chỉ thu chắc 4: âm 2 triệu. Xử lý từ hôm nay: xin trả hai đợt, thu sớm một khoản đại lý, lùi mua kệ, giảm nhập món chậm.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Tính tiền sàn sẽ về như tiền đã có. Cách sửa: xếp vào khoản dự kiến, ghi ngày trễ nhất.",
+    "Lập một lần rồi thôi. Cách sửa: cập nhật mỗi sáng thứ Hai, 10 phút."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Lãi và tiền mặt là hai chuyện."
     },
     {
-     "text": "Không thể",
+     "text": "Không thể, vì có lãi nghĩa là tiền thu về nhiều hơn tiền chi ra",
      "ok": false,
      "why": "Rất nhiều shop gặp cảnh này."
     }

@@ -1,6 +1,6 @@
 {
  "id": "td15",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 15,
  "title": "Quản lý hàng tồn bằng ba nhóm",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tính tiền bán được của từng món.",
     "Chia nhóm A, B, C.",
-    "Đặt lịch đếm và mức tồn riêng."
+    "Đặt lịch đếm và mức tồn riêng.",
+    "Đếm nhóm A trước giờ mở cửa, khi chưa có hàng ra vào. Con số mới đáng tin."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Phân nhóm tồn kho từ bảng: [TÊN, SỐ BÁN 90 NGÀY, GIÁ VỐN, TỒN]. Tính giá trị bán theo vốn, xếp giảm dần, cộng dồn phần trăm, chia nhóm A, B, C với ngưỡng bạn giải thích. Đề xuất lịch đếm, tồn an toàn, người phụ trách từng nhóm. Chỉ ra món bán ít nhưng thiếu thì ảnh hưởng lớn để xử lý riêng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "20 món. 4 món đầu chiếm 71% giá trị: nhóm A, đếm mỗi tuần. 6 món tiếp 21%: B, hai tuần một lần. 10 món 8%: C, mỗi tháng. Ngoại lệ: ốc chân bàn rẻ nhưng thiếu thì không giao được bàn, xếp A.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chia theo giá một món. Cách sửa: chia theo tiền bán được.",
+    "Chia một lần dùng cả năm. Cách sửa: chia lại mỗi quý vì món bán chạy thay đổi."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Phân nhóm giúp dùng thời gian hợp lý."
     },
     {
-     "text": "Rất tốt cho mọi shop",
+     "text": "Rất tốt cho mọi shop, vì đếm nhiều thì số liệu càng chính xác",
      "ok": false,
      "why": "Khó duy trì."
     },

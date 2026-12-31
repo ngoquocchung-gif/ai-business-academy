@@ -1,6 +1,6 @@
 {
  "id": "fz13",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 13,
  "title": "Viết bài cho người mới biết shop",
@@ -23,7 +23,8 @@
    "bullets": [
     "Nói lý do bắt đầu bằng một chuyện thật.",
     "Nêu điều shop làm và không làm.",
-    "Dẫn tới nội dung có ích."
+    "Dẫn tới nội dung có ích.",
+    "Dẫn tới đúng ba bài. Kiểm tra ba bài đó còn đúng giá và chính sách trước khi ghim."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết bài chào người mới theo dõi trang, dưới 150 chữ. Chuyện thật về lý do bán {san_pham}: [GHI]. Shop cam kết làm: [GHI], không làm: [GHI]. Gợi ý 3 nội dung nên xem trước. Giọng gần gũi, không kể khổ, không tự nhận tốt nhất. Kết bằng câu hỏi để biết họ đang cần gì.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Mẹ mình đứng bếp 20 năm, đau gót mà không dám mua giày đắt. Mình bắt đầu bán từ đó. Shop không ép mua hai đôi, không giấu đôi lỗi. Mới tới thì xem ‘đo chân’, ‘giặt giày’, ‘đổi cỡ’. Bạn đứng mấy tiếng một ngày?”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Kể khổ để xin ủng hộ. Cách sửa: kể chuyện rồi nói ngay khách được gì.",
+    "Cam kết mười điều. Cách sửa: ba điều bạn chắc chắn giữ."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Nếu viết vừa phải thì không."
     },
     {
-     "text": "Để chê nơi khác",
+     "text": "Để ngầm so sánh và cho khách thấy những shop khác làm chưa đúng",
      "ok": false,
      "why": "Không phải mục đích."
     },

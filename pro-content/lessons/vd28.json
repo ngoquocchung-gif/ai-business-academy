@@ -1,6 +1,6 @@
 {
  "id": "vd28",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 28,
  "title": "Làm video cho người mua tặng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Hỏi người mua quà hay sợ điều gì.",
     "Đưa ba câu hỏi họ có thể tự trả lời.",
-    "Nói cách đổi nếu không hợp."
+    "Nói cách đổi nếu không hợp.",
+    "Đăng trước dịp lễ khoảng hai tuần và nói rõ ngày cuối đặt để kịp giao."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Người nhận hay uống nóng hay lạnh? Để bàn hay mang đi? Bàn tay to hay nhỏ? Ba câu này bạn trả lời được mà không cần hỏi họ. Không hợp thì đổi trong 15 ngày, giữ nguyên hộp.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "“Quà cho nữ thì chọn màu hồng”. Cách sửa: hỏi về thói quen dùng, không đoán theo giới.",
+    "Quên nói cách gói. Cách sửa: cho xem hộp quà thật trong 3 giây."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Thông tin nào người mua tặng cần nhất?",
    "options": [
     {
-     "text": "Quy trình sản xuất",
+     "text": "Toàn bộ quy trình sản xuất để người mua thấy món quà có giá trị",
      "ok": false,
      "why": "Ít ảnh hưởng quyết định."
     },

@@ -1,6 +1,6 @@
 {
  "id": "td12",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 12,
  "title": "Kết nối biểu mẫu với bảng tính",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chỉ hỏi thông tin cần.",
     "Dùng lựa chọn thay cho gõ tự do.",
-    "Thử ba lần với dữ liệu sai."
+    "Thử ba lần với dữ liệu sai.",
+    "Khóa cột dữ liệu gốc, xử lý ở trang khác. Sửa nhầm dòng của khách rất khó lấy lại."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Thiết kế biểu mẫu [MỤC ĐÍCH] cho shop bán {san_pham}. Mỗi câu ghi loại ô, bắt buộc hay không, lý do cần, cách tránh nhập sai. Tối đa 8 câu. Viết lời mở đầu nói dữ liệu dùng làm gì, giữ bao lâu. Đề xuất cột trong bảng tính, tin xác nhận sau khi gửi, 5 trường hợp thử. Không hỏi giấy tờ cá nhân hay thông tin thẻ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Câu 1: món (chọn). 2: màu (chọn). 3: số lượng (số, 1–20). 4: ngày nhận (lịch). 5: số điện thoại (10 chữ số). 6: ghi chú. Mở đầu: “Shop dùng thông tin này để giao đơn, xóa sau 6 tháng.” Thử nhập chữ vào ô số: bị chặn đúng.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Hỏi thêm “cho biết”. Cách sửa: mỗi câu phải có người dùng tới câu trả lời.",
+    "Không thử trên điện thoại. Cách sửa: phần lớn khách điền bằng điện thoại."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Bạn sẽ mất công sửa."
     },
     {
-     "text": "Khách không điền được",
+     "text": "Khách sẽ không điền được, vì điện thoại không gõ được số",
      "ok": false,
      "why": "Vẫn điền được nhưng dễ sai."
     }

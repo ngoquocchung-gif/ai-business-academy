@@ -1,6 +1,6 @@
 {
  "id": "sh25",
- "version": 1,
+ "version": 2,
  "courseId": "shopee",
  "order": 25,
  "title": "Giảm hàng hoàn vì giao không thành công",
@@ -23,7 +23,8 @@
    "bullets": [
     "Lọc đơn có địa chỉ hoặc số điện thoại bất thường.",
     "Nhắn xác nhận qua hệ thống.",
-    "Theo dõi đơn giao lỗi lần một."
+    "Theo dõi đơn giao lỗi lần một.",
+    "Ghi lý do hoàn theo từng khu vực. Một vùng lặp lại nhiều thì hỏi đơn vị vận chuyển."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Dấu hiệu: thiếu số nhà, số điện thoại thiếu chữ số, từng giao lỗi. Tin: “Địa chỉ mình thiếu số nhà, chị bổ sung giúp em để giao đúng hẹn ạ.” Hoàn 12 đơn mỗi tháng × 45.000 = 540.000đ, giảm 20% đỡ hơn 100.000đ.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Nhắn xác nhận mọi đơn làm khách thấy phiền. Cách sửa: chỉ nhắn đơn có dấu hiệu.",
+    "Giao lỗi lần một rồi mặc kệ. Cách sửa: nhắn khách ngay trong ngày."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Địa chỉ chỉ ghi “gần chợ”. Làm gì?",
    "options": [
     {
-     "text": "Gửi luôn cho nhanh",
+     "text": "Cứ gửi đi cho nhanh, người giao hàng sẽ gọi hỏi đường khi tới nơi",
      "ok": false,
      "why": "Khả năng cao quay về."
     },

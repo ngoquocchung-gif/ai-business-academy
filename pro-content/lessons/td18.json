@@ -1,6 +1,6 @@
 {
  "id": "td18",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 18,
  "title": "Hướng dẫn nhân viên mới tuần đầu",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chia theo ngày, mỗi ngày một kỹ năng.",
     "Làm mẫu, làm cùng, tự làm.",
-    "Hỏi khó khăn cuối ngày."
+    "Hỏi khó khăn cuối ngày.",
+    "Nhờ người mới sửa tài liệu hướng dẫn cuối tuần. Mắt mới thấy những chỗ bạn đã quen bỏ qua."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập kế hoạch 5 ngày hướng dẫn người mới ở vị trí [GHI] cho shop bán {san_pham}. Mỗi ngày có mục tiêu, tài liệu, làm mẫu, thực hành, kiểm tra 10 phút, câu hỏi cuối ngày. Ghi điều được tự làm từ ngày nào. Có kế hoạch cho người học chậm hơn. Viết lời chào ngày đầu và mẫu góp ý cuối tuần.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Ngày 1: cầm từng món, học 10 câu khách hỏi. Ngày 2: gói 8 đơn có người xem. Ngày 3: trả lời tin nháp, mình duyệt. Ngày 4: tự gói. Ngày 5: tự trả lời câu cơ bản. Cuối ngày hỏi: “Chỗ nào còn lăn tăn?”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dạy hết trong buổi sáng. Cách sửa: mỗi ngày một kỹ năng.",
+    "Khen chung “tốt lắm”. Cách sửa: khen đúng việc: “em đọc to phiếu trước khi gói, rất chắc”."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Mất tự tin."
     },
     {
-     "text": "Làm thay luôn",
+     "text": "Làm thay luôn việc đó cho nhanh, để người mới đứng xem là được",
      "ok": false,
      "why": "Người mới không học được."
     }

@@ -1,6 +1,6 @@
 {
  "id": "vd40",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 40,
  "title": "Tổng kết: sản xuất một video hoàn chỉnh",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn câu hỏi, viết kịch bản, lập bảng cảnh.",
     "Quay, dựng, thêm phụ đề, soát.",
-    "Đăng, trả lời bình luận, xem số liệu sau 3 ngày."
+    "Đăng, trả lời bình luận, xem số liệu sau 3 ngày.",
+    "Làm lại đúng quy trình này với câu hỏi thứ hai trong tuần. Lần thứ hai thường nhanh hơn hẳn."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Câu hỏi: “Có rỉ không?” Thông điệp: vặn tới tiếng tách. 6 cảnh, quay 25 phút, dựng 20 phút, soát 5 phút. Sau 3 ngày: 640 xem, 9 tin, 2 đơn. Mẫu một trang được lưu tên “Video thử thật”.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Mua đèn, mic, chân máy trước khi quay video đầu. Cách sửa: làm năm video bằng thứ đang có.",
+    "Xem số liệu mỗi giờ. Cách sửa: hẹn đúng ngày thứ ba."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Video đầu tiên chưa hoàn hảo. Có nên đăng?",
    "options": [
     {
-     "text": "Không, chờ hoàn hảo",
+     "text": "Chưa nên, hãy chờ tới khi quay được một video thật hoàn hảo",
      "ok": false,
      "why": "Có thể không bao giờ đăng."
     },

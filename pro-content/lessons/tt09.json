@@ -1,6 +1,6 @@
 {
  "id": "tt09",
- "version": 1,
+ "version": 2,
  "courseId": "thi_truong",
  "order": 9,
  "title": "Nghe khách tìm kiếm bằng từ nào",
@@ -23,7 +23,8 @@
    "bullets": [
     "Gõ từ chính vào ô tìm kiếm của sàn và mạng xã hội, ghi các gợi ý hiện ra.",
     "Thêm từ lấy từ tin nhắn khách.",
-    "Nhờ AI nhóm theo ý định tìm."
+    "Nhờ AI nhóm theo ý định tìm.",
+    "Gõ thử cụm mới vào ô tìm kiếm. Kết quả toàn món khác loại thì đổi cụm."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Đây là các cụm từ tôi ghi từ ô gợi ý tìm kiếm và tin nhắn khách về {san_pham}: [DÁN]. Nhóm theo ý định: tìm hiểu, so sánh, sẵn sàng mua, sau khi mua. Mỗi nhóm đề xuất một loại nội dung phù hợp. Đánh dấu từ dễ gây hiểu nhầm về sản phẩm. Không đưa số lượt tìm vì bạn không có dữ liệu này.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Tìm hiểu: “cách chọn cỡ nón cho bé”. So sánh: “nón vải hay nón lưỡi trai”. Sẵn sàng mua: “nón bé trai 2 tuổi rộng vành”. Tiêu đề cũ: “Nón mã N12”. Mới: “Nón rộng vành cho bé 2 tuổi, có dây cài”.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dùng từ chuyên môn vì nghĩ khách cũng biết. Cách sửa: dùng từ xuất hiện trong tin nhắn.",
+    "Nhồi cả 10 cụm vào tiêu đề. Cách sửa: mỗi tiêu đề một cụm chính."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "AI không có số liệu tìm kiếm nếu bạn không cung cấp."
     },
     {
-     "text": "Dùng vì là số tròn",
+     "text": "Vẫn dùng, vì con số tròn như vậy chắc là đã được làm gọn lại",
      "ok": false,
      "why": "Số tròn càng đáng nghi."
     },

@@ -1,6 +1,6 @@
 {
  "id": "tt10",
- "version": 1,
+ "version": 2,
  "courseId": "thi_truong",
  "order": 10,
  "title": "Theo dõi đối thủ mà không sao chép",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn ba tài khoản cùng khách với bạn.",
     "Mỗi tuần ghi loại nội dung khách hỏi nhiều.",
-    "Lấy câu hỏi của khách, không lấy chữ và ảnh."
+    "Lấy câu hỏi của khách, không lấy chữ và ảnh.",
+    "Trả lời câu hỏi đó ngay trên trang của mình, đừng vào bình luận bên họ để chào hàng."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Câu chưa ai trả lời: “Giặt xong có co không?” xuất hiện 6 lần ở ba nơi. Ý riêng của shop: giặt thật ba lần, đo trước và sau, quay thước dây. Chủ đề đã quá nhiều người làm: mở hộp.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Theo dõi 15 tài khoản rồi bỏ cuộc. Cách sửa: ba tài khoản, 15 phút mỗi tuần.",
+    "Chép cả cách dựng video. Cách sửa: chỉ lấy câu hỏi, tự nghĩ cách trả lời."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Đâu là cách học hợp lý?",
    "options": [
     {
-     "text": "Chép bài rồi đổi tên sản phẩm",
+     "text": "Chép lại bài của họ, đổi tên sản phẩm và đảo thứ tự vài câu",
      "ok": false,
      "why": "Đây là sao chép và khách dễ nhận ra."
     },

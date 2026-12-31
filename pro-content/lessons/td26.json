@@ -1,6 +1,6 @@
 {
  "id": "td26",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 26,
  "title": "Soạn thỏa thuận hợp tác cơ bản",
@@ -23,7 +23,8 @@
    "bullets": [
     "Liệt kê điều hai bên đã nói miệng.",
     "Hỏi “nếu… thì sao”.",
-    "Nhờ người có chuyên môn xem khi giá trị lớn."
+    "Nhờ người có chuyên môn xem khi giá trị lớn.",
+    "Lưu tin nhắn xác nhận cùng bản tóm tắt. Có thay đổi thì viết bản mới, ghi ngày, xin xác nhận lại."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập danh sách điểm cần thống nhất cho hợp tác: [TẢ]. Gồm công việc, sản phẩm bàn giao, hạn, tiền và lịch trả, sửa đổi, quyền sử dụng hình ảnh, bảo mật, hủy, tranh chấp. Mỗi điểm ghi câu hỏi hai bên phải trả lời. Viết bản tóm tắt thỏa thuận bằng lời thường. Đây không phải hợp đồng pháp lý; ghi khi nào nên gặp luật sư.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“20 ảnh đã chỉnh, giao ngày 15, 2 triệu, trả 50% trước. Sửa tối đa hai lượt. Shop được đăng trang và sàn trong 2 năm. Hủy trước ngày 10: hoàn cọc. Trễ quá 5 ngày: giảm 10%.” Hai bên nhắn “đồng ý”.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chỉ ghi chuyện vui, tránh nói chuyện hủy. Cách sửa: hỏi “nếu… thì sao” ngay từ đầu.",
+    "Dùng bản AI soạn làm hợp đồng cho khoản lớn. Cách sửa: nhờ người có chuyên môn xem."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Ghi rõ là để giữ tình bạn."
     },
     {
-     "text": "Không, ghi là thiếu tin tưởng",
+     "text": "Không cần, vì ghi ra giấy là đang thiếu tin tưởng bạn bè mình",
      "ok": false,
      "why": "Trí nhớ mỗi người khác nhau."
     }

@@ -1,6 +1,6 @@
 {
  "id": "td29",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 29,
  "title": "Dùng AI làm trợ lý lập lịch tuần",
@@ -23,7 +23,8 @@
    "bullets": [
     "Ghi giờ cố định trước.",
     "Đặt việc cần tập trung vào lúc khỏe nhất.",
-    "Chừa ít nhất 20% thời gian trống."
+    "Chừa ít nhất 20% thời gian trống.",
+    "Tối Chủ nhật so tuần rồi: việc nào luôn bị dời? Giao cho người khác, chia nhỏ hoặc bỏ."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Sắp lịch tuần cho tôi. Giờ làm [GHI], việc cố định [GHI], hạn [GHI], việc cần làm kèm phút [DÁN], lúc tôi tỉnh táo nhất [GHI]. Chừa 20% trống, gom việc giống nhau, có giờ nghỉ. Nếu tổng vượt quá, chỉ ra việc nên dời thay vì nhồi. Trả bảng theo ngày và 3 việc quan trọng nhất tuần.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Thứ Hai: 8–10 giờ viết mô tả (lúc tỉnh nhất), 10–11 gói, chiều trả tin, trống 15–16 giờ. Tổng việc 46 giờ, chỉ có 38: AI đề nghị dời sửa kệ và báo cáo tháng. Ba việc chính: ảnh, đơn sỉ, đối soát.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Ước lượng lạc quan. Cách sửa: nhân 1,5 cho việc chưa làm bao giờ.",
+    "Không có giờ nghỉ. Cách sửa: xếp giờ nghỉ trước, việc sau."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Cần khoảng trống."
     },
     {
-     "text": "Rất năng suất",
+     "text": "Đó là một lịch rất năng suất, chỉ cần cố gắng làm đúng theo",
      "ok": false,
      "why": "Khó giữ được."
     }

@@ -1,6 +1,6 @@
 {
  "id": "tk03",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 3,
  "title": "Viết hồ sơ kênh trong một dòng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Nói kênh giúp ai.",
     "Thêm nhịp đăng nếu giữ được.",
-    "Ghim ba video đại diện."
+    "Ghim ba video đại diện.",
+    "Đọc tên kênh qua điện thoại cho một người gõ lại. Gõ sai thì đổi tên khi kênh còn nhỏ."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết 8 dòng giới thiệu kênh TikTok dưới 80 ký tự cho chủ đề: [CHỦ ĐỀ]. Mỗi dòng nói người xem nhận được gì, không dùng “uy tín”, “chất lượng”. Đề xuất tên hiển thị dễ đọc. Chọn 3 loại video nên ghim: giới thiệu, hữu ích nhất, trả lời câu hỏi {hoi_tu_van}. Kiểm tra dòng nào hứa nhịp đăng khó giữ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Nấu một nồi, 15 phút, cho phòng trọ.” (36 ký tự). Ghim: video giới thiệu, “3 món trong 15 phút”, trả lời “nồi nào không trào?”. Bỏ câu “mỗi ngày một món” vì chỉ quay nổi ba video mỗi tuần.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dòng giới thiệu là câu châm ngôn. Cách sửa: nói người xem nhận được gì.",
+    "Ghim ba video bán hàng. Cách sửa: ghim ba video có ích khác nhau."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Người ta tìm bằng tên."
     },
     {
-     "text": "Càng lạ càng tốt",
+     "text": "Tên càng lạ càng tốt, vì người xem sẽ tò mò và nhớ lâu hơn",
      "ok": false,
      "why": "Lạ mà không nhớ thì vô ích."
     }

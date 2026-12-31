@@ -174,7 +174,7 @@ L: Kể lý do loại nghe như nói xấu nơi khác => chỉ nói điều ki�
 B: Chụp cả món bị loại, chỉ đúng chỗ chưa đạt, che nhãn hiệu. Ảnh này làm bài đáng tin hẳn.
 S: 1|“Hàng mới vừa về siêu xinh, cả nhà nhanh tay kẻo hết nha”
 ## 36
-Q: “Bàn gấp gỗ 60×40, giá 220.000đ. Dùng 4 tháng, xước nhẹ một góc (ảnh 2). Lấy tại [khu vực] sau 18 giờ, hoặc gửi xe ôm người mua trả phí.” 41 chữ, đúng nội quy “phải ghi giá và khu vực”.
+Q: “Bàn gấp gỗ 60×40, giá 220.000đ. Dùng 4 tháng, xước nhẹ một góc (ảnh 2). Lấy tại [khu vực] sau 18 giờ, hoặc gửi xe ôm người mua trả phí.” 30 chữ, đúng nội quy “phải ghi giá và khu vực”.
 L: Dòng đầu là lời chào => dòng đầu là món và giá. // Bán xong không gỡ => sửa tin thành “đã bán” để khỏi phiền người sau.
 B: Trả lời hết câu hỏi dưới tin trước khi đăng ở nhóm khác. Người trong nhóm nhìn cách bạn trả lời.
 S: 2|Không sao, miễn là mỗi nhóm đổi một tấm ảnh khác cho đỡ giống
@@ -189,7 +189,7 @@ L: So với vật khách không quen => dùng thứ có trong bếp hoặc trong
 B: Đặt hai vật cạnh nhau, chụp một ảnh. Ảnh này dùng được cho cả bài đăng lẫn trả lời khách.
 S: 1|“Dày bằng ba tờ giấy in”, sau khi shop đã dùng thước để đo
 ## 39
-Q: Bài gốc: “Thảm chùi chân 85.000đ, đẹp.” Khách sẽ hỏi: có trượt không, giặt máy được không, cỡ bao nhiêu. Bài mới: “Thảm 40×60, đáy cao su không trượt trên gạch ướt, giặt máy được. 85.000đ.” Thêm 15 chữ, đủ ý.
+Q: Bài gốc: “Thảm chùi chân 85.000đ, đẹp.” Khách sẽ hỏi: có trượt không, giặt máy được không, cỡ bao nhiêu. Bài mới: “Thảm 40×60, đáy cao su không trượt trên gạch ướt, giặt máy được. 85.000đ.” Chỉ thêm 9 chữ mà đủ ý.
 L: Thêm chuyện lập shop cho dài => chỉ thêm câu trả lời. // Trả lời cả mười câu hỏi => ba câu quan trọng nhất, còn lại để ở trang hỏi đáp.
 B: Đọc lại và gạch thử từng câu. Bỏ câu nào mà khách vẫn mua được thì câu đó thừa.
 S: 1|Viết thêm vài lời khen sản phẩm để bài có độ dài hợp lý hơn

@@ -1,6 +1,6 @@
 {
  "id": "cd27",
- "version": 1,
+ "version": 2,
  "courseId": "chot_don",
  "order": 27,
  "title": "Chăm khách quen mà không giảm giá mãi",
@@ -23,7 +23,8 @@
    "bullets": [
     "Hỏi khách quen thích gì ở shop.",
     "Chọn quyền lợi tốn ít, có ích nhiều.",
-    "Viết điều kiện rõ."
+    "Viết điều kiện rõ.",
+    "Sau ba tháng xem quyền lợi nào không ai dùng. Bỏ nó đi, dồn tiền cho cái được dùng nhiều."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Thiết kế chương trình khách quen cho shop bán {san_pham}, có [SỐ] khách mua từ 2 lần. Đề xuất 6 quyền lợi không phải giảm giá, ghi chi phí mỗi khách, công vận hành, vì sao có ích. Chọn 3, viết điều kiện dưới 50 chữ, tin mời. Tính chi phí khi có 50 và 200 khách. Nêu cách kết thúc chương trình công bằng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Ba quyền lợi: vệ sinh quạt miễn phí mỗi năm (25.000đ mỗi khách), được báo hàng mới trước hai ngày (0đ), có số liên hệ ưu tiên (0đ). 50 khách tốn 1.250.000đ mỗi năm, 200 khách tốn 5 triệu.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Hứa quyền lợi khi mới có 10 khách rồi vỡ khi 200. Cách sửa: tính trước ở cả hai mức.",
+    "Dừng chương trình trong im lặng. Cách sửa: báo trước và giữ quyền đã hứa."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Cần quyền lợi khác ngoài giá."
     },
     {
-     "text": "Khách nào cũng vậy",
+     "text": "Khách nào cũng vậy cả, nên shop cần có ưu đãi mới mỗi tuần",
      "ok": false,
      "why": "Không hẳn."
     },

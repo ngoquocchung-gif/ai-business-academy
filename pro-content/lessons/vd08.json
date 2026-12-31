@@ -1,6 +1,6 @@
 {
  "id": "vd08",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 8,
  "title": "Chọn nhạc nền được phép dùng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Kiểm tra tài khoản bạn là cá nhân hay kinh doanh.",
     "Chọn nhạc trong thư viện được phép dùng để bán hàng.",
-    "Lưu tên bài và nơi lấy."
+    "Lưu tên bài và nơi lấy.",
+    "Giữ danh sách năm bản đã được phép dùng, xoay vòng cho cả tháng."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "capcut"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Từ khóa tìm: “guitar mộc, nhẹ, 90 nhịp, không lời”. Bảng: bản A, thư viện thương mại của nền tảng, được dùng để bán, chỉ trong nền tảng đó. Đăng nơi khác phải chọn bản khác.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Tài khoản cá nhân dùng nhạc hot rồi chuyển sang bán hàng. Cách sửa: kiểm tra lại nhạc trong video cũ.",
+    "Nhạc to hơn lời. Cách sửa: hạ nhạc tới khi nghe rõ từng chữ bằng loa điện thoại."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Dùng 5 giây của bài đang nổi có an toàn không?",
    "options": [
     {
-     "text": "An toàn nếu ghi tên ca sĩ",
+     "text": "Có, miễn là ghi đầy đủ tên bài hát và ca sĩ trong phần mô tả",
      "ok": false,
      "why": "Ghi tên không thay cho quyền dùng."
     },

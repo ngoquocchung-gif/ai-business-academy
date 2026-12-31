@@ -1,6 +1,6 @@
 {
  "id": "tk18",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 18,
  "title": "Tìm và mời người sáng tạo phù hợp",
@@ -23,7 +23,8 @@
    "bullets": [
     "Xem 10 video gần nhất và bình luận.",
     "Ghi lý do phù hợp cụ thể.",
-    "Mời bằng tin riêng, không dán hàng loạt."
+    "Mời bằng tin riêng, không dán hàng loạt.",
+    "Ghi lý do từ chối của từng người. Ba người cùng nói một lý do thì sửa lời mời."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Tôi ghi thông tin công khai của 8 người sáng tạo: [CHỦ ĐỀ, KIỂU BÌNH LUẬN, VÍ DỤ VIDEO]. Chấm theo: hợp với {khach}, cách nói trung thực, tương tác có câu hỏi thật, từng giới thiệu món tương tự. Chọn 3 người, viết tin mời riêng dưới 80 chữ nhắc tới một video cụ thể. Ghi dấu hiệu tương tác ảo cần kiểm tra thêm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Mình thấy video bạn rửa nồi bằng nước mì, bình luận toàn người ở trọ hỏi thật. Shop mình bán nồi mini, gửi bạn một cái dùng 10 ngày, thích thì làm, chê cũng được. Hoa hồng 10%.” 38 chữ, nhắc đúng một video.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Dán một tin cho 100 người. Cách sửa: 5 tin riêng có kết quả tốt hơn.",
+    "Thấy triệu theo dõi là mời. Cách sửa: đọc bình luận xem họ có giống khách mình."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Câu hỏi thật là dấu hiệu tốt hơn."
     },
     {
-     "text": "Rất nhiều người yêu thích",
+     "text": "Có rất nhiều người yêu thích kênh này nên có thể mời ngay",
      "ok": false,
      "why": "Có thể nhưng không chắc."
     },

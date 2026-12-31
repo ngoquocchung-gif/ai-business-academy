@@ -1,6 +1,6 @@
 {
  "id": "vp26",
- "version": 1,
+ "version": 2,
  "courseId": "viet_prompt",
  "order": 26,
  "title": "Chuỗi prompt: đầu ra bước này là đầu vào bước sau",
@@ -23,7 +23,8 @@
    "bullets": [
     "Vẽ ba đến năm bước trên giấy.",
     "Quy định mỗi bước trả về dạng gì.",
-    "Kiểm tra giữa chừng, đừng đợi tới cuối."
+    "Kiểm tra giữa chừng, đừng đợi tới cuối.",
+    "Lưu bảng băn khoăn dùng cả tháng. Mỗi bài lấy một mã, không phải nghĩ lại từ đầu."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "B1 “sợ phai màu”, 4 lần. B2 “không biết size”, 7 lần. Bạn duyệt, chọn B2. Góc bài: đo bằng áo đang mặc. Bài cuối ghi mã B2 ở đầu, hai tuần sau biết ngay bài trả lời điều gì.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Để AI chạy hết ba bước không dừng. Cách sửa: ghi “dừng lại” ở cuối bước 1.",
+    "Gộp hai băn khoăn khác nhau. Cách sửa: tách khi cách trả lời khác nhau."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Bước 1 sai thì điều gì xảy ra?",
    "options": [
     {
-     "text": "Không ảnh hưởng",
+     "text": "Không ảnh hưởng gì, vì bước nào cũng do AI làm nên tự khớp nhau",
      "ok": false,
      "why": "Bài viết dựa trực tiếp trên danh sách đó."
     },

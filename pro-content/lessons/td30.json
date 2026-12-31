@@ -1,6 +1,6 @@
 {
  "id": "td30",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 30,
  "title": "Tạo mẫu văn bản dùng lại",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn văn bản dùng từ ba lần.",
     "Tách phần cố định và phần điền.",
-    "Thêm bước soát trước khi gửi."
+    "Thêm bước soát trước khi gửi.",
+    "Trước khi gửi, tìm ký tự “[” trong tệp. Còn dấu nào là còn chỗ chưa điền."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Biến văn bản sau thành mẫu dùng lại: [DÁN]. Tách phần cố định, phần điền, phần tùy chọn. Đặt chỗ điền viết hoa trong ngoặc vuông kèm ví dụ. Viết hướng dẫn dùng 5 dòng, danh sách soát 6 điểm, tên tệp và ngày phiên bản. Chỉ ra điều khoản cần người có chuyên môn kiểm tra. Giữ nguyên nghĩa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Cố định: thông tin shop, điều kiện đổi lỗi. Chỗ điền: [TÊN KHÁCH], [MÓN], [SỐ LƯỢNG], [HẠN GIÁ: ví dụ 20/3]. Soát: tên, tổng tiền, ngày, còn dấu ngoặc vuông nào không. Tệp: “Mau-bao-gia_2026-03”.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Sửa từ báo giá đã gửi khách khác. Cách sửa: luôn mở mẫu trống.",
+    "Ai cũng sửa mẫu gốc. Cách sửa: để chế độ chỉ xem, sao chép ra dùng."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Không sửa từ bản đã gửi người khác."
     },
     {
-     "text": "Cẩn thận hơn",
+     "text": "Nhắc mọi người phải cẩn thận hơn khi sửa từ bản báo giá cũ",
      "ok": false,
      "why": "Khi vội vẫn sót."
     },

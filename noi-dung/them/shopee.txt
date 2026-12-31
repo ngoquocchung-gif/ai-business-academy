@@ -1,0 +1,175 @@
+## 1
+Q: Chạy thử đơn giả: lấy hàng 3 phút, soát 1, gói 5, in phiếu 6 vì máy in lỗi, chụp ảnh 1. Phát hiện thiếu hộp cỡ nhỏ. Câu cần tra: “Hàng của mình cần giấy tờ gì?” Mở gian với 5 món.
+L: Mở gian rồi mới tìm hộp, băng dính => gói thử trước. // Đăng món chưa có trong kho => chỉ đăng hàng đang cầm trong tay.
+B: Đặt lịch một ngày cố định mỗi tuần để đọc thông báo của sàn. Bỏ sót thông báo hay dẫn tới mất phí.
+S: 1|Đăng càng nhiều món càng tốt để gian hàng trông đầy đặn ngay từ đầu
+## 2
+Q: “Hộp cơm 3 ngăn giữ nhiệt 1,2 lít có túi cho người đi làm”. 30 ký tự đầu: “Hộp cơm 3 ngăn giữ nhiệt 1,2 l”, đủ hiểu. Đã bỏ “cao cấp, chính hãng, giá rẻ, hot”.
+L: Đặt tên theo cách gọi trong kho => theo cách khách gõ. // Đổi tên mỗi ngày => đợi ít nhất 14 ngày mới có số để so.
+B: Tìm chính tên đó trên sàn. Kết quả ra toàn món khác loại thì khách cũng sẽ lạc.
+S: 1|Vẫn nên giữ, vì cụm từ đó giúp nhiều người tìm thấy sản phẩm hơn
+## 3
+Q: “Cơm và canh không lẫn mùi, còn ấm sau 4 giờ (shop đo). Hợp người mang cơm đi làm. Dung tích 1,2 lít, nặng 850 gram. Không hợp: cho vào lò vi sóng cả vỏ. Trong hộp: hộp, túi, muỗng. Đổi: 7 ngày, còn tem.”
+L: Mở bằng lịch sử thương hiệu => mở bằng việc giúp gì cho ai. // Một khối chữ 300 từ => tách dòng ngắn có tiêu đề.
+B: Lấy 10 câu khách hỏi gần nhất, đánh dấu câu nào mô tả đã trả lời. Câu còn trống thì bổ sung.
+S: 1|Khách lười đọc nên shop chỉ cần trả lời lại từng người là đủ
+## 4
+Q: Cũ: “Mẫu A”, “Mẫu B”. Mới: “1,2L ba ngăn”, “0,8L hai ngăn”. Mỗi loại một ảnh có số ngăn. Câu chọn: “Ăn nhiều hoặc có canh thì lấy 1,2L.” Đơn đặt nhầm giảm từ 6 xuống 1 trong hai tuần.
+L: Tên phân loại bị cắt trên điện thoại => đưa điểm khác nhau lên đầu. // Hết hàng nhưng vẫn cho chọn => tắt phân loại đó.
+B: Tự đặt thử bằng điện thoại, chụp lại màn hình thanh toán để xem tên và ảnh có khớp không.
+S: 1|Nên thêm, vì giá hiển thị thấp sẽ có nhiều người bấm vào xem hơn
+## 5
+Q: “Ăn 1 chén, 1 món: 0,8L. 2 chén hoặc có canh: 1,2L. Phân vân: đổ cơm nhà bạn vào tô rồi đong bằng chai 500 ml.” Thử với 10 đơn cũ: khớp 8, hai ca ranh giới thêm dòng “ăn khỏe thì lấy lớn”.
+L: Chép bảng của nhà sản xuất nước ngoài => đo hàng thật và thử với khách mình. // Bảng chỉ nằm trong ảnh => ghi thêm bằng chữ để tìm và đọc được.
+B: Mỗi tháng xem đơn đổi vì chọn sai rồi sửa đúng dòng gây nhầm trong bảng.
+S: 1|Luôn khuyên chọn mức lớn hơn cho chắc, vì rộng thì vẫn dùng được
+## 6
+Q: Vốn 95.000, gói 6.000, lãi 40.000, phí 14%, voucher 10.000. Giá = (95 + 6 + 40 + 10) ÷ 0,86 = 175.600đ. Tính ngược: 175.600 − 24.580 phí − 10.000 − 101.000 = 40.020đ, khớp.
+L: Cộng 14% vào giá vốn => phí tính trên giá bán nên phải chia cho 0,86. // Quên mức trần của phí => ghi cả phần trăm và mức tối đa.
+B: Giữ công thức trong bảng tính, chỉ thay số khi sàn đổi phí, và ghi ngày thay.
+S: 1|Để con số cuối cùng trông tròn đẹp và dễ nhớ hơn đối với khách
+## 7
+Q: “hộp cơm văn phòng” 1.900 xem, 21 đơn: đưa lên tên. “hộp cơm trẻ em” 1.200 xem, 1 đơn: bỏ, vì hộp nặng không hợp trẻ. “túi giữ nhiệt” để ở mô tả. Thử 14 ngày, chỉ đổi tên.
+L: Gắn từ khóa của món khác để được thấy => khách vào rồi thoát, tốn chỗ. // Tin số lượt tìm do AI đưa ra => chỉ dùng số của gian hàng.
+B: Ghi lại từ khách dùng khi chat. Đó là nguồn từ khóa miễn phí và đúng nhất.
+S: 1|Vì từ khóa đó chưa đủ hot, cần tìm từ có nhiều lượt xem hơn nữa
+## 8
+Q: Khách: “Còn ấm tới trưa, mà nắp hơi chặt.” Shop: “Nắp mới hay chặt, chị thoa chút dầu ăn ở ron là dễ mở. Cảm ơn chị báo còn ấm tới trưa ạ.” 23 chữ, người mua sau có thêm một mẹo.
+L: Chỉ trả lời đánh giá có ảnh => ưu tiên đánh giá có câu hỏi hoặc góp ý. // Chèn lời mời mua vào mọi câu => một mẹo có ích là đủ.
+B: Gom mẹo hay từ các câu trả lời, đưa vào mô tả và tờ giấy trong hộp.
+S: 1|Trông rất chuyên nghiệp vì shop trả lời đủ mọi đánh giá của khách
+## 9
+Q: “Shop xin lỗi, đơn thiếu muỗng là lỗi của shop. Muỗng đã gửi bù sáng nay, chị nhắn qua sàn nếu tới thứ Sáu chưa nhận nhé. Từ hôm nay shop chụp ảnh trước khi dán hộp.” 37 chữ.
+L: Tranh luận từng câu với khách => nêu sự thật một lần, ngắn gọn. // Trả lời xong không sửa gốc => ghi vào sổ lỗi kèm việc đã đổi.
+B: Đọc ba đánh giá thấp gần nhất cùng lúc. Có điểm chung thì đó là việc đầu tiên của tuần.
+S: 1|“Việc này do đơn vị vận chuyển, không phải lỗi của shop đâu ạ”
+## 10
+Q: Tờ giấy: “Nắp hơi chặt lúc đầu là bình thường. Có điểm chưa ưng, nhắn shop trước nhé. Đánh giá thật của bạn giúp người sau chọn đúng.” 26 chữ. Ba câu gợi ý: dùng khi nào, có giống mô tả, cần lưu ý gì.
+L: Nhắn xin đánh giá khi hàng vừa giao => đợi khách dùng vài ngày. // Nhắc ba bốn lần => một lần là đủ.
+B: Đo số đánh giá có nội dung cụ thể, không chỉ đếm số sao.
+S: 1|Không có vấn đề gì, vì khách hoàn toàn tự nguyện tham gia nhận quà
+## 11
+Q: Bán 6 cái mỗi ngày, hàng về 4 ngày, dự phòng 2 ngày: đặt lại khi còn 6 × (4 + 2) = 36. Tối nay còn 34, đặt ngay. Lệch kho: đếm lại, sửa mọi kênh trong 15 phút, ghi lý do.
+L: Để hết số tồn lên cả hai sàn => giữ lại vài món dự phòng. // Hàng trả về cộng kho ngay => kiểm xong mới cộng.
+B: Chọn 5 món bán nhanh nhất để đếm mỗi ngày, phần còn lại mỗi tuần một lần.
+S: 1|Vẫn còn khá nhiều, có thể đợi tới khi còn 5 món rồi hãy đặt thêm
+## 12
+Q: Lấy hàng theo phiếu, đặt vào khay. Đọc to: mã, phân loại, số lượng. Chụp ảnh khay cùng phiếu. Gói, lắc thử, dán. 12 đơn mỗi giờ. Hai loại dễ nhầm dán nhãn xanh và cam, để cách nhau một kệ.
+L: Gói xong mới dán phiếu cho cả loạt => làm trọn từng đơn. // Đọc thầm khi kiểm => đọc thành tiếng, mắt nhìn hàng chứ không nhìn phiếu.
+B: Đếm lỗi mỗi 100 đơn và ghi lên bảng ở chỗ gói. Con số nhìn thấy được sẽ tự giảm.
+S: 1|Nhắc nhân viên phải cẩn thận và tập trung hơn khi lấy hàng
+## 13
+Q: “Khớp: ảnh khách cho thấy cao 12 cm, mô tả ghi 15. Lỗi của shop. Hạn trả lời: 18 giờ ngày 7. Việc: chấp nhận trả, xin lỗi, sửa số đo trong mô tả, thêm ảnh có thước.” Phản hồi 34 chữ.
+L: Để quá hạn rồi mất quyền trả lời => ghi hạn ngay khi nhận yêu cầu. // Cãi thắng một đơn mà không sửa trang => đơn sau lại như cũ.
+B: Kiểm hàng trả về ngay hôm nhận, chụp ảnh tình trạng trước khi nhập kho lại.
+S: 1|Siết chặt điều kiện đổi trả để khách cân nhắc kỹ hơn trước khi mua
+## 14
+Q: Giá sale 159.000, lãi còn 24.000 mỗi đơn. Gói tối đa 60 đơn mỗi ngày, giao trong 2 ngày: nhận tối đa 120. Khóa 120 suất. Trước 7 ngày: gói sẵn 60 hộp rỗng. Trong ngày: một người chỉ trả lời tin.
+L: Đưa cả gian vào sale => chọn món đủ hàng và còn lãi. // Không khóa số lượng => bán quá sức, trễ đơn, bị phạt.
+B: Sau 3 ngày, tính lãi thật gồm cả đơn hoàn. Dùng con số này quyết định lần sale tới.
+S: 1|Có, vì càng nhiều đơn thì gian hàng càng được sàn ưu tiên hơn
+## 15
+Q: Mục tiêu đơn lớn hơn: giảm 20.000 cho đơn từ 300.000, trong khi một hộp giá 175.000. Đơn 2 hộp lãi 80.000, còn 60.000 sau voucher, cao hơn bán một hộp lãi 40.000. Tổng chi tối đa 1 triệu.
+L: Mức tối thiểu thấp hơn giá một món => ai mua cũng được giảm, lãi mất không. // Chạy ba voucher chồng nhau => mỗi lần một mục tiêu.
+B: So số đơn từ hai món trở lên giữa tuần có và không có voucher, thay vì đếm lượt dùng.
+S: 1|Voucher đang rất thành công, vì được nhiều khách sử dụng tới vậy
+## 16
+Q: “Còn không?” đáp: “Dạ còn loại 1,2L, đặt trước 15 giờ gửi trong hôm nay ạ. Mình mang cơm có canh không để em chỉ loại?” 23 chữ. Đánh dấu: phải xem kho trước khi gửi mẫu này.
+L: Trả lời “dạ còn ạ” rồi im => thêm một thông tin và một câu hỏi. // Gửi số điện thoại, đường dẫn ngoài => trái quy định của nhiều sàn.
+B: Xem lại 10 cuộc chat không ra đơn. Câu cuối cùng trước khi khách im thường là chỗ cần sửa.
+S: 1|Đồng ý, vì cả shop lẫn khách đều tiết kiệm được một khoản phí
+## 17
+Q: Hộp 1,2L: hiển thị 8.000, xem 160 (2%), giỏ 22 (14%), đơn 12. Trung bình gian xem 4%: yếu ở ảnh bìa, tên, giá. Túi: xem 5%, giỏ 2%: yếu ở mô tả hoặc giá. Sửa hai món này trước.
+L: Nhìn tổng doanh thu rồi thôi => xem từng món, từng bước. // Kết luận khi mới có 20 lượt xem => đợi đủ dữ liệu, ghi “chưa đủ”.
+B: Chụp màn hình trang trước khi sửa. Hai tuần sau bạn cần biết mình đã đổi gì.
+S: 1|Xem lại phần cuối của mô tả và chính sách đổi trả đã đủ chưa
+## 18
+Q: Mục: “Mang cơm đi làm”, “Cho bé đi học”, “Đi chơi xa”, “Phụ kiện thay thế”. Bỏ mục “Khác” 14 món, chia lại hết. Người thử tìm ron thay trong 9 giây.
+L: Đặt tên mục theo mã hoặc theo hãng => theo việc khách cần làm. // Món hết hàng nằm đầu mục => soát mỗi tuần, đẩy xuống hoặc ẩn.
+B: Đặt món dễ chọn nhất cho người mới ở vị trí đầu của mục đầu tiên.
+S: 1|Đổi tên mục đó thành “Sản phẩm hay” để khách tò mò bấm vào
+## 19
+Q: Hộp 175.000 + túi 60.000 = 235.000 mua lẻ. Đi chung một đơn tiết kiệm 6.000 gói và khoảng 5.000 phí cố định. Combo 225.000, lãi 52.000, gần bằng bán lẻ. Không làm: hộp kèm bình 2 lít, vì ít ai mua chung.
+L: Combo không ghi giá lẻ => khách nghi ngờ, hãy ghi rõ từng món. // Hết một món là combo hỏng => theo dõi tồn cả hai món.
+B: Xem khách mua combo có trả lại một món không. Có nhiều thì món đó không thuộc về combo.
+S: 1|Từ việc tăng giá bán lẻ của từng món lên trước rồi mới ghép combo
+## 20
+Q: Bảng gốc: mã, tên, cỡ, vốn, tồn, ảnh. Cột riêng: tên sàn 1, tên sàn 2, giá từng sàn, ngày cập nhật. Đổi giá: sửa bảng gốc, đánh dấu đủ hai ô mới xong. Thêm sàn tốn chừng 4 giờ mỗi tuần.
+L: Mở sàn hai khi sàn một còn trễ đơn => chờ bốn tuần chạy ổn. // Cùng giá trên hai sàn khác phí => tính giá riêng từng nơi.
+B: Mỗi thứ Hai chọn ngẫu nhiên ba món, so giá và tồn giữa bảng gốc với từng sàn.
+S: 1|Cố gắng ghi nhớ và kiểm tra lại mỗi khi có thời gian rảnh
+## 21
+Q: Giá 175.000, lãi trước quảng cáo 40.000. Hòa vốn khi mỗi đồng quảng cáo mang về ít nhất 175 ÷ 40 = 4,4 đồng doanh thu. Thử 10 ngày, 50.000đ mỗi ngày. Sau 5 ngày đạt 3,1: giảm và sửa ảnh.
+L: Thấy doanh thu gấp ba tiền quảng cáo đã mừng => so với điểm hòa vốn của mình. // Quảng cáo món hay hết hàng => chọn món đủ tồn.
+B: Tắt quảng cáo ba ngày để xem đơn tự nhiên còn bao nhiêu. Có khi quảng cáo chỉ kéo đơn vốn đã có.
+S: 1|Cứ chạy luôn để biết khách phản ứng thế nào rồi mới sửa trang
+## 22
+Q: “Lỗi thì sao? Bạn gửi yêu cầu trên sàn trong [SỐ] ngày theo quy định, shop trả lời trong 24 giờ, phí shop chịu. Ví dụ: ron rách khi mở hộp, shop gửi ron mới.” AI chỉ ra mâu thuẫn: chỗ ghi 3 ngày, chỗ ghi 7.
+L: Chép chính sách của shop khác => viết theo điều mình làm được và quy định sàn. // Bỏ ngoại lệ cho gọn => giữ đủ điều kiện.
+B: Đưa cho khách một ca thật, nhờ họ nói kết quả theo chính sách. Đoán sai là câu chữ còn mơ hồ.
+S: 1|Làm vậy bảo vệ được shop khỏi những khách cố tình đổi trả
+## 23
+Q: “Có vào lò vi sóng được không?” hỏi 5 lần. Trả lời: “Chỉ khay trong, bỏ nắp và vỏ, tối đa 2 phút, theo nhãn ạ.” Sửa: ảnh số 3 thêm hình khay và dòng “Khay vào lò được, vỏ thì không”.
+L: Trả lời “inbox shop nhé” ở nơi công khai => trả lời luôn tại chỗ. // Câu liên quan an toàn mà trả lời theo trí nhớ => xem nhãn rồi mới viết.
+B: Tháng sau đếm lại số lần câu đó xuất hiện để biết cách sửa có hiệu quả.
+S: 1|Nhắc khách đọc kỹ mô tả trước khi hỏi vì thông tin đã có đủ
+## 24
+Q: 40 đơn hủy: chờ lâu 17, đặt nhầm loại 11, đổi ý 9, khác 3. Đơn chờ lâu đều đặt sau 18 giờ, sáng hôm sau mới xử lý. Việc 7 ngày: gói đơn tối lúc 8 giờ sáng. Tin xác nhận: “Mình đặt loại 1,2L ba ngăn đúng không ạ?”
+L: Đổ hết cho khách “bom hàng” => tách lý do shop kiểm soát được. // Hỏi lý do hủy kiểu trách móc => hỏi nhẹ, đưa vài lựa chọn.
+B: So tỷ lệ hủy theo giờ đặt. Thường có một khung giờ gây ra phần lớn vấn đề.
+S: 1|Từ chối cho hủy để khách phải nhận hàng rồi đổi lại sau
+## 25
+Q: Dấu hiệu: thiếu số nhà, số điện thoại thiếu chữ số, từng giao lỗi. Tin: “Địa chỉ mình thiếu số nhà, chị bổ sung giúp em để giao đúng hẹn ạ.” Hoàn 12 đơn mỗi tháng × 45.000 = 540.000đ, giảm 20% đỡ hơn 100.000đ.
+L: Nhắn xác nhận mọi đơn làm khách thấy phiền => chỉ nhắn đơn có dấu hiệu. // Giao lỗi lần một rồi mặc kệ => nhắn khách ngay trong ngày.
+B: Ghi lý do hoàn theo từng khu vực. Một vùng lặp lại nhiều thì hỏi đơn vị vận chuyển.
+S: 1|Cứ gửi đi cho nhanh, người giao hàng sẽ gọi hỏi đường khi tới nơi
+## 26
+Q: Sáu điểm bắt buộc: giá đã trừ phí, tồn đúng, ảnh đúng mẫu, số đo thật, phân loại có ảnh, chính sách khớp sàn. Tự đặt thử phát hiện cân nặng khai 85 gram thay vì 850, phí gửi sai.
+L: Danh sách 20 điểm làm qua loa => bắt buộc đủ 6 điểm đầu. // Đăng xong quên => hẹn ngày 1, 7, 30 trên lịch.
+B: Mỗi lần gặp lỗi mới, thêm đúng một dòng vào danh sách soát và bỏ một dòng không còn cần.
+S: 1|Không sao, vì nếu bán hết thì shop chỉ cần nhập thêm hàng về
+## 27
+Q: Giá khách thật sự trả: nơi A 169.000 + 0 phí; B 155.000 + 22.000 = 177.000; shop mình 175.000. Nơi C giảm còn 149.000 trong hai ngày rồi trở lại. Quyết định: giữ giá, thêm dòng “tặng ron dự phòng”.
+L: Chỉ so giá niêm yết => cộng phí gửi, trừ voucher. // Mỗi ngày đổi giá theo người khác => khách quen mất tin, xem mỗi tuần một lần.
+B: Viết trước giá sàn của từng món. Khi có cuộc đua giá, bạn chỉ cần nhìn con số đó.
+S: 1|Giảm giá thấp hơn nữa trong vài ngày để giữ khách không đi mất
+## 28
+Q: 200 dòng, tổng khớp. Khen giữ ấm 74, khen gọn 31. Chê nắp chặt 26, hướng dẫn khó hiểu 19, hộp móp 8. Việc nên làm: in hướng dẫn mở nắp. Kiểm tay 20 dòng, đúng 18, hai dòng mỉa mai bị xếp nhầm là khen.
+L: Dán 200 dòng một lần => chia lô 50 dòng, cộng lại. // Tin tuyệt đối vào phân loại => AI hay hiểu nhầm câu mỉa mai, kiểm tay một phần.
+B: Làm lại sau ba tháng với cùng nhóm phân loại để biết lời chê nào đã giảm.
+S: 1|Bỏ qua được, vì 187 trên 200 dòng là gần đủ để kết luận rồi
+## 29
+Q: Trong hộp: thẻ nhỏ “Ron nên thay sau khoảng 12 tháng, mẹo rửa ở mặt sau” 700đ mỗi khách. Voucher lần hai 10.000đ cho đơn từ 100.000đ. Món gợi ý: ron, túi thay. Đo: tỷ lệ mua lại từ 6% lên 9% sau 90 ngày.
+L: Nhét năm tờ quảng cáo vào hộp => một thẻ có ích. // Xin số điện thoại để bán ngoài sàn => kiểm tra quy định, thường không được phép.
+B: Tính chi phí giữ một khách cũ rồi so với chi phí có một khách mới. Con số này giúp bạn quyết định dồn sức vào đâu.
+S: 1|Mời họ mua thêm một cái nữa với giá ưu đãi dành cho khách cũ
+## 30
+Q: “1,2 L (40.6 fl oz)”. Từ chưa chắc: “ron” là “seal” hay “gasket”, đánh dấu hỏi người bản ngữ. Dịch ngược cảnh báo: “Không cho cả vỏ vào lò vi sóng” đúng nghĩa. Cần hỏi: quy định đồ tiếp xúc thực phẩm.
+L: Dịch máy rồi đăng luôn => nhờ người đọc lại phần an toàn và chính sách. // Mở năm nước một lúc => một thị trường trước.
+B: Tính lại giá gồm phí gửi quốc tế, thuế nhập và hàng trả. Nhiều món hết lãi ngay ở bước này.
+S: 1|Để bản dịch dài hơn, đầy đủ hơn và trông chuyên nghiệp hơn
+## 31
+Q: 8:00 đơn trước hạn 45 phút. 11:30 chat 20 phút. 15:00 bàn giao. 16:30 kho 15 phút. 20:30 ba con số 10 phút. Tổng 3 giờ 40. Ngày đông gấp đôi: thêm người gói 2 giờ, dừng sửa ảnh.
+L: Lịch kín không có khoảng trống => chừa 30 phút cho việc bất ngờ. // Việc nào cũng gấp => xếp theo hạn giao trước.
+B: Ghi việc bị trễ trong ba ngày đầu. Trễ cùng một việc thì đổi giờ của việc đó, đừng cố nhanh hơn.
+S: 1|Chỉnh ảnh bìa trước, vì ảnh đẹp mang lại đơn hàng trong thời gian dài
+## 32
+Q: 40 đơn, đáng lẽ nhận 5.310.000đ, thực nhận 5.180.000đ. Lệch 130.000đ ở hai mã: một đơn hoàn chưa trả tiền phí, một đơn bị trừ phí hai lần. Câu hỏi gửi sàn kèm mã đơn, số tiền, ngày.
+L: So hai báo cáo khác kỳ => chọn cùng khoảng ngày theo ngày hoàn thành đơn. // Chỉ nhìn tổng => nối theo từng mã đơn.
+B: Đối soát mỗi tuần. Để ba tháng mới làm thì có thể đã quá hạn khiếu nại.
+S: 1|Không cần tìm nữa, vì tổng đã khớp thì số tiền nhận là đúng
+## 33
+Q: Ảnh A: 6.200 hiển thị, 155 bấm (2,5%), 11 đơn (7%). Ảnh B: 5.900, 224 bấm (3,8%), 15 đơn (6,7%). B được bấm nhiều hơn, tỷ lệ mua gần như nhau: giữ B. Tuần B không có lễ, giá không đổi.
+L: Chạy mỗi ảnh hai ngày => đủ bảy ngày để có cả cuối tuần. // Đổi luôn giá trong lúc thử => giữ nguyên mọi thứ khác.
+B: Lần sau thử một điểm khác của ảnh thắng, ví dụ góc chụp. Mỗi vòng thử học được một điều.
+S: 1|Ảnh B thắng tuyệt đối, vì có nhiều người bấm vào xem hơn hẳn
+## 34
+Q: 0–5: tay cầm hộp cạnh lon nước, “1,2 lít”. 5–10: mở nắp, xoay, “Ron hai lớp”. 10–15: dốc ngược có canh, “Không rỉ”. 15–20: xếp vào túi, “850 gram”. Không lời, không logo khác.
+L: Dùng lại video mạng xã hội có lời chào và dấu nền tảng khác => quay hoặc xuất bản riêng. // Quay lướt nhanh => mỗi cảnh ít nhất 3 giây.
+B: Xem ba câu khách hay hỏi nhất về món này. Video phải trả lời được ít nhất hai câu.
+S: 1|Phải dài hơn, vì khách ở trang sản phẩm có nhiều thời gian xem
+## 35
+Q: Trước: xem 2%, mua 7,5%, hoàn 6%. Yếu nhất là bấm vào. Ngày 1–7 đổi ảnh bìa: xem lên 3,6%. Ngày 8–14 thêm bảng chọn: hoàn còn 2%. Ba bài học: ảnh có vật so cỡ, bảng chọn đặt trên cao, đổi từng thứ.
+L: Sửa phần mình thích làm nhất => sửa bước yếu nhất theo số. // Dừng lại sau món đầu tiên => áp dụng ngay cho món thứ hai khi còn nhớ.
+B: Viết quy trình 14 ngày này thành một trang để người khác trong shop cũng làm được.
+S: 1|Chắc chắn là nhờ ảnh, vì ảnh là thứ khách nhìn thấy đầu tiên

@@ -1,6 +1,6 @@
 {
  "id": "nd27",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 27,
  "title": "Viết quảng cáo trả tiền ngắn gọn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chọn một nhóm khách và một lý do.",
     "Viết ba phiên bản khác câu mở.",
-    "Kiểm tra nơi khách tới sau khi bấm."
+    "Kiểm tra nơi khách tới sau khi bấm.",
+    "Ghi mức chi tối đa cho mỗi đơn, tính từ lãi. Vượt mức này trong ba ngày thì dừng để sửa."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết 4 mẫu quảng cáo cho {san_pham}, mỗi mẫu gồm: chữ chính dưới 90 chữ, tiêu đề dưới 7 chữ, lời mời. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Mẫu 1 theo tình huống, 2 theo nỗi lo, 3 theo chi tiết sản phẩm, 4 theo câu hỏi. Không nhắm vào đặc điểm cá nhân như “bạn béo”, “bạn nợ”. Nhắc tôi xem chính sách quảng cáo hiện hành của nền tảng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Mẫu theo nỗi lo: “Mua nệm mà không được nằm thử? Bên em cho dùng 30 đêm, không hợp shop tới lấy về.” Tiêu đề: “Nằm thử 30 đêm”. Trang đích mở đầu đúng bằng điều kiện 30 đêm.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Bốn mẫu dẫn về trang chủ. Cách sửa: dẫn thẳng tới món đang nói.",
+    "Tắt sau nửa ngày vì sốt ruột. Cách sửa: đặt trước ngân sách và số ngày thử."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Khách bỏ đi khi không thấy điều được hứa."
     },
     {
-     "text": "Tăng tiền quảng cáo",
+     "text": "Tăng thêm ngân sách để có nhiều người bấm vào quảng cáo hơn",
      "ok": false,
      "why": "Tốn thêm tiền cho chỗ đang hỏng."
     },

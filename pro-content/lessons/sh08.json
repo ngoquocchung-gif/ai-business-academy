@@ -1,6 +1,6 @@
 {
  "id": "sh08",
- "version": 1,
+ "version": 2,
  "courseId": "shopee",
  "order": 8,
  "title": "Trả lời đánh giá tốt có ích hơn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Nhắc đúng điều khách viết.",
     "Thêm một thông tin hữu ích.",
-    "Không dán cùng một câu."
+    "Không dán cùng một câu.",
+    "Gom mẹo hay từ các câu trả lời, đưa vào mô tả và tờ giấy trong hộp."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết câu trả lời cho các đánh giá tốt sau: [DÁN, CHE TÊN]. Mỗi câu dưới 35 chữ, nhắc chi tiết khách nêu, thêm một mẹo hoặc thông tin đúng về {san_pham}: [DỮ KIỆN]. Không xin mua thêm ở mọi câu, không lộ thông tin đơn. Các câu phải khác nhau về cách mở đầu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Khách: “Còn ấm tới trưa, mà nắp hơi chặt.” Shop: “Nắp mới hay chặt, chị thoa chút dầu ăn ở ron là dễ mở. Cảm ơn chị báo còn ấm tới trưa ạ.” 23 chữ, người mua sau có thêm một mẹo.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chỉ trả lời đánh giá có ảnh. Cách sửa: ưu tiên đánh giá có câu hỏi hoặc góp ý.",
+    "Chèn lời mời mua vào mọi câu. Cách sửa: một mẹo có ích là đủ."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Thêm chi tiết sẽ có ích cho người xem sau."
     },
     {
-     "text": "Rất chuyên nghiệp",
+     "text": "Trông rất chuyên nghiệp vì shop trả lời đủ mọi đánh giá của khách",
      "ok": false,
      "why": "Trông như máy trả lời."
     }

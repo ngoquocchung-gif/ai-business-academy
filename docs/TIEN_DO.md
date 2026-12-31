@@ -7,7 +7,7 @@ Cập nhật 31/12/2026.
 | 1. Kiến trúc, dữ liệu, giao diện | Xong |
 | 2. App nền tảng và hệ thống học | Đã viết, chạy thử tự động trên máy ảo Android 14; chờ thử trên máy thật |
 | 3. Năm bài miễn phí, ví dụ cho 8 nhóm ngành | Đã viết |
-| 4. 395 bài PRO và 2.000 mẫu | Đã viết đủ, kiểm tra tự động (số lượng, trùng lặp, đáp án, chỗ điền). Chưa có người đọc soát từng bài; chưa đưa lên máy chủ |
+| 4. 395 bài PRO và 2.000 mẫu | Đã viết đủ, kiểm tra tự động (số lượng, trùng lặp, đáp án, chỗ điền). AI đã đọc và sửa lượt hai cả 395 bài (31/12/2026); chưa có người bán hàng thật đọc soát; chưa đưa lên máy chủ |
 | 5. Thanh toán, phân quyền, AdMob | Đã viết, chưa thử giao dịch thật; cần cấu hình |
 | 6. Cloudflare, cập nhật nội dung, số liệu | Đã viết và kiểm thử bằng dữ liệu giả lập; chưa triển khai |
 | 7. Kiểm thử | Kiểm thử logic và máy chủ đạt; chưa thử máy cấu hình thấp, giao dịch, sáng tối trên máy thật |

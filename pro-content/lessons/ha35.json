@@ -1,6 +1,6 @@
 {
  "id": "ha35",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 35,
  "title": "Xử lý khi AI cứ vẽ sai một chi tiết",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tả đúng chi tiết sai và chi tiết đúng.",
     "Thử lại tối đa hai lần.",
-    "Vẫn sai thì tách nền và ghép ảnh thật."
+    "Vẫn sai thì tách nền và ghép ảnh thật.",
+    "Ghi lại chi tiết AI hay sai của món này. Lần sau đi thẳng tới cách ghép ảnh thật."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Lần 1 và 2, AI vẽ khóa ba nấc thành hai nấc. Shop xin “nền gỗ trống, 4:5, sáng từ phải”, rồi ghép ảnh khóa thật đã tách nền. Bóng chỉnh nghiêng về bên trái. Tổng cộng 12 phút.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Prompt sửa càng ngày càng dài. Cách sửa: dừng sau hai lần.",
+    "Ghép xong sản phẩm như đang bay. Cách sửa: thêm bóng mềm ngay dưới đáy."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Vì sao nên giới hạn số lần thử?",
    "options": [
     {
-     "text": "Ảnh sẽ tự đúng ở lần thứ mười",
+     "text": "Cứ thử tiếp, vì ảnh thường tự đúng nếu chịu khó làm tới lần thứ mười",
      "ok": false,
      "why": "Không có gì bảo đảm."
     },

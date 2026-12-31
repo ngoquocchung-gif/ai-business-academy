@@ -1,6 +1,6 @@
 {
  "id": "nd15",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 15,
  "title": "Viết bài cho khách lần đầu mua",
@@ -23,7 +23,8 @@
    "bullets": [
     "Nhớ lại câu hỏi của người mới.",
     "Bỏ từ trong nghề hoặc giải thích ngay.",
-    "Nói trước các bước sau khi nhắn tin."
+    "Nói trước các bước sau khi nhắn tin.",
+    "Đưa bài cho người chưa từng mua. Đánh dấu từ họ phải hỏi lại, thay bằng lời thường."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết bài 140 chữ cho người lần đầu mua {san_pham}. Gồm: 3 điều cần biết trước, một điều chưa cần quan tâm, các bước từ lúc nhắn tin tới lúc nhận hàng theo quy trình: [GHI]. Giải thích mọi từ trong nghề bằng lời thường. Kết bằng câu hỏi dễ trả lời nhất để khách bắt đầu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Lần đầu mua kính bơi? Chỉ cần biết: có cận không, mặt to hay nhỏ, bơi hồ hay biển. Chưa cần quan tâm lớp phủ. Bạn nhắn ba điều đó, shop gửi hai mẫu, chọn xong báo giá, giao trong 2 ngày.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Mở bằng thông số. Cách sửa: mở bằng câu người mới hay hỏi.",
+    "Giải thích hết mọi loại. Cách sửa: chỉ đưa đủ để họ nhắn được tin đầu tiên."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Khách vừa hiểu vừa không thấy ngại."
     },
     {
-     "text": "Cứ dùng để thấy chuyên nghiệp",
+     "text": "Cứ dùng bình thường để khách thấy shop mình có chuyên môn",
      "ok": false,
      "why": "Người mới sẽ bỏ đi."
     },

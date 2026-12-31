@@ -1,6 +1,6 @@
 {
  "id": "fz25",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 25,
  "title": "Đăng bán trên chợ của mạng xã hội",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tên tin gồm món và đặc điểm chính.",
     "Chụp đủ góc, có cả lỗi.",
-    "Cập nhật hoặc gỡ khi hết hàng."
+    "Cập nhật hoặc gỡ khi hết hàng.",
+    "Trả lời “bớt không” bằng mức đã nghĩ trước: bớt bao nhiêu, đổi lại điều gì, như lấy trong hôm nay."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết tin rao cho {san_pham}: tiêu đề dưới 60 ký tự, mô tả 80 chữ gồm giá {gia}, tình trạng [GHI], số đo [GHI], khu vực [GHI], cách nhận. Soạn câu trả lời cho “còn không?”, “bớt không?”, “xem hàng ở đâu?”. Kèm nguyên tắc an toàn khi hẹn gặp và khi nhận chuyển khoản.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Tiêu đề: “Bàn học gấp 60×40, dùng 5 tháng”. “Còn không?” trả lời: “Dạ còn, 220.000đ, xước nhẹ một góc như ảnh 3. Mình ở quận nào để em báo chỗ nhận?” Hẹn ở quán cà phê có đông người, nhận tiền trong ứng dụng rồi mới đưa hàng.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Bán xong để nguyên tin. Cách sửa: đánh dấu đã bán trong ngày.",
+    "Đưa địa chỉ nhà cho người lạ. Cách sửa: hẹn nơi công cộng."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Có thể mất tài khoản."
     },
     {
-     "text": "Gửi mã xác nhận cho họ",
+     "text": "Gửi cho họ mã xác nhận vừa nhận được để giao dịch hoàn tất nhanh",
      "ok": false,
      "why": "Không bao giờ đưa mã cho người khác."
     },

@@ -1,6 +1,6 @@
 {
  "id": "vd05",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 5,
  "title": "Thu tiếng rõ trong shop ồn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Tắt quạt, đóng cửa, đứng gần máy.",
     "Thu thử 10 giây và nghe bằng tai nghe.",
-    "Luôn thêm phụ đề."
+    "Luôn thêm phụ đề.",
+    "Đọc giá và tên món chậm hơn phần còn lại. Đây là chỗ khách hay nghe nhầm nhất."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Thử ba chỗ: quầy (nghe rõ quạt), phòng kho có vải (rõ nhất), ngoài hiên (xe). Thu lời trong kho, mic cách miệng một gang tay, ghép vào cảnh quay ở quầy. Nghe lại bằng loa điện thoại vẫn rõ từng số.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Đứng xa máy hai mét mà thu trực tiếp. Cách sửa: lại gần hoặc dùng tai nghe có mic.",
+    "Chỉ nghe bằng tai nghe tốt. Cách sửa: khách nghe bằng loa điện thoại, hãy thử bằng loa đó."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Tiếng ồn quá lớn, không tránh được. Cách ổn nhất?",
    "options": [
     {
-     "text": "Bật nhạc to che đi",
+     "text": "Bật một bản nhạc thật to để che đi toàn bộ tiếng ồn phía sau",
      "ok": false,
      "why": "Lời nói cũng bị che."
     },

@@ -1,6 +1,6 @@
 {
  "id": "tk28",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 28,
  "title": "Xây niềm tin cho kênh mới chưa có đơn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Cho thấy hàng thật và người thật đứng sau.",
     "Công khai chính sách.",
-    "Nhờ khách đầu tiên góp ý thật."
+    "Nhờ khách đầu tiên góp ý thật.",
+    "Chụp quy trình gói từng đơn đầu tiên. Mười ảnh thật có giá trị hơn mười lời khen."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Shop bán {san_pham} mới mở, chưa có đánh giá. Đề xuất 8 cách tạo tin cậy không dùng đánh giá giả: nội dung, chính sách, cách trả lời, hình ảnh. Mỗi cách ghi việc làm trong 1 ngày, bằng chứng khách thấy được. Viết video 20 giây nói thẳng là shop mới và cam kết cụ thể làm được. Soạn tin xin góp ý khách đầu tiên.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Shop mở được 9 ngày, chưa có đánh giá nào. Đây là kho, đây là mình. Hàng lỗi mình đổi trong 7 ngày, phí mình chịu. Bạn mua đầu tiên giúp mình một câu: có điểm nào chưa ưng?” 20 giây.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Mua đánh giá cho có. Cách sửa: có thể mất gian hàng, và khách nhận ra.",
+    "Giấu chuyện mới mở. Cách sửa: nói thẳng rồi đưa chính sách rõ."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Không có ngoại lệ."
     },
     {
-     "text": "Được nếu họ có mua thật mà chưa dùng",
+     "text": "Được, miễn là họ có đặt mua thật, còn dùng hay chưa thì không quan trọng",
      "ok": false,
      "why": "Đánh giá phải từ trải nghiệm thật."
     },

@@ -1,6 +1,6 @@
 {
  "id": "tk31",
- "version": 1,
+ "version": 2,
  "courseId": "tiktok",
  "order": 31,
  "title": "Tuân thủ quy định nội dung bán hàng",
@@ -23,7 +23,8 @@
    "bullets": [
     "Lưu đường dẫn trang quy định chính thức.",
     "Soát lời nói, chữ, hình, nhạc.",
-    "Ghi lại lý do khi video bị nhắc."
+    "Ghi lại lý do khi video bị nhắc.",
+    "Hẹn mỗi tháng một lần xem lại trang quy định, vì nền tảng cập nhật thường xuyên."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“‘An toàn tuyệt đối’ | rủi ro: khẳng định không có căn cứ | mục 3 phần đã dán | đổi: ‘tự ngắt khi cạn nước, theo hướng dẫn của hãng’.” “Nhạc nền: chưa đủ dữ kiện, cần tra thêm mục âm thanh.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Hỏi AI “quy định mới nhất là gì”. Cách sửa: tự mở trang chính thức rồi dán vào.",
+    "Bị nhắc mà không ghi lại. Cách sửa: lập sổ: ngày, video, lý do, cách sửa."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Video bị gỡ nhưng không rõ lý do. Làm gì trước?",
    "options": [
     {
-     "text": "Đăng lại y nguyên",
+     "text": "Đăng lại y nguyên video đó vào giờ khác, có thể lần này sẽ được duyệt",
      "ok": false,
      "why": "Có thể bị phạt nặng hơn."
     },

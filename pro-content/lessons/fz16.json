@@ -1,6 +1,6 @@
 {
  "id": "fz16",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 16,
  "title": "Phân nhóm khách trên Zalo bằng nhãn",
@@ -23,7 +23,8 @@
    "bullets": [
     "Dùng tối đa sáu nhãn.",
     "Gắn ngay sau mỗi cuộc trò chuyện.",
-    "Mỗi tuần dọn nhãn “cần gọi lại”."
+    "Mỗi tuần dọn nhãn “cần gọi lại”.",
+    "Mỗi sáng mở nhãn “Cần xử lý” trước khi trả lời tin mới."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Sáu nhãn: Mới hỏi (trả lời trong ngày), Đang chọn (hỏi lại sau 2 ngày), Chờ hàng (báo khi về), Đã giao (hỏi thăm sau 5 ngày), Cần xử lý (trong ngày), Không nhận tin (không gửi).",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "20 nhãn nên không ai gắn. Cách sửa: tối đa sáu.",
+    "Gắn xong để đó. Cách sửa: mỗi nhãn phải có việc tiếp theo và hạn."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Nhãn nào không nên dùng?",
    "options": [
     {
-     "text": "“Hẹn thứ Sáu”",
+     "text": "“Hẹn thứ Sáu gọi lại, khách cần xem thêm ảnh màu kem”",
      "ok": false,
      "why": "Có việc và thời hạn."
     },

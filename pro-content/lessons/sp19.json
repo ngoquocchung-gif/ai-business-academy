@@ -1,6 +1,6 @@
 {
  "id": "sp19",
- "version": 1,
+ "version": 2,
  "courseId": "san_pham",
  "order": 19,
  "title": "Tìm món bán kèm có ích cho khách",
@@ -23,7 +23,8 @@
    "bullets": [
     "Nghĩ xem sau khi mua, khách sẽ thiếu gì.",
     "Chọn một món, chuẩn bị lý do cụ thể.",
-    "Ghi tỷ lệ khách nhận gợi ý."
+    "Ghi tỷ lệ khách nhận gợi ý.",
+    "Nếu dưới 1 trong 10 khách nhận, đổi món gợi ý chứ đừng nói nhiều hơn."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Khách mua chảo gang. Món kèm tốt nhất: miếng lót nhấc nóng. “Nhà mình có đồ lót tay chưa ạ? Có rồi thì khỏi mua thêm nha.” 10 khách thì 4 người lấy, không ai khó chịu.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Gợi ý trước khi khách chọn xong. Cách sửa: đợi họ chốt món chính.",
+    "Gợi ý món đắt hơn món chính. Cách sửa: chọn món dưới một phần ba giá."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Gợi ý nào dễ chịu nhất?",
    "options": [
     {
-     "text": "“Mua thêm cho đủ bộ đi ạ”",
+     "text": "“Anh chị mua thêm món này luôn cho đủ bộ đi ạ, đang được nhiều người lấy”",
      "ok": false,
      "why": "Không nói lợi ích."
     },

@@ -1,6 +1,6 @@
 {
  "id": "td06",
- "version": 1,
+ "version": 2,
  "courseId": "tu_dong_hoa",
  "order": 6,
  "title": "Đọc báo cáo lãi lỗ đơn giản",
@@ -23,7 +23,8 @@
    "bullets": [
     "Lấy doanh thu, giá vốn, chi phí bán, chi phí cố định.",
     "So với tháng trước.",
-    "Hỏi khoản nào đổi nhiều nhất."
+    "Hỏi khoản nào đổi nhiều nhất.",
+    "Chọn một khoản để hỏi “vì sao” tới cùng. Một khoản mỗi tháng là đủ."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Từ số liệu tháng: doanh thu [SỐ], hàng trả [SỐ], giá vốn [SỐ], phí bán [SỐ], quảng cáo [SỐ], mặt bằng [SỐ], lương [SỐ], khác [SỐ]; tháng trước [DÁN]. Lập báo cáo lãi lỗ một trang, tính tỷ lệ trên doanh thu. Giải thích bằng lời thường 3 thay đổi lớn nhất. Đưa câu hỏi cần kiểm tra. Không thay thế tư vấn kế toán.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Doanh thu 82 triệu, trừ hàng trả 3, vốn 46, phí bán 9, quảng cáo 7, cố định 11: lãi 6 triệu, 7,3%. Tháng trước 9 triệu. Đổi nhiều nhất: quảng cáo tăng từ 3 lên 7 triệu mà đơn chỉ tăng 5%.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Quên công của chính mình. Cách sửa: ghi thêm một dòng để biết shop có nuôi nổi bạn không.",
+    "Tính tiền nhập cả lô vào một tháng. Cách sửa: chỉ tính vốn của hàng đã bán."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Nhầm lẫn rất hay gặp."
     },
     {
-     "text": "Gần đúng nếu bán online",
+     "text": "Gần đúng, vì bán online thì hầu như không tốn thêm chi phí nào",
      "ok": false,
      "why": "Online cũng có chi phí."
     }

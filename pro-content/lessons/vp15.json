@@ -1,6 +1,6 @@
 {
  "id": "vp15",
- "version": 1,
+ "version": 2,
  "courseId": "viet_prompt",
  "order": 15,
  "title": "Sửa prompt khi kết quả lặp đi lặp lại",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đặt các bài cạnh nhau, tìm cụm từ lặp.",
     "Đưa cụm đó vào danh sách cấm.",
-    "Đổi chất liệu đầu vào, không chỉ đổi lời yêu cầu."
+    "Đổi chất liệu đầu vào, không chỉ đổi lời yêu cầu.",
+    "Giữ danh sách câu mở đã dùng trong tháng, dán vào prompt mỗi tuần."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Đây là 5 câu mở đầu gần nhất của tôi: [DÁN]\nTìm cấu trúc và cụm từ bị lặp. Sau đó viết 6 câu mới cho {san_pham}, không dùng các cấu trúc ấy. Mỗi câu xuất phát từ một chất liệu khác nhau: lúc nhận hàng, lúc dùng lần đầu, một lỗi hay gặp, một câu khách hỏi, việc hậu trường, so với cách cũ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Bị lặp: mở bằng câu hỏi, chữ “bạn đã bao giờ”, kết “inbox ngay”. Câu mới: “Hộp vừa tới, việc đầu tiên là ngửi thử.” “Cái quai này từng làm em phải trả cả lô.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Thay từ đồng nghĩa nhưng giữ cấu trúc. Cách sửa: cấm cả cấu trúc, không chỉ cấm chữ.",
+    "Cạn chuyện thật. Cách sửa: đọc lại 20 tin nhắn khách gần nhất."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Chất liệu khác thì câu chữ mới khác."
     },
     {
-     "text": "Bảo AI “sáng tạo hơn”",
+     "text": "Bảo AI hãy sáng tạo hơn, độc đáo hơn và bất ngờ hơn",
      "ok": false,
      "why": "Yêu cầu này quá mơ hồ."
     },

@@ -1,6 +1,6 @@
 {
  "id": "vd12",
- "version": 1,
+ "version": 2,
  "courseId": "video",
  "order": 12,
  "title": "Kể chuyện một ngày ở shop",
@@ -23,7 +23,8 @@
    "bullets": [
     "Quay 10 cảnh 5 giây trong ngày.",
     "Chọn 6 cảnh có việc đang diễn ra.",
-    "Viết lời kể sau khi có hình."
+    "Viết lời kể sau khi có hình.",
+    "Đặt nhắc giờ quay 10 lần trong ngày, mỗi lần 5 giây. Đợi rảnh mới quay thì sẽ không có gì."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Tôi quay được các cảnh trong ngày: [LIỆT KÊ]. Chọn 6 cảnh và sắp thành video 25 giây có mở đầu, một trục trặc nhỏ, kết quả. Viết lời kể ngôi thứ nhất, giọng nói chuyện, không tự khen chăm chỉ. Nhắc cảnh nào cần che địa chỉ, số điện thoại trên đơn hàng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Cảnh: kéo cửa cuốn, soi quai túi, phát hiện một cái lỏng, để riêng, gói đơn, đưa cho người giao. Lời: “Sáng nay mười hai đơn. Cái này quai lỏng, em để lại. Mười một đơn đi trước, một đơn em gọi xin chị thêm một ngày.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Quay ngày hoàn hảo. Cách sửa: giữ một trục trặc nhỏ, người xem thấy thật.",
+    "Lộ địa chỉ trên đơn. Cách sửa: úp đơn xuống hoặc che trước khi quay."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Thông tin khách không được lên mạng."
     },
     {
-     "text": "Để vì chạy nhanh",
+     "text": "Vẫn đăng, vì cảnh chạy rất nhanh nên không ai đọc kịp địa chỉ",
      "ok": false,
      "why": "Người xem có thể dừng hình."
     },

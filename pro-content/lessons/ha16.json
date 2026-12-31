@@ -1,6 +1,6 @@
 {
  "id": "ha16",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 16,
  "title": "Tạo ảnh ghép nhiều phiên bản",
@@ -23,7 +23,8 @@
    "bullets": [
     "Chụp từng món cùng vị trí.",
     "Xếp lưới đều, đánh số.",
-    "Kiểm tra tên và số khớp với hàng."
+    "Kiểm tra tên và số khớp với hàng.",
+    "Dán ảnh đánh số ở chỗ gói hàng để người đóng đơn không lấy nhầm."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "canva"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Lưới 3×2, sáu màu ly, số từ 1 đến 6 ở góc trên trái, tên màu bên dưới. Tiêu đề: “Bạn thích số mấy?” Khách nhắn “4”, shop biết ngay là xanh rêu.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Hết màu số 3 nhưng ảnh vẫn còn. Cách sửa: che mờ và ghi “tạm hết”.",
+    "Đánh số khác nhau giữa các bài. Cách sửa: một món giữ một số trên mọi ảnh."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Có 15 phiên bản, nên làm gì?",
    "options": [
     {
-     "text": "Nhét hết vào một ảnh",
+     "text": "Nhét đủ 15 món vào một ảnh để khách khỏi phải lướt nhiều",
      "ok": false,
      "why": "Mỗi món quá nhỏ."
     },

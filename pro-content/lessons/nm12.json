@@ -1,6 +1,6 @@
 {
  "id": "nm12",
- "version": 1,
+ "version": 2,
  "courseId": "nhap_mon",
  "order": 12,
  "title": "Nhờ AI tóm tắt cuộc trò chuyện dài với khách",
@@ -23,7 +23,8 @@
    "bullets": [
     "Che thông tin riêng rồi dán đoạn chat theo thứ tự thời gian.",
     "Yêu cầu tách riêng điều khách nói và điều AI suy ra.",
-    "Chép lời đã hứa vào danh sách việc của bạn."
+    "Chép lời đã hứa vào danh sách việc của bạn.",
+    "Ghi lời đã hứa vào chỗ bạn nhìn mỗi ngày, kèm giờ. Tóm tắt xong mà quên làm thì vô ích."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Tóm tắt đoạn chat giữa shop (S) và khách (K) dưới đây thành bảng: nhu cầu, mức giá khách nhắc tới, điều khách lo, điều shop đã hứa, việc cần làm và hạn. Cột cuối ghi câu gốc làm bằng chứng. Mục nào không thấy trong chat thì để “chưa rõ”, không đoán. Sau bảng, đề xuất một tin nhắn tiếp theo dưới 40 chữ.\n[DÁN CHAT ĐÃ CHE THÔNG TIN]\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Nhu cầu: áo mặc đi máy bay | câu gốc “bay 6 tiếng có thoáng không”. Shop đã hứa: gửi ảnh vải trước 15 giờ. Tin tiếp theo: “Em gửi chị ảnh cận mặt vải ạ. Chị bay hôm nào để em tính ngày giao?”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Bảng thiếu lời hứa của shop vì nằm trong tin thoại. Cách sửa: gõ lại ý chính của tin thoại trước khi dán.",
+    "Bỏ qua cột câu gốc. Cách sửa: mất cách kiểm tra AI suy diễn."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Có câu gốc thì suy đoán lộ ra ngay."
     },
     {
-     "text": "Để vậy cho lạc quan",
+     "text": "Để nguyên như vậy, vì ghi lạc quan sẽ giúp mình chăm khách nhiệt tình",
      "ok": false,
      "why": "Bạn sẽ chăm sóc sai cách vì tưởng khách đã chốt."
     },

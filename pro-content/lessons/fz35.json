@@ -1,6 +1,6 @@
 {
  "id": "fz35",
- "version": 1,
+ "version": 2,
  "courseId": "facebook_zalo",
  "order": 35,
  "title": "Tổng kết: kế hoạch 30 ngày cho Facebook và Zalo",
@@ -23,7 +23,8 @@
    "bullets": [
     "Ghi vai trò từng kênh.",
     "Lên lịch bài, tin, giờ trả lời.",
-    "Chọn một điều thử mỗi tuần."
+    "Chọn một điều thử mỗi tuần.",
+    "Ngày 30 chọn hai việc giữ mãi, một việc bỏ. Kế hoạch tháng sau bắt đầu từ đó."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Tuần 1: sửa giới thiệu, bài ghim, nhãn Zalo. Tuần 2: 4 bài, 5 tin trong ngày. Tuần 3: hỏi thăm 20 khách cũ. Tuần 4: so tin nhắn 31 với 44, đơn 8 với 12. Chỗ chuyển kênh: khi khách cần ảnh nét.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Làm cả bốn tuần trong tuần đầu. Cách sửa: mỗi tuần một trọng tâm.",
+    "Không ghi số ban đầu. Cách sửa: ghi hôm nay, trước khi sửa gì."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Tuần một chưa có đơn từ kế hoạch. Nên bỏ?",
    "options": [
     {
-     "text": "Tăng gấp ba số bài",
+     "text": "Tăng số bài đăng lên gấp ba trong tuần hai để bù lại tuần đầu",
      "ok": false,
      "why": "Dễ kiệt sức."
     },

@@ -1,6 +1,6 @@
 {
  "id": "sp08",
- "version": 1,
+ "version": 2,
  "courseId": "san_pham",
  "order": 8,
  "title": "Thử mẫu trước khi nhập nhiều",
@@ -23,7 +23,8 @@
    "bullets": [
     "Viết 5 việc khách sẽ làm với món hàng.",
     "Làm thử và ghi lại kèm ảnh.",
-    "Đưa mẫu cho hai người ngoài shop dùng."
+    "Đưa mẫu cho hai người ngoài shop dùng.",
+    "Giữ mẫu đã duyệt, dán ngày và chữ ký. Khi lô hàng về, đặt cạnh mẫu này để so."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Lập kế hoạch thử mẫu {san_pham} trong 7 ngày cho shop nhỏ. Gồm việc kiểm tra mỗi ngày, cách ghi kết quả, mức đạt hoặc không đạt, ảnh cần chụp. Bao gồm: nhận hàng, dùng bình thường, dùng sai phổ biến, bảo quản, đóng gói gửi đi. Không gồm phép thử an toàn cần phòng thí nghiệm, hãy ghi riêng mục nào phải nhờ đơn vị chuyên môn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Ngày 1: mở hộp, có mùi nhẹ. Ngày 3: quai lỏng, ảnh kèm. Ngày 5: rửa máy, tem phai. Ngày 7: gửi thử về chính mình, hộp móp góc. Kết luận: chưa đạt, yêu cầu sửa quai rồi thử lại.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Chỉ thử một mẫu. Cách sửa: xin ít nhất ba mẫu, vì mỗi cái một khác.",
+    "Tự dùng nhẹ nhàng vì tiếc. Cách sửa: cho người hay làm rơi đồ dùng thử."
+   ]
   },
   {
    "type": "choice",
@@ -48,7 +60,7 @@
      "why": "Mẫu thường được chọn kỹ hơn hàng loạt."
     },
     {
-     "text": "Chắc chắn giống",
+     "text": "Chắc chắn giống, vì mẫu và lô hàng do cùng một xưởng làm ra",
      "ok": false,
      "why": "Nhiều shop gặp hàng khác mẫu."
     }

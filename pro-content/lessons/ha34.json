@@ -1,6 +1,6 @@
 {
  "id": "ha34",
- "version": 1,
+ "version": 2,
  "courseId": "hinh_anh",
  "order": 34,
  "title": "Tạo ảnh cùng phong cách bằng ảnh tham chiếu",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đánh số ảnh và nói rõ vai trò từng ảnh.",
     "Chỉ lấy ánh sáng và màu, không lấy vật thể.",
-    "So kết quả với cả hai ảnh."
+    "So kết quả với cả hai ảnh.",
+    "Lưu ảnh tham chiếu tốt nhất thành “ảnh mẫu của shop”. Dùng lại cho mọi món thì gian hàng tự đồng bộ."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Ảnh 1 là {san_pham}, phải giữ nguyên: {giu_nguyen}. Ảnh 2 do tôi chụp, chỉ dùng để tham khảo ánh sáng, tông màu nền và khoảng trống. Tạo ảnh mới có sản phẩm từ ảnh 1 trong không khí của ảnh 2. Không mang đồ vật, chữ hay người từ ảnh 2 sang. Tỷ lệ [GHI]. Liệt kê yếu tố đã lấy từ mỗi ảnh.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "AI ghi: “Từ ảnh 1: hộp gỗ, bản lề, vân gỗ. Từ ảnh 2: nắng xiên, nền vàng nhạt, trống bên trái.” Kết quả có thêm chiếc lá từ ảnh 2, shop yêu cầu bỏ, lần hai đạt.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Gửi hai ảnh mà không đánh số. Cách sửa: AI trộn vật thể.",
+    "Ảnh tham chiếu có người. Cách sửa: chọn ảnh không có người để khỏi bị mang theo."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Kết quả có thể quá giống ảnh gốc."
     },
     {
-     "text": "Được, nếu xóa tên họ",
+     "text": "Được, miễn là xóa tên và dấu của họ trước khi tải lên cho AI",
      "ok": false,
      "why": "Xóa tên không cho bạn quyền dùng."
     },

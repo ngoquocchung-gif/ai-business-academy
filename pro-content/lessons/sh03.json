@@ -1,6 +1,6 @@
 {
  "id": "sh03",
- "version": 1,
+ "version": 2,
  "courseId": "shopee",
  "order": 3,
  "title": "Viết mô tả sản phẩm có thứ tự",
@@ -23,7 +23,8 @@
    "bullets": [
     "Xếp câu hỏi theo mức quan trọng.",
     "Dùng đoạn ngắn và gạch đầu dòng.",
-    "Kiểm tra số liệu với phiếu sản phẩm."
+    "Kiểm tra số liệu với phiếu sản phẩm.",
+    "Lấy 10 câu khách hỏi gần nhất, đánh dấu câu nào mô tả đã trả lời. Câu còn trống thì bổ sung."
    ]
   },
   {
@@ -32,6 +33,17 @@
    "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
    "template": "Viết mô tả sản phẩm trên sàn cho {san_pham}. Dữ kiện: [DÁN PHIẾU]. Thứ tự: 2 câu mở đầu nói giúp gì cho ai; thông số; cách chọn; hướng dẫn dùng; không phù hợp với; trong hộp; câu hỏi “{hoi_tu_van}”; đổi trả. Dưới 350 chữ, dòng ngắn. Không kêu gọi giao dịch ngoài sàn. Ô thiếu ghi [CẦN ĐIỀN].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt"
+  },
+  {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“Cơm và canh không lẫn mùi, còn ấm sau 4 giờ (shop đo). Hợp người mang cơm đi làm. Dung tích 1,2 lít, nặng 850 gram. Không hợp: cho vào lò vi sóng cả vỏ. Trong hộp: hộp, túi, muỗng. Đổi: 7 ngày, còn tem.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Mở bằng lịch sử thương hiệu. Cách sửa: mở bằng việc giúp gì cho ai.",
+    "Một khối chữ 300 từ. Cách sửa: tách dòng ngắn có tiêu đề."
+   ]
   },
   {
    "type": "choice",
@@ -43,7 +55,7 @@
      "why": "Nhiều người không kéo tới cuối."
     },
     {
-     "text": "Khách lười",
+     "text": "Khách lười đọc nên shop chỉ cần trả lời lại từng người là đủ",
      "ok": false,
      "why": "Đổ lỗi không giúp bán hàng."
     },

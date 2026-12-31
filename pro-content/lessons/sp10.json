@@ -1,6 +1,6 @@
 {
  "id": "sp10",
- "version": 1,
+ "version": 2,
  "courseId": "san_pham",
  "order": 10,
  "title": "Thiết kế gói sản phẩm hợp lý",
@@ -23,7 +23,8 @@
    "bullets": [
     "Xem 30 đơn để tìm món hay đi cùng nhau.",
     "Tạo tối đa hai gói.",
-    "Vẫn bán lẻ từng món."
+    "Vẫn bán lẻ từng món.",
+    "Sau hai tuần, xem khách mua gói có mua thêm lẻ hay trả món nào không. Món hay bị trả thì rút khỏi gói."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "30 đơn thì 11 đơn mua đèn kèm bóng dự phòng. Gói bắt đầu: đèn 249.000 + bóng 39.000, giá gói 275.000đ, lãi còn 71.000đ. Câu giới thiệu: “Có bóng sẵn rồi thì mua đèn lẻ cho đỡ tốn ạ.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Giảm giá gói sâu tới mức lãi thấp hơn bán lẻ. Cách sửa: tính lãi trước khi đặt giá.",
+    "Tạo năm gói. Cách sửa: khách đứng hình, giữ tối đa hai."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Có nên nhét hàng tồn khó bán vào gói?",
    "options": [
     {
-     "text": "Có, để nhanh hết hàng",
+     "text": "Có, vì khách được thêm một món nên chắc chắn sẽ thấy có lợi hơn",
      "ok": false,
      "why": "Khách nhận ra món thừa và ngại mua gói."
     },

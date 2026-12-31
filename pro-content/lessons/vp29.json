@@ -1,6 +1,6 @@
 {
  "id": "vp29",
- "version": 1,
+ "version": 2,
  "courseId": "viet_prompt",
  "order": 29,
  "title": "Nhờ AI rút gọn mà không mất ý chính",
@@ -23,7 +23,8 @@
    "bullets": [
     "Liệt kê ba điều bắt buộc giữ.",
     "Yêu cầu cắt theo thứ tự: lời khen, ý lặp, câu dẫn.",
-    "So bản mới với danh sách bắt buộc."
+    "So bản mới với danh sách bắt buộc.",
+    "Nhờ người chưa biết sản phẩm kể lại ba ý. Ý nào họ không nhắc tới thì đang bị chìm."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "Gốc 190 chữ, mới 88 chữ. Giữ: giá 320.000đ, đổi 7 ngày, chỉ còn màu be. Đã bỏ: đoạn kể lập shop, ba tính từ, câu chào. Phân vân: “giặt máy được”, bạn quyết định giữ.",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Cắt mất điều kiện như “đổi khi còn tem”. Cách sửa: đưa mọi điều kiện vào danh sách bắt buộc.",
+    "Rút hai lần liên tiếp. Cách sửa: bài khô, chỉ rút một lần rồi sửa tay."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Bản rút gọn mất điều kiện đổi trả. Bạn nên làm gì?",
    "options": [
     {
-     "text": "Quay về dùng bản dài",
+     "text": "Quay về dùng lại bản dài ban đầu cho an toàn, khỏi phải lo thiếu",
      "ok": false,
      "why": "Chỉ cần thêm một ý là đủ."
     },

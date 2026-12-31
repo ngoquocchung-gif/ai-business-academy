@@ -1,6 +1,6 @@
 {
  "id": "nd34",
- "version": 1,
+ "version": 2,
  "courseId": "noi_dung",
  "order": 34,
  "title": "Viết trang câu hỏi thường gặp",
@@ -23,7 +23,8 @@
    "bullets": [
     "Đếm câu hỏi trong 50 tin nhắn.",
     "Xếp theo số lần hỏi.",
-    "Trả lời dưới 50 chữ, có ngày cập nhật."
+    "Trả lời dưới 50 chữ, có ngày cập nhật.",
+    "Mỗi tháng đếm lại: câu nào khách vẫn hỏi dù đã có trên trang thì câu trả lời chưa rõ, viết lại."
    ]
   },
   {
@@ -34,11 +35,22 @@
    "tool": "chatgpt"
   },
   {
+   "type": "sample",
+   "title": "Kết quả tốt trông thế này",
+   "body": "Ví dụ minh họa của một shop giả định, số liệu không có thật. So với kết quả bạn vừa nhận.",
+   "example": "“1. Giao mất mấy ngày? (hỏi 14 lần) Nội thành 1 ngày, tỉnh khác 3 tới 5 ngày. 2. Đổi cỡ được không? (11 lần) Được trong 7 ngày, còn tem, shop chịu phí lần đầu. Cập nhật ngày 5.”",
+   "tip": "Lỗi hay gặp",
+   "bullets": [
+    "Trả lời “tùy trường hợp, liên hệ shop”. Cách sửa: đưa mốc phổ biến trước.",
+    "Trang 40 câu. Cách sửa: 8 tới 12 câu là đủ, còn lại trả lời riêng."
+   ]
+  },
+  {
    "type": "choice",
    "title": "Câu hỏi đầu tiên trên trang nên là gì?",
    "options": [
     {
-     "text": "“Shop thành lập năm nào?”",
+     "text": "“Shop được thành lập từ năm nào và câu chuyện ra sao?”",
      "ok": false,
      "why": "Ít khi khách cần."
     },
