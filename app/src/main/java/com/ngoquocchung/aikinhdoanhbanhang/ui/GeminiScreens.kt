@@ -38,6 +38,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.ngoquocchung.aikinhdoanhbanhang.core.AiError
@@ -51,16 +52,21 @@ fun KeyScreen(vm: MainViewModel, back: () -> Unit) {
     val key by vm.box.vault.key.collectAsStateWithLifecycle()
     val state by vm.keyState.collectAsStateWithLifecycle()
     var text by remember { mutableStateOf("") }
+    val scroll = rememberScrollState(); val focus = LocalFocusManager.current
     LaunchedEffect(Unit) { vm.clearKeyState() }
+    // Kết quả kiểm tra nằm trên cùng: cất bàn phím và cuộn lên để người dùng thấy ngay.
+    LaunchedEffect(state) { if (state.busy || state.message.isNotEmpty()) { focus.clearFocus(); scroll.animateScrollTo(0) } }
     LaunchedEffect(key) { if (key != null) text = "" }
     // Nối xong thì tự quay lại chỗ đang làm.
     LaunchedEffect(state.ok) { if (state.ok) { delay(1_200); back() } }
     Column(Modifier.fillMaxSize().background(hue.bg).imePadding()) {
         TopLine("Nối Gemini", back)
-        Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(14.dp)) {
+        Column(Modifier.weight(1f).verticalScroll(scroll).padding(20.dp), Arrangement.spacedBy(14.dp)) {
+            if (state.busy) Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) { CircularProgressIndicator(Modifier.size(22.dp)); T("Đang kiểm tra key với Google...") }
+            if (state.message.isNotEmpty()) Card(color = if (state.ok) hue.good else hue.bad) { T(state.message) }
             if (key != null) Card(color = hue.good) { T("Gemini đã nối", style = type.titleMedium); T("Key ${Gemini.mask(key.orEmpty())} đang lưu trên máy này, đã mã hóa.") }
             else T("Nối một lần, miễn phí. Sau đó AI nhìn được ảnh món hàng và viết ngay trong app.", color = hue.muted)
-            Step("1", "Mở trang lấy key của Google", "Đăng nhập Gmail cá nhân. Google yêu cầu từ 18 tuổi.") { Main("Mở Google AI Studio") { vm.box.vault.waiting = true; c.openUrl("https://aistudio.google.com/apikey") } }
+            Step("1", "Mở trang lấy key của Google", "Đăng nhập Gmail cá nhân. Google yêu cầu từ 18 tuổi.") { Main("Mở Google AI Studio") { focus.clearFocus(); vm.box.vault.waiting = true; c.openUrl("https://aistudio.google.com/apikey") } }
             Step("2", "Bấm Create API key rồi bấm sao chép", "Đã có sẵn key thì sao chép luôn key đó.") { }
             Step("3", "Quay lại app là xong", "App tự nhận key vừa sao chép, kiểm tra, lưu và chạy luôn. Chưa thấy thì bấm nút dưới.") {
                 Second("Dán key vừa sao chép") {
@@ -70,8 +76,6 @@ fun KeyScreen(vm: MainViewModel, back: () -> Unit) {
                 Field("Hoặc nhập key vào đây", text, "AIza...") { text = it }
                 if (text.isNotBlank()) Main("Kiểm tra và lưu", enabled = !state.busy) { vm.saveKey(text) }
             }
-            if (state.busy) Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) { CircularProgressIndicator(Modifier.size(22.dp)); T("Đang kiểm tra key với Google...") }
-            if (state.message.isNotEmpty()) Card(color = if (state.ok) hue.good else hue.bad) { T(state.message) }
             Card {
                 T("Cần biết", style = type.titleMedium)
                 T("Câu lệnh bạn gửi đi thẳng tới Google bằng key của bạn, không qua máy chủ của app. Với key miễn phí, Google có thể dùng nội dung đó để cải thiện sản phẩm và có người xem lại, nên đừng gửi tên, số điện thoại, địa chỉ của khách.", style = type.bodySmall, color = hue.muted)
