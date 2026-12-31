@@ -1,4 +1,4 @@
-# AI Business Academy
+# Học viện AI
 
 App Android dạy người Việt dùng AI để kinh doanh: 5 bài miễn phí, lộ trình 400 bài, thuê bao PRO qua Google Play.
 
