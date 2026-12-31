@@ -5,18 +5,18 @@ import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.core.stringSetPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
+import com.ngoquocchung.aibusinessacademy.core.Grant
 import com.ngoquocchung.aibusinessacademy.core.Profile
-import java.util.UUID
 import kotlinx.coroutines.flow.Flow
-import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 
 private val Context.store: DataStore<Preferences> by preferencesDataStore("settings")
 
-data class Settings(val theme: String = "system", val reminder: Boolean = false, val analytics: Boolean = false, val proSeen: Boolean = false)
+data class Settings(val theme: String = "system", val reminder: Boolean = false)
 
 class Prefs(private val context: Context) {
     private object K {
@@ -25,8 +25,7 @@ class Prefs(private val context: Context) {
         val customer = stringPreferencesKey("customer"); val advantage = stringPreferencesKey("advantage")
         val channels = stringSetPreferencesKey("channels"); val level = stringPreferencesKey("level"); val goal = stringPreferencesKey("goal")
         val theme = stringPreferencesKey("theme"); val reminder = booleanPreferencesKey("reminder")
-        val analytics = booleanPreferencesKey("analytics"); val proSeen = booleanPreferencesKey("pro_seen")
-        val installId = stringPreferencesKey("install_id"); val grant = stringPreferencesKey("grant")
+        val proChecked = longPreferencesKey("pro_checked"); val proRenews = booleanPreferencesKey("pro_renews")
     }
 
     val profile: Flow<Profile> = context.store.data.map { p ->
@@ -37,9 +36,9 @@ class Prefs(private val context: Context) {
         )
     }
     val settings: Flow<Settings> = context.store.data.map {
-        Settings(it[K.theme] ?: "system", it[K.reminder] ?: false, it[K.analytics] ?: false, it[K.proSeen] ?: false)
+        Settings(it[K.theme] ?: "system", it[K.reminder] ?: false)
     }
-    val grant: Flow<String> = context.store.data.map { it[K.grant].orEmpty() }
+    val grant: Flow<Grant?> = context.store.data.map { p -> p[K.proChecked]?.let { Grant(it, p[K.proRenews] ?: false) } }
 
     suspend fun saveProfile(v: Profile) {
         context.store.edit {
@@ -48,15 +47,9 @@ class Prefs(private val context: Context) {
         }
     }
     suspend fun saveSettings(v: Settings) {
-        context.store.edit { it[K.theme] = v.theme; it[K.reminder] = v.reminder; it[K.analytics] = v.analytics; it[K.proSeen] = v.proSeen }
+        context.store.edit { it[K.theme] = v.theme; it[K.reminder] = v.reminder }
     }
-    suspend fun saveGrant(token: String) { context.store.edit { it[K.grant] = token } }
-
-    /** Mã ngẫu nhiên cho lần cài này, không gắn với danh tính hay thiết bị. */
-    suspend fun installId(): String {
-        context.store.data.first()[K.installId]?.let { return it }
-        var id = UUID.randomUUID().toString()
-        context.store.edit { p -> id = p[K.installId] ?: id.also { p[K.installId] = it } }
-        return id
+    suspend fun saveGrant(g: Grant?) {
+        context.store.edit { if (g == null) { it.remove(K.proChecked); it.remove(K.proRenews) } else { it[K.proChecked] = g.checkedAt; it[K.proRenews] = g.renews } }
     }
 }

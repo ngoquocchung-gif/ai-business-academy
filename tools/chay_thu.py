@@ -1,6 +1,6 @@
 """Chạy thử app trên máy ảo: chào mừng, học bài 1, các tab, khóa bài 6, giao diện tối. Dừng với lỗi nếu app văng."""
 import os, re, subprocess, sys, time, xml.etree.ElementTree as ET
-PKG = 'com.ngoquocchung.aibusinessacademy'
+BASE = 'com.ngoquocchung.aibusinessacademy'; PKG = BASE + os.environ.get('DUOI', '')
 OUT = 'anh'; os.makedirs(OUT, exist_ok=True); n = 0
 
 def adb(*a, raw=False):
@@ -19,7 +19,7 @@ def nodes():
     return []
 def shot(name):
     global n; n += 1; time.sleep(.8)
-    open(f'{OUT}/{n:02d}_{name}.png', 'wb').write(adb('exec-out', 'screencap', '-p', raw=True))
+    open(f"{OUT}/{'b' if os.environ.get('DUOI') else 'a'}{n:02d}_{name}.png", 'wb').write(adb('exec-out', 'screencap', '-p', raw=True))
 def alive():
     log = adb('logcat', '-d', '-b', 'crash')
     if PKG in log: shot('vang'); print(log[-5000:]); sys.exit('APP BỊ VĂNG')
@@ -38,9 +38,24 @@ def tap(text, exact=False, scroll=5):
     adb('shell', 'input', 'tap', str((b[0] + b[2]) // 2), str((b[1] + b[3]) // 2)); time.sleep(1.2); alive()
 def link(id): adb('shell', 'am', 'start', '-W', '-a', 'android.intent.action.VIEW', '-d', f'aibusinessacademy://lesson/{id}', PKG); time.sleep(2.5); alive()
 
+def pro():
+    # Bản .thu mở sẵn PRO: đi hết các bước của vài bài để xem bằng mắt.
+    tap('Tiếp tục', True)
+    for _ in range(4): tap('Tiếp tục', True)
+    tap('Vào học', True); time.sleep(2); shot('pro_trang_chu')
+    for id in ('nm06', 'ha12', 'cd05'):
+        link(id); shot(id + '_1'); tap('Bắt đầu', True); shot(id + '_2'); tap('Tiếp tục', True); shot(id + '_3'); tap('Tôi đã có kết quả', True); shot(id + '_4'); tap('Tiếp tục', True)
+        # Câu hỏi: chọn phương án đầu tiên.
+        o = [x for x in nodes() if 'EditText' not in x[2] and x[1][1] > 500 and len(x[0]) > 20 and x[1][3] < 2000]; adb('shell', 'input', 'tap', '500', str((o[0][1][1] + o[0][1][3]) // 2)); time.sleep(1); shot(id + '_5')
+    adb('shell', 'am', 'force-stop', PKG); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(5); alive()
+    tap('Học viện', True, 0); shot('pro_hoc_vien'); tap('Kho Prompt', True, 0); time.sleep(3); shot('pro_kho'); swipe(); shot('pro_kho_2'); tap('Cá nhân', True, 0); shot('pro_ca_nhan')
+    print('ĐẠT PRO', n, 'ảnh')
+
 adb('logcat', '-c', '-b', 'all')
-adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/.MainActivity'); time.sleep(6); alive()
-find('Bạn kinh doanh ngành nào?', scroll=0); shot('chao_mung')
+adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(6); alive()
+find('Bạn kinh doanh ngành nào?', scroll=0)
+if os.environ.get('DUOI'): pro(); sys.exit()
+shot('chao_mung')
 tap('Mỹ phẩm', True)
 tap('Tiếp tục', True); tap('Son dưỡng', True)
 for _ in range(4): tap('Tiếp tục', True)
@@ -57,12 +72,14 @@ for id, name, steps in (('nm02', 'so_sanh', 2), ('nm03', 'kich_ban', 1), ('nm04'
     for _ in range(steps - 1): tap('Tiếp tục', True)
     if id == 'nm05': tap('Đưa cả tuần vào Lịch đăng', True)
     shot(f'{id}_{name}')
-link('nm06'); find('Gian này mở với PRO', scroll=0); shot('bai6_khoa')
+link('nm06'); find('Bài này mở với PRO', scroll=0); shot('bai6_khoa')
 assert not [x for x in nodes() if x[0] == 'Bắt đầu'], 'bài 6 bị mở'
-tap('Xem gói PRO', True); find('Mở cửa cả dãy phố', scroll=0); shot('pro')
-adb('shell', 'am', 'force-stop', PKG); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/.MainActivity'); time.sleep(4); alive()
+tap('Xem gói PRO', True); find('Mở đủ 400 bài', scroll=0); shot('pro')
+adb('shell', 'am', 'force-stop', PKG); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(4); alive()
 find('5 bài miễn phí')
 for t, name in (('Học viện', 'hoc_vien'), ('Kho Prompt', 'kho_prompt'), ('Thực hành', 'thuc_hanh'), ('Cá nhân', 'ca_nhan')): tap(t, True, 0); shot(name)
-tap('Giao diện', True); tap('Giao diện', True); shot('ca_nhan_toi'); tap('Trang chủ', True, 0); shot('trang_chu_toi')
+tap('Học viện', True, 0); tap('Kỹ thuật viết prompt', True); shot('khoa_hoc'); adb('shell', 'input', 'keyevent', '4'); time.sleep(1); tap('Cá nhân', True, 0)
+tap('Giao diện', True); tap('Giao diện', True, 0); shot('ca_nhan_toi'); tap('Trang chủ', True, 0); shot('trang_chu_toi')
 adb('shell', 'settings', 'put', 'system', 'font_scale', '1.3'); time.sleep(4); alive(); shot('chu_to')
+adb('shell', 'settings', 'put', 'system', 'font_scale', '1.0')
 print('ĐẠT', n, 'ảnh')

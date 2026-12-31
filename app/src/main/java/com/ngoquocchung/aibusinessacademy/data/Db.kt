@@ -11,6 +11,8 @@ import androidx.room.Query
 import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.Transaction
+import androidx.room.migration.Migration
+import androidx.sqlite.db.SupportSQLiteDatabase
 import kotlinx.coroutines.flow.Flow
 
 @Entity(tableName = "progress")
@@ -30,9 +32,6 @@ data class DayRow(@PrimaryKey val day: Long, val minutes: Int, val xp: Int)
 
 @Entity(tableName = "task_done", primaryKeys = ["day", "taskId"])
 data class TaskRow(val day: Long, val taskId: String)
-
-@Entity(tableName = "event")
-data class EventRow(@PrimaryKey(autoGenerate = true) val id: Long = 0, val name: String, val detail: String, val at: Long)
 
 @Dao
 interface AcademyDao {
@@ -63,20 +62,17 @@ interface AcademyDao {
     @Query("SELECT * FROM task_done") fun tasksDone(): Flow<List<TaskRow>>
     @Insert(onConflict = OnConflictStrategy.IGNORE) suspend fun addTask(row: TaskRow): Long
     @Query("DELETE FROM task_done WHERE day = :day AND taskId = :id") suspend fun removeTask(day: Long, id: String): Int
-
-    @Insert suspend fun addEvent(row: EventRow)
-    @Query("SELECT * FROM event ORDER BY id LIMIT 100") suspend fun events(): List<EventRow>
-    @Query("DELETE FROM event WHERE id <= :id") suspend fun deleteEvents(id: Long)
-    @Query("DELETE FROM event") suspend fun clearEvents()
 }
 
 @Database(
-    entities = [ProgressRow::class, JournalRow::class, ScheduleRow::class, FavoriteRow::class, DayRow::class, TaskRow::class, EventRow::class],
-    version = 1, exportSchema = true,
+    entities = [ProgressRow::class, JournalRow::class, ScheduleRow::class, FavoriteRow::class, DayRow::class, TaskRow::class],
+    version = 2, exportSchema = true,
 )
 abstract class AcademyDb : RoomDatabase() {
     abstract fun dao(): AcademyDao
     companion object {
-        fun open(context: Context): AcademyDb = Room.databaseBuilder(context, AcademyDb::class.java, "academy.db").build()
+        fun open(context: Context): AcademyDb = Room.databaseBuilder(context, AcademyDb::class.java, "academy.db").addMigrations(noEvents).build()
+        /** Bản đầu có bảng số liệu gửi máy chủ; nay không còn máy chủ. */
+        private val noEvents = object : Migration(1, 2) { override fun migrate(db: SupportSQLiteDatabase) = db.execSQL("DROP TABLE IF EXISTS event") }
     }
 }

@@ -7,6 +7,8 @@ import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.widget.Toast
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -16,6 +18,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -35,10 +38,12 @@ import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.Typography
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -53,12 +58,16 @@ import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.ngoquocchung.aibusinessacademy.core.PromptEngine
 
 val type: Typography @Composable get() = MaterialTheme.typography
 val R12 = RoundedCornerShape(12.dp)
 val R14 = RoundedCornerShape(14.dp)
+val R20 = RoundedCornerShape(20.dp)
+val Pill = RoundedCornerShape(50)
 
 @Composable
 fun T(text: String, modifier: Modifier = Modifier, style: TextStyle = type.bodyMedium, color: Color = hue.ink) = Text(text, modifier, color = color, style = style)
@@ -70,12 +79,18 @@ fun H1(text: String, modifier: Modifier = Modifier, color: Color = hue.ink) = T(
 fun H2(text: String, modifier: Modifier = Modifier) = T(text, modifier.semantics { heading() }, type.titleLarge)
 
 @Composable
-fun Main(text: String, modifier: Modifier = Modifier, enabled: Boolean = true, onClick: () -> Unit) =
-    Button(onClick, modifier.fillMaxWidth().heightIn(min = 50.dp), enabled = enabled, shape = R12, colors = ButtonDefaults.buttonColors(containerColor = Pink, contentColor = Color.White)) { Text(text, textAlign = TextAlign.Center, style = type.labelLarge) }
+fun Main(text: String, modifier: Modifier = Modifier, enabled: Boolean = true, gold: Boolean = false, onClick: () -> Unit) =
+    Button(
+        onClick, modifier.fillMaxWidth().heightIn(min = 54.dp), enabled = enabled, shape = R14, contentPadding = PaddingValues(12.dp, 8.dp),
+        colors = ButtonDefaults.buttonColors(if (gold) Mango else hue.accent, if (gold) Night else hue.onAccent, hue.sunk, hue.muted),
+    ) { Text(text, textAlign = TextAlign.Center, style = type.labelLarge) }
 
 @Composable
 fun Second(text: String, modifier: Modifier = Modifier, onClick: () -> Unit) =
-    OutlinedButton(onClick, modifier.fillMaxWidth().heightIn(min = 50.dp), shape = R12, border = BorderStroke(2.dp, hue.accent), colors = ButtonDefaults.outlinedButtonColors(containerColor = hue.card, contentColor = hue.accent)) { Text(text, style = type.labelLarge) }
+    OutlinedButton(
+        onClick, modifier.fillMaxWidth().heightIn(min = 54.dp), shape = R14, border = BorderStroke(1.5.dp, hue.shade), contentPadding = PaddingValues(12.dp, 8.dp),
+        colors = ButtonDefaults.outlinedButtonColors(hue.card, hue.accent),
+    ) { Text(text, textAlign = TextAlign.Center, style = type.labelLarge) }
 
 @Composable
 fun Quiet(text: String, modifier: Modifier = Modifier, onClick: () -> Unit) =
@@ -87,15 +102,37 @@ fun IconBtn(name: String, label: String, tint: Color = hue.ink, filled: Boolean 
 
 @Composable
 fun Card(modifier: Modifier = Modifier, color: Color = hue.card, content: @Composable ColumnScope.() -> Unit) =
-    Column(modifier.fillMaxWidth().clip(R14).background(color).padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp), content = content)
+    Column(modifier.fillMaxWidth().clip(R20).background(color).border(1.dp, if (color == hue.card) hue.line else Color.Transparent, R20).padding(18.dp), verticalArrangement = Arrangement.spacedBy(6.dp), content = content)
+
+/** Khung chứa các dòng liền nhau. */
+@Composable
+fun Group(modifier: Modifier = Modifier, content: @Composable ColumnScope.() -> Unit) =
+    Column(modifier.fillMaxWidth().clip(R20).background(hue.card).border(1.dp, hue.line, R20), content = content)
 
 @Composable
-fun Bar(part: Float, modifier: Modifier = Modifier, track: Color = hue.sunk, fill: Color = hue.accent) =
-    Box(modifier.fillMaxWidth().height(8.dp).clip(R12).background(track)) { Box(Modifier.fillMaxWidth(part.coerceIn(0f, 1f)).height(8.dp).clip(R12).background(fill)) }
+fun Tile(icon: String, tone: Pair<Color, Color> = hue.tones[0], size: Dp = 44.dp) =
+    Box(Modifier.size(size).clip(R12).background(tone.first), contentAlignment = Alignment.Center) { Ico(icon, tone.second, box = size / 2) }
 
 @Composable
-fun Hero(content: @Composable ColumnScope.() -> Unit) =
-    Column(Modifier.fillMaxWidth().background(hue.hero).statusBarsPadding().padding(start = 20.dp, end = 20.dp, top = 18.dp, bottom = 22.dp), verticalArrangement = Arrangement.spacedBy(14.dp), content = content)
+fun Tag(text: String, back: Color = hue.tip, ink: Color = hue.ink) = T(text, Modifier.clip(Pill).background(back).padding(horizontal = 10.dp, vertical = 3.dp), type.labelSmall, ink)
+
+@Composable
+fun Bar(part: Float, modifier: Modifier = Modifier, track: Color = hue.sunk, fill: Color = hue.accent) {
+    val now by animateFloatAsState(part.coerceIn(0f, 1f), tween(350), label = "tien do")
+    Box(modifier.fillMaxWidth().height(6.dp).clip(Pill).background(track)) { Box(Modifier.fillMaxWidth(now).height(6.dp).clip(Pill).background(fill)) }
+}
+
+/** Mỗi bước của bài là một đoạn. */
+@Composable
+fun Steps(now: Int, all: Int, modifier: Modifier = Modifier) = Row(modifier.semantics { contentDescription = "Bước ${now + 1} trên $all" }, Arrangement.spacedBy(4.dp)) {
+    repeat(all) { Box(Modifier.weight(1f).height(6.dp).clip(Pill).background(if (it <= now) hue.accent else hue.line)) }
+}
+
+@Composable
+fun Head(title: String, sub: String = "", side: @Composable () -> Unit = {}) = Row(Modifier.fillMaxWidth().statusBarsPadding().padding(20.dp, 20.dp, 20.dp, 16.dp), verticalAlignment = Alignment.CenterVertically) {
+    Column(Modifier.weight(1f), Arrangement.spacedBy(2.dp)) { T(title, Modifier.semantics { heading() }, type.displaySmall.copy(fontSize = 28.sp, lineHeight = 35.sp)); if (sub.isNotEmpty()) T(sub, color = hue.muted) }
+    side()
+}
 
 @Composable
 fun Foot(content: @Composable ColumnScope.() -> Unit) = Column {
@@ -109,53 +146,58 @@ fun TopLine(title: String, onBack: () -> Unit) = Row(Modifier.fillMaxWidth().sta
 }
 
 @Composable
-fun Banner(title: String, body: String, onClick: () -> Unit) = Row(
-    Modifier.fillMaxWidth().clip(R14).background(Mango).clickable(role = Role.Button, onClick = onClick).padding(16.dp), verticalAlignment = Alignment.CenterVertically,
+fun Banner(title: String, body: String, icon: String, onClick: () -> Unit) = Row(
+    Modifier.fillMaxWidth().clip(R20).background(hue.hero).clickable(role = Role.Button, onClick = onClick).padding(18.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically,
 ) {
-    Column(Modifier.weight(1f)) { T(title, style = type.titleMedium, color = Night); T(body, color = Night) }
-    Ico("next", Night)
+    Tile(icon, Mango to Night)
+    Column(Modifier.weight(1f)) { T(title, style = type.titleMedium, color = Color.White); T(body, style = type.bodySmall, color = OnHero) }
+    Ico("next", Color.White, box = 20.dp)
 }
 
 @Composable
-fun Line(title: String, value: String = "", icon: String = "next", onClick: () -> Unit) = Column(Modifier.clickable(role = Role.Button, onClick = onClick)) {
-    Row(Modifier.fillMaxWidth().heightIn(min = 54.dp).padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-        T(title, Modifier.weight(1f)); if (value.isNotEmpty()) T(value, Modifier.padding(end = 6.dp), type.bodySmall, hue.muted); Ico(icon, hue.ink, box = 20.dp)
+fun Line(title: String, value: String = "", icon: String = "next", lead: String = "", last: Boolean = false, onClick: () -> Unit) = Column(Modifier.clickable(role = Role.Button, onClick = onClick)) {
+    Row(Modifier.fillMaxWidth().heightIn(min = 58.dp).padding(horizontal = 18.dp, vertical = 8.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
+        if (lead.isNotEmpty()) Ico(lead, hue.muted, box = 22.dp)
+        T(title, Modifier.weight(1f)); if (value.isNotEmpty()) T(value, style = type.bodySmall, color = hue.muted); Ico(icon, hue.muted, box = 18.dp)
     }
-    Rule()
+    if (!last) Rule(Modifier.padding(start = if (lead.isEmpty()) 18.dp else 54.dp))
 }
 
 @Composable
-fun Rule() = Box(Modifier.fillMaxWidth().height(1.dp).background(hue.line))
+fun Rule(modifier: Modifier = Modifier) = Box(modifier.fillMaxWidth().height(1.dp).background(hue.line))
 
 @Composable
-fun Check(on: Boolean, text: String, side: String = "", onChange: (Boolean) -> Unit) = Column(Modifier.toggleable(on, role = Role.Checkbox, onValueChange = onChange)) {
-    Row(Modifier.fillMaxWidth().heightIn(min = 54.dp).padding(vertical = 8.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-        val box = RoundedCornerShape(7.dp)
-        Box(Modifier.size(26.dp).clip(box).background(if (on) Leaf else Color.Transparent).border(2.dp, hue.accent, box), contentAlignment = Alignment.Center) { if (on) Ico("tick", Color.White, box = 16.dp) }
+fun Check(on: Boolean, text: String, side: String = "", last: Boolean = false, onChange: (Boolean) -> Unit) = Column(Modifier.toggleable(on, role = Role.Checkbox, onValueChange = onChange)) {
+    Row(Modifier.fillMaxWidth().heightIn(min = 58.dp).padding(horizontal = 18.dp, vertical = 10.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
+        val box = RoundedCornerShape(8.dp)
+        Box(Modifier.size(24.dp).clip(box).background(if (on) hue.accent else Color.Transparent).border(1.5.dp, if (on) hue.accent else hue.muted, box), contentAlignment = Alignment.Center) { if (on) Ico("tick", hue.onAccent, box = 14.dp) }
         T(text, Modifier.weight(1f)); if (side.isNotEmpty()) T(side, style = type.labelSmall, color = hue.muted)
     }
-    Rule()
+    if (!last) Rule(Modifier.padding(start = 56.dp))
 }
 
 @Composable
 fun Chips(items: List<String>, picked: Int, modifier: Modifier = Modifier, onPick: (Int) -> Unit) = Row(modifier.horizontalScroll(rememberScrollState()), Arrangement.spacedBy(8.dp)) {
     items.forEachIndexed { i, s ->
-        val on = i == picked; val shape = RoundedCornerShape(50)
-        Box(Modifier.heightIn(min = 46.dp).clip(shape).background(if (on) Leaf else hue.card).border(1.dp, if (on) Leaf else hue.shade, shape).selectable(on, role = Role.Tab) { onPick(i) }.padding(horizontal = 16.dp), contentAlignment = Alignment.Center) {
-            T(s, style = type.labelMedium, color = if (on) Color.White else hue.ink)
+        val on = i == picked; val shape = Pill
+        Box(Modifier.heightIn(min = 48.dp).clip(shape).background(if (on) hue.accent else hue.card).border(1.dp, if (on) hue.accent else hue.line, shape).selectable(on, role = Role.Tab) { onPick(i) }.padding(horizontal = 16.dp), contentAlignment = Alignment.Center) {
+            T(s, style = type.labelMedium, color = if (on) hue.onAccent else hue.ink)
         }
     }
 }
 
 @Composable
-fun Pick(text: String, on: Boolean, modifier: Modifier = Modifier, tone: Color = hue.accent, back: Color = hue.card, onClick: () -> Unit) = Box(
-    modifier.fillMaxWidth().heightIn(min = 62.dp).clip(R12).background(back).border(2.dp, if (on) tone else hue.line, R12).selectable(on, role = Role.RadioButton, onClick = onClick).padding(horizontal = 16.dp, vertical = 12.dp),
-    contentAlignment = Alignment.CenterStart,
-) { T(text, style = type.bodyLarge) }
+fun Pick(text: String, on: Boolean, modifier: Modifier = Modifier, tone: Color = hue.accent, back: Color = hue.card, sign: String = "", onClick: () -> Unit) = Row(
+    modifier.fillMaxWidth().heightIn(min = 62.dp).clip(R14).background(back).border(if (on) 2.dp else 1.dp, if (on) tone else hue.line, R14).selectable(on, role = Role.RadioButton, onClick = onClick).padding(horizontal = 16.dp, vertical = 12.dp),
+    Arrangement.spacedBy(12.dp), Alignment.CenterVertically,
+) { T(text, Modifier.weight(1f), type.bodyLarge); if (on && sign.isNotEmpty()) Ico(sign, tone, box = 20.dp) }
 
 @Composable
-fun Field(label: String, value: String, hint: String, modifier: Modifier = Modifier, lines: Int = 1, onChange: (String) -> Unit) =
-    OutlinedTextField(value, onChange, modifier.fillMaxWidth(), label = { Text(label) }, placeholder = { Text(hint, color = hue.muted) }, singleLine = lines == 1, minLines = lines, shape = R12)
+fun Field(label: String, value: String, hint: String, modifier: Modifier = Modifier, lines: Int = 1, icon: String = "", onChange: (String) -> Unit) = OutlinedTextField(
+    value, onChange, modifier.fillMaxWidth(), label = { Text(label) }, placeholder = { Text(hint, color = hue.muted) }, singleLine = lines == 1, minLines = lines, shape = R14,
+    leadingIcon = if (icon.isEmpty()) null else ({ Ico(icon, hue.muted, box = 20.dp) }),
+    colors = OutlinedTextFieldDefaults.colors(focusedContainerColor = hue.card, unfocusedContainerColor = hue.card),
+)
 
 /** Tờ phiếu prompt: phần tô vàng là thông tin của người dùng. */
 @Composable
@@ -164,9 +206,9 @@ fun PromptPaper(pieces: List<PromptEngine.Piece>) {
     val text = buildAnnotatedString {
         pieces.forEach { p -> if (p.filled) withStyle(SpanStyle(background = h.mark, fontWeight = FontWeight.SemiBold)) { append(p.text) } else append(p.text) }
     }
-    Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(4.dp)).background(h.card)) {
-        Box(Modifier.fillMaxWidth().height(6.dp).background(Mango))
-        Text(text, Modifier.padding(16.dp), color = h.ink, style = type.bodyMedium.copy(lineHeight = type.bodyLarge.lineHeight))
+    Column(Modifier.fillMaxWidth().clip(R20).background(h.card).border(1.dp, h.line, R20)) {
+        Row(Modifier.fillMaxWidth().background(h.tip).padding(horizontal = 18.dp, vertical = 10.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) { Ico("spark", h.ink, box = 18.dp); T("Phần tô vàng là thông tin của bạn", style = type.labelSmall) }
+        Text(text, Modifier.padding(18.dp), color = h.ink, style = type.bodyMedium.copy(lineHeight = type.bodyLarge.lineHeight))
     }
 }
 

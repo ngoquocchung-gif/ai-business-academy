@@ -11,6 +11,9 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -35,9 +38,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.Density
+import androidx.compose.ui.unit.dp
 import androidx.core.util.Consumer
 import androidx.core.view.WindowCompat
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -66,6 +69,7 @@ import com.ngoquocchung.aibusinessacademy.ui.ProfileScreen
 import com.ngoquocchung.aibusinessacademy.ui.PromptDetail
 import com.ngoquocchung.aibusinessacademy.ui.PromptScreen
 import com.ngoquocchung.aibusinessacademy.ui.RestoreScreen
+import com.ngoquocchung.aibusinessacademy.ui.Rule
 import com.ngoquocchung.aibusinessacademy.ui.SetupScreen
 import com.ngoquocchung.aibusinessacademy.ui.Ui
 import com.ngoquocchung.aibusinessacademy.ui.hue
@@ -83,7 +87,7 @@ class MainActivity : ComponentActivity() {
             AcademyTheme(u.settings.theme) {
                 when {
                     !u.ready -> Box(Modifier.fillMaxSize().background(hue.bg), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
-                    !u.profile.onboarded -> { BarIcons(light = true); SetupScreen(u, true, { p, stats -> vm.finishOnboarding(p, stats) }, {}) }
+                    !u.profile.onboarded -> { BarIcons(light = hue.dark); SetupScreen(u, true, { vm.finishOnboarding(it) }, {}) }
                     else -> Shell(u)
                 }
             }
@@ -120,10 +124,10 @@ class MainActivity : ComponentActivity() {
         }
         val route = nav.currentBackStackEntryAsState().value?.destination?.route
         // Đầu trang màu đậm thì biểu tượng giờ, pin phải sáng.
-        BarIcons(light = hue.dark || route == null || route in tabs.map { it.first } || route == "done/{id}" || route == "pro" || route == "restore")
+        BarIcons(light = hue.dark || route == "done/{id}" || (route == "pro" && u.grant == null))
         Column(Modifier.fillMaxSize().background(hue.bg)) {
             Box(Modifier.weight(1f)) {
-            NavHost(nav, "home", Modifier.fillMaxSize()) {
+            NavHost(nav, "home", Modifier.fillMaxSize(), enterTransition = { fadeIn(tween(180)) }, exitTransition = { fadeOut(tween(120)) }) {
                 composable("home") { HomeScreen(u, vm, go) }
                 composable("academy") { AcademyScreen(u, go) }
                 composable("prompts") { PromptScreen(u, vm, go) }
@@ -153,13 +157,13 @@ class MainActivity : ComponentActivity() {
                 composable("prompt/{id}") { PromptDetail(u, it.arguments?.getString("id").orEmpty(), back) }
                 composable("builder") { BuilderScreen(u, vm, back) }
                 composable("journal/{id}") { JournalScreen(u, it.arguments?.getString("id")?.toLongOrNull() ?: 0, vm, back) }
-                composable("setup") { SetupScreen(u, false, { p, _ -> vm.saveProfile(p); back() }, back) }
-                composable("pro") { ProScreen(u, box.api.ready, offers, state, { box.billing.buy(this@MainActivity, it) }, { vm.proSeen() }, go, back) { box.billing.clearState() } }
-                composable("restore") { RestoreScreen(u, box.api.ready, state, { box.billing.refresh(true) }, go) { box.billing.clearState(); back() } }
+                composable("setup") { SetupScreen(u, false, { vm.saveProfile(it); back() }, back) }
+                composable("pro") { ProScreen(u, offers, state, { box.billing.buy(this@MainActivity, it) }, go, back) { box.billing.clearState() } }
+                composable("restore") { RestoreScreen(u, state, { box.billing.refresh(true) }, go) { box.billing.clearState(); back() } }
                 composable("legal/{kind}") { LegalScreen(it.arguments?.getString("kind").orEmpty(), back) }
             }
             // Nội dung cuộn không chui xuống dưới giờ và pin.
-            if (route in tabs.map { it.first }) Box(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(hue.hero))
+            if (route in tabs.map { it.first }) Box(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(hue.bg))
             }
             if (route == null || route in tabs.map { it.first }) {
                 val d = LocalDensity.current
@@ -177,10 +181,10 @@ private fun NavHostController.open(route: String) = navigate(route) {
 }
 
 @Composable
-private fun Tabs(now: String, go: (String) -> Unit) = NavigationBar(containerColor = hue.card) {
-    val colors = NavigationBarItemDefaults.colors(selectedTextColor = hue.link, unselectedTextColor = hue.muted, indicatorColor = Color.Transparent)
+private fun Tabs(now: String, go: (String) -> Unit) = Column { Rule(); NavigationBar(containerColor = hue.card, tonalElevation = 0.dp) {
+    val colors = NavigationBarItemDefaults.colors(selectedTextColor = hue.ink, unselectedTextColor = hue.muted, indicatorColor = hue.good)
     tabs.forEach { (id, label, icon) ->
         val on = id == now
-        NavigationBarItem(on, { go(id) }, { Ico(icon, if (on) hue.link else hue.muted) }, label = { Text(label, style = type.labelSmall, maxLines = 1) }, colors = colors)
+        NavigationBarItem(on, { go(id) }, { Ico(icon, if (on) hue.accent else hue.muted) }, label = { Text(label, style = type.labelSmall, maxLines = 1) }, colors = colors)
     }
-}
+} }

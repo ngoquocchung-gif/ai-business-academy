@@ -4,7 +4,6 @@ import com.ngoquocchung.aibusinessacademy.core.*
 import java.io.File
 import java.security.KeyPairGenerator
 import java.security.Signature
-import java.security.spec.ECGenParameterSpec
 import java.util.Base64
 import kotlinx.serialization.builtins.ListSerializer
 import kotlinx.serialization.json.Json
@@ -20,13 +19,11 @@ class CoreTest {
     private val pack = json.decodeFromString(PromptPack.serializer(), File(dir, "prompts_free.json").readText())
 
     @Test fun `du 395 bai PRO va 2000 mau doc duoc`() {
-        val pro = File("../pro-content")
         val names = industries.map { it.id }.toSet() + ""
         val metas = catalog.lessons.filter { !it.free }
         assertEquals(395, metas.size)
         for (m in metas) {
-            val text = File(pro, "lessons/${m.id}.json").readText()
-            assertEquals(m.id, m.sha256, java.security.MessageDigest.getInstance("SHA-256").digest(text.toByteArray()).joinToString("") { "%02x".format(it) })
+            val text = File(dir, "lessons/${m.id}.json").readText()
             val l = json.decodeFromString(Lesson.serializer(), text)
             assertEquals(m.id, l.id)
             assertEquals(l.id, listOf("intro", "guide", "prompt", "sample", "choice", "result", "checklist"), l.steps.map { it.type })
@@ -34,7 +31,7 @@ class CoreTest {
             val o = l.steps[4].options; assertTrue("${l.id}: đáp án đúng dễ đoán", o.count { it.ok } == 1 && !o.maxBy { it.text.length }.ok)
             for (i in industries) for (s in l.steps) assertFalse("${l.id} ${i.id}", PromptEngine.fill(s.template + s.body, PromptEngine.vars(Profile(industry = i.id), i)).contains(Regex("\\{\\w+\\}")))
         }
-        val all = json.decodeFromString(PromptPack.serializer(), File(pro, "prompts.json").readText()).prompts
+        val all = json.decodeFromString(PromptPack.serializer(), File(dir, "prompts_pro.json").readText()).prompts
         assertEquals(2000, all.map { it.id }.toSet().size)
         assertTrue(all.all { it.industry in names })
         val mine = PromptLibrary.pick(all, PromptLibrary.ALL, "ca_phe", emptySet(), "")
@@ -52,10 +49,10 @@ class CoreTest {
     }
     @Test fun `khong mo duoc bai 6 neu chua co PRO`() {
         assertTrue(AccessPolicy.canOpen("nm05", null)); assertFalse(AccessPolicy.canOpen("nm06", null)); assertFalse(AccessPolicy.canOpen("nm1", null))
-        val g = Grant("a", "pro-nam", "x", 9)
+        val g = Grant(9, true)
         assertTrue(AccessPolicy.canOpen("nm06", g)); assertFalse(AccessPolicy.showAds(g)); assertTrue(AccessPolicy.showAds(null))
     }
-    @Test fun `noi dung PRO khong nam trong app`() = assertEquals(AccessPolicy.freeIds, File(dir, "lessons").list()!!.map { it.removeSuffix(".json") }.toSet())
+    @Test fun `app co du bai trong danh muc`() = assertEquals(catalog.lessons.map { it.id }.toSet(), File(dir, "lessons").list()!!.map { it.removeSuffix(".json") }.toSet())
 
     @Test fun `moi bai du phan bat buoc`() = lessons.forEach { l ->
         val types = l.steps.map { it.type }
@@ -87,19 +84,15 @@ class CoreTest {
         val thu5 = java.time.LocalDate.of(2026, 12, 31).toEpochDay(); assertEquals(java.time.LocalDate.of(2026, 12, 28).toEpochDay(), Habit.monday(thu5)); assertEquals(Habit.monday(thu5), Habit.monday(thu5 - 3))
         for (d in 0L..40L) assertEquals(3, Habit.tasks(d).map { it.id }.toSet().size)
     }
-    @Test fun `giay quyen chi hop le khi dung chu ky, dung may, con han`() {
-        val kp = KeyPairGenerator.getInstance("EC").apply { initialize(ECGenParameterSpec("secp256r1")) }.generateKeyPair()
-        val u = Base64.getUrlEncoder().withoutPadding()
-        val body = u.encodeToString("""{"sub":"may-1","plan":"pro-nam","state":"ACTIVE","exp":1000,"th":"x"}""".toByteArray())
-        repeat(50) { // chữ ký ngẫu nhiên, thử nhiều lần để gặp số có byte 0 ở đầu
-            val raw = Signature.getInstance("SHA256withECDSAinP1363Format").run { initSign(kp.private); update(body.toByteArray()); sign() }
-            val token = body + "." + u.encodeToString(raw)
-            val v = GrantVerifier(Base64.getEncoder().encodeToString(kp.public.encoded))
-            assertNotNull(v.verify(token, "may-1", 999))
-            if (it == 0) {
-                assertNull(v.verify(token, "may-2", 999)); assertNull(v.verify(token, "may-1", 1000)); assertNull(v.verify("", "may-1", 1))
-                assertNull(v.verify(u.encodeToString("""{"sub":"may-1","plan":"","state":"","exp":9999}""".toByteArray()) + "." + u.encodeToString(raw), "may-1", 1)); assertNull(GrantVerifier("").verify(token, "may-1", 1))
-            }
-        }
+    @Test fun `mat mang thi PRO con giu 7 ngay`() {
+        val day = 86_400_000L; val g = Grant(100 * day, true)
+        assertEquals(g, AccessPolicy.remembered(g, 106 * day)); assertNull(AccessPolicy.remembered(g, 107 * day))
+        assertNull(AccessPolicy.remembered(g, 99 * day)); assertNull(AccessPolicy.remembered(null, day))
+    }
+    @Test fun `giao dich gia chu ky thi khong mo PRO`() {
+        val kp = KeyPairGenerator.getInstance("RSA").apply { initialize(2048) }.generateKeyPair()
+        val sig = Base64.getEncoder().encodeToString(Signature.getInstance("SHA1withRSA").run { initSign(kp.private); update("{a}".toByteArray()); sign() })
+        val c = PurchaseCheck(Base64.getEncoder().encodeToString(kp.public.encoded))
+        assertTrue(c.genuine("{a}", sig)); assertFalse(c.genuine("{b}", sig)); assertFalse(c.genuine("{a}", "")); assertFalse(PurchaseCheck("hong").genuine("{a}", sig)); assertTrue(PurchaseCheck("").genuine("{a}", ""))
     }
 }

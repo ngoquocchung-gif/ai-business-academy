@@ -13,7 +13,7 @@ data class Industry(
 @Serializable
 data class LessonMeta(
     val id: String, val courseId: String, val order: Int, val title: String,
-    val minutes: Int = 10, val free: Boolean = false, val version: Int = 1, val sha256: String = "",
+    val minutes: Int = 10, val free: Boolean = false, val version: Int = 1,
 )
 
 @Serializable

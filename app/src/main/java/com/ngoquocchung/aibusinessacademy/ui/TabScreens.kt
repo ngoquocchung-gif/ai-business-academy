@@ -1,13 +1,13 @@
 package com.ngoquocchung.aibusinessacademy.ui
 
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -21,15 +21,14 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.Slider
 import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -39,11 +38,15 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.compose.material3.AlertDialog
+import com.ngoquocchung.aibusinessacademy.BuildConfig
 import com.ngoquocchung.aibusinessacademy.core.AccessPolicy
 import com.ngoquocchung.aibusinessacademy.core.Habit
 import com.ngoquocchung.aibusinessacademy.core.LessonMeta
@@ -56,141 +59,186 @@ import java.time.format.DateTimeFormatter
 
 typealias Go = (String) -> Unit
 
+private val weekday = listOf("Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy", "Chủ nhật")
+
 @Composable
 fun HomeScreen(u: Ui, vm: MainViewModel, go: Go) = LazyColumn(Modifier.fillMaxSize()) {
     item {
-        Hero {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                T("Ngành ${u.industry.name.lowercase()}", Modifier.weight(1f), color = OnHero)
-                Row(Modifier.clip(RoundedCornerShape(50)).background(Mango).padding(horizontal = 12.dp, vertical = 6.dp), Arrangement.spacedBy(4.dp), Alignment.CenterVertically) {
-                    Ico("flame", Night, box = 16.dp); T("${u.streak} ngày", style = type.labelMedium, color = Night)
-                }
+        val d = LocalDate.ofEpochDay(u.today)
+        Head("Hôm nay của shop", "${weekday[d.dayOfWeek.value - 1]} ${dayText(u.today)}, ngành ${u.industry.name.lowercase()}") {
+            Row(Modifier.clip(Pill).background(hue.tip).padding(horizontal = 12.dp, vertical = 7.dp), Arrangement.spacedBy(5.dp), Alignment.CenterVertically) {
+                Ico("flame", hue.tones[2].second, box = 18.dp); T("${u.streak} ngày", style = type.labelMedium)
             }
-            T(if (u.next == null) "Hôm nay ôn lại một gian nhé?" else "Hôm nay mở thêm một gian nhé?", style = type.displaySmall, color = Color.White)
-            Row { T("Mục tiêu 10 phút hôm nay", Modifier.weight(1f), color = Color.White); T("${u.minutesToday}/10 phút", style = type.labelMedium, color = Color.White) }
-            Bar(u.minutesToday / 10f, track = Color(0xFF2B6554), fill = Mango)
         }
     }
-    item { Column(Modifier.padding(20.dp), Arrangement.spacedBy(24.dp)) { NextCard(u, go); FreeRow(u, go); TaskList(u, vm); News(u, go) } }
+    item {
+        Column(Modifier.padding(horizontal = 20.dp), Arrangement.spacedBy(28.dp)) {
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) { NextCard(u, go); Goal(u) }
+            Path(u, go)
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                H2("Việc hôm nay cho shop")
+                val tasks = Habit.tasks(u.today)
+                Group { tasks.forEach { t -> Check(u.taskDone(t.id), t.text, "+${t.xp} XP", t == tasks.last()) { vm.toggleTask(t) } } }
+            }
+            if (u.grant == null) Banner("Mở đủ 400 bài với PRO", "Xem có gì cho ngành ${u.industry.name.lowercase()}", "star") { go("pro") }
+            Box(Modifier.height(4.dp))
+        }
+    }
 }
 
+/** Gian hàng của hôm nay: điểm nhấn duy nhất của trang chủ. */
 @Composable
 private fun NextCard(u: Ui, go: Go) {
     val next = u.next
-    Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(5.dp, 5.dp, 16.dp, 16.dp)).background(hue.card)) {
-        Awning()
-        Column(Modifier.padding(16.dp), Arrangement.spacedBy(12.dp)) {
+    Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(8.dp, 8.dp, 24.dp, 24.dp)).background(hue.hero)) {
+        Awning(height = 24.dp)
+        Column(Modifier.padding(20.dp, 16.dp, 20.dp, 20.dp), Arrangement.spacedBy(16.dp)) {
             if (next == null) {
-                T("Bạn đã học hết các bài đang mở", style = type.titleLarge)
-                T("Kết quả vẫn nằm trong Nhật ký thực hành.", color = hue.muted)
-                Main(if (u.grant == null) "Xem các khóa nâng cao" else "Vào học viện") { go(if (u.grant == null) "pro" else "academy") }
+                T("Bạn đã học hết các bài đang mở", style = type.headlineMedium, color = Color.White)
+                T("Kết quả vẫn nằm trong Nhật ký thực hành.", color = OnHero)
+                Main(if (u.grant == null) "Xem các khóa PRO" else "Vào học viện", gold = true) { go(if (u.grant == null) "pro" else "academy") }
             } else {
-                val row = u.progress[next.id]
-                Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-                    Column(Modifier.weight(1f)) {
-                        T(if (row != null && row.step > 0) "Đang học dở, bước ${row.step + 1}" else "Bài tiếp theo, khoảng ${next.minutes} phút", style = type.bodySmall, color = hue.muted)
-                        T(next.title, style = type.titleLarge)
+                val at = u.progress[next.id]?.step ?: 0
+                Row(horizontalArrangement = Arrangement.spacedBy(14.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f), Arrangement.spacedBy(4.dp)) {
+                        T(if (at > 0) "Bài ${next.order}, đang ở bước ${at + 1}" else "Bài ${next.order}, khoảng ${next.minutes} phút", color = OnHero)
+                        T(next.title, style = type.headlineMedium.copy(fontSize = 23.sp, lineHeight = 30.sp), color = Color.White)
                     }
-                    ProductArt(u.industry.id, u.fill("{san_pham}"), Modifier.size(80.dp).clip(R12))
+                    ProductArt(u.industry.id, u.fill("{san_pham}"), Modifier.size(92.dp).clip(R20))
                 }
-                Main(if (row != null && row.step > 0) "Học tiếp" else "Vào bài ${next.order}") { go("lesson/${next.id}") }
+                Main(if (at > 0) "Học tiếp" else "Vào bài ${next.order}", gold = true) { go("lesson/${next.id}") }
             }
         }
     }
 }
 
 @Composable
-private fun FreeRow(u: Ui, go: Go) = Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-    H2("5 bài miễn phí")
-    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        u.lessons.filter { it.id in AccessPolicy.freeIds }.forEach { l ->
-            val done = l.id in u.done; val now = l.id == u.next?.id
-            Column(Modifier.weight(1f).clip(R12).clickable(role = Role.Button) { go("lesson/${l.id}") }, Arrangement.spacedBy(6.dp), Alignment.CenterHorizontally) {
-                Column(Modifier.fillMaxWidth().height(74.dp).clip(RoundedCornerShape(5.dp, 5.dp, 10.dp, 10.dp)).background(if (done) Leaf else if (now) hue.card else hue.sunk)) {
-                    Box(Modifier.fillMaxWidth().height(12.dp).background(if (done) Mango else if (now) Pink else hue.shade))
-                    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { T("${l.order}", style = type.titleLarge, color = if (done) Color.White else if (now) hue.link else hue.muted) }
+private fun Goal(u: Ui) = Card {
+    Row(horizontalArrangement = Arrangement.spacedBy(16.dp), verticalAlignment = Alignment.CenterVertically) {
+        val track = hue.sunk; val fill = hue.accent; val part = (u.minutesToday / 10f).coerceIn(0f, 1f)
+        Box(Modifier.size(56.dp), contentAlignment = Alignment.Center) {
+            Canvas(Modifier.fillMaxSize().padding(3.dp)) {
+                val s = Stroke(6.dp.toPx(), cap = StrokeCap.Round)
+                drawArc(track, 0f, 360f, false, style = s); if (part > 0f) drawArc(fill, -90f, 360f * part, false, style = s)
+            }
+            if (part >= 1f) Ico("tick", fill, box = 20.dp) else T("${u.minutesToday}", style = type.titleMedium)
+        }
+        Column(Modifier.weight(1f), Arrangement.spacedBy(8.dp)) {
+            T(if (part >= 1f) "Đã đủ 10 phút hôm nay" else "Đã học ${u.minutesToday}/10 phút hôm nay", style = type.labelMedium)
+            val mon = Habit.monday(u.today); val learned = u.days.map { it.day }.toSet()
+            Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween) {
+                week.forEachIndexed { i, name ->
+                    val d = mon + i; val on = d in learned
+                    Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                        Box(Modifier.size(20.dp).clip(Pill).background(if (on) hue.accent else hue.sunk).border(if (d == u.today) 1.5.dp else 0.dp, if (d == u.today) hue.accent else Color.Transparent, Pill), contentAlignment = Alignment.Center) { if (on) Ico("tick", hue.onAccent, box = 11.dp) }
+                        T(name, style = type.labelSmall, color = if (d == u.today) hue.ink else hue.muted)
+                    }
                 }
-                T(short[l.id] ?: l.title, style = type.labelSmall.copy(textAlign = TextAlign.Center))
             }
         }
     }
 }
-private val short = mapOf("nm01" to "Bài đăng", "nm02" to "Ảnh quảng cáo", "nm03" to "Kịch bản TikTok", "nm04" to "Chốt đơn", "nm05" to "Kế hoạch 7 ngày")
 
 @Composable
-private fun TaskList(u: Ui, vm: MainViewModel) = Column {
-    H2("Việc hôm nay cho shop")
-    Habit.tasks(u.today).forEach { t -> Check(u.taskDone(t.id), t.text, "+${t.xp} XP") { vm.toggleTask(t) } }
-}
-
-@Composable
-private fun News(u: Ui, go: Go) = Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-    Banner("Lộ trình ngành ${u.industry.name.lowercase()}", "Ví dụ và prompt đang theo ngành bạn chọn") { go("academy") }
-    Column {
-        H2("Sắp tới trong khóa Nhập môn")
-        u.lessons.filter { it.id !in AccessPolicy.freeIds && it.id !in u.done }.take(3).forEach { l ->
-            Line("Bài ${l.order}: ${l.title}", icon = if (AccessPolicy.canOpen(l.id, u.grant)) "next" else "lock") { go("lesson/${l.id}") }
-        }
+private fun Path(u: Ui, go: Go) = Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+    val freeLeft = u.lessons.filter { it.id in AccessPolicy.freeIds }.any { it.id !in u.done }
+    if (freeLeft || u.grant == null) {
+        H2("5 bài miễn phí")
+        LessonGroup(u.lessons.filter { it.id in AccessPolicy.freeIds }, u, go)
+    } else u.next?.let { n ->
+        H2(u.catalog?.courses?.firstOrNull { it.id == n.courseId }?.name.orEmpty())
+        LessonGroup(u.lessons.filter { it.courseId == n.courseId && it.order >= n.order }.take(5), u, go)
     }
 }
+
+@Composable
+private fun LessonGroup(list: List<LessonMeta>, u: Ui, go: Go) = Group { list.forEach { LessonRow(it, u, it == list.last(), go) } }
+
+@Composable
+fun LessonRow(l: LessonMeta, u: Ui, last: Boolean, go: Go) = Column(Modifier.clickable(role = Role.Button) { go("lesson/${l.id}") }) {
+    val done = l.id in u.done; val open = AccessPolicy.canOpen(l.id, u.grant); val now = l.id == u.next?.id
+    Row(Modifier.fillMaxWidth().heightIn(min = 68.dp).padding(horizontal = 18.dp, vertical = 12.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
+        Box(Modifier.size(34.dp).clip(Pill).background(if (done) hue.accent else if (now) Mango else hue.sunk), contentAlignment = Alignment.Center) {
+            if (done) Ico("tick", hue.onAccent, box = 16.dp) else T("${l.order}", style = type.labelMedium, color = if (now) Night else hue.muted)
+        }
+        Column(Modifier.weight(1f)) {
+            T(l.title, style = type.labelMedium.copy(fontSize = 15.sp, lineHeight = 21.sp))
+            T(if (done) "Đã xong" else "${l.minutes} phút", style = type.bodySmall, color = hue.muted)
+        }
+        Ico(if (open) "next" else "lock", hue.muted, box = 18.dp)
+    }
+    if (!last) Rule(Modifier.padding(start = 66.dp))
+}
+
+/** Hình và nhóm của từng khóa. Màu theo nhóm. */
+private val sections = listOf(
+    "Nền tảng" to listOf("nhap_mon" to "spark", "viet_prompt" to "receipt"),
+    "Thị trường và sản phẩm" to listOf("thi_truong" to "chart", "san_pham" to "crate"),
+    "Nội dung, ảnh, video" to listOf("noi_dung" to "pen", "hinh_anh" to "camera", "video" to "video"),
+    "Kênh bán" to listOf("facebook_zalo" to "chat", "tiktok" to "phone", "shopee" to "bag"),
+    "Khách hàng và vận hành" to listOf("chot_don" to "heart", "tu_dong_hoa" to "bolt"),
+)
+private fun iconOf(course: String) = sections.firstNotNullOfOrNull { s -> s.second.firstOrNull { it.first == course }?.second } ?: "book"
+@Composable
+private fun toneOf(course: String) = hue.tones[sections.indexOfFirst { s -> s.second.any { it.first == course } }.coerceAtLeast(0)]
 
 @Composable
 fun AcademyScreen(u: Ui, go: Go) {
     var find by rememberSaveable { mutableStateOf("") }
     val cat = u.catalog ?: return
     LazyColumn(Modifier.fillMaxSize()) {
-        item {
-            Hero {
-                H1("Học viện", color = Color.White)
-                T("${cat.courses.size} khóa, ${cat.totalLessons} bài. Bạn đã xong ${u.done.size} bài.", color = OnHero)
-            }
-        }
-        item { Box(Modifier.padding(20.dp, 16.dp, 20.dp, 4.dp)) { Field("Tìm bài học", find, "ví dụ: khách, ảnh, prompt") { find = it } } }
+        item { Head("Học viện", "${cat.courses.size} khóa, ${cat.totalLessons} bài. Bạn đã xong ${u.done.size} bài.") }
+        item { Box(Modifier.padding(20.dp, 0.dp, 20.dp, 8.dp)) { Field("Tìm bài học", find, "ví dụ: khách, ảnh, prompt", icon = "search") { find = it } } }
         if (find.isNotBlank()) {
-            val hits = u.lessons.filter { it.title.contains(find.trim(), true) }
-            if (hits.isEmpty()) item { T("Chưa có bài nào khớp “${find.trim()}”. Thử một từ ngắn hơn.", Modifier.padding(20.dp), color = hue.muted) }
-            items(hits, key = { it.id }) { l -> Box(Modifier.padding(horizontal = 20.dp)) { LessonLine(l, u, go) } }
-        } else {
-            items(cat.courses.chunked(2)) { pair ->
-                Row(Modifier.padding(horizontal = 20.dp, vertical = 6.dp), Arrangement.spacedBy(12.dp)) {
-                    pair.forEach { c ->
-                        val open = u.grant != null || c.id == "nhap_mon"
-                        Column(Modifier.weight(1f).heightIn(min = 136.dp).clip(RoundedCornerShape(5.dp, 5.dp, 12.dp, 12.dp)).background(hue.card).clickable(role = Role.Button) { go("course/${c.id}") }) {
-                            if (open) Awning(height = 26.dp) else Box(Modifier.fillMaxWidth().height(44.dp), contentAlignment = Alignment.Center) { Shutter(Modifier.fillMaxSize()); Ico("lock", hue.ink, box = 20.dp) }
-                            Column(Modifier.padding(12.dp)) {
-                                T(c.name, style = type.labelMedium)
-                                T(if (c.id == "nhap_mon" && u.grant == null) "${c.count} bài, miễn phí 5 bài" else "${c.count} bài", style = type.bodySmall, color = hue.muted)
+            val hits = u.lessons.filter { it.title.contains(find.trim(), true) }.take(60)
+            item { Box(Modifier.padding(20.dp, 12.dp)) { if (hits.isEmpty()) T("Chưa có bài nào khớp “${find.trim()}”. Thử một từ ngắn hơn.", color = hue.muted) else LessonGroup(hits, u, go) } }
+        } else items(sections, key = { it.first }) { (name, ids) ->
+            Column(Modifier.padding(20.dp, 14.dp), Arrangement.spacedBy(12.dp)) {
+                H2(name)
+                val list = ids.mapNotNull { (id, _) -> cat.courses.firstOrNull { it.id == id } }
+                Group {
+                    list.forEach { c ->
+                        val open = u.grant != null || c.id == "nhap_mon"; val n = u.lessons.count { it.courseId == c.id && it.id in u.done }
+                        Row(Modifier.fillMaxWidth().clickable(role = Role.Button) { go("course/${c.id}") }.padding(18.dp, 16.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
+                            Tile(iconOf(c.id), toneOf(c.id), 48.dp)
+                            Column(Modifier.weight(1f), Arrangement.spacedBy(3.dp)) {
+                                T(c.name, style = type.titleMedium)
+                                T(if (n > 0) "Đã xong $n/${c.count} bài" else if (c.id == "nhap_mon" && u.grant == null) "${c.count} bài, 5 bài miễn phí" else "${c.count} bài", style = type.bodySmall, color = hue.muted)
+                                if (n > 0) Bar(n / c.count.toFloat(), Modifier.padding(top = 4.dp))
                             }
+                            if (open) Ico("next", hue.muted, box = 18.dp) else Tag("PRO")
                         }
+                        if (c != list.last()) Rule(Modifier.padding(start = 80.dp))
                     }
-                    if (pair.size == 1) Box(Modifier.weight(1f))
                 }
             }
         }
-        item { Box(Modifier.height(24.dp)) }
+        item { Box(Modifier.height(16.dp)) }
     }
 }
 
 @Composable
-private fun LessonLine(l: LessonMeta, u: Ui, go: Go) =
-    Line("Bài ${l.order}: ${l.title}", if (l.id in u.done) "Đã xong" else "", if (AccessPolicy.canOpen(l.id, u.grant)) "next" else "lock") { go("lesson/${l.id}") }
-
-@Composable
 fun CourseScreen(u: Ui, id: String, go: Go, back: () -> Unit) {
     val course = u.catalog?.courses?.firstOrNull { it.id == id } ?: return
-    val list = u.lessons.filter { it.courseId == id }
+    val list = u.lessons.filter { it.courseId == id }; val n = list.count { it.id in u.done }
+    val next = list.firstOrNull { it.id !in u.done && AccessPolicy.canOpen(it.id, u.grant) }
     Column(Modifier.fillMaxSize().background(hue.bg)) {
-        TopLine(course.name, back)
-        LazyColumn(Modifier.padding(horizontal = 20.dp)) {
-            item { T("${course.count} bài trong khóa", color = hue.muted) }
-            items(list, key = { it.id }) { LessonLine(it, u, go) }
-            if (list.size < course.count) item {
-                Card(Modifier.padding(vertical = 16.dp)) {
-                    T("Đang biên soạn ${course.count - list.size} bài", style = type.titleMedium)
-                    T("Bài xong sẽ tự hiện ở đây, không cần cập nhật app.", color = hue.muted)
+        TopLine("", back)
+        LazyColumn(Modifier.weight(1f)) {
+            item {
+                Column(Modifier.padding(20.dp, 0.dp, 20.dp, 20.dp), Arrangement.spacedBy(12.dp)) {
+                    Tile(iconOf(id), toneOf(id), 60.dp); H1(course.name)
+                    T("${course.count} bài, khoảng ${"%.0f".format(list.sumOf { it.minutes } / 60.0)} giờ học. Đã xong $n bài.", color = hue.muted)
+                    Bar(n / course.count.toFloat())
                 }
             }
+            items(list, key = { it.id }) { l ->
+                val i = list.indexOf(l); val top = if (i == 0) 20.dp else 0.dp; val end = if (i == list.lastIndex) 20.dp else 0.dp
+                Box(Modifier.padding(horizontal = 20.dp).clip(RoundedCornerShape(top, top, end, end)).background(hue.card)) { LessonRow(l, u, i == list.lastIndex, go) }
+            }
+            item { Box(Modifier.height(24.dp)) }
         }
+        Foot { if (next != null) Main(if ((u.progress[next.id]?.step ?: 0) > 0) "Học tiếp bài ${next.order}" else "Vào bài ${next.order}") { go("lesson/${next.id}") } else if (u.grant == null) Main("Xem gói PRO") { go("pro") } else Main("Ôn lại từ bài 1") { go("lesson/${list.first().id}") } }
     }
 }
 
@@ -204,17 +252,22 @@ fun PromptScreen(u: Ui, vm: MainViewModel, go: Go) {
     val g = groups.getOrElse(pick) { groups[0] }
     val shown = remember(all.size, u.industry.id, u.favorites, g, find) { PromptLibrary.pick(all, g, u.industry.id, u.favorites, find) }
     LazyColumn(Modifier.fillMaxSize()) {
-        item { Hero { H1("Kho Prompt", color = Color.White); Banner("Tạo prompt từ sản phẩm của bạn", "Điền vài ô, có ngay prompt. Dùng được khi mất mạng.") { go("builder") } } }
-        item { Column(Modifier.padding(20.dp, 16.dp, 20.dp, 8.dp), Arrangement.spacedBy(12.dp)) { Field("Tìm mẫu prompt", find, "ví dụ: Facebook, khách") { find = it }; Chips(groups, pick) { pick = it } } }
+        item { Head("Kho Prompt", if (u.grant == null) "${all.size} mẫu miễn phí, tự điền sản phẩm của bạn" else "${"%,d".format(java.util.Locale.GERMANY, all.size)} mẫu, tự điền sản phẩm của bạn") }
+        item { Box(Modifier.padding(horizontal = 20.dp)) { Banner("Tạo prompt từ sản phẩm", "Điền vài ô, có ngay prompt để dán vào AI", "pen") { go("builder") } } }
+        item { Column(Modifier.padding(20.dp, 16.dp, 20.dp, 8.dp), Arrangement.spacedBy(12.dp)) { Field("Tìm mẫu prompt", find, "ví dụ: Facebook, khách", icon = "search") { find = it }; Chips(groups, pick) { pick = it } } }
         if (shown.isEmpty()) item { T(if (g == "Yêu thích") "Chạm hình trái tim ở một mẫu để lưu vào đây." else "Chưa có mẫu nào khớp.", Modifier.padding(20.dp), color = hue.muted) }
         items(shown, key = { it.id }) { p ->
-            Row(Modifier.padding(horizontal = 20.dp, vertical = 5.dp).fillMaxWidth().clip(R12).background(hue.card).clickable(role = Role.Button) { go("prompt/${p.id}") }.padding(16.dp, 8.dp, 4.dp, 8.dp), verticalAlignment = Alignment.CenterVertically) {
-                Column(Modifier.weight(1f)) { T(p.title, style = type.labelMedium); T(if (p.industry.isEmpty()) "${p.channel}, ${p.group.lowercase()}" else "${u.industries.firstOrNull { it.id == p.industry }?.name ?: "Ngành khác"}, ${p.group.lowercase()}", style = type.bodySmall, color = hue.muted) }
-                val on = p.id in u.favorites
-                IconBtn("heart", if (on) "Bỏ khỏi yêu thích" else "Lưu vào yêu thích", hue.link, on) { vm.toggleFavorite(p.id) }
+            val on = p.id in u.favorites
+            Row(Modifier.padding(horizontal = 20.dp, vertical = 5.dp).fillMaxWidth().clip(R20).background(hue.card).border(1.dp, hue.line, R20).clickable(role = Role.Button) { go("prompt/${p.id}") }.padding(18.dp, 14.dp, 6.dp, 14.dp)) {
+                Column(Modifier.weight(1f), Arrangement.spacedBy(4.dp)) {
+                    T(p.title, style = type.titleMedium)
+                    Text(u.fill(p.template), color = hue.muted, style = type.bodySmall, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                    T(if (p.industry.isEmpty()) "${p.channel}, ${p.group.lowercase()}" else "${u.industries.firstOrNull { it.id == p.industry }?.name ?: "Ngành khác"}, ${p.group.lowercase()}", style = type.labelSmall, color = hue.accent)
+                }
+                IconBtn("heart", if (on) "Bỏ khỏi yêu thích" else "Lưu vào yêu thích", if (on) Pink else hue.muted, on) { vm.toggleFavorite(p.id) }
             }
         }
-        if (u.grant == null) item { Box(Modifier.padding(20.dp)) { Second("Xem kho mẫu PRO") { go("pro") } } }
+        if (u.grant == null) item { Box(Modifier.padding(20.dp)) { Second("Xem 2.000 mẫu của PRO") { go("pro") } } }
     }
 }
 
@@ -223,7 +276,7 @@ fun PromptDetail(u: Ui, id: String, back: () -> Unit) {
     val p = (u.free.prompts + u.pro?.prompts.orEmpty()).firstOrNull { it.id == id }
     Column(Modifier.fillMaxSize().background(hue.bg)) {
         TopLine(p?.title ?: "Mẫu prompt", back)
-        if (p == null) { T("Mẫu này cần gói PRO hoặc chưa tải về máy.", Modifier.padding(20.dp)); return@Column }
+        if (p == null) { T("Mẫu này cần gói PRO.", Modifier.padding(20.dp)); return@Column }
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(12.dp)) { PromptPaper(PromptEngine.pieces(p.template, u.vars)) }
         Foot { PromptButtons(u.fill(p.template), p.tool) }
     }
@@ -233,8 +286,10 @@ fun PromptDetail(u: Ui, id: String, back: () -> Unit) {
 fun PromptButtons(text: String, tool: String) {
     val c = LocalContext.current
     var copied by remember(text) { mutableStateOf(false) }
-    Main(if (copied) "Đã sao chép" else "Sao chép prompt") { c.copy(text); copied = true }
-    Second("Mở ${toolOf(tool).name}") { c.openUrl(toolOf(tool).url) }
+    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        Main(if (copied) "Đã sao chép" else "Sao chép prompt", Modifier.weight(1.25f)) { c.copy(text); copied = true }
+        Second("Mở ${toolOf(tool).name}", Modifier.weight(1f)) { c.openUrl(toolOf(tool).url) }
+    }
 }
 
 @Composable
@@ -280,16 +335,13 @@ fun PracticeScreen(u: Ui, vm: MainViewModel, go: Go) {
     val saved = u.journal.count { it.createdAt >= weekStart }
     LazyColumn(Modifier.fillMaxSize()) {
         item {
-            Hero {
-                H1("Thực hành", color = Color.White)
-                Card {
-                    val left = 6 - (u.today - mon)
-                    T(if (left == 0L) "Nhiệm vụ tuần này, hôm nay là ngày cuối" else "Nhiệm vụ tuần này, còn $left ngày", style = type.bodySmall, color = hue.muted)
-                    T("Lưu 3 kết quả cho một sản phẩm, mỗi lần một góc nhìn", style = type.titleLarge)
-                    Bar(saved / 3f, fill = Mango)
-                    T(if (saved >= 3) "Xong nhiệm vụ tuần: $saved kết quả" else "Đã lưu $saved/3 kết quả")
-                    Main("Ghi một kết quả") { go("journal/0") }
-                }
+            Head("Thực hành", "Làm thật cho shop, lưu lại để dùng dần")
+            Card(Modifier.padding(horizontal = 20.dp)) {
+                val left = 6 - (u.today - mon)
+                T(if (left == 0L) "Nhiệm vụ tuần này, hôm nay là ngày cuối" else "Nhiệm vụ tuần này, còn $left ngày", style = type.bodySmall, color = hue.muted)
+                T("Lưu 3 kết quả cho một sản phẩm, mỗi lần một góc nhìn", style = type.titleLarge)
+                Row(Modifier.padding(vertical = 8.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) { Bar(saved / 3f, Modifier.weight(1f), fill = if (saved >= 3) hue.accent else Mango); T(if (saved >= 3) "Đã xong" else "$saved/3", style = type.labelMedium) }
+                Main("Ghi một kết quả") { go("journal/0") }
             }
         }
         item {
@@ -298,37 +350,39 @@ fun PracticeScreen(u: Ui, vm: MainViewModel, go: Go) {
                 Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                     week.forEachIndexed { i, name ->
                         val d = mon + i; val on = d == day
-                        Column(Modifier.weight(1f).heightIn(min = 62.dp).clip(R12).background(if (on) Leaf else hue.card).clickable(role = Role.Button) { day = d }.padding(vertical = 8.dp), Arrangement.spacedBy(3.dp), Alignment.CenterHorizontally) {
-                            T(name, style = type.labelSmall, color = if (on) Color.White else hue.ink); T(dayText(d), style = type.labelSmall, color = if (on) OnHero else hue.muted)
+                        Column(Modifier.weight(1f).heightIn(min = 62.dp).clip(R14).background(if (on) hue.accent else hue.card).border(1.dp, if (on) hue.accent else hue.line, R14).clickable(role = Role.Button) { day = d }.padding(vertical = 8.dp), Arrangement.spacedBy(3.dp), Alignment.CenterHorizontally) {
+                            T(name, style = type.labelMedium, color = if (on) hue.onAccent else hue.ink); T(dayText(d), style = type.labelSmall, color = if (on) hue.onAccent else hue.muted)
                             Box(Modifier.size(7.dp).clip(RoundedCornerShape(50)).background(if (u.schedule.any { it.day == d && !it.done }) (if (on) Mango else Pink) else Color.Transparent))
                         }
                     }
                 }
                 val list = u.schedule.filter { it.day == day }
                 if (list.isEmpty()) T("Ngày ${dayText(day)} chưa có nội dung.", color = hue.muted)
-                list.forEach { s ->
+                if (list.isNotEmpty()) Group { list.forEach { s ->
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        Box(Modifier.weight(1f)) { Check(s.done, s.title, "${s.time} ${s.channel}") { vm.saveSchedule(s.copy(done = it)) } }
+                        Box(Modifier.weight(1f)) { Check(s.done, s.title, "${s.time} ${s.channel}", s == list.last()) { vm.saveSchedule(s.copy(done = it)) } }
                         IconBtn("pen", "Sửa ${s.title}", hue.muted) { edit = s }
                     }
-                }
+                } }
                 Second("Thêm nội dung ngày ${dayText(day)}") { edit = ScheduleRow(day = day, time = "20:00", channel = "Facebook", title = "") }
             }
         }
         item {
-            Column(Modifier.padding(horizontal = 20.dp)) {
+            Column(Modifier.padding(20.dp, 12.dp), Arrangement.spacedBy(12.dp)) {
                 H2("Mở công cụ AI")
-                tools.forEach { t ->
-                    Row(Modifier.fillMaxWidth().clickable(role = Role.Button) { c.openUrl(t.url) }.heightIn(min = 60.dp).padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-                        Column(Modifier.weight(1f)) { T(t.name, style = type.labelMedium); T(t.cost, style = type.bodySmall, color = hue.muted) }; Ico("open", hue.ink, box = 20.dp)
+                Group {
+                    tools.forEach { t ->
+                        Row(Modifier.fillMaxWidth().clickable(role = Role.Button) { c.openUrl(t.url) }.heightIn(min = 66.dp).padding(18.dp, 10.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+                            Column(Modifier.weight(1f)) { T(t.name, style = type.titleMedium); T(t.cost, style = type.bodySmall, color = hue.muted) }; Ico("open", hue.muted, box = 18.dp)
+                        }
+                        if (t != tools.last()) Rule(Modifier.padding(start = 18.dp))
                     }
-                    Rule()
                 }
-                T("Bạn đăng nhập trên trang của từng công cụ. App không hỏi và không lưu mật khẩu của bạn. Phí của công cụ, nếu có, không nằm trong gói PRO.", Modifier.padding(top = 10.dp), type.bodySmall, hue.muted)
+                T("Bạn đăng nhập trên trang của từng công cụ. App không hỏi và không lưu mật khẩu của bạn. Phí của công cụ, nếu có, không nằm trong gói PRO.", style = type.bodySmall, color = hue.muted)
             }
         }
         item { Column(Modifier.padding(20.dp, 24.dp, 20.dp, 6.dp)) { H2("Nhật ký thực hành"); if (u.journal.isEmpty()) T("Kết quả bạn lưu trong bài học sẽ nằm ở đây.", color = hue.muted) } }
-        items(u.journal, key = { it.id }) { j -> Card(Modifier.padding(horizontal = 20.dp, vertical = 5.dp).clip(R14).clickable(role = Role.Button) { go("journal/${j.id}") }) { T(j.title, style = type.labelMedium); T(j.content.take(110), style = type.bodySmall, color = hue.muted) } }
+        items(u.journal, key = { it.id }) { j -> Card(Modifier.padding(horizontal = 20.dp, vertical = 5.dp).clip(R20).clickable(role = Role.Button) { go("journal/${j.id}") }) { T(j.title, style = type.labelMedium); T(j.content.take(110), style = type.bodySmall, color = hue.muted) } }
         item { Box(Modifier.height(24.dp)) }
     }
     edit?.let { row -> ScheduleDialog(row, { edit = null }, { vm.saveSchedule(it); edit = null }, { vm.deleteSchedule(row.id); edit = null }) }
@@ -346,7 +400,7 @@ private fun ScheduleDialog(row: ScheduleRow, close: () -> Unit, save: (ScheduleR
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 Field("Nội dung", title, "ví dụ: Bài giới thiệu hàng mới") { title = it }
                 Field("Giờ đăng", time, "20:00") { time = it }
-                if (!okTime) T("Giờ viết theo dạng 20:00.", style = type.bodySmall, color = hue.link)
+                if (!okTime) T("Giờ viết theo dạng 20:00.", style = type.bodySmall, color = hue.err)
                 Chips(channels, ch) { ch = it }
             }
         },
@@ -372,42 +426,50 @@ fun JournalScreen(u: Ui, id: Long, vm: MainViewModel, back: () -> Unit) {
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun ProfileScreen(u: Ui, vm: MainViewModel, go: Go, askNotify: (() -> Unit) -> Unit, privacyAds: (() -> Unit)?) {
     val c = LocalContext.current; val s = u.settings
     LazyColumn(Modifier.fillMaxSize()) {
         item {
-            Hero {
-                H1(u.fill("{san_pham}"), color = Color.White); T("${u.industry.name}, ${u.profile.level.lowercase()}", color = OnHero)
-                Row { listOf("${u.xp}" to "điểm kinh nghiệm", "${u.streak} ngày" to "học liên tục", "${u.done.size}" to "bài đã xong").forEach { (a, b) -> Column(Modifier.weight(1f)) { T(a, style = type.headlineMedium, color = Mango); T(b, style = type.bodySmall, color = Color.White) } } }
+            Row(Modifier.statusBarsPadding().padding(20.dp), Arrangement.spacedBy(16.dp), Alignment.CenterVertically) {
+                ProductArt(u.industry.id, u.industry.name, Modifier.size(68.dp).clip(R20))
+                Column(Modifier.weight(1f)) { H1(u.fill("{san_pham}")); T("${u.industry.name}, ${u.profile.level.lowercase()}", color = hue.muted) }
             }
         }
         item {
-            Column(Modifier.padding(20.dp), Arrangement.spacedBy(22.dp)) {
+            Column(Modifier.padding(horizontal = 20.dp), Arrangement.spacedBy(28.dp)) {
+                Card { Row { listOf("${u.xp}" to "điểm kinh nghiệm", "${u.streak}" to "ngày học liền", "${u.done.size}" to "bài đã xong").forEach { (a, b) -> Column(Modifier.weight(1f)) { T(a, style = type.headlineMedium); T(b, style = type.bodySmall, color = hue.muted) } } } }
+                if (u.grant == null) Banner("Bạn đang dùng gói miễn phí", "Xem PRO có gì cho ngành ${u.industry.name.lowercase()}", "star") { go("pro") }
+                else Card(color = hue.good) { T("PRO đang mở", style = type.titleMedium); T(if (u.grant.renews) "Google Play tự gia hạn cho đến khi bạn hủy." else "Bạn đã hủy gia hạn. PRO vẫn mở đến hết kỳ đã trả.") }
                 Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                    H2("Biển hiệu")
-                    FlowRow(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalArrangement = Arrangement.spacedBy(14.dp), maxItemsInEachRow = 3) {
-                        Habit.badges(u.done, u.days.map { it.day }, u.journal.size).forEach { b ->
-                            Column(Modifier.width(100.dp), Arrangement.spacedBy(6.dp), Alignment.CenterHorizontally) {
-                                Box(Modifier.size(86.dp, 58.dp).clip(RoundedCornerShape(8.dp)).background(if (b.earned) Leaf else hue.sunk), contentAlignment = Alignment.Center) { Ico(b.icon, if (b.earned) Mango else hue.muted, box = 28.dp) }
-                                T(b.name, style = type.labelSmall); T(if (b.earned) "Đã treo" else b.how, style = type.labelSmall.copy(textAlign = TextAlign.Center), color = hue.muted)
+                    val badges = Habit.badges(u.done, u.days.map { it.day }, u.journal.size)
+                    H2("Biển hiệu"); T("Đã treo ${badges.count { it.earned }}/${badges.size}", color = hue.muted)
+                    Row(Modifier.horizontalScroll(rememberScrollState()), Arrangement.spacedBy(10.dp)) {
+                        badges.sortedByDescending { it.earned }.forEach { b ->
+                            Column(Modifier.width(118.dp).heightIn(min = 138.dp).clip(R20).background(if (b.earned) hue.hero else hue.card).border(1.dp, if (b.earned) hue.hero else hue.line, R20).padding(14.dp), Arrangement.spacedBy(4.dp)) {
+                                Ico(b.icon, if (b.earned) Mango else hue.shade, Modifier.padding(bottom = 10.dp), 30.dp)
+                                T(b.name, style = type.titleMedium, color = if (b.earned) Color.White else hue.ink); T(if (b.earned) "Đã treo" else b.how, style = type.labelSmall, color = if (b.earned) OnHero else hue.muted)
                             }
                         }
                     }
                 }
-                if (u.grant == null) Banner("Bạn đang dùng gói miễn phí", "Xem PRO có gì cho ngành ${u.industry.name.lowercase()}") { go("pro") }
-                else Card { T("PRO đang mở", style = type.titleMedium); if (u.grant.until > 0) T("${if (u.grant.renews) "Gia hạn" else "Dùng được đến"} ngày ${LocalDate.ofEpochDay(u.grant.until / 86400).format(DateTimeFormatter.ofPattern("d/M/yyyy"))}") }
-                Column {
-                    H2("Cài đặt")
-                    Toggle("Nhắc học lúc 20:30", "Tối đa một lần mỗi ngày, bỏ qua nếu bạn đã học", s.reminder) { on -> if (on) askNotify { vm.saveSettings(s.copy(reminder = true)) } else vm.saveSettings(s.copy(reminder = false)) }
-                    Toggle("Gửi số liệu sử dụng ẩn danh", "Giúp cải thiện bài học. Không gồm nội dung kinh doanh của bạn", s.analytics) { vm.saveSettings(s.copy(analytics = it)) }
-                    Line("Ngành, sản phẩm, mục tiêu") { go("setup") }
-                    Line("Giao diện", when (s.theme) { "light" -> "Sáng"; "dark" -> "Tối"; else -> "Theo máy" }) { vm.saveSettings(s.copy(theme = when (s.theme) { "system" -> "light"; "light" -> "dark"; else -> "system" })) }
-                    Line("Khôi phục gói đã mua") { go("restore") }
-                    Line("Quản lý hoặc hủy thuê bao", icon = "open") { c.openUrl("https://play.google.com/store/account/subscriptions?sku=pro&package=${c.packageName}") }
-                    if (privacyAds != null) Line("Lựa chọn quảng cáo") { privacyAds() }
-                    Line("Quyền riêng tư") { go("legal/privacy") }; Line("Điều khoản sử dụng") { go("legal/terms") }
+                Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    H2("Học tập")
+                    Group {
+                        Toggle("Nhắc học lúc 20:30", "Tối đa một lần mỗi ngày, bỏ qua nếu bạn đã học", s.reminder) { on -> if (on) askNotify { vm.saveSettings(s.copy(reminder = true)) } else vm.saveSettings(s.copy(reminder = false)) }
+                        Line("Ngành, sản phẩm, mục tiêu", lead = "shop") { go("setup") }
+                        Line("Giao diện", when (s.theme) { "light" -> "Sáng"; "dark" -> "Tối"; else -> "Theo máy" }, lead = "moon", last = true) { vm.saveSettings(s.copy(theme = when (s.theme) { "system" -> "light"; "light" -> "dark"; else -> "system" })) }
+                    }
+                }
+                Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    H2("Gói và quyền riêng tư")
+                    Group {
+                        Line("Khôi phục gói đã mua", lead = "refresh") { go("restore") }
+                        Line("Quản lý hoặc hủy thuê bao", icon = "open", lead = "card") { c.openUrl("https://play.google.com/store/account/subscriptions?sku=pro&package=${c.packageName}") }
+                        if (privacyAds != null) Line("Lựa chọn quảng cáo", lead = "person") { privacyAds() }
+                        Line("Quyền riêng tư", lead = "shield") { go("legal/privacy") }; Line("Điều khoản sử dụng", lead = "doc", last = true) { go("legal/terms") }
+                    }
+                    T("Phiên bản ${BuildConfig.VERSION_NAME}", Modifier.padding(bottom = 24.dp), type.bodySmall, hue.muted)
                 }
             }
         }
@@ -416,8 +478,8 @@ fun ProfileScreen(u: Ui, vm: MainViewModel, go: Go, askNotify: (() -> Unit) -> U
 
 @Composable
 private fun Toggle(title: String, sub: String, on: Boolean, set: (Boolean) -> Unit) = Column {
-    Row(Modifier.fillMaxWidth().heightIn(min = 64.dp).padding(vertical = 8.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-        Column(Modifier.weight(1f)) { T(title); T(sub, style = type.bodySmall, color = hue.muted) }; Switch(on, set)
+    Row(Modifier.fillMaxWidth().toggleable(on, role = Role.Switch, onValueChange = set).heightIn(min = 64.dp).padding(18.dp, 10.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
+        Ico("bell", hue.muted, box = 22.dp); Column(Modifier.weight(1f)) { T(title); T(sub, style = type.bodySmall, color = hue.muted) }; Switch(on, null)
     }
-    Rule()
+    Rule(Modifier.padding(start = 54.dp))
 }

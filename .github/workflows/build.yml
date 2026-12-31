@@ -16,10 +16,6 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 22 }
-      - name: Kiểm thử máy chủ
-        run: node --test server/test/*.test.mjs
       - name: Kiểm tra 400 bài và 2.000 mẫu
         run: python3 noi-dung/dung.py && git diff --exit-code
       - name: Kiểm thử, lint và build APK

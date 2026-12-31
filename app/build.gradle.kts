@@ -22,9 +22,9 @@ android {
         minSdk = 26
         targetSdk = 36
         versionCode = (System.getenv("VERSION_CODE") ?: "1").toInt()
-        versionName = "0.1.0"
-        buildConfigField("String", "API_BASE_URL", "\"${conf("apiBaseUrl")}\"")
-        buildConfigField("String", "GRANT_PUBLIC_KEY", "\"${conf("grantPublicKey")}\"")
+        versionName = "1.0.0"
+        buildConfigField("String", "PLAY_LICENSE_KEY", "\"${conf("playLicenseKey")}\"")
+        buildConfigField("boolean", "OPEN_PRO", "false")
     }
 
     signingConfigs {
@@ -50,6 +50,13 @@ android {
             buildConfigField("String", "AD_INTERSTITIAL_ID", "\"${conf("admobInterstitialId")}\"")
             manifestPlaceholders["admobAppId"] = conf("admobAppId").ifEmpty { testAppId }
             if (keystore != null) signingConfig = signingConfigs.getByName("release")
+        }
+        // Chỉ dùng trên máy ảo để chụp màn hình bài PRO. Không bao giờ đưa bản này lên Google Play.
+        create("thu") {
+            initWith(getByName("release"))
+            matchingFallbacks += "release"
+            applicationIdSuffix = ".thu"
+            buildConfigField("boolean", "OPEN_PRO", "true")
         }
     }
     buildFeatures { compose = true; buildConfig = true }

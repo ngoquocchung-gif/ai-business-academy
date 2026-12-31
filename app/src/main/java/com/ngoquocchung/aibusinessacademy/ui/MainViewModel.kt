@@ -74,9 +74,6 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             // Chờ hồ sơ đọc xong mới hiện màn hình đầu, tránh nháy sang phần chào mừng.
             keep(box.prefs.profile) { copy(profile = it, ready = true) }
             keep(box.prefs.settings) { copy(settings = it) }
-            log("app_open")
-            runCatching { box.content.refreshCatalog(cat) }.getOrNull()?.let { c -> _ui.update { it.copy(catalog = c) } }
-            box.analytics.flush()
         }
         keep(box.dao.progress()) { rows -> copy(progress = rows.associateBy { it.lessonId }) }
         keep(box.dao.journal()) { copy(journal = it) }
@@ -95,29 +92,22 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         box.billing.refresh(false)
     }
 
-    fun log(name: String, detail: String = "") = viewModelScope.launch { box.analytics.log(name, detail) }
-
     fun saveProfile(p: Profile) = viewModelScope.launch { box.prefs.saveProfile(p) }
-    fun finishOnboarding(p: Profile, analytics: Boolean) = viewModelScope.launch {
-        box.prefs.saveSettings(_ui.value.settings.copy(analytics = analytics)); box.prefs.saveProfile(p.copy(onboarded = true)); box.analytics.log("onboarding_done")
-    }
+    fun finishOnboarding(p: Profile) = saveProfile(p.copy(onboarded = true))
     fun saveSettings(s: Settings) = viewModelScope.launch {
         val old = _ui.value.settings
         box.prefs.saveSettings(s)
         if (old.reminder != s.reminder) Reminder.set(getApplication(), s.reminder)
-        if (old.analytics && !s.analytics) box.dao.clearEvents()
     }
 
     fun openLesson(id: String) {
         _lesson.value = LessonLoad.Loading
         viewModelScope.launch {
-            val cat = _ui.value.catalog ?: box.content.catalog()
             _lesson.value = try {
-                val l = box.content.lesson(id, cat, box.billing.grant.value, box.billing.token.value)
+                val l = box.content.lesson(id, box.billing.grant.value)
                 val old = box.dao.progressOf(id)
-                log("lesson_start", id)
                 LessonLoad.Ready(l, if (old == null || old.done) 0 else old.step.coerceIn(0, l.steps.lastIndex))
-            } catch (e: LockedException) { log("locked_view", id); LessonLoad.Locked } catch (e: Exception) { LessonLoad.Failed }
+            } catch (e: LockedException) { LessonLoad.Locked } catch (e: Exception) { LessonLoad.Failed }
         }
     }
     fun goStep(step: Int) {
@@ -132,8 +122,6 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         val first = box.dao.progressOf(id)?.done != true
         box.dao.putProgress(ProgressRow(id, 0, true, System.currentTimeMillis()))
         box.dao.addToDay(_ui.value.today, 0, if (first) Habit.LESSON_XP else 10)
-        if (first) log("lesson_done", id)
-        box.analytics.flush()
         then()
     }
     fun addMinute() = viewModelScope.launch { box.dao.addToDay(LocalDate.now().toEpochDay(), 1, 0) }
@@ -156,12 +144,10 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun loadProPrompts() {
-        val cat = _ui.value.catalog ?: return
         if (_ui.value.grant == null || _ui.value.pro != null) return
         viewModelScope.launch {
-            val pack = runCatching { box.content.proPrompts(cat, box.billing.grant.value, box.billing.token.value) }.getOrNull()
+            val pack = runCatching { box.content.proPrompts(box.billing.grant.value) }.getOrNull()
             if (pack != null) _ui.update { it.copy(pro = pack) }
         }
     }
-    fun proSeen() = viewModelScope.launch { log("pro_view"); box.prefs.saveSettings(_ui.value.settings.copy(proSeen = true)) }
 }

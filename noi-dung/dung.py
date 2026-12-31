@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dựng nội dung từ noi-dung/ thành pro-content/ (cho máy chủ) và catalog.json (cho app). Dừng nếu bài thiếu phần hoặc trùng.
+"""Dựng nội dung từ noi-dung/ vào app (assets/content). Dừng nếu bài thiếu phần hoặc trùng.
 
 Mỗi bài trong noi-dung/bai/<khóa>.txt:
 # Tiêu đề          M: mục tiêu        V: ví dụ thực tế      B: bước 1 // bước 2 // bước 3
@@ -7,8 +7,8 @@ P: prompt          H: câu hỏi         + đáp án đúng => vì sao   - đáp
 T: bài tập         C: tiêu chí 1 // 2 // 3                   K: công cụ (bỏ trống là chatgpt)
 Phần bổ sung từng bài (kết quả mẫu, lỗi hay gặp, bước thêm, đáp án sai viết lại) nằm trong noi-dung/them/<khóa>.txt.
 @SP trong prompt là dòng thông tin sản phẩm của người học."""
-import difflib, hashlib, json, os, re, sys
-G = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); N = G + '/noi-dung/'; A = G + '/app/src/main/assets/content/'; R = G + '/pro-content/'
+import difflib, json, os, re, sys
+G = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); N = G + '/noi-dung/'; A = G + '/app/src/main/assets/content/'; R = A
 KHOA = [('nhap_mon', 'nm', 'Nhập môn sử dụng AI', 20), ('viet_prompt', 'vp', 'Kỹ thuật viết prompt', 30), ('thi_truong', 'tt', 'Nghiên cứu thị trường', 25), ('san_pham', 'sp', 'Tìm kiếm và phát triển sản phẩm', 25), ('noi_dung', 'nd', 'Viết nội dung bán hàng', 40), ('hinh_anh', 'ha', 'Tạo hình ảnh quảng cáo', 40), ('video', 'vd', 'Tạo video quảng cáo', 40), ('facebook_zalo', 'fz', 'Facebook và Zalo', 35), ('tiktok', 'tk', 'TikTok Shop và Affiliate', 40), ('shopee', 'sh', 'Shopee và thương mại điện tử', 35), ('chot_don', 'cd', 'Chăm sóc khách hàng và chốt đơn', 30), ('tu_dong_hoa', 'td', 'Quản trị và tự động hóa', 40)]
 SP = 'Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}.'
 CUOI = '\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.'
@@ -61,7 +61,7 @@ def doc(path, course, dau, tu):
             dict(type='checklist', title='Tự chấm trước khi dùng', body='Thiếu điểm nào, nhờ AI sửa đúng điểm đó.', bullets=tc)]))
     return out
 
-def ghi(p, d): os.makedirs(os.path.dirname(p), exist_ok=True); s = json.dumps(d, ensure_ascii=False, indent=1); open(p, 'w').write(s); return hashlib.sha256(s.encode()).hexdigest()
+def ghi(p, d): os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w').write(json.dumps(d, ensure_ascii=False, separators=(',', ':')))
 def trung(ten, ds, nguong):
     """So từng cặp có nhiều từ chung; báo khi giống nhau quá ngưỡng."""
     bo = [(i, set(re.findall(r'\w+', s.lower()))) for i, s in ds]
@@ -125,12 +125,13 @@ for x in bai + mau:
     if la: loi.append(f'{x["id"]}: chỗ điền lạ {la}')
 
 if loi: print('\n'.join(loi)); sys.exit(f'{len(loi)} lỗi')
-ls = free + [dict(id=l['id'], courseId=l['courseId'], order=l['order'], title=l['title'], minutes=l['minutes'], free=False, version=l['version'], sha256=ghi(R + f'lessons/{l["id"]}.json', l)) for l in bai]
-cu = open(R + 'prompts.json').read() if os.path.exists(R + 'prompts.json') else ''
+for l in bai: ghi(R + f'lessons/{l["id"]}.json', l)
+ls = [{k: v for k, v in l.items() if k != 'sha256'} for l in free] + [dict(id=l['id'], courseId=l['courseId'], order=l['order'], title=l['title'], minutes=l['minutes'], free=False, version=l['version']) for l in bai]
+cu = open(R + 'prompts_pro.json').read() if os.path.exists(R + 'prompts_pro.json') else ''
 mau_doi = json.loads(cu or '{}') != dict(prompts=mau)
-ghi(R + 'prompts.json', dict(prompts=mau))
+ghi(R + 'prompts_pro.json', dict(prompts=mau))
 if len(ls) != 400 or len(mau) != 2000: sys.exit(f'Cần đủ 400 bài và 2000 mẫu, đang có {len(ls)} và {len(mau)}')
 moi = dict(contentVersion=cat['contentVersion'], totalLessons=400, totalPrompts=2000, courses=[dict(id=c, name=t, count=s) for c, _, t, s in KHOA], lessons=ls)
 if moi['lessons'] != cat['lessons'] or mau_doi: moi['contentVersion'] += 1
-ghi(A + 'catalog.json', moi); ghi(R + 'catalog.json', moi)
+ghi(A + 'catalog.json', moi)
 print(f'{len(free) + len(bai)} bài, {len(mau)} mẫu prompt, không trùng')

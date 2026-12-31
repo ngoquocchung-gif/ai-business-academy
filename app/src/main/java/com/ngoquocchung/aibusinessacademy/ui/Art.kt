@@ -109,7 +109,11 @@ private val icons = mapOf(
     "lock" to "M5 11H19V20H5ZM8 11V8a4 4 0 0 1 8 0V11", "next" to "M9 5L16 12L9 19", "back" to "M15 5L8 12L15 19", "close" to "M6 6L18 18M18 6L6 18", "tick" to "M4 12L10 18L20 6",
     "heart" to "M12 20S4 15 4 9.500A4.300 4.300 0 0 1 12 7A4.300 4.300 0 0 1 20 9.500C20 15 12 20 12 20Z", "open" to "M13 4H20V11M20 4L11 13M18 14V20H4V6H10", "plus" to "M12 5V19M5 12H19", "search" to "M5 11a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M16 16L21 21",
     "flame" to "M12 3C13 7 18 8.500 18 14a6 6 0 0 1 -12 0C6 11.500 7.500 10 8.500 9C9 10.500 10 11 10.500 11C11 8 11 6 12 3Z", "shop" to "M4 10L6 4H18L20 10M5 10V20H19V10M4 10H20M10 20V14H14V20", "camera" to "M3 8H7L9 5H15L17 8H21V19H3ZM8.500 13a3.500 3.500 0 1 0 7 0a3.500 3.500 0 1 0 -7 0",
-    "video" to "M4 6H15V18H4ZM15 11L20 8V16L15 13", "chat" to "M4 5H20V16H11L7 20V16H4Z", "star" to "M12 4L14.500 9.500L20.500 10L16 14L17.500 20L12 17L6.500 20L8 14L3.500 10L9.500 9.500Z", "calendar" to "M4 6H20V20H4ZM4 10H20M8 3V7M16 3V7", "trash" to "M5 7H19M9 7V4H15V7M7 7L8 20H16L17 7",
+    "video" to "M4 6H15V18H4ZM15 11L20 8V16L15 13", "chat" to "M4 5H20V16H11L7 20V16H4Z", "star" to "M12 4L14.500 9.500L20.500 10L16 14L17.500 20L12 17L6.500 20L8 14L3.500 10L9.500 9.500Z", "calendar" to "M4 6H20V20H4ZM4 10H20M8 3V7M16 3V7", "spark" to "M12 3L14 10L21 12L14 14L12 21L10 14L3 12L10 10Z", "chart" to "M4 20H20M7 16V11M12 16V6M17 16V9",
+    "crate" to "M4 8L12 4L20 8V16L12 20L4 16ZM4 8L12 12L20 8M12 12V20", "phone" to "M7 3H17V21H7ZM11 18H13", "bag" to "M5 8H19L20 21H4ZM9 11V7a3 3 0 0 1 6 0V11",
+    "bolt" to "M13 3L5 14H11L10 21L19 10H13Z", "bell" to "M6 17V11a6 6 0 0 1 12 0V17L20 18H4ZM10 21H14", "moon" to "M20 14A8 8 0 1 1 10 4A6.500 6.500 0 0 0 20 14Z",
+    "shield" to "M12 3L20 6V12C20 16.500 16.500 19.500 12 21C7.500 19.500 4 16.500 4 12V6ZM9 12L11 14L15 10", "refresh" to "M20 5V10H15M4 19V14H9M19 10A7.500 7.500 0 0 0 5.500 8M5 14A7.500 7.500 0 0 0 18.500 16",
+    "doc" to "M6 3H14L18 7V21H6ZM14 3V7H18M9 12H15M9 16H15", "card" to "M3 6H21V18H3ZM3 10H21M7 15H10", "copy" to "M9 9H20V20H9ZM15 9V4H4V15H9", "trash" to "M5 7H19M9 7V4H15V7M7 7L8 20H16L17 7",
 )
 
 @Composable
@@ -118,7 +122,7 @@ fun Ico(name: String, tint: Color, modifier: Modifier = Modifier, box: Dp = 24.d
         val p = path(icons.getValue(name))
         scale(size.width / 24f, size.width / 24f, Offset.Zero) {
             if (filled) drawPath(p, tint)
-            drawPath(p, tint, style = Stroke(if (name == "tick") 3f else 2f, cap = StrokeCap.Round, join = StrokeJoin.Round))
+            drawPath(p, tint, style = Stroke(if (name == "tick") 3f else 1.9f, cap = StrokeCap.Round, join = StrokeJoin.Round))
         }
     }
 }

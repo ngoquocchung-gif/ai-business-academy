@@ -11,6 +11,8 @@ import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.imePadding
@@ -64,7 +66,7 @@ fun LessonScreen(u: Ui, vm: MainViewModel, id: String, load: LessonLoad, go: Go,
     when (load) {
         LessonLoad.Loading -> Box(Modifier.fillMaxSize().background(hue.bg), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
         LessonLoad.Locked -> LockedScreen(u, id, go, close)
-        LessonLoad.Failed -> Notice("wifi", "Chưa tải được bài này", "Kiểm tra Wi-Fi hoặc dữ liệu di động rồi tải lại.", "Vẫn dùng được khi mất mạng: 5 bài miễn phí, các bài PRO đã tải và mục Tạo prompt.", "Tải lại bài", { vm.openLesson(id) }, "Về trang trước", close)
+        LessonLoad.Failed -> Notice("wifi", "Chưa mở được bài này", "Bấm mở lại. Nếu vẫn vậy, hãy cập nhật app trong Google Play.", "Tiến độ và nhật ký của bạn vẫn còn nguyên.", "Mở lại bài", { vm.openLesson(id) }, "Về trang trước", close)
         is LessonLoad.Ready -> if (load.lesson.id == id) Running(u, vm, load.lesson, load.step, close, onDone)
     }
 }
@@ -75,8 +77,8 @@ private fun Running(u: Ui, vm: MainViewModel, l: Lesson, n: Int, close: () -> Un
     val last = n == l.steps.lastIndex
     val next = { vm.goStep(n + 1) }
     Column(Modifier.fillMaxSize().background(hue.bg).imePadding()) {
-        Row(Modifier.fillMaxWidth().background(hue.card).statusBarsPadding().padding(horizontal = 12.dp, vertical = 8.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
-            IconBtn("close", "Thoát bài, tiến độ được lưu", onClick = close); Bar((n + 1f) / l.steps.size, Modifier.weight(1f)); T("Bài ${l.order}", style = type.labelMedium, color = hue.accent)
+        Row(Modifier.fillMaxWidth().statusBarsPadding().padding(8.dp, 8.dp, 20.dp, 4.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+            IconBtn("close", "Thoát bài, tiến độ được lưu", onClick = close); Steps(n, l.steps.size, Modifier.weight(1f)); T("Bài ${l.order}", style = type.labelMedium, color = hue.muted)
         }
         // key theo bước để cuộn lên đầu và làm mới lựa chọn khi sang bước khác
         androidx.compose.runtime.key(l.id, n) {
@@ -86,16 +88,27 @@ private fun Running(u: Ui, vm: MainViewModel, l: Lesson, n: Int, close: () -> Un
             var minutes by rememberSaveable { mutableIntStateOf(30) }
             var saved by rememberSaveable { mutableStateOf(false) }
             val vars = u.vars + mapOf("so_phut" to "$minutes") + chatVar(l, s, maxOf(picked, 0), u)
-            Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(14.dp)) {
-                H1(u.fill(s.title)); if (s.body.isNotEmpty()) T(u.fill(s.body), color = hue.muted)
+            Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp, 12.dp, 20.dp, 24.dp), Arrangement.spacedBy(16.dp)) {
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) { H1(u.fill(s.title)); if (s.body.isNotEmpty()) T(u.fill(s.body), style = type.bodyLarge, color = hue.muted) }
                 when (s.type) {
                     "intro" -> Intro(u, l, s)
-                    "guide" -> s.bullets.forEachIndexed { i, b -> Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) { T("${i + 1}", style = type.titleLarge, color = hue.link); T(u.fill(b), Modifier.weight(1f), type.bodyLarge) } }
+                    "guide" -> Column { s.bullets.forEachIndexed { i, b ->
+                        Row(Modifier.height(IntrinsicSize.Min), Arrangement.spacedBy(16.dp)) {
+                            Column(Modifier.fillMaxHeight(), horizontalAlignment = Alignment.CenterHorizontally) {
+                                Box(Modifier.size(34.dp).clip(Pill).background(hue.good), contentAlignment = Alignment.Center) { T("${i + 1}", style = type.labelMedium, color = hue.accent) }
+                                if (i < s.bullets.lastIndex) Box(Modifier.width(2.dp).weight(1f).background(hue.line))
+                            }
+                            T(u.fill(b), Modifier.weight(1f).padding(top = 5.dp, bottom = 22.dp), type.bodyLarge)
+                        }
+                    } }
                     "sample" -> {
-                        Card { T(u.fill(s.example), style = type.bodyLarge) }
+                        Group {
+                            Row(Modifier.fillMaxWidth().background(hue.good).padding(18.dp, 10.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) { Ico("spark", hue.accent, box = 18.dp); T("AI trả lời, ví dụ", style = type.labelSmall) }
+                            T(u.fill(s.example), Modifier.padding(18.dp), type.bodyLarge)
+                        }
                         if (s.bullets.isNotEmpty()) Card(color = hue.tip) {
                             T(s.tip, style = type.titleMedium)
-                            s.bullets.forEach { T(u.fill(it), Modifier.padding(top = 6.dp)) }
+                            s.bullets.forEachIndexed { i, b -> if (i > 0) Box(Modifier.padding(vertical = 4.dp).fillMaxWidth().height(1.dp).background(hue.ink.copy(alpha = .12f))); T(u.fill(b)) }
                         }
                     }
                     "form" -> { ProductFields(u, vm); if (s.tip.isNotEmpty()) Card(color = hue.tip) { T("Mẹo: " + u.fill(s.tip)) } }
@@ -112,8 +125,8 @@ private fun Running(u: Ui, vm: MainViewModel, l: Lesson, n: Int, close: () -> Un
                     "result" -> { Field("Kết quả của bạn", text, "Dán hoặc gõ vào đây", lines = 7) { text = it; saved = false }; T("Chỉ lưu trên máy này.", style = type.bodySmall, color = hue.muted) }
                     "checklist" -> {
                         val on = ticks.split(",").filter { it.isNotEmpty() }.toSet()
-                        s.bullets.forEachIndexed { i, b -> Check("$i" in on, u.fill(b)) { ticks = (if (it) on + "$i" else on - "$i").joinToString(",") } }
-                        T("${on.size}/${s.bullets.size} điểm", style = type.titleLarge)
+                        Group { s.bullets.forEachIndexed { i, b -> Check("$i" in on, u.fill(b), last = i == s.bullets.lastIndex) { ticks = (if (it) on + "$i" else on - "$i").joinToString(",") } } }
+                        Row(horizontalArrangement = Arrangement.spacedBy(14.dp), verticalAlignment = Alignment.CenterVertically) { T("${on.size}/${s.bullets.size} điểm", style = type.titleLarge); Bar(on.size / s.bullets.size.toFloat(), Modifier.weight(1f)) }
                     }
                 }
             }
@@ -144,14 +157,25 @@ private fun chatVar(l: Lesson, s: Step, i: Int, u: Ui): Map<String, String> {
 
 @Composable
 private fun Intro(u: Ui, l: Lesson, s: Step) {
-    ProductArt(u.industry.id, u.fill("{san_pham}"), Modifier.fillMaxWidth().height(180.dp).clip(R14))
-    if (s.example.isNotEmpty()) Card { T(u.fill(s.example)) }
-    Card { T("Mục tiêu", style = type.labelMedium); T(l.goal); T("Bạn nhận được", style = type.labelMedium); T(l.outcome); T("Khoảng ${l.minutes} phút, dùng ${toolOf(l.tool).name}", style = type.bodySmall, color = hue.muted) }
+    ProductArt(u.industry.id, u.fill("{san_pham}"), Modifier.fillMaxWidth().height(168.dp).clip(R20))
+    Group {
+        Fact("star", "Mục tiêu", l.goal); Fact("doc", "Bạn nhận được", l.outcome); Fact("calendar", "Thời gian và công cụ", "Khoảng ${l.minutes} phút, dùng ${toolOf(l.tool).name}", true)
+    }
+    if (s.example.isNotEmpty()) Group {
+        Row(Modifier.fillMaxWidth().background(hue.good).padding(18.dp, 10.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) { Ico("spark", hue.accent, box = 18.dp); T("Kết quả mẫu", style = type.labelSmall) }
+        T(u.fill(s.example), Modifier.padding(18.dp), type.bodyLarge)
+    }
+}
+
+@Composable
+private fun Fact(icon: String, name: String, text: String, last: Boolean = false) {
+    Row(Modifier.fillMaxWidth().padding(18.dp, 14.dp), Arrangement.spacedBy(14.dp)) { Ico(icon, hue.accent, Modifier.padding(top = 2.dp), 20.dp); Column(Modifier.weight(1f)) { T(name, style = type.bodySmall, color = hue.muted); T(text) } }
+    if (!last) Rule(Modifier.padding(start = 52.dp))
 }
 
 @Composable
 private fun Choice(u: Ui, s: Step, picked: Int, pick: (Int) -> Unit) {
-    s.options.forEachIndexed { i, o -> val on = i == picked; Pick(u.fill(o.text), on, tone = if (o.ok) hue.accent else hue.link, back = if (!on) hue.card else if (o.ok) hue.good else hue.bad) { pick(i) } }
+    s.options.forEachIndexed { i, o -> val on = i == picked; Pick(u.fill(o.text), on, tone = if (o.ok) hue.accent else hue.err, sign = if (o.ok) "tick" else "close", back = if (!on) hue.card else if (o.ok) hue.good else hue.bad) { pick(i) } }
     s.options.getOrNull(picked)?.let { Card(color = if (it.ok) hue.good else hue.bad) { T(if (it.ok) "Nên chọn" else "Chưa ổn", style = type.titleMedium); T(u.fill(it.why)) } }
 }
 
@@ -159,7 +183,7 @@ private fun Choice(u: Ui, s: Step, picked: Int, pick: (Int) -> Unit) {
 private fun Compare(u: Ui) {
     var x by rememberSaveable { mutableFloatStateOf(.5f) }
     val id = u.industry.id
-    Box(Modifier.fillMaxWidth().height(310.dp).clip(R14)) {
+    Box(Modifier.fillMaxWidth().height(310.dp).clip(R20)) {
         Canvas(Modifier.fillMaxSize().semantics { contentDescription = "Bên trái là ảnh gốc nền tối lộn xộn, bên phải là cùng sản phẩm trên nền sáng sạch" }) {
             beforeScene(id); clipRect(left = size.width * x) { afterScene(id) }
             drawRect(Color.White, androidx.compose.ui.geometry.Offset(size.width * x - 2f, 0f), androidx.compose.ui.geometry.Size(4f, size.height))
@@ -177,13 +201,13 @@ private fun Compare(u: Ui) {
 private fun Timeline(u: Ui, s: Step, at: Int, pick: (Int) -> Unit) {
     Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
         s.scenes.forEachIndexed { i, c -> val on = i == at
-            Box(Modifier.weight(maxOf(5, c.end - c.start).toFloat()).height(56.dp).clip(RoundedCornerShape(8.dp)).background(if (on) Pink else hue.card).clickable(role = Role.Button) { pick(i) }.semantics { contentDescription = "Giây ${c.start} đến ${c.end}: ${c.name}" }, contentAlignment = Alignment.Center) { T("${c.start}-${c.end}", style = type.labelSmall, color = if (on) Color.White else hue.ink) }
+            Box(Modifier.weight(maxOf(5, c.end - c.start).toFloat()).height(56.dp).clip(RoundedCornerShape(8.dp)).background(if (on) hue.accent else hue.card).clickable(role = Role.Button) { pick(i) }.semantics { contentDescription = "Giây ${c.start} đến ${c.end}: ${c.name}" }, contentAlignment = Alignment.Center) { T("${c.start}-${c.end}", style = type.labelSmall, color = if (on) hue.onAccent else hue.ink) }
         }
     }
     val c = s.scenes[at.coerceIn(s.scenes.indices)]
     Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
         val tones = listOf(Mango to Blush, Mint to Mango, Blush to Mint, Mint to Blush, Mango to Mint); val (b, d) = tones[at % tones.size]
-        Column(Modifier.width(132.dp).clip(R14)) { ProductArt(u.industry.id, "Khung hình cảnh ${at + 1}", Modifier.fillMaxWidth().height(200.dp), b, d, listOf(.8f, .6f, 1.25f, .7f, .55f)[at % 5]); Box(Modifier.fillMaxWidth().height(26.dp).background(Leaf).padding(10.dp)) { Bar(c.end / 30f, track = Color(0xFF2B6554), fill = Mango) } }
+        Column(Modifier.width(132.dp).clip(R14)) { ProductArt(u.industry.id, "Khung hình cảnh ${at + 1}", Modifier.fillMaxWidth().height(200.dp), b, d, listOf(.8f, .6f, 1.25f, .7f, .55f)[at % 5]); Box(Modifier.fillMaxWidth().height(26.dp).background(Leaf).padding(10.dp)) { Bar(c.end / 30f, track = HeroLine, fill = Mango) } }
         Column(Modifier.weight(1f), Arrangement.spacedBy(8.dp)) {
             T(c.name, style = type.titleLarge); T("Quay", style = type.bodySmall, color = hue.muted); T(u.fill(c.shoot)); T("Nói", style = type.bodySmall, color = hue.muted); T("“${u.fill(c.say)}”", style = type.labelLarge)
         }
@@ -201,7 +225,7 @@ private fun ChatStep(u: Ui, s: Step) {
     // Đổi thứ tự theo tình huống để đáp án tốt không luôn nằm trên.
     (if (i % 2 == 0) listOf('g', 'b') else listOf('b', 'g')).forEach { k ->
         val on = now == k; val shape = RoundedCornerShape(16.dp, 16.dp, 4.dp, 16.dp)
-        Box(Modifier.padding(start = 40.dp).fillMaxWidth().clip(shape).background(if (!on) hue.card else if (k == 'g') hue.good else hue.bad).border(2.dp, if (!on) hue.shade else if (k == 'g') hue.accent else hue.link, shape).clickable(role = Role.Button) { log = log.replaceRange(i, i + 1, "$k") }.padding(16.dp, 12.dp)) { T(u.fill(if (k == 'g') c.good else c.bad)) }
+        Box(Modifier.padding(start = 40.dp).fillMaxWidth().clip(shape).background(if (!on) hue.card else if (k == 'g') hue.good else hue.bad).border(2.dp, if (!on) hue.shade else if (k == 'g') hue.accent else hue.err, shape).clickable(role = Role.Button) { log = log.replaceRange(i, i + 1, "$k") }.padding(16.dp, 12.dp)) { T(u.fill(if (k == 'g') c.good else c.bad)) }
     }
     if (now != '-') Card(color = if (now == 'g') hue.good else hue.bad) { T(if (now == 'g') "Khách muốn nói tiếp" else "Khách dễ bỏ đi", style = type.titleMedium); T(u.fill(if (now == 'g') c.whyGood else c.whyBad)) }
     T("Đã thử ${log.count { it != '-' }}/${s.chats.size} tình huống", style = type.bodySmall, color = hue.muted)
@@ -211,7 +235,7 @@ private fun ChatStep(u: Ui, s: Step) {
 private fun Plan(u: Ui, s: Step, at: Int, pick: (Int) -> Unit) = Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
     s.days.forEachIndexed { i, d ->
         val on = i == at
-        Row(Modifier.fillMaxWidth().heightIn(min = 52.dp).clip(R12).background(if (on) Leaf else hue.card).clickable(role = Role.Button) { pick(i) }.padding(14.dp), Arrangement.spacedBy(12.dp)) {
+        Row(Modifier.fillMaxWidth().heightIn(min = 52.dp).clip(R14).background(if (on) hue.hero else hue.card).border(1.dp, if (on) hue.hero else hue.line, R14).clickable(role = Role.Button) { pick(i) }.padding(16.dp, 14.dp), Arrangement.spacedBy(12.dp)) {
             T("Ngày ${i + 1}", Modifier.width(64.dp), type.titleMedium, if (on) Color.White else hue.ink)
             Column(Modifier.weight(1f)) { T(u.fill(d.title), style = type.labelMedium, color = if (on) Color.White else hue.ink); if (on) { T(u.fill(d.detail), color = Color.White); T(d.uses, style = type.bodySmall, color = Mango) } }
         }
