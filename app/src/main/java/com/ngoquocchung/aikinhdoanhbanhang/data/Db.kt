@@ -64,7 +64,7 @@ interface AcademyDao {
 
 @Database(
     entities = [ProgressRow::class, JournalRow::class, ScheduleRow::class, FavoriteRow::class, DayRow::class, TaskRow::class],
-    version = 1, exportSchema = true,
+    version = 1, exportSchema = false,
 )
 abstract class AcademyDb : RoomDatabase() {
     abstract fun dao(): AcademyDao
