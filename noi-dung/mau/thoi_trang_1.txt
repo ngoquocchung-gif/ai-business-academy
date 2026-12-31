@@ -1,0 +1,74 @@
+## Viết quảng cáo | Facebook
+Bài bán theo thời tiết trong tuần :: Dự báo tuần này [NÓNG/LẠNH/MƯA]. Viết bài 90 chữ gợi ý mặc {san_pham} hợp thời tiết đó, mở bằng cảnh ra khỏi nhà buổi sáng.
+Bài cho người ngại khoe dáng :: Viết bài 100 chữ về {san_pham} cho người muốn mặc thoải mái, kín đáo. Không nhận xét cơ thể, chỉ nói về độ rộng, chất vải, cách phối.
+Bài giới thiệu bảng màu mới :: Có các màu [LIỆT KÊ]. Viết bài giúp khách chọn màu theo dịp mặc và đồ sẵn có trong tủ, mỗi màu một câu, không dùng màu da để khuyên.
+Bài tủ đồ 5 món :: Viết bài hướng dẫn phối 5 món cơ bản, trong đó có {san_pham}, thành 7 bộ đi làm. Trình bày theo từng ngày, mỗi ngày dưới 15 chữ.
+Bài so vải theo cảm giác mặc :: So hai chất vải [A] và [B] theo độ mát, độ nhăn, cách giặt, dựa trên dữ kiện [DÁN]. Viết 120 chữ, kết bằng câu nên chọn loại nào khi nào.
+Bài mặc đi cưới không lo quá nổi :: Viết bài 100 chữ gợi ý {san_pham} cho khách dự tiệc cưới, gồm cách phối, màu nên cân nhắc, phụ kiện vừa phải.
+Bài cho mẹ mới đi làm lại :: Viết bài nhẹ nhàng về trang phục dễ thở, dễ giặt cho người vừa quay lại công sở, gắn với {san_pham}. Không nhắc chuyện giảm cân.
+Bài giải thích vì sao cần thử size :: Viết bài 80 chữ nói vì sao cùng một size mỗi nơi may khác nhau, mời khách gửi ba số đo để shop so với bảng của {san_pham}.
+Bài thanh lý mẫu cũ minh bạch :: Mẫu [TÊN] còn [SỐ] món, lý do thanh lý [GHI]. Viết bài ghi rõ size còn, tình trạng, chính sách đổi, không nói sale sốc.
+Bài chọn quà là quần áo :: Viết bài giúp người mua {san_pham} làm quà khi không biết size: 3 cách tìm hiểu kín đáo và cách shop hỗ trợ đổi.
+Bài mặc một món ba dịp :: Viết ba đoạn, mỗi đoạn 30 chữ, tả {san_pham} mặc đi làm, đi cà phê, đi xa. Mỗi đoạn có một món phối cụ thể.
+Bài nói về đường may :: Viết bài 90 chữ về chi tiết may của {san_pham} mà khách ít để ý: [CHI TIẾT]. Giải thích lợi ích khi mặc lâu, không khoe khoang.
+Bài trả lời hay bị nhăn không :: Trả lời thẳng câu hỏi {san_pham} có dễ nhăn không theo thực tế [GHI], kèm 3 mẹo giữ phẳng khi ngồi văn phòng.
+Bài cho người cao dưới 1m55 :: Viết bài gợi ý chọn chiều dài và cách phối {san_pham} cho người nhỏ nhắn, dựa trên số đo thật [DÁN]. Giọng tôn trọng, không dùng từ chê.
+Bài cho người mặc size lớn :: Viết bài giới thiệu size lớn của {san_pham} với số đo thật [DÁN], nhấn sự thoải mái và lựa chọn, không dùng từ che khuyết điểm.
+Bài mặc lại đồ cũ kiểu mới :: Viết 5 gợi ý phối {san_pham} với món khách đã có: quần jean cũ, chân váy, áo thun, áo khoác, giày bệt. Không thúc mua thêm.
+Bài đồ công sở mùa mưa :: Viết bài 100 chữ về chọn đồ nhanh khô, ít bám nước cho mùa mưa, nói rõ {san_pham} đáp ứng được điều nào, chưa đáp ứng điều nào.
+Bài hỏi ý kiến chọn mẫu nhập :: Shop đang phân vân mẫu [A] và [B]. Viết bài xin ý kiến 60 chữ, nêu khác biệt và hứa ngày báo kết quả.
+## Kịch bản | TikTok | claude
+Thử một món với ba chiều cao :: Viết kịch bản 30 giây thử {san_pham} trên ba người cao [SỐ ĐO], đã đồng ý quay. Mỗi người 7 giây, chữ hiện chiều cao và size.
+Đổi đồ trong 15 giây :: Viết kịch bản biến hóa {san_pham} thành ba bộ, mỗi bộ 4 giây, chuyển cảnh bằng vẫy tay che máy. Ghi món phối từng bộ.
+Kiểm tra vải trước máy :: Viết kịch bản 25 giây cho xem {san_pham}: vò nhẹ, soi sáng, kéo giãn, thả rơi. Mỗi thao tác một câu nói đúng điều nhìn thấy.
+Lỗi khi tự đo size :: Viết kịch bản 30 giây chỉ ba lỗi đo ngực, eo, vai và cách đo đúng bằng thước dây, kết bằng mời gửi số đo.
+Soạn đồ đi chơi 2 ngày :: Viết kịch bản 30 giây xếp vali 2 ngày với {san_pham} làm món chính, đủ 4 bộ từ 5 món. Có danh sách chữ hiện trên hình.
+Hậu trường ủi và gói đồ :: Viết kịch bản 20 giây theo một đơn {san_pham}: soát chỉ thừa, ủi, gấp, gói. Lời kể ngôi thứ nhất, không tự khen.
+Hỏi nhanh đáp gọn về size :: Viết kịch bản trả lời câu “{hoi_tu_van}” trong 20 giây, vừa nói vừa chỉ bảng số đo trên màn hình.
+Mặc cả ngày xem ra sao :: Viết kịch bản quay {san_pham} lúc 8 giờ sáng và 5 giờ chiều để cho thấy độ nhăn thật. Lời dẫn trung thực kể cả khi có nhăn.
+Ba lỗi giặt làm hỏng đồ :: Viết kịch bản 30 giây về 3 lỗi giặt hay gặp với chất liệu [GHI], theo hướng dẫn trên nhãn [DÁN]. Mỗi lỗi có cảnh minh họa.
+Chọn đồ phỏng vấn xin việc :: Viết kịch bản 30 giây gợi ý mặc {san_pham} đi phỏng vấn, nhấn gọn gàng và thoải mái, không phán xét ngoại hình.
+## Livestream | TikTok, Facebook
+Mở live bằng trò đoán chất liệu :: Viết 3 phút mở đầu livestream cho người xem đoán chất liệu {san_pham} qua cận cảnh, có câu dẫn, gợi ý và cách công bố đáp án.
+Trả lời size khi có 50 người hỏi :: Viết cách trả lời gom nhóm theo khoảng chiều cao, cân nặng khi live {san_pham}, kèm bảng [DÁN] và câu mời nhắn riêng ca khó.
+Kịch bản thử đồ liên tục 20 phút :: Lập thứ tự thử 6 món gồm {san_pham}, mỗi món 3 phút: chất vải, số đo, cách phối, giá. Có câu nói khi đang thay đồ.
+Giải thích giá khi bị so sánh :: Viết 4 câu trả lời trực tiếp khi người xem nói nơi khác rẻ hơn, dựa vào chất vải, đường may, đổi size. Không chê nơi khác.
+Khung nhắc lại cho người vào sau :: Viết 5 phiên bản câu tóm tắt 15 giây về {san_pham} gồm giá, size, cách mua, mỗi bản mở đầu khác nhau để nhắc trong live.
+## SEO sản phẩm | Shopee
+Tên sản phẩm có dáng và dịp mặc :: Viết 6 tên cho {san_pham} theo thứ tự loại đồ, dáng, chất liệu, dịp mặc. Giới hạn [SỐ] ký tự, không nhồi từ, không nhắc thương hiệu khác.
+Mô tả có hướng dẫn chọn size :: Viết mô tả {san_pham} mở bằng cảm giác mặc, tiếp theo bảng số đo [DÁN], cách đo, người mẫu mặc size gì, cách giặt.
+Từ khóa theo cách khách gọi :: Gom các cách gọi khác nhau của {san_pham} từ danh sách [DÁN TỪ TIN NHẮN], nhóm theo dáng, vải, dịp, chọn từ nên đưa vào tên và mô tả.
+Phân loại màu dễ hiểu :: Đổi tên các màu [DÁN TÊN CŨ] thành tên khách hình dung được, kèm mô tả tông ấm hay lạnh, dưới 12 ký tự mỗi màu.
+Hỏi đáp trên trang sản phẩm :: Viết 8 câu hỏi đáp cho {san_pham}: co rút, ra màu, có lót không, dày mỏng, đổi size, giặt máy, độ giãn, màu so với ảnh.
+## Chăm sóc khách hàng | Tin nhắn
+Tư vấn size từ ba số đo :: Khách gửi [CAO, NẶNG, VÒNG]. So với bảng [DÁN], đề xuất size, lý do, điều cần hỏi thêm về ý thích mặc ôm hay rộng. Dưới 45 chữ.
+Khách phân vân hai size :: Viết tin giúp khách chọn giữa [SIZE 1] và [SIZE 2] của {san_pham} bằng hai câu hỏi về cách mặc và chiều dài mong muốn.
+Đổi size sau khi thử :: Khách thấy chật ở [VỊ TRÍ]. Viết tin đề xuất size mới, kiểm tra còn hàng, cách gửi đổi, ai chịu phí theo chính sách [DÁN].
+Khách nói màu khác ảnh :: Viết phản hồi nhận góp ý, xin ảnh dưới sáng ban ngày, giải thích ngắn và đưa lựa chọn đổi trả theo [CHÍNH SÁCH]. Không đổ do màn hình.
+Báo món về lại đúng size :: Viết tin dưới 30 chữ báo {san_pham} size [GHI] đã về cho người từng nhờ, giữ hàng tới [GIỜ] và cho phép từ chối.
+Hướng dẫn giặt sau khi giao :: Viết tin dưới 40 chữ nhắc cách giặt lần đầu cho {san_pham} theo nhãn [DÁN], gửi sau khi khách nhận một ngày.
+Trả lời hỏi hàng có giống ảnh :: Viết câu trả lời 35 chữ về độ giống ảnh của {san_pham}, đề nghị gửi ảnh chụp thường không chỉnh màu.
+Xử lý khách mặc rồi muốn trả :: Viết phản hồi lịch sự theo chính sách [DÁN] khi món có dấu hiệu đã mặc, nêu điều kiện và phương án hỗ trợ sửa.
+## Nghiên cứu đối thủ | Mọi kênh
+So bảng size ba nơi bán :: Từ số đo tôi chép của 3 nơi [DÁN], so với bảng của shop, chỉ ra size nào khác nhiều và câu cần ghi thêm để khách không nhầm.
+Đọc lời chê về đồ tương tự :: Nhóm các ý chê tôi ghi từ đánh giá công khai: vải, size, màu, đường may, giao hàng. Chỉ ra ba điểm {san_pham} cần kiểm tra trước.
+Tìm khoảng giá trống theo chất liệu :: Từ bảng giá [DÁN GIÁ, CHẤT LIỆU, NƠI BÁN, NGÀY], tìm khoảng giá ít lựa chọn, nói rõ dữ liệu hạn chế và cách kiểm tra nhu cầu.
+## Tạo ảnh và video | Mọi kênh
+Ảnh treo móc nền sáng :: Dùng ảnh {san_pham} đính kèm, đổi nền thành tường sáng có bóng cửa sổ nhẹ. Giữ nguyên {giu_nguyen}. Không đưa người vào ảnh.
+Ảnh trải phẳng phối đủ bộ :: Lên bố cục ảnh chụp từ trên xuống gồm {san_pham} và 3 món phối. Ghi vị trí từng món, khoảng trống cho chữ, món nào không bán.
+Ảnh cận chất vải có ánh sáng xiên :: Hướng dẫn chụp cận {san_pham} bằng điện thoại để thấy sợi vải: vị trí cửa sổ, góc máy, khoảng cách, cách giữ màu đúng.
+Ảnh so độ dài trên người thật :: Lên kế hoạch chụp {san_pham} trên 2 người đã đồng ý, cùng góc, cùng khoảng cách. Chú thích chiều cao và size từng người.
+Video cận chuyển động vải :: Viết danh sách 6 cảnh quay cho thấy độ rủ, độ giãn, tiếng vải của {san_pham}, mỗi cảnh 3 giây, quay một mình.
+## Lập kế hoạch kinh doanh | Mọi kênh
+Chọn size và số lượng nhập :: Từ số bán theo size [DÁN], đề xuất tỷ lệ nhập [TỔNG SỐ] món {san_pham}. Trình bày phép tính, giữ phần dự phòng, chỉ ra size nên thử ít.
+Lịch bộ sưu tập nhỏ 6 món :: Lập lịch 21 ngày ra mắt 6 món thời trang: chọn mẫu, thử mặc, chụp, viết, mở bán. Một người làm, [SỐ] phút mỗi ngày.
+Kế hoạch cuối mùa :: Còn [SỐ] món theo size [DÁN], mùa còn [SỐ] tuần. Đề xuất cách bán hết có lãi hoặc lỗ ít, gồm phối bộ, đổi góc bài, giảm theo mốc.
+Đánh giá mẫu mới trước khi nhập :: Chấm mẫu [TẢ] theo dễ phối, dễ chọn size, chất liệu, độ bền mùa vụ, giá. Nêu câu hỏi cho xưởng và phép thử với 5 khách.
+## Phân tích chi phí | Mọi kênh
+Tính chi phí may một mẫu :: Vải [SỐ m, GIÁ], phụ liệu, công may, ủi, bao bì, hao hụt [SỐ %]. Tính giá thành mỗi món, chỉ ra khoản ảnh hưởng nhất.
+Chi phí đổi size mỗi tháng :: Số đơn [SỐ], đơn đổi size [SỐ], phí hai chiều [SỐ]. Tính chi phí mỗi tháng và lợi ích nếu bảng chọn size giúp giảm một phần tư.
+Lãi theo từng size và màu :: Từ bảng [DÁN], tính lãi và tồn của từng size, màu {san_pham}. Chỉ ra tổ hợp nên dừng nhập và tổ hợp hay hết sớm.
+## Tự động hóa | Mọi kênh
+Bảng tra size tự động :: Viết công thức cho [GOOGLE SHEETS/EXCEL] nhập chiều cao, cân nặng ra size gợi ý theo bảng [DÁN], có thông báo khi nằm giữa hai size.
+Mẫu ghi đơn đổi size :: Thiết kế bảng theo dõi đổi size gồm mã đơn, size cũ, size mới, lý do, ngày nhận, trạng thái, có cảnh báo quá 3 ngày.
+Đặt tên ảnh theo mẫu và màu :: Lập quy tắc tên tệp ảnh thời trang gồm mã mẫu, màu, góc chụp, tháng. Cho 8 ví dụ và cách đổi tên hàng loạt trên bản sao.

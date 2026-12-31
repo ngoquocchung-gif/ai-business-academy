@@ -3554,6 +3554,4353 @@
    "template": "Rà soát bộ vận hành của shop: [DÁN DANH SÁCH TÀI LIỆU VÀ TÌNH TRẠNG]. Kiểm tra 6 mảng: bán, giao, chăm khách, kho, tiền, an toàn dữ liệu. Chỉ ra mảng thiếu, tài liệu trùng, việc phụ thuộc hoàn toàn vào tôi. Lập kế hoạch 30 ngày hoàn thiện, mỗi tuần một mảng. Viết trang mục lục để người mới tìm được trong 1 phút.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
    "tool": "chatgpt",
    "industry": ""
+  },
+  {
+   "id": "bat_dong_san_1_001",
+   "title": "Bài giới thiệu căn hộ theo cách sống",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 130 chữ về {san_pham}, tả một buổi sáng sống ở đó, rồi diện tích, hướng, phí, pháp lý theo dữ kiện [DÁN].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_002",
+   "title": "Bài nêu cả ưu và nhược",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài về nhà [ĐỊA CHỈ KHÁI QUÁT] gồm 4 ưu điểm, 2 điểm cần cân nhắc như ngõ nhỏ, tiếng ồn. Không hứa tăng giá.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_003",
+   "title": "Bài cho thuê phòng sinh viên",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 90 chữ ghi giá, cọc, điện nước, giờ giấc, chỗ để xe, khoảng cách tới [TRƯỜNG], điều chủ nhà yêu cầu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_004",
+   "title": "Bài cho thuê mặt bằng nhỏ",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài cho mặt bằng [M2]: mặt tiền, lưu lượng quan sát thật, phù hợp nghề nào, thời hạn, chi phí ngoài tiền thuê.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_005",
+   "title": "Bài giải thích tổng chi phí mua nhà",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài liệt kê các nhóm chi phí người mua cần hỏi ngoài giá nhà; không ghi mức thuế, nhắc hỏi nơi có thẩm quyền.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_006",
+   "title": "Bài hỏi gì khi xem nhà",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết danh sách 10 câu nên hỏi khi xem {san_pham}, chia nhóm pháp lý, kết cấu, hàng xóm, chi phí tháng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_007",
+   "title": "Bài khu vực sống quanh nhà",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài về chợ, trường, bệnh viện quanh [KHU VỰC] với thời gian đi thật do tôi đo [DÁN], ghi rõ giờ đo.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_008",
+   "title": "Bài nhà nhỏ cho hai vợ chồng",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài gợi ý cách sống trong {san_pham} diện tích [M2], chỗ để đồ, làm việc, nấu ăn, dựa trên mặt bằng thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_009",
+   "title": "Bài giảm giá vì cần bán",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Chủ nhà giảm từ [GIÁ] còn [GIÁ], lý do được phép công khai [GHI]. Viết bài rõ ràng, không dùng từ ngộp, cắt lỗ sâu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_010",
+   "title": "Bài báo đã có người đặt cọc",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài cập nhật {san_pham} đã nhận cọc, cảm ơn người quan tâm, mời để lại nhu cầu tìm nhà tương tự.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_011",
+   "title": "Bài thuê ngắn hạn cho gia đình",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài nhà cho thuê theo tuần: số giường, bếp, quy định, phí dọn, giờ nhận trả, điều không được làm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_012",
+   "title": "Bài nói về hướng nắng",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 80 chữ tả nắng vào nhà lúc 8, 12, 16 giờ theo ảnh chụp thật, người thích mát hay sáng nên cân nhắc gì.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_013",
+   "title": "Bài đất nền thận trọng",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài về lô đất [DỮ KIỆN], ghi rõ giấy tờ đang có, quy hoạch cần tự tra, đường vào, điều chưa xác minh.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_014",
+   "title": "Bài tìm người ở ghép",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài tìm bạn ở ghép nêu thói quen sinh hoạt, chi phí chia, phòng, không hỏi thông tin quá riêng hay phân biệt.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_015",
+   "title": "Bài chung cư cũ sửa mới",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài nêu hạng mục đã sửa, năm sửa, phần chưa sửa, phí quản lý, thang máy của {san_pham}.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_016",
+   "title": "Đi một vòng căn nhà 60 giây",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản đi từ cửa vào, mỗi phòng 7 giây, đọc kích thước, chỉ một điểm chưa ưng, kết bằng cách hẹn xem.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_017",
+   "title": "Đo thật bằng thước",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây đo phòng ngủ, cửa, bếp của {san_pham} trên hình, so với giường và tủ phổ biến.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_018",
+   "title": "Tiếng ồn lúc 7 giờ sáng",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản quay âm thanh thật quanh nhà ở ba thời điểm, không chỉnh âm, giúp người xem tự đánh giá.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_019",
+   "title": "Ba câu người thuê hay quên hỏi",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 25 giây về cọc, sửa chữa, tăng giá thuê, mỗi câu kèm lý do nên ghi vào hợp đồng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_020",
+   "title": "Từ nhà tới trung tâm mất bao lâu",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản quay chuyến đi thật giờ cao điểm, hiện đồng hồ, ghi ngày giờ, không cắt đoạn kẹt xe.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_021",
+   "title": "Đọc bản vẽ mặt bằng",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 40 giây dạy đọc cửa, tường, hướng, khu ướt trên mặt bằng {san_pham}, có mũi tên chỉ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_022",
+   "title": "Ban công dùng được không",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 20 giây kiểm tra độ rộng, nắng, chỗ phơi, tầm nhìn của ban công bằng cảnh thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_023",
+   "title": "Dọn nhà trống trước khi quay",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản hậu trường 25 giây về chuẩn bị nhà để quay, nói rõ đồ trang trí không kèm khi bán.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_024",
+   "title": "Live xem nhà trực tiếp",
+   "channel": "Facebook, TikTok",
+   "group": "Livestream",
+   "template": "Lập kịch bản 30 phút dẫn xem {san_pham}, thứ tự phòng, 8 câu hỏi dự kiến, phần không trả lời được thì ghi lại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_025",
+   "title": "Live hỏi đáp người mua lần đầu",
+   "channel": "Facebook, TikTok",
+   "group": "Livestream",
+   "template": "Viết khung 40 phút trả lời về quy trình xem, cọc, vay, giấy tờ ở mức chung; chỉ người có chuyên môn cho ca riêng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_026",
+   "title": "Tiêu đề tin đăng trung thực",
+   "channel": "Google, sàn nhà đất",
+   "group": "SEO sản phẩm",
+   "template": "Viết 8 tiêu đề cho {san_pham} gồm loại nhà, diện tích, khu vực, điểm đáng chú ý, giá. Không dùng từ siêu rẻ, duy nhất.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_027",
+   "title": "Mô tả tin đăng theo mục",
+   "channel": "Google, sàn nhà đất",
+   "group": "SEO sản phẩm",
+   "template": "Viết tin nhà gồm vị trí, diện tích, phòng, tình trạng, pháp lý, chi phí, lịch xem. Chỗ thiếu ghi cần xác minh.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_028",
+   "title": "Trang giới thiệu khu vực",
+   "channel": "Google, sàn nhà đất",
+   "group": "SEO sản phẩm",
+   "template": "Viết dàn ý trang về sống ở [KHU VỰC]: đi lại, trường, chợ, ngập, tiếng ồn, với nguồn cần kiểm cho mỗi ý.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_029",
+   "title": "Mô tả phòng cho thuê theo giường",
+   "channel": "Google, sàn nhà đất",
+   "group": "SEO sản phẩm",
+   "template": "Viết mô tả cho từng loại phòng [DÁN], thống nhất cách ghi diện tích, nội thất, phí, số người tối đa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_030",
+   "title": "Từ khóa theo nhu cầu người tìm nhà",
+   "channel": "Google, sàn nhà đất",
+   "group": "SEO sản phẩm",
+   "template": "Nhóm các cụm tìm kiếm [DÁN] theo thuê, mua, khu vực, ngân sách, loại nhà; gán trang nên viết.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_031",
+   "title": "Hỏi nhu cầu trước khi gửi nhà",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết 6 câu hỏi về ngân sách, khu vực, số người, thời điểm chuyển, đi lại, điều không chấp nhận.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_032",
+   "title": "Hẹn lịch xem nhà",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin đưa hai khung giờ, địa điểm gặp, thời lượng, giấy tờ được xem tại chỗ, cách báo đổi lịch.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_033",
+   "title": "Nhắc sau buổi xem",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin sau 24 giờ hỏi điều khách thích, điều băn khoăn về {san_pham}, gửi thông tin còn thiếu đã hứa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_034",
+   "title": "Khách trả giá thấp",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết phản hồi cảm ơn mức [GIÁ], nêu căn cứ giá chủ nhà, hỏi điều kiện thanh toán, không nói có người khác trả cao nếu không thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_035",
+   "title": "Khách hỏi giá có tăng không",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết câu trả lời không dự đoán giá, đưa cách tự xem giao dịch, quy hoạch, nhu cầu thuê từ nguồn chính thức.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_036",
+   "title": "Báo nhà không còn trống",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin báo {san_pham} đã có người thuê, hỏi có muốn nhận lựa chọn tương tự và tiêu chí nào được linh hoạt.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_037",
+   "title": "Thông báo tăng tiền thuê",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết thư báo tăng từ [GIÁ] lên [GIÁ] theo điều khoản [DÁN], lý do, ngày áp dụng, cách trao đổi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_038",
+   "title": "Người thuê báo hỏng thiết bị",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin xác nhận đã nhận báo hỏng, xin ảnh, thời gian thợ tới, việc an toàn cần làm ngay.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_039",
+   "title": "Nhắc tiền phòng nhẹ nhàng",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết 3 tin nhắc trước hạn, đúng hạn, quá hạn 3 ngày, lịch sự, ghi số tiền và cách thanh toán.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_040",
+   "title": "Trả lời khi chưa rõ pháp lý",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết câu trả lời nói phần giấy tờ đang có, phần chưa xác minh, nơi khách nên kiểm tra trước khi cọc.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_041",
+   "title": "So tin đăng cùng phân khúc",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "Từ 8 tin công khai [DÁN], so giá mỗi m2, diện tích, ngày đăng, điều thiếu. Nhắc giá rao khác giá giao dịch.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_042",
+   "title": "Lỗi thường gặp của tin nhà đất",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "Từ 5 tin tôi ghi lại, tìm thông tin mơ hồ, ảnh dễ gây nhầm, câu cam kết; đề xuất cách tin của tôi làm tốt hơn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_043",
+   "title": "Danh sách ảnh chụp nhà",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Lập 15 góc chụp {san_pham} đủ mặt tiền, phòng, bếp, vệ sinh, cửa sổ, lối vào, công tơ, khuyết điểm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_044",
+   "title": "Dọn ảnh nhưng không sửa sự thật",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Hướng dẫn chỉnh sáng, thẳng tường cho ảnh nhà; liệt kê điều không được xóa như vết nứt, cột điện, nhà đối diện.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_045",
+   "title": "Bản phối cảnh nội thất ghi chú rõ",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Viết prompt đặt nội thất kiểu [GHI] vào ảnh phòng trống, giữ cửa, tường, tỷ lệ; chữ ghi ảnh minh họa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_046",
+   "title": "Bản đồ tiện ích đơn giản",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Lên nội dung bản đồ quanh nhà với 6 điểm, thời gian đi bộ hoặc xe đo thật, chú giải, ngày cập nhật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_047",
+   "title": "Video dọc xem phòng trọ",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Viết 8 cảnh cho phòng [M2], mỗi cảnh 4 giây, có chữ kích thước, cửa sổ, nước chảy, chỗ để xe.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_048",
+   "title": "Kế hoạch cho thuê trong 21 ngày",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập kế hoạch cho {san_pham}: sửa nhỏ, chụp, đăng, lịch xem, chọn người thuê, mốc xem lại giá.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_049",
+   "title": "Lịch nội dung môi giới mới",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập 4 tuần nội dung cho môi giới mới: khu vực, hỏi đáp, xem nhà, bài học. Không khoe doanh số, không giả giao dịch.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_050",
+   "title": "Quy trình bàn giao nhà",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Viết các bước bàn giao: ảnh hiện trạng, công tơ, chìa khóa, danh sách đồ, chữ ký hai bên, việc còn dang dở.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_051",
+   "title": "Sửa nhà trước khi cho thuê",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Ngân sách [SỐ], hạng mục [DÁN]. Xếp ưu tiên theo an toàn, dễ cho thuê, chi phí, thời gian; bỏ phần chỉ để đẹp.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_052",
+   "title": "Quản lý 5 phòng trọ",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập kế hoạch vận hành 5 phòng: thu tiền, sửa chữa, vệ sinh, quy định, dự phòng hỏng hóc, việc mỗi tháng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_053",
+   "title": "Tiền ròng khi cho thuê",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Tính tiền còn lại mỗi năm: thuê [SỐ], tháng trống, sửa, phí quản lý, bảo hiểm, thuế cần hỏi. Trình bày từng dòng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_054",
+   "title": "So thuê dài và thuê ngắn",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "So hai cách cho thuê {san_pham}: công quản lý, tỷ lệ trống giả định, đồ dùng, rủi ro, quy định cần kiểm tra.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_055",
+   "title": "Chi phí dọn vào ở",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Lập bảng chi phí tháng đầu cho người thuê: cọc, tiền phòng, chuyển đồ, mua sắm, phí khác; tổng thấp và cao.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_056",
+   "title": "Chi phí marketing một căn nhà",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Tính chi phí ảnh, quảng cáo, đi lại, giờ làm cho đến khi có người chốt; đề xuất mức trần cho mỗi căn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_057",
+   "title": "Bảng theo dõi khách xem nhà",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Thiết kế bảng nhu cầu, căn đã xem, phản hồi, bước tiếp, ngày hẹn; chỉ lưu dữ liệu cần và có hạn xóa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_058",
+   "title": "Phiếu so sánh nhiều căn nhà",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Tạo bảng tính cho khách so 5 căn theo tiêu chí tự đặt trọng số, tổng chi phí tháng, điều cần xác minh.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_059",
+   "title": "Nhắc hạn hợp đồng thuê",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Viết công thức cảnh báo hợp đồng còn 60, 30, 7 ngày và nội dung tin hỏi gia hạn cho từng mốc.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "bat_dong_san_1_060",
+   "title": "Mẫu biên bản hiện trạng",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Tạo biểu mẫu ghi từng phòng: tường, sàn, điện, nước, đồ đạc, ảnh số mấy, ghi chú, xác nhận hai bên.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "bat_dong_san"
+  },
+  {
+   "id": "ca_phe_1_001",
+   "title": "Bài góc ngồi làm việc",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 80 chữ giới thiệu góc yên tĩnh ở quán, số ổ cắm, giờ vắng, đồ uống dễ ngồi lâu như {san_pham}.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_002",
+   "title": "Bài giải thích vị chua, đắng",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài dễ hiểu về vị của hạt [TÊN HẠT], cách rang, ai sẽ thích, không dùng từ chuyên môn khó.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_003",
+   "title": "Bài đồ uống không cà phê",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài giới thiệu 3 món cho khách không uống được cà phê, mỗi món 20 chữ, ghi mức ngọt có thể chọn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_004",
+   "title": "Bài sáng sớm trước giờ làm",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 50 chữ mời ghé lấy {san_pham} lúc [GIỜ], cách đặt trước để không phải chờ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_005",
+   "title": "Bài đổi ly riêng",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài mời khách mang ly cá nhân, ưu đãi [GHI], cách nhân viên giữ vệ sinh khi rót.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_006",
+   "title": "Bài món theo mùa trái cây",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Mùa [TRÁI] từ [THÁNG] đến [THÁNG]. Viết bài giới thiệu đồ uống mới, nói lượng trái thật trong ly.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_007",
+   "title": "Bài chọn độ ngọt",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài hướng dẫn chọn 0, 30, 50, 70% đường với {san_pham}, tả vị từng mức để khách mới dễ gọi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_008",
+   "title": "Bài mang thú cưng tới quán",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài về quy định đưa thú cưng: khu ngồi, dây dắt, nước uống, lời nhắc khách sợ chó mèo. Giọng vui.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_009",
+   "title": "Bài bán hạt mang về",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài giới thiệu gói hạt [GRAM], ngày rang, dụng cụ phù hợp, cách bảo quản ở nhà.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_010",
+   "title": "Bài đọc sách tối thứ Năm",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài mời tham gia buổi đọc yên lặng 60 phút tại quán, quy ước, đồ uống, số chỗ thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_011",
+   "title": "Bài giới thiệu người pha chế",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Từ ghi chú [DÁN], viết 100 chữ về một nhân viên pha chế và món họ thích làm, có sự đồng ý của họ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_012",
+   "title": "Bài xin lỗi vì máy hỏng",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Máy pha hỏng tới [GIỜ]. Viết bài báo ngắn, món nào vẫn phục vụ, khi nào có tin mới.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_013",
+   "title": "Bài quán nhỏ cho hẹn đầu tiên",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài hóm hỉnh, lịch sự về góc ngồi hợp cho lần gặp đầu, gợi ý món dễ uống, không sáo rỗng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_014",
+   "title": "Bài học nhóm mùa thi",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài cho học sinh, sinh viên: giờ mở muộn, bàn nhóm, quy định giữ yên, gói đồ uống [GHI].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_015",
+   "title": "Bài so pha phin và pha máy",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 120 chữ so hai cách pha theo thời gian, độ đậm, hương, để khách chọn hợp mình.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_016",
+   "title": "Bài bánh ăn kèm",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài gợi ý 3 cặp bánh và đồ uống, trong đó có {san_pham}, lý do hợp vị, giá từng cặp.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_017",
+   "title": "Bài hoạt động cuối tuần cho trẻ",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài mời lớp tô màu nhỏ tại quán: độ tuổi, giờ, chi phí, trách nhiệm trông trẻ của phụ huynh.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_018",
+   "title": "Pha một ly không lời",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 20 giây pha {san_pham} với tiếng thật: xay, rót, khuấy. Chữ chỉ ghi định lượng cơ bản quán cho phép.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_019",
+   "title": "Một ngày của quán nhỏ",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây từ lúc mở cửa tới tắt đèn, 7 cảnh, có một khoảnh khắc sự cố thật và cách xử lý.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_020",
+   "title": "Gọi món hộ người khó chọn",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản hỏi 3 câu rồi đoán đồ uống hợp khách, dùng thực đơn thật [DÁN].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_021",
+   "title": "Ba lỗi pha phin ở nhà",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây chỉ lỗi về nước, độ xay, thời gian ủ và cách sửa từng lỗi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_022",
+   "title": "Xem ly đổi tầng màu",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 15 giây quay cận tầng màu của [MÓN], góc máy ngang ly, cảnh cuối khuấy và nếm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_023",
+   "title": "Khách quen gọi gì",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản kể món quen của 3 khách đã đồng ý, tên gọi thân mật, lý do họ thích, không lộ đời tư.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_024",
+   "title": "Dọn quán sau giờ đông",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản tua nhanh 20 giây cảnh dọn dẹp, lời kể một điều người làm quán học được hôm nay.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_025",
+   "title": "Thử món khách đề xuất",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản pha món theo bình luận [DÁN], nhận xét thật, quyết định có đưa vào thực đơn hay không.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_026",
+   "title": "Độ đá ảnh hưởng vị ra sao",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản so hai ly nhiều đá và ít đá sau 10 phút, tả vị và lượng, giúp khách chọn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_027",
+   "title": "Live học pha ở nhà",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Lập khung 30 phút dạy pha {san_pham} với dụng cụ đơn giản, danh sách khách chuẩn bị, chỗ dừng cho người làm theo.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_028",
+   "title": "Live thử hạt mới",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Viết kịch bản 20 phút nếm 3 loại hạt, cách tả vị bằng từ thường, câu hỏi để người xem đoán.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_029",
+   "title": "Mô tả quán theo nhu cầu tìm",
+   "channel": "Google Maps",
+   "group": "SEO sản phẩm",
+   "template": "Viết mô tả bản đồ 500 ký tự cho người tìm quán yên tĩnh, có chỗ đậu xe, mở sớm tại [KHU VỰC]; chỉ ghi điều có thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_030",
+   "title": "Tên món dễ hiểu trên ứng dụng",
+   "channel": "Google Maps",
+   "group": "SEO sản phẩm",
+   "template": "Đổi tên các món [DÁN] sao cho khách mới biết vị chính, có cà phê hay không, nóng hay lạnh.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_031",
+   "title": "Bài đăng cập nhật trên bản đồ",
+   "channel": "Google Maps",
+   "group": "SEO sản phẩm",
+   "template": "Viết 4 bài ngắn dưới 60 chữ cho mục cập nhật của quán: món mới, giờ lễ, góc ngồi, sự kiện.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_032",
+   "title": "Trả lời chê nhạc ồn",
+   "channel": "Google Maps",
+   "group": "SEO sản phẩm",
+   "template": "Viết phản hồi 45 chữ cảm ơn góp ý về âm lượng, nêu khung giờ yên hơn và việc quán sẽ chỉnh.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_033",
+   "title": "Mô tả gói hạt rang",
+   "channel": "Google Maps",
+   "group": "SEO sản phẩm",
+   "template": "Viết mô tả bán hạt trên sàn: vùng trồng, mức rang, ngày rang, vị, cách pha gợi ý, bảo quản, dùng dữ liệu [DÁN].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_034",
+   "title": "Nhận đơn đồ uống cho văn phòng",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết mẫu tin nhận đơn 10 ly trở lên: tên người, mức đường, đá, giờ giao, thanh toán, tránh nhầm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_035",
+   "title": "Giao nhầm mức đường",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin xin lỗi vì sai mức ngọt, đề nghị làm lại hoặc bù lần sau, để khách chọn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_036",
+   "title": "Khách để quên đồ",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin báo quán giữ [ĐỒ], cách xác nhận chủ sở hữu mà không mô tả hết đặc điểm công khai.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_037",
+   "title": "Hỏi thuê quán tổ chức nhóm",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết 6 câu hỏi để báo giá thuê góc quán: số người, giờ, thiết bị, đồ uống, trang trí, dọn dẹp.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_038",
+   "title": "Khách ngồi quá lâu giờ đông",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết 2 câu nói lịch sự nhờ khách ghép bàn hoặc đổi chỗ, không làm khách ngại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_039",
+   "title": "Thẻ tích ly bị mất",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết cách trả lời khi khách mất thẻ, theo quy định [GHI], có cách chuyển sang ghi số điện thoại tự nguyện.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_040",
+   "title": "Hỏi vì sao đổi hạt",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết câu giải thích khi khách thấy vị khác vì đổi lô hạt, xin nhận xét và gợi ý món gần vị cũ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_041",
+   "title": "Mời khách quen thử món mới",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin 30 chữ mời khách đã đồng ý nhận tin nếm thử [MÓN], ghi rõ thời gian và không bắt buộc đánh giá.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_042",
+   "title": "Khách hỏi lượng caffeine",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết câu trả lời nói quán không có số đo chính xác, gợi ý món ít cà phê hơn, khuyên hỏi bác sĩ khi có bệnh.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_043",
+   "title": "So chỗ ngồi và giá quanh quán",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "Từ bảng quan sát 6 quán [DÁN], so giá ly phổ biến, ổ cắm, chỗ đậu xe, độ ồn, giờ mở. Tìm điểm riêng cho quán.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_044",
+   "title": "Theo dõi món mới ở khu vực",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "Lập phiếu ghi hằng tháng món mới các quán công khai, giá, phản hồi; cách học ý tưởng mà không sao chép tên, công thức.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_045",
+   "title": "Ảnh ly có giọt nước lạnh thật",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Hướng dẫn chụp {san_pham} lạnh trong 3 phút: ly để tủ mát, ánh sáng bên, nền tối vừa, lau vân tay.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_046",
+   "title": "Ảnh góc quán lúc nắng sớm",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Lên danh sách 6 góc chụp quán trong 20 phút có nắng, tránh lộ mặt khách, giữ đường thẳng bàn ghế.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_047",
+   "title": "Thực đơn bảng điện tử",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Bố cục thực đơn ngang cho [SỐ] món, 3 nhóm, chữ lớn, đánh dấu món không cà phê, tránh hơn 7 món mỗi trang.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_048",
+   "title": "Nhãn dán ly mang đi",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Viết nội dung nhãn 5 cm gồm tên món, mức đường, đá, ghi chú, một câu ngắn thay đổi theo tuần.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_049",
+   "title": "Đổi nền ảnh ly nước",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Đổi nền ảnh {san_pham} đính kèm thành {boi_canh}. Giữ nguyên màu nước, mức đầy, logo ly.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_050",
+   "title": "Video rót sữa chậm",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Viết 4 cảnh quay chậm khi rót, góc cao và ngang, thời lượng, cách đặt điện thoại không bị bắn nước.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_051",
+   "title": "Thực đơn mở quán 12 món",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập thực đơn đầu cho quán [CHỖ] chỗ, vốn [SỐ], máy [GHI]. Ưu tiên nguyên liệu dùng chung, thời gian pha dưới 3 phút.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_052",
+   "title": "Kế hoạch tăng khách buổi chiều",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Khung 13 đến 16 giờ vắng. Đề xuất 5 hoạt động hợp khu [TẢ KHU], chi phí, cách đo, thứ tự thử.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_053",
+   "title": "Thẻ khách quen đơn giản",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Thiết kế thẻ tích ly: số ly, quà, hạn, chi phí mỗi thẻ đầy, cách tránh nhầm và gian lận.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_054",
+   "title": "Kế hoạch sự kiện nhạc nhỏ",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập kế hoạch tối nhạc cho [SỐ] khách: âm lượng, hàng xóm, chi phí, bản quyền cần hỏi, đặt chỗ, dự phòng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_055",
+   "title": "Chọn mặt bằng quán",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập bảng chấm 5 mặt bằng theo người qua lại, chỗ đậu, thuê, sửa, hợp đồng, đối thủ; câu hỏi cho chủ nhà.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_056",
+   "title": "Kế hoạch bán ở xe đẩy",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập kế hoạch thử xe bán {san_pham} trong 14 ngày: điểm bán, giấy tờ cần hỏi, nước đá, vệ sinh, số ly hòa vốn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_057",
+   "title": "Giá vốn từng ly",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Tính giá vốn {san_pham}: hạt [GRAM, GIÁ], sữa, đường, đá, ly, nắp, ống hút, hao hụt. So giá vốn ba cỡ ly.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_058",
+   "title": "Chi phí một giờ mở cửa",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Từ thuê, điện, lương, mạng [DÁN], tính chi phí mỗi giờ và số ly tối thiểu cần bán trong khung giờ vắng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_059",
+   "title": "So mua máy và thuê máy",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "So chi phí 24 tháng giữa mua và thuê máy pha: bảo trì, sửa, vốn bỏ ra, số ly. Nêu giả định cần kiểm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_060",
+   "title": "Lãi combo bánh và nước",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Tính lãi combo [BÁNH, NƯỚC, GIÁ] so với bán lẻ, số combo cần thêm để bù phần giảm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_061",
+   "title": "Hao hụt sữa và trái cây",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Lập cách ghi lượng bỏ mỗi ngày, tính tiền mất mỗi tháng, đề xuất mức nhập và món dùng phần dư an toàn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_062",
+   "title": "Bảng định lượng cho nhân viên",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Chuyển công thức [DÁN] thành bảng một trang theo cỡ ly, cách kiểm vị, việc làm khi pha sai.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_063",
+   "title": "Phiếu mở và đóng quán",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Tạo hai phiếu 8 dòng cho quán cà phê: máy, sữa, đá, tủ mát, tiền, khóa nước, khóa cửa, rác.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_064",
+   "title": "Dự báo nguyên liệu cuối tuần",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Từ số ly 6 cuối tuần gần nhất [DÁN], ước lượng sữa, hạt, đá cho tuần này, kèm mức dự phòng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "ca_phe_1_065",
+   "title": "Tin nhắn chốt ca cuối ngày",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Viết mẫu báo cáo ca 6 dòng: số ly, doanh thu, món hết, sự cố, đồ cần mua, ghi chú khách.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "ca_phe"
+  },
+  {
+   "id": "my_pham_1_001",
+   "title": "Bài giải thích bảng thành phần",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Chọn 3 thành phần trên nhãn {san_pham}: [DÁN]. Viết bài 120 chữ giải thích vai trò theo tài liệu [NGUỒN], tránh nói công dụng chữa bệnh.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_002",
+   "title": "Bài thứ tự các bước dưỡng da",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài hướng dẫn đặt {san_pham} vào chu trình sáng hoặc tối, mỗi bước một câu, theo hướng dẫn hãng [DÁN]. Nhắc thử trên vùng nhỏ trước.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_003",
+   "title": "Bài dùng đủ lượng",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 90 chữ về lượng dùng đúng của {san_pham} theo nhãn, kèm cách ước lượng bằng ngón tay và lỗi dùng quá ít.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_004",
+   "title": "Bài cho người mới bắt đầu dưỡng da",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 120 chữ cho người chưa có chu trình: chỉ 3 bước cơ bản, khi nào mới cần thêm {san_pham}. Không tạo lo lắng về làn da.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_005",
+   "title": "Bài chống nắng ngày râm",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài giải thích vì sao trời nhiều mây vẫn cần che chắn, dẫn nguồn [GHI], gắn tự nhiên với {san_pham}.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_006",
+   "title": "Bài hạn sử dụng sau khi mở nắp",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài chỉ cách đọc ký hiệu hạn sau mở nắp, dấu hiệu nên bỏ, cách ghi ngày lên {san_pham}.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_007",
+   "title": "Bài phân biệt hàng có công bố",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài hướng dẫn khách kiểm tra số công bố, nhãn phụ, nơi bán. Dùng thông tin của {san_pham}: [DÁN]. Nhắc tự tra trên trang chính thức.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_008",
+   "title": "Bài cho người ghét cảm giác dính",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 80 chữ tả kết cấu {san_pham} trên da theo trải nghiệm thật [GHI], nêu loại da có thể thấy khác.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_009",
+   "title": "Bài mang mỹ phẩm đi du lịch",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài gợi ý chiết, xếp và bảo quản {san_pham} khi đi xa, nhắc quy định hành lý tự kiểm tra ở hãng bay.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_010",
+   "title": "Bài da nhạy cảm cần hỏi gì",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 5 điều người da nhạy cảm nên hỏi trước khi mua {san_pham}, có câu khuyên hỏi bác sĩ khi đang điều trị.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_011",
+   "title": "Bài so hai kết cấu",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "So dạng [GEL/KEM/SỮA] theo cảm giác, thời gian thấm, thời tiết phù hợp từ thử nghiệm của shop [GHI]. Kết bằng cách tự chọn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_012",
+   "title": "Bài trang điểm nhẹ đi làm",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài hướng dẫn 5 phút trang điểm có {san_pham}, mỗi bước dưới 12 chữ, nêu bước nào bỏ được khi vội.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_013",
+   "title": "Bài tẩy trang đúng cách",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 100 chữ về tẩy trang cuối ngày, 3 lỗi hay gặp, cách nhận ra còn sót. Không dọa hậu quả quá mức.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_014",
+   "title": "Bài quà tặng mỹ phẩm an toàn",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài giúp chọn {san_pham} làm quà khi chưa biết loại da: hỏi gì, tránh gì, hỗ trợ đổi thế nào.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_015",
+   "title": "Bài lý do shop không nhận hàng xách tay lạ",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài thẳng thắn về tiêu chí nhập hàng của shop: giấy tờ, hạn dùng, nguồn. Không bôi nhọ nơi khác.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_016",
+   "title": "Thử kết cấu trên mu bàn tay",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 20 giây tán {san_pham} trên tay, bấm giờ lúc hết bóng, nói đúng điều quan sát, thêm lưu ý mỗi loại da một khác.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_017",
+   "title": "Đọc nhãn cùng khách",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây lần lượt chỉ tên, thể tích, số lô, hạn, thành phần trên {san_pham}. Mỗi mục nói cần nhìn gì.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_018",
+   "title": "Một ngày dùng kem chống nắng",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản quay các mốc thoa lại trong ngày theo hướng dẫn nhãn {san_pham}, gồm lúc ra ngoài và sau khi đổ mồ hôi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_019",
+   "title": "Ba hiểu lầm về dưỡng da",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây sửa 3 hiểu lầm [GHI], mỗi hiểu lầm có nguồn [GHI]. Giọng nhẹ, không chê người xem.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_020",
+   "title": "Quay bàn trang điểm gọn",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 20 giây sắp lại bàn trang điểm, bỏ món quá hạn, đặt {san_pham} đúng chỗ dễ dùng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_021",
+   "title": "Son trên ba nền ánh sáng",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản cho xem màu [TÊN MÀU] dưới nắng, đèn trắng, đèn vàng. Không dùng bộ lọc, ghi chữ rõ loại sáng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_022",
+   "title": "Nhật ký 14 ngày dùng thử",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Lập khung quay ngắn mỗi ngày cho {san_pham}: ngày, cảm giác, điều chưa ưng. Không kết luận thay cho mọi người.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_023",
+   "title": "Trả lời dùng cho bà bầu được không",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 20 giây nói cần xem khuyến cáo của hãng và hỏi bác sĩ, không tự khẳng định an toàn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_024",
+   "title": "Cách bảo quản mùa nóng",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 25 giây về nơi nên và không nên để {san_pham} khi trời nóng, theo nhãn [DÁN].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_025",
+   "title": "Soi da qua câu hỏi, không chẩn đoán",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Viết 6 câu hỏi live giúp khách tự mô tả da và nhu cầu, câu nói chuyển sang bác sĩ khi có dấu hiệu bất thường.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_026",
+   "title": "Giới thiệu bộ 3 bước trong 10 phút",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Viết kịch bản 10 phút trình bày bộ dưỡng gồm {san_pham}, có phần ai không cần mua đủ bộ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_027",
+   "title": "Xử lý câu hỏi trị mụn, trị nám",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Viết 5 câu trả lời trên live nói rõ mỹ phẩm không phải thuốc, gợi ý gặp bác sĩ da liễu, giữ giọng thân thiện.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_028",
+   "title": "Kiểm hàng thật giả trực tiếp",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Viết kịch bản 5 phút hướng dẫn xem tem, số lô, nhãn phụ của {san_pham} ngay trên sóng, không nêu tên nơi bán khác.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_029",
+   "title": "Mô tả mỹ phẩm đủ thông tin bắt buộc",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Viết mô tả {san_pham} gồm công dụng theo công bố [DÁN], loại da, thành phần, cách dùng, bảo quản, hạn, xuất xứ, cảnh báo.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_030",
+   "title": "Tên sản phẩm có kết cấu và dung tích",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Viết 6 tên cho {san_pham} gồm loại, kết cấu, dung tích, loại da phù hợp theo nhãn. Không dùng từ đặc trị, vĩnh viễn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_031",
+   "title": "Bảng chọn theo loại da",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Tạo bảng giúp khách chọn trong các sản phẩm [DÁN] theo da dầu, khô, hỗn hợp, nhạy cảm, chỉ dùng thông tin của hãng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_032",
+   "title": "Hỏi đáp về kích ứng",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Viết 6 câu hỏi đáp về thử trước, dấu hiệu ngừng dùng, phối với sản phẩm khác, khi nào gặp bác sĩ, đổi trả khi không hợp.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_033",
+   "title": "Viết lại câu vượt mức cho phép",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Soát mô tả [DÁN], tìm câu có công dụng như thuốc, cam kết thời gian, từ tuyệt đối. Thay bằng câu đúng công bố.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_034",
+   "title": "Hỏi loại da và thói quen",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết 4 câu hỏi ngắn trước khi tư vấn {san_pham}: loại da, sản phẩm đang dùng, từng dị ứng gì, thời gian ở ngoài trời.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_035",
+   "title": "Khách báo bị đỏ rát",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin khuyên ngừng dùng, rửa sạch theo hướng dẫn hãng, gặp bác sĩ nếu nặng hoặc kéo dài, xin thông tin lô và hỗ trợ đổi trả.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_036",
+   "title": "Tư vấn khi khách đang trị mụn",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết câu trả lời đề nghị hỏi bác sĩ đang điều trị trước khi thêm {san_pham}, đưa bảng thành phần để khách mang theo.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_037",
+   "title": "Nhắc cách dùng tuần đầu",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết 3 tin ngày 1, 3, 7 nhắc lượng dùng, tần suất {san_pham} theo nhãn và hỏi cảm giác trên da. Không chào bán.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_038",
+   "title": "Khách hỏi bao lâu thấy kết quả",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết câu trả lời trung thực: tùy da, nêu thông tin của hãng nếu có [GHI], không hứa ngày cụ thể.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_039",
+   "title": "Khách so giá với nơi rẻ hơn",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin hướng dẫn khách so dung tích, hạn dùng, nhãn phụ, chính sách đổi khi thấy {san_pham} giá thấp hơn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_040",
+   "title": "Nhắc sắp hết theo dung tích",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Ước lượng ngày dùng hết từ [DUNG TÍCH, LƯỢNG MỖI LẦN], viết tin nhắc dưới 35 chữ, cho phép khách nói còn nhiều.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_041",
+   "title": "Từ chối bán khi không phù hợp",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin nói thẳng {san_pham} chưa hợp với tình trạng khách mô tả, gợi ý nơi nên hỏi, giữ thiện cảm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_042",
+   "title": "So giá theo mỗi ml",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "Từ bảng [TÊN, GIÁ, DUNG TÍCH, NGÀY], tính giá mỗi 10 ml, so với {san_pham}, nêu yếu tố khác ngoài giá cần nói cho khách.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_043",
+   "title": "Tìm câu hỏi chưa ai trả lời",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "Từ bình luận công khai tôi ghi [DÁN], tìm câu hỏi về thành phần, cách dùng chưa được trả lời rõ, đề xuất 5 bài cho shop.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_044",
+   "title": "Phân tích cách trình bày nhãn",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "So cách 4 thương hiệu trình bày thông tin [GHI CHÚ CỦA TÔI], rút điều dễ hiểu, điều gây nhầm, áp dụng cho trang của shop.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_045",
+   "title": "Ảnh sản phẩm trên đá sáng",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Đổi nền ảnh {san_pham} thành {boi_canh}. Giữ nguyên {giu_nguyen}. Không thêm giọt nước hay hiệu ứng gợi công dụng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_046",
+   "title": "Ảnh vệt kem đúng màu",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Hướng dẫn chụp vệt kem hoặc son trên giấy trắng, ánh sáng ban ngày, để giữ màu thật. Kèm cách kiểm tra với hàng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_047",
+   "title": "Ảnh các bước dùng",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Lên 4 khung ảnh hướng dẫn dùng {san_pham} theo nhãn, mỗi khung một động tác, chữ dưới 8 chữ, không chụp da đang tổn thương.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_048",
+   "title": "Ảnh bộ sản phẩm có thứ tự",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Bố cục ảnh các món trong bộ xếp theo thứ tự sử dụng, đánh số lớn, chừa chỗ ghi sáng hoặc tối.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_049",
+   "title": "Video mở nắp và đọc nhãn",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Viết 5 cảnh cận 3 giây: tem, vòi, kết cấu, nhãn phụ, hạn dùng của {san_pham}. Sáng đều, không che chữ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_050",
+   "title": "Kế hoạch bán mùa nắng",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập kế hoạch 4 tuần bán {san_pham} trước mùa nắng gồm kiến thức, thử kết cấu, hỏi đáp, bán. Có mốc kiểm hạn dùng và tồn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_051",
+   "title": "Chọn 10 món mở shop mỹ phẩm",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Tiêu chí chọn danh mục ban đầu với vốn [SỐ]: giấy tờ, vòng quay, hạn dùng, nhu cầu. Đưa bảng chấm, không gợi ý thương hiệu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_052",
+   "title": "Lịch xoay chủ đề dưỡng da",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập lịch 4 tuần nội dung mỹ phẩm: thành phần, cách dùng, hiểu lầm, chọn mua. Mỗi tuần 4 bài, ghi nguồn cần kiểm chứng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_053",
+   "title": "Tổ chức buổi hướng dẫn nhỏ",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lên kế hoạch buổi 60 phút cho 8 khách học dùng {san_pham} an toàn, gồm vệ sinh dụng cụ, thử trên tay, phiếu góp ý.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_054",
+   "title": "Chi phí mẫu thử",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Tính chi phí tặng mẫu {san_pham}: dung tích mẫu, bao bì, nhãn, phí gửi, số người nhận, tỷ lệ mua lại dự kiến cần đo.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_055",
+   "title": "Hao hụt vì hết hạn",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Từ bảng [TỒN, HẠN, TỐC ĐỘ BÁN], ước lượng món có nguy cơ hết hạn, giá trị vốn, việc cần làm từng mốc 6, 3, 1 tháng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_056",
+   "title": "Lãi bộ sản phẩm và bán lẻ",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "So lãi của bộ [CÁC MÓN] với bán lẻ, tính phí, bao bì, ưu đãi. Chỉ ra mức giảm tối đa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_057",
+   "title": "Bảng cảnh báo hạn dùng",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Viết công thức bảng tính tô màu lô {san_pham} còn dưới 180, 90, 30 ngày và danh sách việc tương ứng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_058",
+   "title": "Phiếu tư vấn da không nhạy cảm",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Thiết kế biểu mẫu 6 câu cho khách tự điền trước khi tư vấn, chỉ hỏi điều cần, có câu đồng ý và hạn xóa dữ liệu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_1_059",
+   "title": "Sổ ghi phản ứng theo lô",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Thiết kế bảng ghi phản hồi bất thường gồm số lô, ngày, mô tả, xử lý, có quy tắc tạm ngừng bán khi lặp lại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_001",
+   "title": "Bài chọn cỡ nhỏ trước",
+   "channel": "Zalo, Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 70 chữ khuyên người mới thử bản nhỏ của {san_pham} trước, so giá mỗi ml minh bạch.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_002",
+   "title": "Bài dọn túi trang điểm",
+   "channel": "Zalo, Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 5 bước dọn túi, kiểm hạn, rửa cọ, món nên bỏ, món còn dùng được theo nhãn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_003",
+   "title": "Bài cho nam giới dưỡng da cơ bản",
+   "channel": "Zalo, Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 90 chữ với giọng thẳng, 3 bước dễ nhớ, chỗ {san_pham} nằm trong chu trình.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_004",
+   "title": "Bài mùi hương cần biết trước",
+   "channel": "Zalo, Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài tả mùi của {san_pham} bằng từ đời thường, độ lưu, ai nhạy mùi nên thử trước.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_005",
+   "title": "Bài so hai cách làm sạch cọ",
+   "channel": "Zalo, Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài so xà phòng dịu và dung dịch chuyên dụng theo thời gian, chi phí, độ khô.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_006",
+   "title": "Bài đọc số lô để làm gì",
+   "channel": "Zalo, Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài giải thích số lô trên {san_pham}, cách chụp lại khi cần khiếu nại, không nói số lô chứng minh hàng thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_007",
+   "title": "Bài trang điểm chụp ảnh thẻ",
+   "channel": "Zalo, Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài gợi ý lớp nền mỏng, tránh bắt sáng, thử dưới đèn, dùng món đã quen với da.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_008",
+   "title": "Bài gội đầu đúng thứ tự",
+   "channel": "Zalo, Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 90 chữ về lượng, thời gian, cách xả theo nhãn [SẢN PHẨM], không hứa mọc tóc.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_009",
+   "title": "Dùng quá nhiều sẽ ra sao",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 20 giây so lượng vừa và lượng thừa của {san_pham} trên tay: bóng, vón, lãng phí.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_010",
+   "title": "Son lâu trôi thử với bữa ăn",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản quay son trước ăn, sau ăn, sau uống, cùng ánh sáng, kết luận đúng quan sát.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_011",
+   "title": "Rửa cọ trong 40 giây",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản tua nhanh rửa cọ, nước đổi màu, cách phơi, tần suất gợi ý theo hướng dẫn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_012",
+   "title": "Gói đơn chống vỡ",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 20 giây bọc phấn, chai thủy tinh, chèn góc, lắc thử, dán niêm phong.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_013",
+   "title": "Đọc bình luận về giá",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 20 giây trả lời bình luận chê đắt bằng dung tích, số lần dùng, lựa chọn nhỏ hơn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_014",
+   "title": "Khách nhận hàng gần hết hạn",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết phản hồi xin ảnh hạn, xin lỗi, đổi lô mới hoặc hoàn, nêu việc shop kiểm kho.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_015",
+   "title": "Chọn tông nền qua ảnh",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin xin ảnh cổ tay dưới sáng ngày, nói giới hạn của ảnh, đề xuất mẫu nhỏ hai tông.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_016",
+   "title": "Khách mua cho mẹ lớn tuổi",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết 4 câu hỏi về thói quen, dị ứng, cách mở nắp, số bước chấp nhận trước khi gợi ý {san_pham}.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_017",
+   "title": "Báo thu hồi một lô",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Hãng thông báo thu hồi lô [SỐ]. Viết tin rõ mã lô, ngừng dùng, cách trả, hoàn tiền, nguồn thông báo.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_018",
+   "title": "Nhập thương hiệu mới",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập 12 câu hỏi cho nhà phân phối: công bố, hạn, đổi trả, giá, ảnh, độc quyền, mẫu thử, hỗ trợ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_019",
+   "title": "Góc thử sản phẩm vệ sinh",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Thiết kế góc thử gồm que dùng một lần, khăn, thùng rác, nhãn ngày mở, lịch thay {san_pham} thử.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_020",
+   "title": "Lịch xả hàng cận hạn",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập kế hoạch bán hàng còn [SỐ] tháng: ghi rõ hạn, mức giảm, đối tượng, ngày dừng bán.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_021",
+   "title": "Chi phí mỗi lần dùng",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Tính {gia} chia số lần dùng ước lượng từ [DUNG TÍCH, LƯỢNG], so với bản nhỏ, ghi rõ cách ước lượng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "my_pham_2_022",
+   "title": "Vốn nằm trong mẫu thử",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Cộng tiền mẫu mở tại quầy, mẫu tặng, hao hụt mỗi tháng; đề xuất mức trần và cách ghi sổ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "my_pham"
+  },
+  {
+   "id": "nha_hang_1_001",
+   "title": "Bài giới thiệu món trong ngày",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Món hôm nay là {san_pham}, còn [SỐ] suất. Viết bài 70 chữ nêu nguyên liệu mới về sáng nay, giờ phục vụ và cách giữ suất.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_002",
+   "title": "Bài kể nguồn nguyên liệu",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 100 chữ kể nơi quán lấy [NGUYÊN LIỆU], ai đi chợ, chọn thế nào. Chỉ dùng điều quán xác nhận.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_003",
+   "title": "Bài cho nhóm bạn cuối tuần",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài gợi ý gọi món cho nhóm 4 người với ngân sách [SỐ], gồm {san_pham}, món rau và đồ uống. Ghi rõ tổng tiền.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_004",
+   "title": "Bài cơm trưa văn phòng",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 60 chữ về cơm trưa quanh [KHU VỰC]: thực đơn hôm nay, giờ chốt đơn, thời gian giao dự kiến.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_005",
+   "title": "Bài món cho người ăn cay ít",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài hướng dẫn chọn món theo ba mức cay ở quán, ví dụ cụ thể với {san_pham}, có lựa chọn cho trẻ nhỏ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_006",
+   "title": "Bài sinh nhật nhỏ tại quán",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài mời đặt bàn sinh nhật từ [SỐ] người, ghi chỗ ngồi, trang trí được phép, món gợi ý, hạn đặt trước.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_007",
+   "title": "Bài ngày mưa gọi món nóng",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 60 chữ gắn trời mưa với món nóng của quán, nói thật rằng giao có thể chậm hơn [SỐ] phút.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_008",
+   "title": "Bài món chay ngày rằm",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài giới thiệu thực đơn chay [DÁN], nói rõ bếp nấu riêng hay chung dụng cụ, giờ bán và cách đặt.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_009",
+   "title": "Bài giải thích vì sao món lên chậm",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài thật lòng về lý do {san_pham} cần [SỐ] phút chế biến và cách đặt trước để khỏi chờ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_010",
+   "title": "Bài mở lại sau nghỉ",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Quán nghỉ từ [NGÀY] và mở lại [NGÀY]. Viết bài báo ngắn gọn, có thay đổi thực đơn, giờ mở, lời cảm ơn khách đã hỏi thăm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_011",
+   "title": "Bài khẩu phần thật",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 70 chữ nói rõ một phần {san_pham} đủ cho mấy người, nặng khoảng bao nhiêu theo cân thật [SỐ].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_012",
+   "title": "Bài mời góp ý thực đơn mới",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Quán thử 3 món [LIỆT KÊ]. Viết bài mời khách ăn thử góp ý, câu hỏi cụ thể, ngày chốt món được giữ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_013",
+   "title": "Bài đặt tiệc tất niên công ty",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài mời nhóm 15 đến 40 người đặt tiệc, có hai mức thực đơn [DÁN], hạn xác nhận, điều kiện đổi ngày.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_014",
+   "title": "Bài chuyện người đứng bếp",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Từ ghi chú phỏng vấn đầu bếp [DÁN], viết bài 130 chữ, giữ một chi tiết đời thường, không thêm thành tích.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_015",
+   "title": "Bài món mang về vẫn ngon",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài chỉ cách mở hộp, trộn và hâm {san_pham} tại nhà, thời gian nên ăn sau khi nhận.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_016",
+   "title": "Bài kết hợp món và đồ uống",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài gợi ý 3 cặp món và đồ uống tại quán, lý do mỗi cặp dựa trên vị chua, béo, cay.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_017",
+   "title": "Bài báo tăng giá món",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Món [TÊN] tăng từ [GIÁ] lên [GIÁ] từ [NGÀY] vì [LÝ DO THẬT]. Viết bài 80 chữ rõ ràng, có món thay thế giá thấp hơn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_018",
+   "title": "Bài nhận đặt cỗ gia đình",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài nhận đặt mâm cỗ [SỐ] người gồm các món [DÁN], ghi thời gian đặt trước, cách giao, phần khách phải tự chuẩn bị.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_019",
+   "title": "Âm thanh trong bếp 20 giây",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản gần như không lời: tiếng thái, xèo, múc của {san_pham}. Mỗi cảnh 3 giây, một dòng chữ cuối có địa chỉ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_020",
+   "title": "Một suất từ lúc gọi tới lúc ăn",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây theo phiếu gọi {san_pham}: bếp nhận, nấu, bày, bưng ra. Có đồng hồ thời gian thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_021",
+   "title": "Hỏi khách món nào ăn trước",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản hỏi 3 khách đồng ý lên hình về thứ tự ăn trong mâm, câu hỏi mở, không gợi ý lời khen.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_022",
+   "title": "Bí quyết nhỏ khách làm được ở nhà",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây chia sẻ một mẹo bếp [GHI], không tiết lộ công thức riêng, nói lý do mẹo có tác dụng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_023",
+   "title": "Chuẩn bị quán lúc 5 giờ sáng",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 25 giây ghi lại việc mở quán, mỗi cảnh một việc, lời kể của người làm, không nhạc quá to.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_024",
+   "title": "So hai cách ăn một món",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 25 giây ăn {san_pham} kiểu [A] và [B], tả khác biệt vị, để người xem chọn trong bình luận.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_025",
+   "title": "Món bán hết sớm vì sao",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 20 giây nói lý do quán chỉ nấu [SỐ] suất mỗi ngày, cách đặt trước, không tạo khan hiếm giả.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_026",
+   "title": "Thử thách nhân viên đoán vị",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản vui 30 giây nhân viên nhắm mắt đoán nguyên liệu trong nước chấm, an toàn với người dị ứng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_027",
+   "title": "Rửa và sơ chế rau",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 20 giây cho xem quy trình rửa rau thật của quán, chỉ nói bước đang làm, không tự gắn chứng nhận.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_028",
+   "title": "Live nấu ăn và nhận đơn",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Lập kịch bản 45 phút live nấu {san_pham}, xen kẽ hỏi đáp, thông báo số suất còn và khu vực giao mỗi 10 phút.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_029",
+   "title": "Live giới thiệu thực đơn tuần",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Viết khung 20 phút đi qua 7 món tuần tới, mỗi món 2 phút, có câu hỏi để khách bình chọn món thứ tám.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_030",
+   "title": "Câu trả lời khi bị hỏi vệ sinh",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Viết 4 câu trả lời trực tiếp về vệ sinh bếp dựa trên việc quán làm thật [DÁN], mời khách xem bếp nếu được phép.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_031",
+   "title": "Mô tả quán trên bản đồ",
+   "channel": "Google Maps",
+   "group": "SEO sản phẩm",
+   "template": "Viết mô tả 600 ký tự cho quán: món chính {san_pham}, khu vực, chỗ để xe, giờ mở, phù hợp nhóm nào. Không nhồi từ khóa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_032",
+   "title": "Trả lời đánh giá khen món cụ thể",
+   "channel": "Google Maps",
+   "group": "SEO sản phẩm",
+   "template": "Khách khen [MÓN]. Viết lời cảm ơn 30 chữ nhắc đúng món đó và gợi ý món nên thử lần sau.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_033",
+   "title": "Trả lời đánh giá chê phục vụ",
+   "channel": "Google Maps",
+   "group": "SEO sản phẩm",
+   "template": "Viết phản hồi 60 chữ nhận lỗi [GHI], nêu việc đã sửa, mời liên hệ riêng, không tranh cãi công khai.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_034",
+   "title": "Tên món trên ứng dụng giao đồ ăn",
+   "channel": "Google Maps",
+   "group": "SEO sản phẩm",
+   "template": "Viết 8 cách đặt tên cho {san_pham} gồm thành phần chính, khẩu phần, mức cay; dưới 45 ký tự.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_035",
+   "title": "Mô tả món 160 ký tự",
+   "channel": "Google Maps",
+   "group": "SEO sản phẩm",
+   "template": "Viết mô tả cho [5 MÓN], mỗi món nêu vị chủ đạo, thành phần dễ gây dị ứng, khẩu phần.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_036",
+   "title": "Hỏi đáp trên trang quán",
+   "channel": "Google Maps",
+   "group": "SEO sản phẩm",
+   "template": "Viết 8 câu hỏi đáp: chỗ để xe, đặt bàn, trẻ em, món chay, thanh toán, đông giờ nào, mang bánh kem, xuất hóa đơn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_037",
+   "title": "Xác nhận đặt bàn",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin xác nhận gồm ngày, giờ, số người, tên, giữ bàn bao lâu, chỗ để xe. Dưới 45 chữ, kèm cách hủy.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_038",
+   "title": "Bàn đã kín giờ khách muốn",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin từ chối khung [GIỜ], đưa hai giờ còn trống và lựa chọn mang về, giọng tiếc nhưng gọn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_039",
+   "title": "Khách báo dị ứng thực phẩm",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin hỏi rõ thành phần cần tránh, nói thật nguy cơ nhiễm chéo trong bếp, chỉ xác nhận sau khi bếp trả lời.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_040",
+   "title": "Đơn giao bị đổ",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin xin ảnh, xin lỗi, đưa hai cách xử lý theo quy định quán [DÁN], hỏi khách còn kịp chờ suất mới không.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_041",
+   "title": "Món thiếu trong đơn mang về",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết phản hồi nhận lỗi thiếu [MÓN], đề nghị giao bù hoặc hoàn tiền phần đó, nêu thời gian cụ thể.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_042",
+   "title": "Khách đợi quá lâu tại bàn",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết 3 câu nói trực tiếp cho nhân viên khi khách chờ quá [SỐ] phút: báo thật, giờ dự kiến, lựa chọn đổi món.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_043",
+   "title": "Nhắc khách trước giờ đặt bàn",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin nhắc trước 3 giờ, hỏi có đổi số người không, dưới 30 chữ, không chèn quảng cáo.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_044",
+   "title": "Cảm ơn sau tiệc nhóm",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin gửi người đặt tiệc hôm sau: cảm ơn, hỏi một điều cần cải thiện, không xin đánh giá năm sao.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_045",
+   "title": "Khách hỏi món ít dầu",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết câu trả lời gợi ý 3 món theo cách nấu thật của quán, không khẳng định lợi ích sức khỏe.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_046",
+   "title": "Khách nói món mặn hơn lần trước",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết phản hồi cảm ơn, hỏi ngày và món, báo bếp kiểm công thức, đề xuất cách bù hợp lý.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_047",
+   "title": "So thực đơn quanh khu vực",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "Từ thực đơn công khai của 5 quán [DÁN], so số món, khoảng giá, món trùng, món chưa ai làm tốt trong bán kính [SỐ] km.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_048",
+   "title": "Đọc đánh giá của quán lân cận",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "Nhóm điều khách khen và chê từ ghi chú [DÁN]: món, giá, chờ, chỗ ngồi, vệ sinh. Rút 5 việc quán nên giữ hoặc sửa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_049",
+   "title": "Quan sát giờ đông",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "Lập phiếu ghi số khách của khu vực theo khung 30 phút trong một tuần, cách đếm và cách dùng số để chọn giờ khuyến mãi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_050",
+   "title": "Ảnh món dưới ánh sáng cửa sổ",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Hướng dẫn chụp {san_pham} trong 5 phút trước khi nguội: vị trí bàn, góc 45 độ, khăn, đũa, giữ màu thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_051",
+   "title": "Ảnh thực đơn treo tường",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Lên bố cục thực đơn khổ [CỠ] cho [SỐ] món, chia nhóm, giá thẳng cột, 3 món chính nổi bật, chữ đọc được từ 2 mét.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_052",
+   "title": "Đổi nền ảnh món",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Dùng ảnh {san_pham} đính kèm, đổi nền thành {boi_canh}. Không tăng khẩu phần, không thêm topping không có thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_053",
+   "title": "Video hơi nóng bốc lên",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Viết 5 cảnh quay cận {san_pham} lúc vừa ra bếp, đặt nguồn sáng phía sau để thấy hơi nóng, mỗi cảnh 3 giây.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_054",
+   "title": "Bảng hiệu món hôm nay",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Thiết kế nội dung bảng phấn trước cửa: tối đa 3 dòng, tên món, giá, một câu vui phù hợp thời tiết.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_055",
+   "title": "Rút gọn thực đơn",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Từ số bán và lãi 60 ngày [DÁN], chia món thành giữ, sửa, bỏ. Tính nguyên liệu dùng chung, đề xuất thực đơn tối đa [SỐ] món.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_056",
+   "title": "Chuẩn bị ngày lễ đông khách",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập kế hoạch 7 ngày trước [NGÀY LỄ]: nguyên liệu, ca làm, thực đơn rút gọn, bàn đặt trước, tình huống quá tải.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_057",
+   "title": "Thêm dịch vụ giao tận nơi",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Phân tích việc tự giao so với ứng dụng: phí, bán kính, thời gian, hộp, người. Kế hoạch thử 14 ngày.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_058",
+   "title": "Tăng khách giờ vắng",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Khung [GIỜ] chỉ có [SỐ] khách. Đề xuất 5 cách thử, chi phí thấp, đo từng cách, không giảm giá toàn thực đơn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_059",
+   "title": "Mở quầy nhỏ thử nghiệm",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập kế hoạch thử quầy bán {san_pham} trong 10 ngày: địa điểm, vốn, giấy tờ cần hỏi, suất mỗi ngày, tiêu chí dừng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_060",
+   "title": "Giá vốn một suất",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Định lượng {san_pham}: [NGUYÊN LIỆU, GRAM, GIÁ]. Cộng gas, gia vị, hộp, hao hụt [SỐ %]. Tính giá vốn và lãi mỗi suất.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_061",
+   "title": "Tính hao hụt nguyên liệu",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Nhập [SỐ] kg, dùng được [SỐ] kg sau sơ chế. Tính tỷ lệ và giá thật mỗi kg, đề xuất 4 cách giảm bỏ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_062",
+   "title": "Lãi của món mang về và ăn tại chỗ",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "So lãi {san_pham} theo hai cách bán, gồm hộp, phí ứng dụng, rửa bát, chỗ ngồi. Ghi rõ giả định.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_063",
+   "title": "Chi phí một bàn tiệc",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Tính chi phí tiệc [SỐ] người gồm món, nhân công thêm, trang trí, hư hao, từ đó ra mức giá tối thiểu mỗi khách.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_064",
+   "title": "Ảnh hưởng khi thịt tăng giá",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Thịt tăng [SỐ %]. Tính lại giá vốn các món [DÁN], xếp món bị ảnh hưởng nhiều, đưa 3 cách xử lý.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_065",
+   "title": "Bảng đi chợ tự tính",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Viết công thức nhân định lượng từng món với số suất dự kiến ngày mai để ra danh sách mua theo kg.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_066",
+   "title": "Phiếu kiểm vệ sinh hằng ngày",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Thiết kế biểu mẫu 8 ô kiểm bếp, có người ký, giờ, ảnh khi cần, cảnh báo nếu bỏ sót hai ngày.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_067",
+   "title": "Lịch chia ca theo giờ đông",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Từ số khách mỗi giờ [DÁN] và giờ rảnh của nhân viên, xếp ca tuần, tôn trọng giờ nghỉ, chỉ ra khung thiếu người.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "nha_hang_1_068",
+   "title": "Bảng theo dõi bàn đặt trước",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Thiết kế bảng đặt bàn gồm giờ, số người, bàn, ghi chú, trạng thái; cảnh báo khi trùng bàn trong 90 phút.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nha_hang"
+  },
+  {
+   "id": "noi_that_1_001",
+   "title": "Bài phòng nhỏ dưới 12 m2",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 110 chữ gợi ý xếp {san_pham} trong phòng [KÍCH THƯỚC], chừa lối đi bao nhiêu, lỗi khiến phòng chật hơn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_002",
+   "title": "Bài đo trước khi mua",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài hướng dẫn đo cửa, thang máy, góc cua, tường trước khi đặt {san_pham}, có danh sách 6 số cần gửi shop.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_003",
+   "title": "Bài so gỗ tự nhiên và gỗ công nghiệp",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "So hai loại theo độ bền, ẩm, trọng lượng, giá, cách chăm từ dữ kiện [DÁN]. Không chê loại nào.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_004",
+   "title": "Bài chọn màu hợp nền nhà",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài gợi ý màu {san_pham} cho sàn gỗ sáng, gỗ tối, gạch trắng, mỗi trường hợp hai câu và một lưu ý.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_005",
+   "title": "Bài nhà có trẻ nhỏ",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài về góc bo, chống lật, dễ lau, chiều cao an toàn của {san_pham}, chỉ nêu điều sản phẩm có.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_006",
+   "title": "Bài nhà nuôi mèo",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài gợi ý chất liệu ít bám lông, khó cào, cách bảo vệ {san_pham}, nói thật điểm vẫn có thể xước.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_007",
+   "title": "Bài tự lắp trong 30 phút",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài nói {san_pham} cần mấy người lắp, dụng cụ gì, thời gian thật, khi nào nên gọi thợ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_008",
+   "title": "Bài thay một món đổi cả phòng",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 90 chữ về cách thay {san_pham} làm phòng gọn hơn mà không sửa tường, có ví dụ trước sau thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_009",
+   "title": "Bài góc làm việc tại nhà",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài gợi ý bàn, ghế, ánh sáng, dây điện cho góc [M2], gắn {san_pham}, kèm chiều cao cần tự chỉnh.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_010",
+   "title": "Bài đồ cho phòng thuê",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài chọn đồ dễ tháo, không khoan tường, dễ chuyển nhà, trong đó {san_pham} đáp ứng điểm nào.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_011",
+   "title": "Bài chăm đồ gỗ mùa nồm",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 100 chữ về lau, thông gió, chống mốc cho đồ gỗ, theo hướng dẫn chất liệu [DÁN].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_012",
+   "title": "Bài hàng trưng bày giảm giá",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài bán mẫu trưng bày [TÊN], ghi vết xước, ảnh số mấy, bảo hành còn lại, phí chở, lý do giảm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_013",
+   "title": "Bài đặt làm theo kích thước",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài về quy trình đặt đóng: gửi số đo, xác nhận bản vẽ, cọc, thời gian, trường hợp không đổi trả.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_014",
+   "title": "Bài hậu trường xưởng mộc",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Từ ghi chú [DÁN], viết bài 120 chữ kể ba công đoạn làm {san_pham}, một chi tiết khó, không phóng đại tay nghề.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_015",
+   "title": "Bài phòng khách ngân sách nhỏ",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Ngân sách [SỐ]. Viết bài chia tiền cho 5 món phòng khách, món nên đầu tư, món mua sau.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_016",
+   "title": "Bài tủ nhiều đồ mà vẫn gọn",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 5 cách chia ngăn trong {san_pham}, nhóm đồ dùng hằng ngày, theo mùa, ít dùng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_017",
+   "title": "Lắp nhanh từ hộp tới xong",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản tua nhanh 30 giây lắp {san_pham}, chữ ghi số bước, thời gian thật, chỗ dễ lắp ngược.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_018",
+   "title": "Phòng trước và sau",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 25 giây cùng góc máy trước và sau khi đặt {san_pham}, ghi rõ những món khác đã thay.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_019",
+   "title": "Thử tải trọng an toàn",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản kiểm tra {san_pham} trong giới hạn hãng ghi [KG], đặt vật từng bước, nói rõ không vượt giới hạn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_020",
+   "title": "Ba lỗi chọn kích thước",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây về bàn quá sâu, tủ chắn cửa, đèn quá thấp; mỗi lỗi một cảnh minh họa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_021",
+   "title": "Nghe tiếng ngăn kéo",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 15 giây quay ray, bản lề, khớp nối của {san_pham} với tiếng thật, chữ mô tả vật liệu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_022",
+   "title": "Bàn bừa thành gọn 5 phút",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản dọn góc bàn theo thứ tự bỏ, gom, đặt, dùng {san_pham}, có đồng hồ đếm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_023",
+   "title": "Chọn đèn cho từng việc",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây so ánh sáng vàng, trắng, trung tính khi đọc, ăn, thư giãn; không nói lợi ích y tế.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_024",
+   "title": "Chuyển đồ lên tầng 4",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản vui 25 giây về đo cầu thang và bọc góc khi giao {san_pham}, có đội giao thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_025",
+   "title": "Live tư vấn mặt bằng phòng",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Lập khung 40 phút nhận ảnh phòng đã che riêng tư, gợi ý bố trí, mỗi phòng 5 phút, có câu hỏi về kích thước.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_026",
+   "title": "Live so ba mẫu cùng loại",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Viết kịch bản 25 phút so 3 mẫu theo kích thước, chất liệu, cách lau, giá, phù hợp ai, gồm {san_pham}.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_027",
+   "title": "Live lắp thử có hỏi đáp",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Viết kịch bản 30 phút vừa lắp vừa trả lời, chỗ dừng cho người xem hỏi, câu nói khi lắp sai.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_028",
+   "title": "Tên có kích thước rõ",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Viết 6 tên cho {san_pham} gồm loại, dài rộng cao, chất liệu, màu, phòng phù hợp. Giới hạn [SỐ] ký tự.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_029",
+   "title": "Mô tả tránh nhầm kích cỡ",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Viết mô tả {san_pham} mở bằng kích thước và ảnh so sánh, tiếp theo tải trọng, lắp ráp, đóng gói, phí chở, bảo hành.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_030",
+   "title": "Hỏi đáp về giao và lắp",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Viết 8 câu hỏi đáp: có lắp sẵn không, mấy kiện, lên lầu, thiếu ốc, vết xước, đổi màu, thời gian, dụng cụ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_031",
+   "title": "Hướng dẫn chọn theo số đo tường",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Viết đoạn 100 chữ chỉ khách lấy chiều dài tường trừ khoảng cửa, ổ điện để chọn cỡ {san_pham}.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_032",
+   "title": "Trang nhóm sản phẩm phòng ngủ",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Viết phần mở đầu cho danh mục phòng ngủ 120 chữ, giúp chọn theo diện tích và ngân sách, không lặp từ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_033",
+   "title": "Xin số đo trước khi tư vấn",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin xin ảnh góc phòng, chiều dài tường, bề rộng cửa để tư vấn {san_pham}, kèm lưu ý che đồ riêng tư.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_034",
+   "title": "Báo lịch giao đồ lớn",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin xác nhận ngày, khung giờ, số kiện, tầng, thang máy, người nhận, phí thêm nếu có.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_035",
+   "title": "Khách thiếu ốc khi lắp",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin hỏi mã ốc theo hướng dẫn, gửi bù trong [SỐ] ngày, cách tạm dừng an toàn, xin lỗi ngắn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_036",
+   "title": "Đồ bị trầy khi nhận",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết phản hồi xin ảnh, vị trí, mức ảnh hưởng, đưa lựa chọn sửa, đổi, bù theo chính sách [DÁN].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_037",
+   "title": "Khách đặt sai kích thước",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin kiểm tra tình trạng sản xuất, phương án đổi, chi phí, hạn quyết định; không trách khách.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_038",
+   "title": "Nhắc siết lại sau một tháng",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin 35 chữ nhắc kiểm ốc, chân đế, cách lau {san_pham}, gửi sau 30 ngày cho khách đồng ý nhận tin.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_039",
+   "title": "Báo chậm vì xưởng",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin báo đơn đóng riêng chậm [SỐ] ngày vì [LÝ DO], lịch mới, quyền hủy theo thỏa thuận.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_040",
+   "title": "Khách hỏi có mùi sơn không",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết câu trả lời theo thực tế [GHI], cách để thoáng, thời gian, trường hợp nhạy cảm nên cân nhắc.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_041",
+   "title": "Báo giá nhiều món cho một phòng",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết báo giá gọn dạng danh sách: món, cỡ, số lượng, giá, chở, lắp, tổng, hạn giá.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_042",
+   "title": "So chính sách giao lắp",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "Từ thông tin công khai 5 shop nội thất [DÁN], so phí giao, lắp, đổi trả, bảo hành; tìm điểm shop nên viết rõ hơn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_043",
+   "title": "Tìm lời chê hay lặp về đồ lắp ráp",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "Nhóm ghi chú đánh giá [DÁN] theo hướng dẫn khó, thiếu ốc, mùi, lệch màu; lập danh sách kiểm {san_pham}.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_044",
+   "title": "Phân tích phong cách ảnh ngành",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "Mô tả điểm chung ảnh của 6 shop tôi ghi lại, chọn một hướng khác dễ nhận mà vẫn thấy rõ hàng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_045",
+   "title": "Đặt đồ vào phòng thật",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Dùng ảnh {san_pham} và ảnh phòng đính kèm, đặt đúng tỷ lệ theo kích thước [SỐ], giữ cửa sổ, tường; ghi ảnh minh họa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_046",
+   "title": "Ảnh có đường kích thước",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Lên bố cục ảnh {san_pham} chính diện với ba đường đo dài, rộng, cao, chữ lớn, kiểm lại số từ dữ liệu gốc.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_047",
+   "title": "Ảnh cận vân gỗ",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Hướng dẫn chụp vân gỗ dưới sáng xiên, không tăng bão hòa, có thẻ trắng để đối chiếu màu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_048",
+   "title": "Bảng phối màu phòng",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Tạo bảng 5 màu lấy từ {san_pham}, gợi ý tường, rèm, thảm; ghi mã màu và nhắc xem mẫu thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_049",
+   "title": "Ảnh hướng dẫn lắp từng bước",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Lên danh sách 8 ảnh lắp {san_pham}, mỗi ảnh một động tác, mũi tên, tên chi tiết, cảnh báo dễ kẹt tay.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_050",
+   "title": "Quy trình nhận đơn đặt đóng",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Viết quy trình 8 bước từ hỏi nhu cầu tới bàn giao, chỗ khách ký xác nhận, tài liệu, thời gian, rủi ro.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_051",
+   "title": "Chọn mẫu trưng bày",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Mặt bằng [M2], ngân sách [SỐ]. Chọn tiêu chí và cách xếp 8 mẫu để khách thử được, xoay mẫu mỗi quý.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_052",
+   "title": "Hợp tác với người thiết kế",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập đề nghị hợp tác cho nhà thiết kế nội thất: phần việc, mẫu, giá, hoa hồng minh bạch, quyền ảnh.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_053",
+   "title": "Kế hoạch bán trước Tết",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập lịch 8 tuần cho đồ nội thất: hạn đặt đóng, hạn giao, đội lắp, bài đăng, ngày ngừng nhận đơn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_054",
+   "title": "Kho cho đồ cồng kềnh",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Từ kích thước kiện [DÁN] và kho [M2], đề xuất cách xếp, lối đi, hàng nặng, chống ẩm, số kiện tối đa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_055",
+   "title": "Giá thành món đóng riêng",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Tính giá {san_pham} từ gỗ, phụ kiện, sơn, giờ công, hao hụt, chở, lắp, dự phòng sửa. Chỉ ra khoản hay bị quên.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_056",
+   "title": "Chi phí giao theo khoảng cách",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Từ xe, xăng, người, thời gian [DÁN], tính phí giao 5, 10, 20 km và mức miễn phí hợp lý.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_057",
+   "title": "Chi phí bảo hành mỗi món",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Từ số ca bảo hành [SỐ], phụ tùng, đi lại, tính mức cần cộng vào giá và lỗi nên sửa từ xưởng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_058",
+   "title": "So tự lắp và thuê lắp",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "So chi phí, lỗi, thời gian khi khách tự lắp và đội shop lắp {san_pham}; đề xuất cách báo giá dễ hiểu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_059",
+   "title": "Bảng tính giá theo kích thước",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Viết công thức nhập dài, rộng, cao, loại gỗ để ra giá tạm tính, có phí tối thiểu và cảnh báo cỡ ngoài khả năng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_060",
+   "title": "Theo dõi đơn đóng theo công đoạn",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Thiết kế bảng các bước cắt, ráp, sơn, khô, kiểm, giao; tô màu khi công đoạn quá hạn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_061",
+   "title": "Biểu mẫu khảo sát phòng",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Tạo form thu kích thước, ảnh, phong cách, ngân sách, thang máy, hạn; mỗi câu ghi lý do hỏi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "noi_that_1_062",
+   "title": "Phiếu kiểm trước khi giao",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Tạo phiếu 10 mục: kích thước, màu, ốc, tài liệu, góc bọc, ảnh, số kiện, địa chỉ, lịch, người kiểm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "noi_that"
+  },
+  {
+   "id": "nong_san_1_001",
+   "title": "Bài báo ngày thu hoạch",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 80 chữ báo {san_pham} hái ngày [NGÀY], số lượng [KG], ngày giao, cách bảo quản khi nhận.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_002",
+   "title": "Bài trái không đẹp nhưng ngon",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài bán [NÔNG SẢN] vỏ xấu, tả đúng vết, vị, cách dùng, giá thấp hơn vì sao; ảnh thật kèm theo.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_003",
+   "title": "Bài kể một ngày ở vườn",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Từ ghi chú [DÁN], viết bài 120 chữ về việc sáng, trưa, chiều ở vườn, một khó khăn thật, không tô hồng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_004",
+   "title": "Bài phân biệt chín tự nhiên",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài chỉ dấu hiệu nhìn, ngửi, sờ của {san_pham} chín, nói thật rằng dấu hiệu không chắc chắn tuyệt đối.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_005",
+   "title": "Bài bảo quản trong tủ lạnh",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 5 bước giữ {san_pham} tươi lâu hơn, thời gian theo kinh nghiệm thật [GHI], dấu hiệu nên bỏ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_006",
+   "title": "Bài mùa nào thức nấy",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết lịch mùa vụ ngắn cho [5 LOẠI] ở vùng [GHI], ghi tháng ngon nhất và lưu ý thời tiết có thể làm lệch.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_007",
+   "title": "Bài gợi ý món từ một thùng",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài hướng dẫn dùng hết [KG] {san_pham} trong 5 ngày với 5 món đơn giản, ít bỏ phí.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_008",
+   "title": "Bài minh bạch cách chăm",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài liệt kê loại phân, thuốc, thời gian cách ly theo sổ vườn [DÁN]; không tự nhận hữu cơ nếu chưa có giấy.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_009",
+   "title": "Bài mưa làm giảm sản lượng",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài báo giá đổi vì mưa [NGÀY], sản lượng thật, đơn đã đặt được giữ thế nào.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_010",
+   "title": "Bài chọn trái biếu",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài gợi ý hộp biếu gồm {san_pham}, số lượng, độ chín theo ngày tặng, cách gói, hạn đặt.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_011",
+   "title": "Bài gom đơn theo tòa nhà",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài mời cư dân [KHU] gom đơn: ngày chốt, mức tối thiểu, giờ giao, người nhận chung, cách đổi trái hỏng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_012",
+   "title": "Bài rau cho bữa tối nhanh",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 60 chữ gợi ý túi rau sơ chế cho 3 người, thời gian nấu, nhắc rửa lại theo hướng dẫn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_013",
+   "title": "Bài đặc sản quê ít người biết",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài giới thiệu [ĐẶC SẢN] cho người thành phố: vị, cách ăn, lỗi khi ăn lần đầu, mùa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_014",
+   "title": "Bài mật ong có đóng đường",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài giải thích hiện tượng kết tinh, cách làm lỏng nhẹ, nói việc kết tinh không đủ để phân biệt thật giả.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_015",
+   "title": "Bài gạo mới và gạo cũ",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 90 chữ về khác biệt lượng nước, độ dẻo, mùi; cách nấu thử một bát trước khi nấu nhiều.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_016",
+   "title": "Hái tới đóng thùng",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây theo một thùng {san_pham}: hái, chọn, cân, lót, dán. Có ngày giờ và số cân thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_017",
+   "title": "Bổ thử tại vườn",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 20 giây chọn ngẫu nhiên 3 trái, bổ trước máy, nhận xét thật kể cả trái chưa ngon.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_018",
+   "title": "Hỏi nông dân một câu",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản hỏi người trồng một câu về [CHỦ ĐỀ], giữ giọng địa phương, có phụ đề, xin đồng ý trước.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_019",
+   "title": "Trái này ăn thế nào",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 25 giây hướng dẫn gọt, tách, ăn {san_pham} cho người chưa từng thử.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_020",
+   "title": "Đo độ ngọt trên hình",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản dùng máy đo độ ngọt [NẾU CÓ], giải thích con số đơn giản, nói vị còn phụ thuộc độ chua.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_021",
+   "title": "Đường đi của thùng trái cây",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây từ xe ở vườn tới tay khách, mốc giờ thật, điểm dễ dập và cách chống.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_022",
+   "title": "Sâu ăn lá thì làm gì",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản nhà vườn xử lý sâu theo cách đang dùng thật, không khuyên liều lượng thuốc.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_023",
+   "title": "Ba món từ một trái",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây dùng {san_pham} làm món ăn, đồ uống, món tráng miệng, mỗi món 3 bước.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_024",
+   "title": "Live tại vườn lúc sáng",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Lập khung 40 phút live hái {san_pham}: đi quanh, bổ thử, cân, trả lời, chốt số lượng có thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_025",
+   "title": "Live phân loại hàng",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Viết kịch bản 20 phút phân loại 1, 2, dập trước máy, nói tiêu chí và giá từng loại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_026",
+   "title": "Xử lý sóng yếu ở vườn",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Viết kế hoạch live nơi mạng yếu: thử trước, vị trí, quay sẵn, câu báo khi mất kết nối, cách nối lại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_027",
+   "title": "Tên nông sản có quy cách",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Viết 6 tên cho {san_pham} gồm giống, vùng, trọng lượng, quy cách, độ chín. Chỉ ghi vùng khi có căn cứ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_028",
+   "title": "Mô tả hàng tươi",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Viết mô tả {san_pham}: ngày hái, độ chín khi giao, số trái mỗi kg, bảo quản, thời gian giao, xử lý hàng dập.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_029",
+   "title": "Mô tả hàng sấy khô",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Viết mô tả nông sản sấy [TÊN]: thành phần, cách sấy, đường thêm, trọng lượng tịnh, hạn, bảo quản sau mở.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_030",
+   "title": "Hỏi đáp về đổi trả trái cây",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Viết 6 câu hỏi đáp: dập bao nhiêu được bù, quay lúc mở, chưa chín, giao trễ, ăn không ngọt, số lượng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_031",
+   "title": "Từ khóa theo mùa",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Nhóm cụm tìm [DÁN] theo giống, vùng, tháng, mục đích biếu; lên lịch sửa mô tả trước mùa 4 tuần.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_032",
+   "title": "Hỏi ngày ăn để chọn độ chín",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin hỏi khách định ăn hay biếu ngày nào, từ đó chọn độ chín {san_pham}, dưới 35 chữ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_033",
+   "title": "Khách nhận trái bị dập",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết phản hồi xin ảnh trong [SỐ] giờ, tính phần hỏng, bù hoặc hoàn theo [CHÍNH SÁCH], hỏi cách giao.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_034",
+   "title": "Khách chê không ngọt",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin cảm ơn, hỏi số trái, ngày mở, nói thật mỗi trái khác nhau, đưa cách bù phù hợp.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_035",
+   "title": "Báo thu hoạch chậm",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin báo lùi [SỐ] ngày vì thời tiết, cho chọn chờ, đổi loại hoặc hoàn tiền.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_036",
+   "title": "Mời đặt trước vụ mới",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin tới khách đã đồng ý nhận tin: ngày dự kiến, số lượng, giá tạm, cọc hay không, cách hủy.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_037",
+   "title": "Hướng dẫn khi trái còn cứng",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin chỉ cách ủ {san_pham}, nơi để, kiểm tra mỗi ngày, dấu hiệu ăn được.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_038",
+   "title": "Báo giá cho cửa hàng trái cây",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết báo giá theo loại và số kg [DÁN], lịch giao, quy cách, tỷ lệ hỏng chấp nhận, thanh toán.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_039",
+   "title": "Nhà hàng cần nguồn ổn định",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin trao đổi lượng mỗi tuần, tiêu chuẩn, tháng thiếu hàng, phương án thay, lịch thử 2 tuần.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_040",
+   "title": "Khách hỏi có phải hữu cơ",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết câu trả lời theo giấy tờ thật [CÓ/CHƯA], mô tả cách trồng, không dùng từ sạch tuyệt đối.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_041",
+   "title": "Theo dõi giá chợ và giá online",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "Lập phiếu ghi giá {san_pham} ở 5 nơi mỗi tuần: loại, kg, độ chín, phí giao; cách so công bằng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_042",
+   "title": "Học cách đóng gói của ngành",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "Từ ghi chú mua thử 4 nơi [DÁN], so lớp lót, trái hỏng, thông tin, chi phí ước tính; chọn 2 điều thử.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_043",
+   "title": "Ảnh trái cắt đôi",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Hướng dẫn chụp {san_pham} vừa cắt trước khi đổi màu, nền đơn giản, sáng bên, không tăng màu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_044",
+   "title": "Ảnh so cỡ trên cân",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Lên bố cục ảnh trái trên cân và cạnh bàn tay, chữ ghi gram, loại 1 và loại 2.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_045",
+   "title": "Đổi nền ảnh nông sản",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Đổi nền ảnh {san_pham} thành {boi_canh}. Giữ vết tự nhiên, kích thước, màu; không thêm sương giả.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_046",
+   "title": "Nhãn dán thùng hàng",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Viết nội dung nhãn: tên, giống, nơi trồng, ngày hái, trọng lượng, bảo quản, liên hệ, mã lô.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_047",
+   "title": "Video thời gian cây lớn",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Lên kế hoạch chụp cùng góc mỗi tuần trong [SỐ] tuần, cách cố định máy, chọn ảnh, viết lời kể.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_048",
+   "title": "Kế hoạch bán một vụ",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Dự kiến [KG], thu trong [SỐ] ngày. Chia lượng cho bán lẻ, sỉ, chế biến; mốc bán trước, giá tối thiểu, phương án dư.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_049",
+   "title": "Xử lý hàng dư cuối vụ",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Còn [KG] {san_pham}. Đề xuất sấy, làm mứt, bán loại 2, gom đơn; nêu yêu cầu an toàn thực phẩm cần tìm hiểu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_050",
+   "title": "Gói rau hằng tuần",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Thiết kế gói rau cho gia đình [SỐ] người: thành phần thay đổi, giá, ngày giao, tạm dừng, đổi loại không ăn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_051",
+   "title": "Mời khách thăm vườn",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập kế hoạch buổi thăm 2 giờ cho [SỐ] khách: an toàn, vệ sinh, trẻ em, hái thử, chi phí, thời tiết.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_052",
+   "title": "Liên kết 3 nhà vườn",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Viết khung hợp tác bán chung: tiêu chuẩn, chia đơn, giá, hàng lỗi, tên chung, cách giải quyết bất đồng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_053",
+   "title": "Lịch bán theo 12 tháng",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Từ mùa vụ [DÁN], lập lịch cả năm: hàng tươi, hàng chế biến, tháng trống, nội dung trước mùa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_054",
+   "title": "Giá thành mỗi kg tại vườn",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Tính từ giống, phân, công, nước, hao hụt, thu hoạch [DÁN] và sản lượng loại 1, 2. Nêu giá bán hòa vốn từng loại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_055",
+   "title": "Tỷ lệ hỏng khi vận chuyển",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Gửi [KG], hỏng [KG]. Tính chi phí thật mỗi kg tới khách, so lợi ích khi đổi thùng tốt hơn [GIÁ].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_056",
+   "title": "Bán tươi hay sấy",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "So lãi mỗi 100 kg {san_pham} bán tươi và sấy: tỷ lệ còn lại, điện, công, bao, hạn, vốn chờ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_057",
+   "title": "Phí giao nông sản nội thành",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Tính phí mỗi đơn khi giao gom theo tuyến và giao lẻ từ số đơn, km, thời gian [DÁN].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_058",
+   "title": "Sổ vườn trên điện thoại",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Thiết kế bảng ghi ngày, lô, việc làm, vật tư, lượng, người làm, thời gian cách ly theo nhãn, ảnh.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_059",
+   "title": "Chia đơn theo ngày hái",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Viết công thức phân đơn theo ngày thu hoạch và khu giao, báo khi tổng kg vượt sản lượng dự kiến.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_060",
+   "title": "Mã lô cho từng đợt",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Đặt quy tắc mã lô gồm vườn, ngày, loại; cách tra ngược khi khách phản hồi; ví dụ 5 mã.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "nong_san_1_061",
+   "title": "Phiếu đặt trước theo kg",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Tạo biểu mẫu đặt {san_pham}: loại, kg, ngày muốn nhận, độ chín, khu giao, đồng ý giá có thể đổi trong mức [SỐ].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "nong_san"
+  },
+  {
+   "id": "thoi_trang_1_001",
+   "title": "Bài bán theo thời tiết trong tuần",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Dự báo tuần này [NÓNG/LẠNH/MƯA]. Viết bài 90 chữ gợi ý mặc {san_pham} hợp thời tiết đó, mở bằng cảnh ra khỏi nhà buổi sáng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_002",
+   "title": "Bài cho người ngại khoe dáng",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 100 chữ về {san_pham} cho người muốn mặc thoải mái, kín đáo. Không nhận xét cơ thể, chỉ nói về độ rộng, chất vải, cách phối.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_003",
+   "title": "Bài giới thiệu bảng màu mới",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Có các màu [LIỆT KÊ]. Viết bài giúp khách chọn màu theo dịp mặc và đồ sẵn có trong tủ, mỗi màu một câu, không dùng màu da để khuyên.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_004",
+   "title": "Bài tủ đồ 5 món",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài hướng dẫn phối 5 món cơ bản, trong đó có {san_pham}, thành 7 bộ đi làm. Trình bày theo từng ngày, mỗi ngày dưới 15 chữ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_005",
+   "title": "Bài so vải theo cảm giác mặc",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "So hai chất vải [A] và [B] theo độ mát, độ nhăn, cách giặt, dựa trên dữ kiện [DÁN]. Viết 120 chữ, kết bằng câu nên chọn loại nào khi nào.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_006",
+   "title": "Bài mặc đi cưới không lo quá nổi",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 100 chữ gợi ý {san_pham} cho khách dự tiệc cưới, gồm cách phối, màu nên cân nhắc, phụ kiện vừa phải.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_007",
+   "title": "Bài cho mẹ mới đi làm lại",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài nhẹ nhàng về trang phục dễ thở, dễ giặt cho người vừa quay lại công sở, gắn với {san_pham}. Không nhắc chuyện giảm cân.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_008",
+   "title": "Bài giải thích vì sao cần thử size",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 80 chữ nói vì sao cùng một size mỗi nơi may khác nhau, mời khách gửi ba số đo để shop so với bảng của {san_pham}.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_009",
+   "title": "Bài thanh lý mẫu cũ minh bạch",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Mẫu [TÊN] còn [SỐ] món, lý do thanh lý [GHI]. Viết bài ghi rõ size còn, tình trạng, chính sách đổi, không nói sale sốc.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_010",
+   "title": "Bài chọn quà là quần áo",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài giúp người mua {san_pham} làm quà khi không biết size: 3 cách tìm hiểu kín đáo và cách shop hỗ trợ đổi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_011",
+   "title": "Bài mặc một món ba dịp",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết ba đoạn, mỗi đoạn 30 chữ, tả {san_pham} mặc đi làm, đi cà phê, đi xa. Mỗi đoạn có một món phối cụ thể.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_012",
+   "title": "Bài nói về đường may",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 90 chữ về chi tiết may của {san_pham} mà khách ít để ý: [CHI TIẾT]. Giải thích lợi ích khi mặc lâu, không khoe khoang.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_013",
+   "title": "Bài trả lời hay bị nhăn không",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Trả lời thẳng câu hỏi {san_pham} có dễ nhăn không theo thực tế [GHI], kèm 3 mẹo giữ phẳng khi ngồi văn phòng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_014",
+   "title": "Bài cho người cao dưới 1m55",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài gợi ý chọn chiều dài và cách phối {san_pham} cho người nhỏ nhắn, dựa trên số đo thật [DÁN]. Giọng tôn trọng, không dùng từ chê.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_015",
+   "title": "Bài cho người mặc size lớn",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài giới thiệu size lớn của {san_pham} với số đo thật [DÁN], nhấn sự thoải mái và lựa chọn, không dùng từ che khuyết điểm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_016",
+   "title": "Bài mặc lại đồ cũ kiểu mới",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết 5 gợi ý phối {san_pham} với món khách đã có: quần jean cũ, chân váy, áo thun, áo khoác, giày bệt. Không thúc mua thêm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_017",
+   "title": "Bài đồ công sở mùa mưa",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 100 chữ về chọn đồ nhanh khô, ít bám nước cho mùa mưa, nói rõ {san_pham} đáp ứng được điều nào, chưa đáp ứng điều nào.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_018",
+   "title": "Bài hỏi ý kiến chọn mẫu nhập",
+   "channel": "Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Shop đang phân vân mẫu [A] và [B]. Viết bài xin ý kiến 60 chữ, nêu khác biệt và hứa ngày báo kết quả.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_019",
+   "title": "Thử một món với ba chiều cao",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây thử {san_pham} trên ba người cao [SỐ ĐO], đã đồng ý quay. Mỗi người 7 giây, chữ hiện chiều cao và size.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_020",
+   "title": "Đổi đồ trong 15 giây",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản biến hóa {san_pham} thành ba bộ, mỗi bộ 4 giây, chuyển cảnh bằng vẫy tay che máy. Ghi món phối từng bộ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_021",
+   "title": "Kiểm tra vải trước máy",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 25 giây cho xem {san_pham}: vò nhẹ, soi sáng, kéo giãn, thả rơi. Mỗi thao tác một câu nói đúng điều nhìn thấy.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_022",
+   "title": "Lỗi khi tự đo size",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây chỉ ba lỗi đo ngực, eo, vai và cách đo đúng bằng thước dây, kết bằng mời gửi số đo.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_023",
+   "title": "Soạn đồ đi chơi 2 ngày",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây xếp vali 2 ngày với {san_pham} làm món chính, đủ 4 bộ từ 5 món. Có danh sách chữ hiện trên hình.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_024",
+   "title": "Hậu trường ủi và gói đồ",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 20 giây theo một đơn {san_pham}: soát chỉ thừa, ủi, gấp, gói. Lời kể ngôi thứ nhất, không tự khen.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_025",
+   "title": "Hỏi nhanh đáp gọn về size",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản trả lời câu “{hoi_tu_van}” trong 20 giây, vừa nói vừa chỉ bảng số đo trên màn hình.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_026",
+   "title": "Mặc cả ngày xem ra sao",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản quay {san_pham} lúc 8 giờ sáng và 5 giờ chiều để cho thấy độ nhăn thật. Lời dẫn trung thực kể cả khi có nhăn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_027",
+   "title": "Ba lỗi giặt làm hỏng đồ",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây về 3 lỗi giặt hay gặp với chất liệu [GHI], theo hướng dẫn trên nhãn [DÁN]. Mỗi lỗi có cảnh minh họa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_028",
+   "title": "Chọn đồ phỏng vấn xin việc",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây gợi ý mặc {san_pham} đi phỏng vấn, nhấn gọn gàng và thoải mái, không phán xét ngoại hình.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_029",
+   "title": "Mở live bằng trò đoán chất liệu",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Viết 3 phút mở đầu livestream cho người xem đoán chất liệu {san_pham} qua cận cảnh, có câu dẫn, gợi ý và cách công bố đáp án.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_030",
+   "title": "Trả lời size khi có 50 người hỏi",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Viết cách trả lời gom nhóm theo khoảng chiều cao, cân nặng khi live {san_pham}, kèm bảng [DÁN] và câu mời nhắn riêng ca khó.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_031",
+   "title": "Kịch bản thử đồ liên tục 20 phút",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Lập thứ tự thử 6 món gồm {san_pham}, mỗi món 3 phút: chất vải, số đo, cách phối, giá. Có câu nói khi đang thay đồ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_032",
+   "title": "Giải thích giá khi bị so sánh",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Viết 4 câu trả lời trực tiếp khi người xem nói nơi khác rẻ hơn, dựa vào chất vải, đường may, đổi size. Không chê nơi khác.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_033",
+   "title": "Khung nhắc lại cho người vào sau",
+   "channel": "TikTok, Facebook",
+   "group": "Livestream",
+   "template": "Viết 5 phiên bản câu tóm tắt 15 giây về {san_pham} gồm giá, size, cách mua, mỗi bản mở đầu khác nhau để nhắc trong live.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_034",
+   "title": "Tên sản phẩm có dáng và dịp mặc",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Viết 6 tên cho {san_pham} theo thứ tự loại đồ, dáng, chất liệu, dịp mặc. Giới hạn [SỐ] ký tự, không nhồi từ, không nhắc thương hiệu khác.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_035",
+   "title": "Mô tả có hướng dẫn chọn size",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Viết mô tả {san_pham} mở bằng cảm giác mặc, tiếp theo bảng số đo [DÁN], cách đo, người mẫu mặc size gì, cách giặt.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_036",
+   "title": "Từ khóa theo cách khách gọi",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Gom các cách gọi khác nhau của {san_pham} từ danh sách [DÁN TỪ TIN NHẮN], nhóm theo dáng, vải, dịp, chọn từ nên đưa vào tên và mô tả.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_037",
+   "title": "Phân loại màu dễ hiểu",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Đổi tên các màu [DÁN TÊN CŨ] thành tên khách hình dung được, kèm mô tả tông ấm hay lạnh, dưới 12 ký tự mỗi màu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_038",
+   "title": "Hỏi đáp trên trang sản phẩm",
+   "channel": "Shopee",
+   "group": "SEO sản phẩm",
+   "template": "Viết 8 câu hỏi đáp cho {san_pham}: co rút, ra màu, có lót không, dày mỏng, đổi size, giặt máy, độ giãn, màu so với ảnh.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_039",
+   "title": "Tư vấn size từ ba số đo",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Khách gửi [CAO, NẶNG, VÒNG]. So với bảng [DÁN], đề xuất size, lý do, điều cần hỏi thêm về ý thích mặc ôm hay rộng. Dưới 45 chữ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_040",
+   "title": "Khách phân vân hai size",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin giúp khách chọn giữa [SIZE 1] và [SIZE 2] của {san_pham} bằng hai câu hỏi về cách mặc và chiều dài mong muốn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_041",
+   "title": "Đổi size sau khi thử",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Khách thấy chật ở [VỊ TRÍ]. Viết tin đề xuất size mới, kiểm tra còn hàng, cách gửi đổi, ai chịu phí theo chính sách [DÁN].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_042",
+   "title": "Khách nói màu khác ảnh",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết phản hồi nhận góp ý, xin ảnh dưới sáng ban ngày, giải thích ngắn và đưa lựa chọn đổi trả theo [CHÍNH SÁCH]. Không đổ do màn hình.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_043",
+   "title": "Báo món về lại đúng size",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin dưới 30 chữ báo {san_pham} size [GHI] đã về cho người từng nhờ, giữ hàng tới [GIỜ] và cho phép từ chối.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_044",
+   "title": "Hướng dẫn giặt sau khi giao",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin dưới 40 chữ nhắc cách giặt lần đầu cho {san_pham} theo nhãn [DÁN], gửi sau khi khách nhận một ngày.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_045",
+   "title": "Trả lời hỏi hàng có giống ảnh",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết câu trả lời 35 chữ về độ giống ảnh của {san_pham}, đề nghị gửi ảnh chụp thường không chỉnh màu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_046",
+   "title": "Xử lý khách mặc rồi muốn trả",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết phản hồi lịch sự theo chính sách [DÁN] khi món có dấu hiệu đã mặc, nêu điều kiện và phương án hỗ trợ sửa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_047",
+   "title": "So bảng size ba nơi bán",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "Từ số đo tôi chép của 3 nơi [DÁN], so với bảng của shop, chỉ ra size nào khác nhiều và câu cần ghi thêm để khách không nhầm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_048",
+   "title": "Đọc lời chê về đồ tương tự",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "Nhóm các ý chê tôi ghi từ đánh giá công khai: vải, size, màu, đường may, giao hàng. Chỉ ra ba điểm {san_pham} cần kiểm tra trước.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_049",
+   "title": "Tìm khoảng giá trống theo chất liệu",
+   "channel": "Mọi kênh",
+   "group": "Nghiên cứu đối thủ",
+   "template": "Từ bảng giá [DÁN GIÁ, CHẤT LIỆU, NƠI BÁN, NGÀY], tìm khoảng giá ít lựa chọn, nói rõ dữ liệu hạn chế và cách kiểm tra nhu cầu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_050",
+   "title": "Ảnh treo móc nền sáng",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Dùng ảnh {san_pham} đính kèm, đổi nền thành tường sáng có bóng cửa sổ nhẹ. Giữ nguyên {giu_nguyen}. Không đưa người vào ảnh.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_051",
+   "title": "Ảnh trải phẳng phối đủ bộ",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Lên bố cục ảnh chụp từ trên xuống gồm {san_pham} và 3 món phối. Ghi vị trí từng món, khoảng trống cho chữ, món nào không bán.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_052",
+   "title": "Ảnh cận chất vải có ánh sáng xiên",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Hướng dẫn chụp cận {san_pham} bằng điện thoại để thấy sợi vải: vị trí cửa sổ, góc máy, khoảng cách, cách giữ màu đúng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_053",
+   "title": "Ảnh so độ dài trên người thật",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Lên kế hoạch chụp {san_pham} trên 2 người đã đồng ý, cùng góc, cùng khoảng cách. Chú thích chiều cao và size từng người.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_054",
+   "title": "Video cận chuyển động vải",
+   "channel": "Mọi kênh",
+   "group": "Tạo ảnh và video",
+   "template": "Viết danh sách 6 cảnh quay cho thấy độ rủ, độ giãn, tiếng vải của {san_pham}, mỗi cảnh 3 giây, quay một mình.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_055",
+   "title": "Chọn size và số lượng nhập",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Từ số bán theo size [DÁN], đề xuất tỷ lệ nhập [TỔNG SỐ] món {san_pham}. Trình bày phép tính, giữ phần dự phòng, chỉ ra size nên thử ít.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_056",
+   "title": "Lịch bộ sưu tập nhỏ 6 món",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập lịch 21 ngày ra mắt 6 món thời trang: chọn mẫu, thử mặc, chụp, viết, mở bán. Một người làm, [SỐ] phút mỗi ngày.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_057",
+   "title": "Kế hoạch cuối mùa",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Còn [SỐ] món theo size [DÁN], mùa còn [SỐ] tuần. Đề xuất cách bán hết có lãi hoặc lỗ ít, gồm phối bộ, đổi góc bài, giảm theo mốc.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_058",
+   "title": "Đánh giá mẫu mới trước khi nhập",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Chấm mẫu [TẢ] theo dễ phối, dễ chọn size, chất liệu, độ bền mùa vụ, giá. Nêu câu hỏi cho xưởng và phép thử với 5 khách.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_059",
+   "title": "Tính chi phí may một mẫu",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Vải [SỐ m, GIÁ], phụ liệu, công may, ủi, bao bì, hao hụt [SỐ %]. Tính giá thành mỗi món, chỉ ra khoản ảnh hưởng nhất.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_060",
+   "title": "Chi phí đổi size mỗi tháng",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Số đơn [SỐ], đơn đổi size [SỐ], phí hai chiều [SỐ]. Tính chi phí mỗi tháng và lợi ích nếu bảng chọn size giúp giảm một phần tư.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_061",
+   "title": "Lãi theo từng size và màu",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Từ bảng [DÁN], tính lãi và tồn của từng size, màu {san_pham}. Chỉ ra tổ hợp nên dừng nhập và tổ hợp hay hết sớm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_062",
+   "title": "Bảng tra size tự động",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Viết công thức cho [GOOGLE SHEETS/EXCEL] nhập chiều cao, cân nặng ra size gợi ý theo bảng [DÁN], có thông báo khi nằm giữa hai size.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_063",
+   "title": "Mẫu ghi đơn đổi size",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Thiết kế bảng theo dõi đổi size gồm mã đơn, size cũ, size mới, lý do, ngày nhận, trạng thái, có cảnh báo quá 3 ngày.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_1_064",
+   "title": "Đặt tên ảnh theo mẫu và màu",
+   "channel": "Mọi kênh",
+   "group": "Tự động hóa",
+   "template": "Lập quy tắc tên tệp ảnh thời trang gồm mã mẫu, màu, góc chụp, tháng. Cho 8 ví dụ và cách đổi tên hàng loạt trên bản sao.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_001",
+   "title": "Tin mời khách cũ thử dáng mới",
+   "channel": "Zalo, Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết tin 45 chữ cho khách từng mua [DÁNG CŨ], nói {san_pham} khác điểm nào, có thể đổi size, không giục mua.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_002",
+   "title": "Bài nói thật về món ít người hợp",
+   "channel": "Zalo, Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài 80 chữ về ai không nên chọn {san_pham} theo dáng, chất, dịp mặc, rồi mới nói ai hợp.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_003",
+   "title": "Bài đồ đôi không cần giống hệt",
+   "channel": "Zalo, Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài gợi ý cặp đôi mặc cùng tông với {san_pham}, ba cách phối, không giả định giới tính.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_004",
+   "title": "Bài mặc đồ đi máy bay",
+   "channel": "Zalo, Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài về món thoải mái, ít nhăn, dễ cởi áo khoác khi bay, liên hệ {san_pham} nếu đúng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_005",
+   "title": "Bài may đo tại nhà",
+   "channel": "Zalo, Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài giới thiệu dịch vụ đo tận nơi ở [KHU VỰC]: thời gian, chi phí, số lần thử, quyền chỉnh sửa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_006",
+   "title": "Bài đồng phục nhóm nhỏ",
+   "channel": "Zalo, Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài nhận đồng phục từ [SỐ] áo: chất vải, in thêu, bảng size, thời gian, duyệt mẫu trước.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_007",
+   "title": "Bài phụ kiện cứu bộ đồ đơn giản",
+   "channel": "Zalo, Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài về cách dùng khăn, thắt lưng, túi với đồ trơn, mỗi phụ kiện một ví dụ, giá món shop có.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_008",
+   "title": "Bài tủ đồ cho người ngại chọn",
+   "channel": "Zalo, Facebook",
+   "group": "Viết quảng cáo",
+   "template": "Viết bài công thức 3 áo, 2 quần, 1 khoác tạo 10 bộ, ghi rõ màu, gắn {san_pham} ở vị trí nào.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_009",
+   "title": "Mặc đúng, mặc chưa hợp",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 25 giây so hai cách phối cùng {san_pham}, nói theo tỷ lệ và màu, không chê người mặc.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_010",
+   "title": "Tìm lỗi trên áo trước khi gửi",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 20 giây soát chỉ, cúc, đường may, vết bẩn; nói món lỗi được xử lý thế nào.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_011",
+   "title": "Gấp áo gọn ngăn kéo",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 20 giây hướng dẫn gấp [LOẠI ÁO] đứng ngăn, quay từ trên xuống, ba bước.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_012",
+   "title": "Phối theo món đồ khách gửi",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản lấy ảnh một món khách đồng ý chia sẻ, phối với {san_pham} thành hai bộ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_013",
+   "title": "Chọn khăn theo cổ áo",
+   "channel": "TikTok",
+   "group": "Kịch bản",
+   "template": "Viết kịch bản 30 giây ghép 3 kiểu cổ với 3 cách quàng khăn, quay cận, chữ ngắn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_014",
+   "title": "Tư vấn phối cho dịp cụ thể",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Khách dự [DỊP], thích [PHONG CÁCH]. Viết tin hỏi hai điều rồi gợi ý một bộ chính, một bộ dự phòng từ hàng [DÁN].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_015",
+   "title": "Hẹn thử tại cửa hàng",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin hẹn giờ thử {san_pham}, chuẩn bị sẵn hai size, thời gian giữ, chỗ gửi xe.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_016",
+   "title": "Khách hỏi giảm cho hai món",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết câu trả lời theo quy định [GHI], đưa combo có sẵn hoặc nói rõ không giảm thêm, giọng vui.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_017",
+   "title": "Báo hết vải may thêm",
+   "channel": "Tin nhắn",
+   "group": "Chăm sóc khách hàng",
+   "template": "Viết tin nói mẫu không may lại vì hết vải, đề xuất mẫu gần giống, nêu điểm khác thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_018",
+   "title": "Đặt may lô đầu 50 món",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập kế hoạch đặt [SỐ] món: mẫu duyệt, chia size, tiến độ, kiểm giữa chừng, cọc, tiêu chí từ chối lô.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_019",
+   "title": "Bán ở hội chợ cuối tuần",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Lập danh sách hàng, giá treo, gương, chỗ thử, thanh toán, đóng gói, mục tiêu cho gian [M2].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_020",
+   "title": "Dọn tồn không phá giá",
+   "channel": "Mọi kênh",
+   "group": "Lập kế hoạch kinh doanh",
+   "template": "Từ [TỒN THEO MẪU], xếp cách xử lý: phối bộ, bán khách cũ, quà mua kèm, giảm có hạn; mức lỗ tối đa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_021",
+   "title": "Chi phí chụp một bộ ảnh mẫu",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Tính người mẫu, địa điểm, ủi, đi lại, chỉnh ảnh cho [SỐ] mẫu; so với tự chụp treo móc và phẳng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
+  },
+  {
+   "id": "thoi_trang_2_022",
+   "title": "Giá tối thiểu khi bán sỉ",
+   "channel": "Mọi kênh",
+   "group": "Phân tích chi phí",
+   "template": "Từ giá vốn {san_pham} và phí [DÁN], tính giá sỉ cho 5, 20, 50 món, giữ lãi tối thiểu [SỐ %].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": "thoi_trang"
   }
  ]
 }

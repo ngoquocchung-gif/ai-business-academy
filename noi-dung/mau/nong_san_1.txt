@@ -1,0 +1,71 @@
+## Viết quảng cáo | Facebook
+Bài báo ngày thu hoạch :: Viết bài 80 chữ báo {san_pham} hái ngày [NGÀY], số lượng [KG], ngày giao, cách bảo quản khi nhận.
+Bài trái không đẹp nhưng ngon :: Viết bài bán [NÔNG SẢN] vỏ xấu, tả đúng vết, vị, cách dùng, giá thấp hơn vì sao; ảnh thật kèm theo.
+Bài kể một ngày ở vườn :: Từ ghi chú [DÁN], viết bài 120 chữ về việc sáng, trưa, chiều ở vườn, một khó khăn thật, không tô hồng.
+Bài phân biệt chín tự nhiên :: Viết bài chỉ dấu hiệu nhìn, ngửi, sờ của {san_pham} chín, nói thật rằng dấu hiệu không chắc chắn tuyệt đối.
+Bài bảo quản trong tủ lạnh :: Viết bài 5 bước giữ {san_pham} tươi lâu hơn, thời gian theo kinh nghiệm thật [GHI], dấu hiệu nên bỏ.
+Bài mùa nào thức nấy :: Viết lịch mùa vụ ngắn cho [5 LOẠI] ở vùng [GHI], ghi tháng ngon nhất và lưu ý thời tiết có thể làm lệch.
+Bài gợi ý món từ một thùng :: Viết bài hướng dẫn dùng hết [KG] {san_pham} trong 5 ngày với 5 món đơn giản, ít bỏ phí.
+Bài minh bạch cách chăm :: Viết bài liệt kê loại phân, thuốc, thời gian cách ly theo sổ vườn [DÁN]; không tự nhận hữu cơ nếu chưa có giấy.
+Bài mưa làm giảm sản lượng :: Viết bài báo giá đổi vì mưa [NGÀY], sản lượng thật, đơn đã đặt được giữ thế nào.
+Bài chọn trái biếu :: Viết bài gợi ý hộp biếu gồm {san_pham}, số lượng, độ chín theo ngày tặng, cách gói, hạn đặt.
+Bài gom đơn theo tòa nhà :: Viết bài mời cư dân [KHU] gom đơn: ngày chốt, mức tối thiểu, giờ giao, người nhận chung, cách đổi trái hỏng.
+Bài rau cho bữa tối nhanh :: Viết bài 60 chữ gợi ý túi rau sơ chế cho 3 người, thời gian nấu, nhắc rửa lại theo hướng dẫn.
+Bài đặc sản quê ít người biết :: Viết bài giới thiệu [ĐẶC SẢN] cho người thành phố: vị, cách ăn, lỗi khi ăn lần đầu, mùa.
+Bài mật ong có đóng đường :: Viết bài giải thích hiện tượng kết tinh, cách làm lỏng nhẹ, nói việc kết tinh không đủ để phân biệt thật giả.
+Bài gạo mới và gạo cũ :: Viết bài 90 chữ về khác biệt lượng nước, độ dẻo, mùi; cách nấu thử một bát trước khi nấu nhiều.
+## Kịch bản | TikTok | claude
+Hái tới đóng thùng :: Viết kịch bản 30 giây theo một thùng {san_pham}: hái, chọn, cân, lót, dán. Có ngày giờ và số cân thật.
+Bổ thử tại vườn :: Viết kịch bản 20 giây chọn ngẫu nhiên 3 trái, bổ trước máy, nhận xét thật kể cả trái chưa ngon.
+Hỏi nông dân một câu :: Viết kịch bản hỏi người trồng một câu về [CHỦ ĐỀ], giữ giọng địa phương, có phụ đề, xin đồng ý trước.
+Trái này ăn thế nào :: Viết kịch bản 25 giây hướng dẫn gọt, tách, ăn {san_pham} cho người chưa từng thử.
+Đo độ ngọt trên hình :: Viết kịch bản dùng máy đo độ ngọt [NẾU CÓ], giải thích con số đơn giản, nói vị còn phụ thuộc độ chua.
+Đường đi của thùng trái cây :: Viết kịch bản 30 giây từ xe ở vườn tới tay khách, mốc giờ thật, điểm dễ dập và cách chống.
+Sâu ăn lá thì làm gì :: Viết kịch bản nhà vườn xử lý sâu theo cách đang dùng thật, không khuyên liều lượng thuốc.
+Ba món từ một trái :: Viết kịch bản 30 giây dùng {san_pham} làm món ăn, đồ uống, món tráng miệng, mỗi món 3 bước.
+## Livestream | TikTok, Facebook
+Live tại vườn lúc sáng :: Lập khung 40 phút live hái {san_pham}: đi quanh, bổ thử, cân, trả lời, chốt số lượng có thật.
+Live phân loại hàng :: Viết kịch bản 20 phút phân loại 1, 2, dập trước máy, nói tiêu chí và giá từng loại.
+Xử lý sóng yếu ở vườn :: Viết kế hoạch live nơi mạng yếu: thử trước, vị trí, quay sẵn, câu báo khi mất kết nối, cách nối lại.
+## SEO sản phẩm | Shopee
+Tên nông sản có quy cách :: Viết 6 tên cho {san_pham} gồm giống, vùng, trọng lượng, quy cách, độ chín. Chỉ ghi vùng khi có căn cứ.
+Mô tả hàng tươi :: Viết mô tả {san_pham}: ngày hái, độ chín khi giao, số trái mỗi kg, bảo quản, thời gian giao, xử lý hàng dập.
+Mô tả hàng sấy khô :: Viết mô tả nông sản sấy [TÊN]: thành phần, cách sấy, đường thêm, trọng lượng tịnh, hạn, bảo quản sau mở.
+Hỏi đáp về đổi trả trái cây :: Viết 6 câu hỏi đáp: dập bao nhiêu được bù, quay lúc mở, chưa chín, giao trễ, ăn không ngọt, số lượng.
+Từ khóa theo mùa :: Nhóm cụm tìm [DÁN] theo giống, vùng, tháng, mục đích biếu; lên lịch sửa mô tả trước mùa 4 tuần.
+## Chăm sóc khách hàng | Tin nhắn
+Hỏi ngày ăn để chọn độ chín :: Viết tin hỏi khách định ăn hay biếu ngày nào, từ đó chọn độ chín {san_pham}, dưới 35 chữ.
+Khách nhận trái bị dập :: Viết phản hồi xin ảnh trong [SỐ] giờ, tính phần hỏng, bù hoặc hoàn theo [CHÍNH SÁCH], hỏi cách giao.
+Khách chê không ngọt :: Viết tin cảm ơn, hỏi số trái, ngày mở, nói thật mỗi trái khác nhau, đưa cách bù phù hợp.
+Báo thu hoạch chậm :: Viết tin báo lùi [SỐ] ngày vì thời tiết, cho chọn chờ, đổi loại hoặc hoàn tiền.
+Mời đặt trước vụ mới :: Viết tin tới khách đã đồng ý nhận tin: ngày dự kiến, số lượng, giá tạm, cọc hay không, cách hủy.
+Hướng dẫn khi trái còn cứng :: Viết tin chỉ cách ủ {san_pham}, nơi để, kiểm tra mỗi ngày, dấu hiệu ăn được.
+Báo giá cho cửa hàng trái cây :: Viết báo giá theo loại và số kg [DÁN], lịch giao, quy cách, tỷ lệ hỏng chấp nhận, thanh toán.
+Nhà hàng cần nguồn ổn định :: Viết tin trao đổi lượng mỗi tuần, tiêu chuẩn, tháng thiếu hàng, phương án thay, lịch thử 2 tuần.
+Khách hỏi có phải hữu cơ :: Viết câu trả lời theo giấy tờ thật [CÓ/CHƯA], mô tả cách trồng, không dùng từ sạch tuyệt đối.
+## Nghiên cứu đối thủ | Mọi kênh
+Theo dõi giá chợ và giá online :: Lập phiếu ghi giá {san_pham} ở 5 nơi mỗi tuần: loại, kg, độ chín, phí giao; cách so công bằng.
+Học cách đóng gói của ngành :: Từ ghi chú mua thử 4 nơi [DÁN], so lớp lót, trái hỏng, thông tin, chi phí ước tính; chọn 2 điều thử.
+## Tạo ảnh và video | Mọi kênh
+Ảnh trái cắt đôi :: Hướng dẫn chụp {san_pham} vừa cắt trước khi đổi màu, nền đơn giản, sáng bên, không tăng màu.
+Ảnh so cỡ trên cân :: Lên bố cục ảnh trái trên cân và cạnh bàn tay, chữ ghi gram, loại 1 và loại 2.
+Đổi nền ảnh nông sản :: Đổi nền ảnh {san_pham} thành {boi_canh}. Giữ vết tự nhiên, kích thước, màu; không thêm sương giả.
+Nhãn dán thùng hàng :: Viết nội dung nhãn: tên, giống, nơi trồng, ngày hái, trọng lượng, bảo quản, liên hệ, mã lô.
+Video thời gian cây lớn :: Lên kế hoạch chụp cùng góc mỗi tuần trong [SỐ] tuần, cách cố định máy, chọn ảnh, viết lời kể.
+## Lập kế hoạch kinh doanh | Mọi kênh
+Kế hoạch bán một vụ :: Dự kiến [KG], thu trong [SỐ] ngày. Chia lượng cho bán lẻ, sỉ, chế biến; mốc bán trước, giá tối thiểu, phương án dư.
+Xử lý hàng dư cuối vụ :: Còn [KG] {san_pham}. Đề xuất sấy, làm mứt, bán loại 2, gom đơn; nêu yêu cầu an toàn thực phẩm cần tìm hiểu.
+Gói rau hằng tuần :: Thiết kế gói rau cho gia đình [SỐ] người: thành phần thay đổi, giá, ngày giao, tạm dừng, đổi loại không ăn.
+Mời khách thăm vườn :: Lập kế hoạch buổi thăm 2 giờ cho [SỐ] khách: an toàn, vệ sinh, trẻ em, hái thử, chi phí, thời tiết.
+Liên kết 3 nhà vườn :: Viết khung hợp tác bán chung: tiêu chuẩn, chia đơn, giá, hàng lỗi, tên chung, cách giải quyết bất đồng.
+Lịch bán theo 12 tháng :: Từ mùa vụ [DÁN], lập lịch cả năm: hàng tươi, hàng chế biến, tháng trống, nội dung trước mùa.
+## Phân tích chi phí | Mọi kênh
+Giá thành mỗi kg tại vườn :: Tính từ giống, phân, công, nước, hao hụt, thu hoạch [DÁN] và sản lượng loại 1, 2. Nêu giá bán hòa vốn từng loại.
+Tỷ lệ hỏng khi vận chuyển :: Gửi [KG], hỏng [KG]. Tính chi phí thật mỗi kg tới khách, so lợi ích khi đổi thùng tốt hơn [GIÁ].
+Bán tươi hay sấy :: So lãi mỗi 100 kg {san_pham} bán tươi và sấy: tỷ lệ còn lại, điện, công, bao, hạn, vốn chờ.
+Phí giao nông sản nội thành :: Tính phí mỗi đơn khi giao gom theo tuyến và giao lẻ từ số đơn, km, thời gian [DÁN].
+## Tự động hóa | Mọi kênh
+Sổ vườn trên điện thoại :: Thiết kế bảng ghi ngày, lô, việc làm, vật tư, lượng, người làm, thời gian cách ly theo nhãn, ảnh.
+Chia đơn theo ngày hái :: Viết công thức phân đơn theo ngày thu hoạch và khu giao, báo khi tổng kg vượt sản lượng dự kiến.
+Mã lô cho từng đợt :: Đặt quy tắc mã lô gồm vườn, ngày, loại; cách tra ngược khi khách phản hồi; ví dụ 5 mã.
+Phiếu đặt trước theo kg :: Tạo biểu mẫu đặt {san_pham}: loại, kg, ngày muốn nhận, độ chín, khu giao, đồng ý giá có thể đổi trong mức [SỐ].
