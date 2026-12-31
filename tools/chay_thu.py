@@ -65,7 +65,12 @@ adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.slee
 find('Bạn kinh doanh ngành nào?', scroll=0)
 if os.environ.get('DUOI'): pro(); sys.exit()
 shot('chao_mung'); start()
-tap('Nền trắng đăng sàn', True); find('Gửi sang ChatGPT', True, 0); find('Nối Gemini', True); shot('ket_qua'); tap('Nối Gemini', True); find('Mở Google AI Studio', True); shot('noi_gemini'); back(2)
+tap('Nền trắng đăng sàn', True); find('Gửi sang ChatGPT', True, 0); find('Nối Gemini', True); shot('ket_qua'); tap('Nối Gemini', True); find('Mở Google AI Studio', True); shot('noi_gemini')
+# Sao chép một key giả, sang Google rồi quay lại: app phải tự nhận key và báo key không dùng được.
+swipe(); box = [x for x in nodes() if 'EditText' in x[2]][-1][1]; adb('shell', 'input', 'tap', str(sum(box[::2]) // 2), str(sum(box[1::2]) // 2)); time.sleep(1)
+adb('shell', 'input', 'text', 'AIza' + 'KeyGia123' * 4); adb('shell', 'input', 'keycombination', '113', '29'); adb('shell', 'input', 'keycombination', '113', '31'); time.sleep(1); back()
+[swipe(False) for _ in range(3)]; tap('Mở Google AI Studio', True, 0); time.sleep(6); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(8); alive()
+find('API key không dùng được'); shot('tu_nhan_key'); back(2)
 find('Quảng cáo nền màu', True); tap('Quảng cáo nền màu', True); find('Mở hết công cụ', scroll=0); find('199.000đ', scroll=0); find('1.990.000đ', scroll=0); shot('khoa_pro'); back()
 adb('shell', 'am', 'force-stop', PKG); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(4); alive(); find('Chụp món hàng của bạn', scroll=0)
 tap('Chọn từ máy', True, 0); time.sleep(3); alive(); shot('chon_anh'); back()
