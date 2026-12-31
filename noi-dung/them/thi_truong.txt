@@ -1,0 +1,125 @@
+## 1
+Q: 30 tin: sợ sai cỡ 11, hỏi giặt máy 8, mua tặng 6, khác 5. Trích: “Mình 52 ký mặc M có rộng không shop?” Tả nhóm đông nhất: “Người mua lần đầu, chưa từng thử, cần chắc về cỡ hơn là về giá.”
+L: Chỉ lấy tin của khách đã mua => lấy cả người hỏi rồi im. // Đặt tên nhóm theo ý mình trước => để AI nhóm xong mới đặt tên.
+B: Chọn nỗi lo đứng đầu và trả lời ngay trong bài đăng kế tiếp. Tuần sau đếm lại số tin hỏi câu đó.
+S: 1|Toàn bộ khách trên thị trường đang muốn gì ở món hàng này
+## 2
+Q: “Lần gần nhất em mua quà cho con bạn là khi nào?” Khách: “Tháng trước, đứng ở quầy 20 phút vì không biết bé mấy tháng dùng được.” Đào sâu: “Rồi chị chọn thế nào?” Ghi lại: cần nhãn tuổi thật to trên ảnh.
+L: Giải thích sản phẩm giữa cuộc hỏi => im lặng ghi chép, giới thiệu để sau. // Hỏi hai ý trong một câu => tách ra từng câu.
+B: Ghi ngay ba câu khách nói nguyên văn sau khi cúp máy, trước khi trí nhớ sửa lại lời họ.
+S: 1|“Nếu shop em bán món này với giá tốt thì anh chị có mua không?”
+## 3
+Q: Phí giao: shop A ghi rõ, B không ghi, C chờ hỏi. Đổi cỡ: A 3 ngày, B chưa biết, shop mình 7 ngày. Điểm chưa ai nói rõ: thời gian giao tỉnh xa. Góc bài: “Giao về huyện mất mấy ngày?”
+L: So với thương hiệu lớn trong khi khách không cân nhắc họ => hỏi khách “chị xem thêm ở đâu”. // Ghi cảm nhận “bên kia dở” => chỉ ghi điều đọc được trên trang.
+B: Hẹn cập nhật bảng mỗi tháng một lần, 20 phút. Chỉ sửa ô đã thay đổi.
+S: 1|Để gửi thẳng cho khách xem và chứng minh shop mình rẻ hơn hẳn
+## 4
+Q: Sai mô tả 9 lần: “màu đậm hơn ảnh”. Giao hàng 6 lần: hộp móp. Kỳ vọng 3 lần. Làm trong tuần: chụp lại ảnh màu cạnh cửa sổ. Cần tiền: đổi hộp cứng.
+L: Đếm một người viết ba lần thành ba người => mỗi người tính một. // Chỉ đọc ngành khác => chọn món gần giống về giá và cách dùng.
+B: Tự hỏi: shop mình có đang mắc lỗi số một không? Mở lại 10 đơn gần nhất để kiểm tra.
+S: 2|Để có dẫn chứng đem đi so sánh và chê đối thủ trong bài đăng
+## 5
+Q: Tháng 8: khai giảng, lý do mua hộp cơm, độ chắc cao vì năm ngoái có 41 đơn. Chuẩn bị: nhập 20/7, chụp ảnh 25/7, đăng từ 1/8. Kỳ lương ngày 5: đoán, cần kiểm tra bằng sổ đơn.
+L: Ghi đủ mọi ngày lễ => chỉ giữ dịp khách có lý do mua. // Đăng đúng ngày lễ => khách cần thời gian giao, đăng sớm hơn.
+B: Mỗi dịp ghi thêm ngày cuối cùng nhận đơn để hàng tới kịp, đưa ngày đó vào bài đăng.
+S: 1|Tin AI, vì AI đã đọc rất nhiều dữ liệu về thị trường Việt Nam
+## 6
+Q: Tuần 1 bán lẻ 189.000đ: 14 đơn, lãi mỗi đơn 46.000, tổng 644.000. Tuần 2 bán cặp 349.000đ: 9 đơn, lãi 88.000, tổng 792.000. Cặp lãi hơn, nhưng cần thử thêm vì tuần 2 có kỳ lương.
+L: Đổi giá và đổi ảnh cùng lúc => chỉ đổi một thứ. // Kết luận sau ba đơn => đặt trước số đơn tối thiểu, ví dụ 10 mỗi cách.
+B: Nếu có khách cũ hỏi vì sao giá khác, trả lời thật: shop đang thử gói mới tới ngày nào.
+S: 1|Số đơn bán ra mỗi tuần, vì đơn càng nhiều thì shop càng phát triển
+## 7
+Q: “Cần gấp cho tối nay”: 7 đơn, chọn vì giao nhanh, bỏ đi nếu trả lời chậm, câu mở “Tối nay có tiệc mà chưa có quà?”. “Mua tặng mà sợ chọn sai”: 9 đơn, cần đổi được, câu mở “Không biết cỡ của bạn ấy?”
+L: Chia tới tám nhóm => shop nhỏ chỉ chăm được hai tới bốn nhóm. // Đoán lý do mua khi không biết => ghi “chưa rõ”, lần sau hỏi khách một câu.
+B: Thêm một câu hỏi vào lúc nhận đơn: “Mình mua dùng hay tặng ạ?”. Sau một tháng bạn có dữ liệu thật.
+S: 1|“Khách nữ từ 25 đến 34 tuổi, sống ở thành phố, thu nhập khá”
+## 8
+Q: 60.000 dân (cổng tỉnh, 2025) × 25% gia đình có trẻ nhỏ (giả định) × 10% mua online món này trong năm (giả định) = 1.500 người. Thấp 600, cao 3.000. Giả định yếu nhất: 10%.
+L: Lấy dân số cả nước cho shop chỉ giao một huyện => chọn đúng vùng giao được. // Không ghi nguồn => sau này không biết sửa số nào.
+B: So với số đơn thật của bạn. Đang bán 20 đơn một tháng thì mục tiêu 1.000 đơn cần một lý do rất rõ.
+S: 1|Đưa thẳng vào bài quảng cáo như một số liệu chính thức cho uy tín
+## 9
+Q: Tìm hiểu: “cách chọn cỡ nón cho bé”. So sánh: “nón vải hay nón lưỡi trai”. Sẵn sàng mua: “nón bé trai 2 tuổi rộng vành”. Tiêu đề cũ: “Nón mã N12”. Mới: “Nón rộng vành cho bé 2 tuổi, có dây cài”.
+L: Dùng từ chuyên môn vì nghĩ khách cũng biết => dùng từ xuất hiện trong tin nhắn. // Nhồi cả 10 cụm vào tiêu đề => mỗi tiêu đề một cụm chính.
+B: Gõ thử cụm mới vào ô tìm kiếm. Kết quả toàn món khác loại thì đổi cụm.
+S: 1|Vẫn dùng, vì con số tròn như vậy chắc là đã được làm gọn lại
+## 10
+Q: Câu chưa ai trả lời: “Giặt xong có co không?” xuất hiện 6 lần ở ba nơi. Ý riêng của shop: giặt thật ba lần, đo trước và sau, quay thước dây. Chủ đề đã quá nhiều người làm: mở hộp.
+L: Theo dõi 15 tài khoản rồi bỏ cuộc => ba tài khoản, 15 phút mỗi tuần. // Chép cả cách dựng video => chỉ lấy câu hỏi, tự nghĩ cách trả lời.
+B: Trả lời câu hỏi đó ngay trên trang của mình, đừng vào bình luận bên họ để chào hàng.
+S: 1|Chép lại bài của họ, đổi tên sản phẩm và đảo thứ tự vài câu
+## 11
+Q: “Nếu có thêm cỡ nhỏ, bạn chọn cỡ nào cho lần mua tới?” Trên 60% chọn cỡ nhỏ thì nhập 20 cái thử. Dưới 30% thì bỏ ý tưởng. Lời mời: “Chị giúp em 5 câu, chừng 1 phút, không bắt buộc ạ.”
+L: Hỏi “bạn thấy shop thế nào?” => câu chung chung không ra quyết định. // Gửi cho cả người chưa từng mua => tách riêng, vì họ trả lời theo tưởng tượng.
+B: Tự làm khảo sát trên điện thoại và bấm giờ. Quá hai phút thì bỏ bớt một câu.
+S: 1|Câu mở duy nhất, vì khách thường lười viết và khó tổng hợp lại
+## 12
+Q: “Khảo sát 800 người ở hai thành phố, năm 2025. Ý 1, trang 14: người mua hay xem ảnh thật do khách chụp (số liệu). Ý 2, trang 22: ‘xu hướng sẽ tăng’ (nhận định của tác giả).”
+L: AI ghi sai số trang => mở đúng trang để đối chiếu trước khi dùng. // Đọc phần tóm tắt rồi thôi => phần cách khảo sát mới cho biết có tin được không.
+B: Biến mỗi ý thành một câu hỏi cho khách mình. Ví dụ: “Chị có xem ảnh khách chụp trước khi mua không?”
+S: 1|Áp dụng y nguyên các con số đó, vì báo cáo do đơn vị lớn làm
+## 13
+Q: Ngách “mẹ có con học bán trú”: hiểu 5 vì đã bán 18 đơn, tiếp cận 4 vì có nhóm phụ huynh, sẵn sàng trả 3 chưa có dữ liệu, phù hợp 5. Thử 14 ngày: ba bài, một câu hỏi khảo sát.
+L: Chọn ngách vì mình thích => phải có ít nhất vài đơn thật. // Bỏ cuộc sau ba ngày ít lượt xem => nhìn tin nhắn đúng nhu cầu, không nhìn lượt xem.
+B: Viết câu “Shop này dành cho người…”. Đọc cho ba khách trong ngách, xem họ có gật đầu không.
+S: 2|Không ảnh hưởng gì cả, vậy nên tốt nhất là cứ nói với tất cả mọi người
+## 14
+Q: “Shop đang tính làm túi có ngăn giày riêng, chưa có hàng và chưa nhận tiền. Bạn nào thấy cần thì nhắn NGĂN GIÀY, làm được em báo.” Mức đặt trước: 25 tin trong 7 ngày. Kết quả 9 tin, nên hỏi thêm lý do.
+L: Úp mở như sắp bán => nói rõ ngay câu đầu là đang hỏi ý. // Đếm cả tin của người quen => bỏ bạn bè, người nhà ra khỏi con số.
+B: Nhắn lại cho từng người đã gửi từ khóa: “Bạn định dùng vào dịp nào?”. Câu trả lời quý hơn con số.
+S: 1|Ý tưởng đã thành công, vì nhiều lượt thích nghĩa là nhiều người muốn mua
+## 15
+Q: Xem 4.200, nhắn 84 (2%), được tư vấn 80 (95%), chốt 18 (22%), mua lại 3 (17%). Rơi nhiều nhất tính theo khâu của shop: từ tư vấn tới chốt. Kiểm tra: đọc 10 đoạn chat dừng giữa chừng, ghi câu cuối.
+L: So tỷ lệ của mình với con số nghe trên mạng => so với tháng trước của chính mình. // Sửa ba khâu cùng lúc => không biết khâu nào có tác dụng.
+B: Chọn khâu bạn tự sửa được trong tuần. Khâu xem bài phụ thuộc nền tảng, khâu trả lời thì nằm trong tay bạn.
+S: 1|Kịch bản chốt đơn, vì chốt đơn luôn là khâu quan trọng nhất
+## 16
+Q: “Trào lưu ‘một ngày không điện thoại’, thấy ngày 3. Khách mẹ trẻ có quan tâm. Gắn với bộ đồ chơi gỗ không gượng. Còn chừng một tuần, phỏng đoán. Kết luận: làm một video 20 giây, quay tại nhà.”
+L: Thấy muộn vẫn cố làm => quá hai tuần thì bỏ. // Dùng nhạc hay hình của người khác => tự quay, chọn nhạc được phép cho tài khoản bán hàng.
+B: Đặt giới hạn: mỗi tuần tối đa một nội dung theo xu hướng, phần còn lại trả lời câu khách hỏi.
+S: 1|Vẫn làm, vì đang nổi thì kiểu gì cũng có thêm người biết tới shop
+## 17
+Q: “Chị ơi, em không mời mua đâu ạ. Em xin một góp ý: lần trước chị chưa lấy vì 1 giá, 2 chưa hợp, 3 thiếu thông tin, 4 mua nơi khác, 5 chưa cần?” Khách nhắn “3”. Shop: “Dạ em cảm ơn chị, em sẽ bổ sung ạ.”
+L: Hỏi xong gửi luôn mã giảm giá => bạn đã hứa không mời mua, hãy giữ lời. // Hỏi mọi người cùng một ngày => hỏi 3 người mỗi ngày để kịp đọc kỹ.
+B: Với câu “thiếu thông tin”, tự đọc lại đoạn chat để tìm câu shop chưa trả lời.
+S: 2|Giải thích kỹ cho khách hiểu vì sao mức giá đó hoàn toàn xứng đáng
+## 18
+Q: Kênh mới: khách có mặt (3 khách từng nhắc), cần video hằng tuần, 6 giờ mỗi tuần, phí 9% theo trang chính thức ngày 12. Lãi còn 28.000đ một đơn. Dừng nếu dưới 10 đơn sau 30 ngày.
+L: Chỉ tính phí, quên giờ làm => quy giờ ra tiền như thuê người. // Chép phí từ bài viết cũ => mở trang chính thức, ghi ngày xem.
+B: Thử kênh mới bằng nội dung sẵn có trước khi làm riêng. Tốn ít công mà vẫn biết khách có ở đó không.
+S: 1|Có, càng nhiều kênh càng tốt vì khách sẽ thấy shop ở khắp nơi
+## 19
+Q: “Trả lời kỹ” 6 lần, “gói cẩn thận” 4 lần, “giao nhanh” 2 lần. Shop đang tự nhận “giá tốt nhất”. Câu mới: “Hỏi gì cũng được trả lời kỹ, chưa hợp thì shop nói luôn.”
+L: Biến lời khách thành ngoặc kép khi chưa xin phép => chỉ dùng ý, hoặc xin phép trước. // Hỏi “shop em tốt chỗ nào?” => hỏi “chị kể với bạn về shop thế nào?”
+B: Đổi câu giới thiệu ở trang bán, tin chào và chữ ký cùng một ngày để khách nghe một điều duy nhất.
+S: 1|Vẫn giữ “rẻ nhất”, vì ai mua hàng cũng quan tâm tới giá đầu tiên
+## 20
+Q: Mạnh: trả lời dưới 10 phút, bằng chứng là 40 đoạn chat. Yếu: ảnh tối, 7 khách hỏi lại màu. Cơ hội: trường gần nhà sắp khai giảng. Hành động: chụp lại 12 ảnh trước ngày 10, đo số tin hỏi màu.
+L: Điểm yếu ghi “thiếu vốn” rồi thôi => ghi việc cụ thể bị chặn vì thiếu vốn. // Mạnh là điều ai cũng có => hỏi “khách có chọn mình vì điều này không?”
+B: Mỗi hành động chỉ có một người chịu trách nhiệm. Ghi “cả nhóm” thường là không ai làm.
+S: 2|“Shop làm ăn có tâm, luôn đặt chữ tín và khách hàng lên trên hết”
+## 21
+Q: 4/5 người mở nắp trước khi hỏi giá. 3/5 người ngửi. Chỗ khựng: tìm mặt ghi dung tích. Thay đổi: ảnh thứ hai chụp nắp đang mở, dung tích ghi to ở góc ảnh.
+L: Hỏi chen vào lúc khách đang xem => đợi họ đặt xuống rồi mới hỏi. // Ghi “khách phân vân” => ghi hành động nhìn thấy: “cầm hai cái, đặt lại một”.
+B: Bán online thì xem người nhà lướt trang của bạn trên điện thoại. Ghi chỗ ngón tay dừng hoặc quay lại.
+S: 2|“Hôm nay khách khá đông, ai xem xong cũng có vẻ rất hài lòng”
+## 22
+Q: Số bán: 31, 28, 35, 90, 33, 30. Tháng thứ tư có đơn sỉ 60. Trung bình bỏ tháng đó: 31. Dự đoán 26 tới 38. Hàng về 7 ngày, nhập 35 cái là vừa.
+L: Dùng trung bình khi hàng từng hết giữa tháng => ghi số ngày hết hàng, vì số bán thấp giả. // Quên đổi mùa => so với cùng tháng năm trước nếu có.
+B: Cuối tháng ghi dự đoán cạnh thực tế. Sau bốn lần, bạn biết mình hay đoán cao hay thấp.
+S: 1|Lấy số tháng trước nhân đôi, vì tháng sau thường sẽ tốt hơn
+## 23
+Q: “Khách chính: mẹ có con mẫu giáo (đơn hàng). Lo: rò nước, khó rửa, nặng (tin nhắn). Hay so với: siêu thị gần nhà, một shop trên sàn (phỏng vấn). Quyết định: quay thử dốc ngược. Chưa biết: bà ngoại có mua thay không.”
+L: Chép nguyên mọi ghi chú => bỏ ý không dẫn tới việc làm nào. // Làm xong cất đi => dán ở chỗ gói hàng hoặc ghim trong nhóm shop.
+B: Hẹn cập nhật mỗi quý. Gạch ý cũ, không xóa, để thấy mình đã hiểu khách hơn thế nào.
+S: 1|Để hồ sơ trông dài, đầy đủ và chuyên nghiệp hơn khi đưa người khác xem
+## 24
+Q: “Chào chị, em bán bình nước trẻ em ở đầu phố. Khách tiệm sách mình cũng là phụ huynh. Em gửi 20 thẻ mẹo chọn bình đặt ở quầy hai tuần, đổi lại em giới thiệu tiệm trong hộp hàng. Chị thấy được không ạ?”
+L: Đề nghị chia hoa hồng ngay lần đầu => thử việc nhỏ trước, tiền bàn sau. // Nhắn cùng nội dung cho 10 nơi => nhắc một chi tiết riêng của từng nơi.
+B: Sau hai tuần, gửi họ con số thật dù ít: “có 3 khách nhắc tới tiệm mình”. Đó là cách giữ quan hệ.
+S: 1|“Mong hai bên hợp tác lâu dài, cùng nhau phát triển bền vững”
+## 25
+Q: Phiếu: “Tập trung nhóm sợ sai cỡ. Làm: bảng cỡ, một video đo, sửa tin chào. Số đo: tin hỏi cỡ giảm từ 11 còn 6. Bằng chứng ngược: nhóm mua tặng cũng đông. Xem lại ngày 30.”
+L: Quyết định xong vẫn làm cả ba hướng => cất hai hướng kia kèm ngày xét lại. // Không có số đo => viết “biết là đúng khi con số nào đổi”.
+B: Nói quyết định cho một người khác. Hẹn họ hỏi bạn đúng ngày xem lại.
+S: 2|Chờ nghiên cứu thêm cho thật chắc chắn rồi mới bắt đầu làm

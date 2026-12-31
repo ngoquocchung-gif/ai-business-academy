@@ -1,0 +1,75 @@
+## 1
+Q: Bạn nhắn: “Giữ câu ‘Trưa nắng, áo khoác nặng chỉ muốn cởi’. Thân bài còn 3 câu.” AI trả bản mới 74 chữ và ghi: “Đã bỏ 2 câu khen chung, gộp chất vải với cách giặt, không đổi giá 185.000đ.”
+L: Sửa năm chỗ trong một lượt làm AI sót việc => mỗi lượt nêu tối đa hai chỗ. // AI đổi luôn phần đang tốt => viết rõ “giữ nguyên từng chữ câu này”.
+B: Sau hai lượt vẫn chưa ổn thì tự sửa tay câu cuối cùng. Nhanh hơn hỏi lượt thứ năm.
+S: 2|Mở cuộc trò chuyện mới, dán lại nguyên yêu cầu cũ và chờ bản khác
+## 2
+Q: Bảng AI trả về: “Vải chống tia UV 98%” | công dụng | rủi ro cao | tìm phiếu kiểm nghiệm. “Hơn 2.000 khách đã mua” | số liệu | rủi ro cao | xem số đơn của shop. “Dễ phối với quần jean” | ý kiến | rủi ro thấp.
+L: Chỉ kiểm con số, quên câu “được khuyên dùng” => mọi lời nhắc tới chuyên gia hay cơ quan đều phải có tên và nguồn. // Hỏi AI “đúng không” để kiểm tra => phải mở nhãn, hóa đơn hoặc trang gốc.
+B: Ghi kết quả kiểm tra cạnh từng câu: đúng, sai, chưa rõ. Câu chưa rõ thì không đăng.
+S: 1|Tin và dùng luôn, vì AI đã ghi rõ nguồn kèm đường dẫn đầy đủ
+## 3
+Q: Bảng điểm mẫu: công cụ A đúng thông tin 5, giọng 3, ít sửa 3. Công cụ B lần lượt 4, 5, 4. Kết luận: B viết bài hằng ngày, A đọc bảng số, chấm lại sau ba tháng.
+L: Chấm bằng cảm giác sau một lần thử => mỗi việc chạy hai lần rồi mới chấm. // Để tên công cụ cạnh bài nên bị thiên vị => nhờ người khác xáo thứ tự rồi mới chấm.
+B: Ghi luôn số phút bạn phải sửa. Công cụ viết hay mà sửa 20 phút thì chưa phải lựa chọn tốt.
+S: 2|Xem nhiều người trên mạng đang khen công cụ nào nhất rồi chọn theo
+## 4
+Q: AI trả lời: “Bảng có 10 món. Thiếu giá: khăn lụa. Dưới 200.000đ còn hàng: áo phông trơn 145.000đ, mũ vải 90.000đ. Khách hỏi túi da: cần hỏi lại shop, không có trong bảng.”
+L: Ghi giá “145k-160k tùy size” trong một ô => tách mỗi size một dòng. // Quên cập nhật món đã hết => sửa cột Còn hàng trước, rồi mới hỏi AI.
+B: Mỗi lần giá đổi, dán lại cả bảng mới. Đừng chỉ nhắn “áo tăng 10k”, vì AI dễ lẫn giá cũ.
+S: 1|Đoán một mức giá gần đúng dựa theo món tương tự trong bảng
+## 5
+Q: Trước: “Chị Lan 0912…, số 12 Lê Lợi, đơn 5521 chưa tới.” Sau: “Khách A, nội thành, đặt thứ Hai, hẹn thứ Tư, nay thứ Năm chưa nhận.” Bản sau vẫn đủ để AI viết lời xin lỗi và hẹn giờ.
+L: Che trong chữ nhưng gửi kèm ảnh chụp còn số điện thoại => gửi chữ thay cho ảnh. // Che nửa số như 0912xxx678 => thay hẳn bằng [SỐ].
+B: Tạo sẵn ba ký hiệu dùng chung cho cả shop: Khách A, [SỐ], [ĐỊA CHỈ]. Ai làm cũng che giống nhau.
+S: 1|Toàn bộ ảnh chụp màn hình đơn hàng để AI nắm được đầy đủ sự việc
+## 6
+Q: “Shop Nắng, bán áo khoác nhẹ cho nữ văn phòng. Giao cả nước, nội thành trong ngày. Đổi size 7 ngày, còn tem. Giọng: thân, câu ngắn, xưng ‘mình’. Không hứa: chống nắng tuyệt đối, giao đúng giờ, giảm giá khi chưa hỏi chủ shop.”
+L: Viết “chất lượng, uy tín” => đổi thành điều kiểm tra được như “đổi size 7 ngày”. // Tờ thông tin quá sáu tháng không sửa => ghi ngày cập nhật ở dòng đầu.
+B: Dán tờ này rồi hỏi AI: “Bạn hiểu shop tôi thế nào?”. Câu nào AI hiểu sai thì sửa lại chính câu đó.
+S: 1|Thật nhiều lời khen về shop để AI viết với giọng tự tin hơn
+## 7
+Q: Nhu cầu: áo mặc đi máy bay | câu gốc “bay 6 tiếng có thoáng không”. Shop đã hứa: gửi ảnh vải trước 15 giờ. Tin tiếp theo: “Em gửi chị ảnh cận mặt vải ạ. Chị bay hôm nào để em tính ngày giao?”
+L: Bảng thiếu lời hứa của shop vì nằm trong tin thoại => gõ lại ý chính của tin thoại trước khi dán. // Bỏ qua cột câu gốc => mất cách kiểm tra AI suy diễn.
+B: Ghi lời đã hứa vào chỗ bạn nhìn mỗi ngày, kèm giờ. Tóm tắt xong mà quên làm thì vô ích.
+S: 1|Để nguyên như vậy, vì ghi lạc quan sẽ giúp mình chăm khách nhiệt tình
+## 8
+Q: Dòng 7: áo phông, 17 cái × 62.000 = 1.054.000. Phiếu ghi 682.000. AI báo: “Lệch 372.000, số lượng có thể là 11”. Nhìn lại ảnh, đúng là 11.
+L: Ảnh chụp nghiêng làm cột giá dính cột số lượng => đặt phiếu phẳng, chụp từ trên xuống. // Phiếu dài chụp một tấm => chia hai ảnh, chồng nhau một dòng.
+B: Phiếu có chiết khấu hoặc phí chở thì ghi riêng một dòng. Đừng để AI trộn vào đơn giá.
+S: 1|Lấy luôn tổng trên phiếu cho nhanh, vì phiếu do nhà cung cấp in
+## 9
+Q: A: “Trưa nắng chạy xe mà áo dày thì khổ lắm bà ơi.” B: “Vải mỏng, dệt thưa ở lưng nên thoát hơi nhanh hơn.” C: “Áo này nhẹ tới mức hay bị để quên.” Mô tả giọng được chọn: câu dưới 15 chữ, xưng mình, có một chi tiết đời thường.
+L: Chọn giọng hài cho món cần tin cậy như đồ cho bé => để hài ở câu mở, phần an toàn nói nghiêm túc. // Mỗi ngày một giọng => dùng một giọng ít nhất một tháng.
+B: Dán mô tả giọng 40 chữ vào tờ thông tin shop ở bài trước, để mọi bài sau dùng chung.
+S: 1|Giọng hài thì được phép nói quá một chút, kể cả sai số cũng không sao
+## 10
+Q: Gốc: “One size, 2XL label, bust 41 in”. Dịch: “Nhãn 2XL, vòng ngực 104 cm (41 in)”. Ghi chú của AI: “One size: tôi không dịch là vừa mọi người, vì số đo chỉ hợp vòng ngực khoảng 90 đến 100 cm. Cần bạn đo lại.”
+L: Tin số đo của nhà cung cấp => đo tay một món rồi mới đăng. // Dịch tên màu theo nghĩa đen => đặt tên theo ảnh thật, ví dụ “xanh rêu”.
+B: Giữ một bảng từ của riêng shop: từ gốc, cách shop gọi. Lần sau dán kèm để AI dịch thống nhất.
+S: 1|Dịch nguyên văn, vì đó là lời nhà sản xuất chứ không phải lời shop
+## 11
+Q: AI nhắc lại: “Mục tiêu: tin báo hàng về. Người nhận: khách cũ. Ý bắt buộc: có 20 cái, giữ hàng tới 18 giờ. Nghi nghe nhầm: ‘trăm tám’ là 108.000 hay 180.000?” Bạn trả lời “180.000” rồi AI mới viết.
+L: Nói liền ba việc trong một hơi => mỗi lần chỉ nói một việc. // Nói ở chỗ ồn => đọc số theo từng chữ số: một, tám, không.
+B: Kết thúc bằng câu “đợi tôi xác nhận rồi mới viết”. Câu này chặn được phần lớn lỗi nghe nhầm.
+S: 2|Cho AI viết bài ngay để tiết kiệm thời gian, có sai thì sửa sau cũng được
+## 12
+Q: Ngày mai: 1) Trả lời chị B về size, 5 phút. 2) Chụp lại 3 ảnh bìa, 25 phút. 3) Nhắn mối mới hỏi giá, 10 phút. Trong tuần: soạn kịch bản live. Để sau: đổi tên shop. Thứ tự: chụp ảnh xong mới soạn live.
+L: Việc ghi “làm ảnh” quá rộng => viết đầu ra: “có 3 ảnh bìa nền sáng”. // Nhồi kín số phút => chừa một phần ba thời gian cho khách nhắn bất chợt.
+B: Tối đó xem lại: việc nào chưa xong ba ngày liền thì chia nhỏ hoặc bỏ hẳn.
+S: 2|Làm hết những việc dễ trước cho vui, việc khó thì để tối tính tiếp
+## 13
+Q: Một lần gửi ra đủ: 5 tiêu đề, bài 88 chữ, tin nhắn 27 chữ, 3 câu trả lời, 2 ý ảnh. Trước đó AI hỏi đúng hai câu: “Shop có đổi size không?” và “Giao mấy ngày?”.
+L: Gộp ba sản phẩm vào một yêu cầu làm AI lẫn giá => mỗi lần gộp chỉ một sản phẩm. // Dùng lượt tạo ảnh để thử lung tung => viết rõ nền, góc, tỷ lệ trước khi gửi.
+B: Giới hạn miễn phí của từng công cụ hay thay đổi. Xem thông báo ngay trong ứng dụng, đừng dựa vào con số nghe kể.
+S: 1|Trả phí ngay từ ngày đầu để chắc chắn không bao giờ bị hết lượt giữa chừng
+## 14
+Q: Ảnh bìa: tự chụp, được dùng. Nhạc nền: lấy từ video khác, chưa có bằng chứng, thay bằng nhạc trong kho cho phép bán hàng. Ảnh khách mặc: có tin nhắn đồng ý ngày 12, lưu lại ảnh chụp tin đó.
+L: Nghĩ “ảnh trên Google là miễn phí” => Google chỉ tìm ảnh, quyền thuộc về người tạo. // Dùng nhạc hot cho tài khoản bán hàng => kiểm tra mục nhạc dành cho kinh doanh của nền tảng.
+B: Tạo thư mục “Đã được phép”, chỉ lấy ảnh và nhạc đăng bài từ đó.
+S: 2|Được, miễn là ghi rõ nguồn và tên shop kia ở cuối bài đăng của mình
+## 15
+Q: Trang bộ công cụ: “Viết bài: prompt 4 câu, điền tên và giá, kiểm giá. Trả lời khách: prompt che tên, kiểm lời hứa. Ảnh: prompt đổi nền, so với hàng thật. Còn thiếu: báo cáo tuần, tin nhắc đơn trễ.”
+L: Lưu prompt nhưng không ghi khi nào dùng => thêm một dòng “dùng khi…”. // Để trong máy một người => lưu nơi người phụ việc cũng mở được.
+B: Hẹn lịch xem lại mỗi tháng 15 phút: bỏ prompt không ai dùng, sửa prompt hay phải chữa tay.
+S: 1|Càng nhiều prompt càng tốt, để gặp việc gì cũng có sẵn một mẫu

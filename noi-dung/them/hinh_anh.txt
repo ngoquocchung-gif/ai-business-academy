@@ -1,0 +1,200 @@
+## 1
+Q: AI nhận xét: “Ảnh 2 nét nhất, thấy rõ khóa. Ảnh 1 ám vàng. Ảnh 3 bị cắt quai. Chọn ảnh 2. Chụp lại: tắt đèn trần, lùi máy nửa bước, lót giấy trắng dưới đáy.” Làm theo chỉ mất 5 phút.
+L: Zoom bằng hai ngón tay làm vỡ ảnh => đi lại gần. // Chụp lúc trưa nắng gắt => dùng nắng sáng hoặc nơi có bóng râm sáng đều.
+B: Bật lưới trong cài đặt máy ảnh để giữ sản phẩm thẳng. Mặt bàn nghiêng là lỗi dễ thấy nhất.
+S: 1|Nhờ AI làm nét thật mạnh, vì công nghệ bây giờ khôi phục được hết
+## 2
+Q: Vải thô: cửa sổ ở 9 giờ, giấy hắt sáng ở 3 giờ, máy ở 6 giờ. Vân vải hiện rõ. Chai bóng: thêm rèm mỏng, đốm chói biến thành vệt sáng mềm dọc thân chai.
+L: Bóng đổ đen kịt một bên => đưa tờ giấy trắng lại gần phía tối. // Đèn vàng và nắng cùng lúc => chỉ dùng một nguồn sáng.
+B: Khi được góc đẹp, dán băng dính đánh dấu chỗ đặt hàng và chỗ đứng. Lần sau đặt lại trong một phút.
+S: 1|Từ thẳng phía trước, để mọi chỗ trên vải đều sáng như nhau
+## 3
+Q: Prompt ghi: “chỉ xóa sợi dây trắng phía sau bên phải, từ mép bàn lên cửa sổ”. Kết quả: dây mất, vân gỗ nối liền. Phóng to 4 góc: góc dưới trái của hộp hơi tròn đi, phải làm lại.
+L: Ghi “dọn nền cho đẹp” => AI đổi cả thứ không nhờ, hãy chỉ đích danh vật. // Chỉ xem ảnh ở cỡ nhỏ => phóng to viền 200%.
+B: Dọn thật trước khi chụp chỉ mất một phút, chắc chắn hơn mọi cách xóa sau.
+S: 1|Để AI tự vẽ bù phần bị che, vì nó đã thấy phần còn lại rồi
+## 4
+Q: Đèn trắng trên nền xanh rêu: 5/5 người thấy trước. Nền be: 1/5. Xám trung tính: 3/5. Shop ghi lại “xanh rêu đậm, bóng mềm phía phải” để dùng cho cả bộ.
+L: Màu nền hắt lên sản phẩm trắng làm sai màu => đặt sản phẩm xa nền hơn hoặc chọn xám. // Mỗi món một màu nền => tối đa hai màu cho cả gian hàng.
+B: Xem ảnh ở chế độ đen trắng. Sản phẩm vẫn tách khỏi nền thì độ tương phản đã đủ.
+S: 2|Chọn màu đang thịnh hành nhất năm nay để ảnh trông hợp thời
+## 5
+Q: Bình 22 cm đặt trên bàn bếp cạnh thớt và rổ rau. Đo trên ảnh: bình cao gần bằng chiều rộng thớt 24 cm, hợp lý. AI lần đầu thêm hộp quà, shop yêu cầu bỏ.
+L: Bếp kiểu nước ngoài sang trọng => tả rõ “bếp căn hộ Việt Nam, tủ gỗ sáng, bàn đá nhỏ”. // Quá nhiều đồ đẹp => tối đa ba vật phụ.
+B: Ghi luôn kích thước thật vào prompt và chú thích ảnh, kể cả khi tỷ lệ đã đúng.
+S: 1|Giữ lại, vì sản phẩm trông to và ấn tượng hơn hẳn các shop khác
+## 6
+Q: Ảnh 4:5, đèn ở 60% tới 95% chiều ngang, vùng trống từ 5% tới 50%. Shop đặt tiêu đề “Đọc sách không chói” và giá vào đó, chữ không chạm sản phẩm.
+L: Vùng trống có vân gỗ đậm làm chữ khó đọc => yêu cầu nền trơn ở phần đặt chữ. // Đặt chữ sát mép dưới video dọc => bị nút và tên tài khoản che.
+B: Làm một ảnh rồi thử đặt câu chữ dài nhất bạn hay dùng. Vừa thì lưu làm khung chuẩn.
+S: 1|Vì ảnh có chữ thường bị các nền tảng cấm hoặc giảm lượt hiển thị
+## 7
+Q: “Khỏi lo rỉ nước” (chữ lớn, trên trái), “Nắp vặn hai lớp ron” (nhỏ hơn), “159.000đ” (góc dưới). 11 chữ. Người thử đọc hết trong 2 giây. Lỗi đã sửa: dòng quá sát làm mất dấu của chữ “Khỏi”.
+L: Kiểu chữ không có đủ dấu tiếng Việt => gõ thử “Ưu đãi dễ hiểu” trước khi chọn. // Chữ trắng trên nền sáng => thêm mảng màu đậm phía sau.
+B: Bản miễn phí của công cụ thiết kế là đủ. Lưu mẫu lại, lần sau chỉ thay chữ và ảnh.
+S: 2|Thêm một lớp nền mờ phía sau để cả 40 chữ đó đều dễ đọc hơn
+## 8
+Q: “Trước” chụp 8 giờ, “sau” chụp 17 giờ, bóng đổ khác hướng, máy gần hơn chừng 10 cm. Kết luận: chưa công bằng, chụp lại. Chú thích đạt: “Cùng góc bàn, cùng giờ, cách nhau 7 ngày, chỉ lau bằng khăn này.”
+L: Trước bừa bộn, sau vừa sạch vừa thêm hoa => chỉ để khác biệt do sản phẩm tạo ra. // Dùng ảnh trước sau của nơi khác => luôn là ảnh của mình.
+B: Đánh dấu chân máy và vị trí hàng bằng băng dính ngay ở lần chụp đầu tiên.
+S: 1|Được, vì ảnh sáng hơn sẽ giúp khách thấy rõ kết quả hơn
+## 9
+Q: Công thức: “Nền be nhạt, sáng mềm từ trái, máy ngang tầm hàng, sản phẩm cao 70% khung, trống phía trên.” Bốn món đặt cạnh nhau nhìn như cùng một buổi chụp, trừ món thứ ba hơi nhỏ, phải làm lại.
+L: Mỗi lần tả công thức một kiểu => sao chép đúng đoạn 80 chữ. // Ép món rất dài vào cùng tỷ lệ => đặt quy tắc riêng cho hàng dài.
+B: Soát bằng cách xem sáu ảnh trong một màn hình. Lệch nhau ở đâu sẽ thấy ngay ở đó.
+S: 2|Phủ cùng một bộ lọc màu thật mạnh lên tất cả để chúng giống nhau
+## 10
+Q: Ý chọn: ảnh quầy gói hàng thật, câu “Giày bệt cho người đứng cả ngày” ở giữa, số điện thoại bên phải. Trên điện thoại mất hai mép, chữ vẫn đủ. Người lạ nói đúng shop bán gì sau 3 giây.
+L: Dùng kích thước nghe nói từ lâu => mở trang hướng dẫn hiện tại của nền tảng. // Ghép 12 sản phẩm => một hình chính là đủ.
+B: Thay ảnh bìa khi có thông tin quan trọng như đổi giờ mở cửa, rồi nhớ thay lại.
+S: 2|Do câu chữ trên ảnh bìa quá ngắn nên bị phần khác lấn vào
+## 11
+Q: Ảnh chọn: hộp cơm cạnh lon nước 330 ml, máy ngang tầm, chữ “18 × 12 × 6 cm”. Chú thích: “Đủ một chén cơm và hai món, bỏ vừa túi xách khổ A4.”
+L: Đặt hàng sát máy cho trông to => lùi ra và zoom nhẹ để khỏi méo. // So với đồng xu cho món lớn => chọn vật có cỡ gần món hàng.
+B: Đo lại bằng thước lúc chụp, đừng chép số từ trang nhà cung cấp.
+S: 1|Vì tay người trong ảnh thường làm khách mất tập trung vào sản phẩm
+## 12
+Q: Năm ảnh cận: đường chỉ đáy, khóa, mép gấp, mặt trong, tem. Ảnh mặt trong lộ chỉ thừa 2 mm, chú thích: “Chỉ thừa ở mặt trong, shop cắt trước khi gửi.”
+L: Máy lấy nét vào nền phía sau => chạm vào đúng chi tiết trên màn hình. // Quá gần nên mờ => lùi lại, chụp rồi cắt.
+B: Đặt ảnh cận ngay sau ảnh chính. Khách soi kỹ sẽ thấy câu trả lời trước khi phải hỏi.
+S: 1|Xóa bằng AI, vì đó chỉ là chi tiết nhỏ và không ảnh hưởng gì
+## 13
+Q: Ảnh trung thu: thêm một đèn lồng nhỏ ở góc trên phải, nền đỏ trầm, bình trà vẫn ở giữa. Người xem trả lời “thấy bình trà trước”. Shop dùng lại khung đó, chỉ đổi màu cho dịp sau.
+L: Dán sẵn họa tiết kín khung => bỏ dần tới khi còn hai chi tiết. // Quên gỡ ảnh lễ khi hết dịp => ghi ngày gỡ vào lịch.
+B: Giữ phông chữ và vị trí giá như ảnh thường. Khách cũ vẫn nhận ra shop giữa mùa lễ.
+S: 2|Giữ hộp quà và ghi chú thật nhỏ rằng ảnh chỉ mang tính minh họa
+## 14
+Q: “Ảnh bình gốm sang trọng” thành: “Bình gốm trắng, giữ nguyên miệng bình không đều. Nền xám đậm. Sáng mềm từ trái. Máy ngang tầm. Khung 4:5. Trống phía trên một phần ba. Không hoa, không chữ.”
+L: Đổi năm yếu tố một lần => không biết yếu tố nào làm ảnh đẹp. // Trộn từ tiếng Anh nghe được trên mạng => tiếng Việt cụ thể vẫn cho kết quả tốt.
+B: Xem lại một ảnh bạn thích và tập tả bằng sáu phần trên. Vài lần là quen.
+S: 1|“Ánh sáng chiếu từ phía bên trái của sản phẩm”
+## 15
+Q: “Ảnh ám vàng vừa phải. Kéo cân bằng trắng về phía xanh khoảng một phần tư, tăng sáng nhẹ, không tăng bão hòa.” Giấy đã trắng, áo từ vàng mơ về đúng màu kem. Câu lưu ý: “Kem nhạt, gần màu sữa, không ngả vàng.”
+L: Chỉnh theo trí nhớ về màu => cầm hàng thật cạnh màn hình. // Màn hình đang bật chế độ dịu mắt => tắt trước khi chỉnh.
+B: Lưu thông số vừa chỉnh và áp dụng cho các ảnh chụp cùng buổi, cùng chỗ.
+S: 1|Không cần nữa, vì đằng nào khách cũng thấy màu khác nhau
+## 16
+Q: Lưới 3×2, sáu màu ly, số từ 1 đến 6 ở góc trên trái, tên màu bên dưới. Tiêu đề: “Bạn thích số mấy?” Khách nhắn “4”, shop biết ngay là xanh rêu.
+L: Hết màu số 3 nhưng ảnh vẫn còn => che mờ và ghi “tạm hết”. // Đánh số khác nhau giữa các bài => một món giữ một số trên mọi ảnh.
+B: Dán ảnh đánh số ở chỗ gói hàng để người đóng đơn không lấy nhầm.
+S: 1|Nhét đủ 15 món vào một ảnh để khách khỏi phải lướt nhiều
+## 17
+Q: Tin xin phép: “Mình xin dùng 6 ảnh bạn cầm túi để đăng trang shop và sàn trong 12 tháng. Bạn đổi ý lúc nào shop gỡ lúc đó.” Sáu việc: kéo khóa, bỏ sách vào, khoác lên vai, tìm chìa khóa, đặt lên ghế, bước đi.
+L: Xin phép miệng rồi quên => xin bằng tin nhắn và lưu lại. // Bắt người quen tạo dáng => giao cho họ một việc, bạn chụp liên tục.
+B: Cho họ xem ảnh trước khi đăng. Ảnh nào họ không thích thì bỏ, dù bạn thấy đẹp.
+S: 2|Chỉ tốn thêm chút thời gian tạo ảnh, ngoài ra thì không đáng lo
+## 18
+Q: Tô bún chụp 45 độ, cạnh cửa sổ, trong 90 giây sau khi chan nước. Ba miếng chả đúng như phần bán. Prompt chỉ đổi khăn trải bàn bẩn thành mặt gỗ sạch.
+L: Để món nguội mới chụp => dựng góc bằng tô trống trước, món ra là chụp. // Tăng màu đỏ của ớt => khách sẽ thấy khác khi món lên bàn.
+B: Chụp thêm một ảnh có muỗng hoặc bàn tay để khách thấy phần ăn to cỡ nào.
+S: 1|Ghi thêm dòng chữ “hình ảnh chỉ mang tính chất minh họa” bên dưới
+## 19
+Q: Ba nhóm: Cà phê (6 món), Trà (5), Ăn nhẹ (4). Giá thẳng cột phải. Cuối nhóm Cà phê: “Thêm sữa hạt 8.000đ”. Góc dưới: “Áp dụng từ 1/3”. Người thử tìm ra ba món trong 12 giây.
+L: Tên món bay bổng không biết là gì => thêm mô tả dưới 8 chữ. // Sửa giá bằng bút đè lên => sửa bản gốc rồi in lại, đỡ mất tin.
+B: Đứng xa hai mét đọc thử nếu treo tường. Gửi qua điện thoại đọc thử nếu đăng mạng.
+S: 1|Không ghi vào bảng, nhân viên sẽ báo khi khách thanh toán
+## 20
+Q: Ba khung nét đơn: mở nắp, đổ nước tới vạch, vặn chặt. Cùng góc nhìn, màu xanh, trắng, xám. Dưới ghi “Hình minh họa, xem ảnh thật ở trang sau”.
+L: AI vẽ sai số chi tiết như hai quai thành một => so từng khung với hàng thật. // Nét quá giống ảnh chụp => yêu cầu nét phẳng, ít màu.
+B: Đưa hình cho người chưa biết dùng làm theo mà không có chữ. Khựng ở khung nào thì vẽ lại khung đó.
+S: 1|Khi muốn giải thích các bước dùng sản phẩm cho người mới
+## 21
+Q: Hiện tại mắt nhìn: giá đỏ, tiêu đề, rồi mới tới túi. Sửa: thu nhỏ giá, đưa túi lên 65% khung, tiêu đề đặt trên nền trống. Nheo mắt lại, thấy khối túi trước tiên.
+L: Làm giá to nhất vì sợ khách không thấy => khách phải biết đó là món gì trước. // Thêm khung viền, ruy băng => mỗi thứ thêm vào lại giành sự chú ý.
+B: Úp điện thoại xuống, lật lên, nhìn một giây rồi úp lại. Bạn nhớ được gì thì khách cũng nhớ cái đó.
+S: 1|Khách sẽ nhớ hết mọi thông tin vì chỗ nào cũng rõ ràng
+## 22
+Q: Nền gỗ: 3.100 lượt xem, 22 tin nhắn. Nền xám: 2.900 lượt, 13 tin. Chạy 7 ngày, cùng 19 giờ 30. Kết luận: nền gỗ có vẻ tốt hơn, thử lại một lần với món khác cho chắc.
+L: Dừng thử khi mới có 5 tin => đặt trước số tin tối thiểu. // Nhìn lượt thích => đếm tin nhắn đúng nhu cầu.
+B: Lưu cả ảnh thua kèm lý do đoán. Danh sách này giúp bạn khỏi thử lại điều cũ.
+S: 2|Được, miễn là hai bài có phần chữ dài bằng nhau và cùng một giá
+## 23
+Q: Bảng: số nút: thật 5, AI 4, khác. Màu: giống. Logo: chữ “a” biến thành “o”, khác. Bóng: giống. Kết luận: có hai điểm khiến khách hiểu sai, không dùng.
+L: Soát khi đã yêu thích tấm ảnh => nhờ người chưa thấy ảnh soát trước. // Chỉ soát ảnh bìa => soát mọi ảnh, kể cả ảnh trang trí có sản phẩm.
+B: Đếm bằng tay những thứ đếm được: nút, quai, lỗ, ngăn. AI hay sai số lượng nhất.
+S: 1|Đăng luôn, vì AI so từng điểm ảnh nên chính xác hơn mắt người
+## 24
+Q: Khung hỏi đáp: ảnh bên phải 40%, câu hỏi tối đa 10 chữ, trả lời tối đa 25 chữ. Cố định: màu, logo nhỏ, vị trí. Thay đổi: ảnh, chữ. Ba tuần dùng một khung, mỗi bài làm mất 6 phút.
+L: Tạo 12 khung rồi không nhớ dùng cái nào => ba khung là đủ. // Người khác kéo lệch bố cục => khóa phần cố định trong công cụ thiết kế.
+B: Đặt tên mẫu theo việc: “Khung hỏi đáp”, “Khung mẹo”. Bản đã dùng thì sao chép ra, không sửa đè.
+S: 2|Để AI đọc được nội dung trên ảnh và phân loại bài chính xác hơn
+## 25
+Q: Lọ thủy tinh: hai tờ giấy đen cách lọ 5 cm hai bên, nền trắng, cửa sổ có rèm phía sau. Viền lọ hiện thành hai đường tối mảnh. Nhãn đọc được, không thấy bóng người.
+L: Lau xong vẫn còn vân tay => cầm bằng khăn khi đặt vào chỗ chụp. // Nhờ AI xóa phản chiếu làm biến mất chữ trên nhãn => chụp lại phần nhãn.
+B: Mặc áo tối màu và đứng lùi lại, dùng hẹn giờ chụp. Bóng của bạn sẽ khó hiện trên bề mặt bóng.
+S: 1|Đặt chữ hoặc khung trang trí đè lên đúng chỗ bị phản chiếu
+## 26
+Q: Ý chọn: hình ấm trà trắng trên nền xanh đậm, chiếm 75% vòng tròn. Ở cỡ 40 điểm ảnh vẫn thấy vòi và quai. Ảnh cũ có tên shop chữ nhỏ, chỉ còn là vệt mờ.
+L: Dùng ảnh sản phẩm nhiều chi tiết => cắt cận hoặc chọn một món đơn giản. // Đổi ảnh mỗi tháng => khách khó nhận ra trong danh sách tin nhắn.
+B: Nhờ một người nhắn tin cho shop rồi chụp màn hình danh sách của họ. Đó là chỗ ảnh này sống mỗi ngày.
+S: 2|Phóng to phần khẩu hiệu lên để khách vẫn đọc được 8 chữ đó
+## 27
+Q: Ảnh 1: “Nồi nào hợp bếp từ?” Ảnh 2: “Thử bằng nam châm.” Ảnh 3: “Nhìn đáy có phẳng không.” Ảnh 4: “Đáy nhỏ hơn 12 cm có thể không nhận.” Ảnh 5: “Gửi ảnh đáy nồi, shop xem giúp.”
+L: Ảnh đầu là logo hoặc lời chào => đặt câu hỏi của khách lên đầu. // Lời mời xuất hiện ở mọi ảnh => chỉ đặt ở ảnh cuối.
+B: Xáo thứ tự các ảnh giữa. Nếu đọc vẫn trôi như cũ thì có thể đang thừa ảnh.
+S: 1|Vẫn giữ lại cho đủ số ảnh, vì bộ nhiều ảnh trông đầu tư hơn
+## 28
+Q: “Chỉnh an toàn: tăng sáng 20%, giảm nhiễu nhẹ, cắt 4:5. Cần đoán: chữ trên nhãn đã mờ, không chỉnh.” Mười ảnh cũ: dùng lại 3, gỡ 4 vì đổi bao bì, 3 ảnh chụp lại.
+L: Làm nét quá tay khiến bề mặt như nhựa => chỉnh ít, so với bản gốc. // Dùng ảnh lưu từ tin nhắn đã bị nén => tìm tệp gốc trong máy.
+B: Ghi năm chụp vào tên tệp. Mỗi quý rà một lần xem hàng trong ảnh còn đúng mẫu không.
+S: 2|Nhờ AI đổi phần bao bì trong ảnh cũ thành mẫu mới cho nhanh
+## 29
+Q: Dịch vụ dọn nhà: ảnh bếp sau khi xong, ảnh đang chà khe gạch, ảnh hộp dụng cụ, ảnh tờ nghiệm thu đã che tên. Chú thích: “14 mục, khách đánh dấu từng mục trước khi trả tiền.”
+L: Lấy ảnh có sẵn trên mạng người mẫu cười => chụp việc thật dù kém đẹp. // Quên số nhà, biển số xe trong nền => soát bốn góc ảnh trước khi đăng.
+B: Xin phép khách trước khi chụp trong nhà họ, gửi ảnh cho họ xem trước khi đăng.
+S: 1|Cứ đăng bình thường, vì chữ trên màn hình khá nhỏ, khó đọc được
+## 30
+Q: Ngắn: “Rổ tre tròn đường kính 28 cm, quai mây, đựng năm quả cam trên bàn gỗ. Giá 95.000đ.” (89 ký tự). Bật trình đọc màn hình nghe thử: hiểu được cỡ, hình dáng và giá.
+L: Để trống hoặc để tên tệp IMG_2034 => viết ít nhất vật chính và cỡ. // Chép cả bài quảng cáo vào => chỉ tả điều thấy trong ảnh.
+B: Nhắm mắt nghe người khác đọc mô tả rồi vẽ lại. Vẽ gần giống là mô tả đã tốt.
+S: 1|“Hình ảnh một chiếc túi rất đẹp, sang trọng và chất lượng”
+## 31
+Q: Danh sách: 1 ảnh bìa nền trắng, không chữ (theo quy định dán ngày 6). 2 mặt sau. 3 cận khóa. 4 thước đo. 5 đang dùng. 6 trong hộp. 7 hỏi đáp đổi cỡ. Ảnh 7 bị nhắc bỏ số điện thoại.
+L: Dùng một bộ ảnh cho mọi sàn => mỗi sàn có quy định riêng, soát từng nơi. // Ảnh bìa khác món sẽ giao => ảnh bìa phải đúng phiên bản mặc định.
+B: Sau khi đăng, xem trang bán bằng tài khoản khác trên điện thoại. Ảnh có thể bị cắt khác lúc bạn tải lên.
+S: 1|Để nộp lại cho sàn làm bằng chứng khi tài khoản bị kiểm tra
+## 32
+Q: Ô 1: “Đổi trong bao lâu? 7 ngày từ lúc nhận.” Ô 2: “Cần giữ gì? Còn tem, chưa giặt.” Ô 3: “Ai trả phí? Lỗi do shop: shop trả. Đổi ý: khách trả.” AI liệt kê ý chưa có: hàng giảm giá không đổi, phải đưa vào chú thích.
+L: Bỏ ngoại lệ vì không vừa ô => thêm dòng “xem ngoại lệ bên dưới”. // Đổi chính sách mà quên ảnh cũ => ghi ngày áp dụng trên ảnh và gỡ bản cũ.
+B: Đưa ảnh cho người khác và hỏi một ca khó: “Giặt rồi mới thấy lỗi thì sao?”. Họ trả lời sai thì ảnh chưa đủ.
+S: 2|Ổn, vì khi khách hỏi đổi thì shop sẽ giải thích thêm điều kiện
+## 33
+Q: “binh-gom_nen-xam_2026-03_ai.jpg”, “binh-gom_goc_2026-03.jpg”. Thư mục: Ảnh > Bình gốm > Gốc, Đã chỉnh, Đã đăng. Dọn vào ngày cuối tháng, 15 phút.
+L: Bắt đầu bằng việc đổi tên 2.000 ảnh cũ => chỉ làm với ảnh mới, ảnh cũ mở tới đâu đổi tới đó. // Chỉ lưu trong điện thoại => thêm một bản ở nơi khác.
+B: Nhờ người trong shop tìm một ảnh theo tên. Quá 30 giây thì quy tắc còn phức tạp.
+S: 1|Để dành xem lại kỷ niệm, vì ảnh đã chỉnh luôn tốt hơn ảnh gốc
+## 34
+Q: AI ghi: “Từ ảnh 1: hộp gỗ, bản lề, vân gỗ. Từ ảnh 2: nắng xiên, nền vàng nhạt, trống bên trái.” Kết quả có thêm chiếc lá từ ảnh 2, shop yêu cầu bỏ, lần hai đạt.
+L: Gửi hai ảnh mà không đánh số => AI trộn vật thể. // Ảnh tham chiếu có người => chọn ảnh không có người để khỏi bị mang theo.
+B: Lưu ảnh tham chiếu tốt nhất thành “ảnh mẫu của shop”. Dùng lại cho mọi món thì gian hàng tự đồng bộ.
+S: 2|Được, miễn là xóa tên và dấu của họ trước khi tải lên cho AI
+## 35
+Q: Lần 1 và 2, AI vẽ khóa ba nấc thành hai nấc. Shop xin “nền gỗ trống, 4:5, sáng từ phải”, rồi ghép ảnh khóa thật đã tách nền. Bóng chỉnh nghiêng về bên trái. Tổng cộng 12 phút.
+L: Prompt sửa càng ngày càng dài => dừng sau hai lần. // Ghép xong sản phẩm như đang bay => thêm bóng mềm ngay dưới đáy.
+B: Ghi lại chi tiết AI hay sai của món này. Lần sau đi thẳng tới cách ghép ảnh thật.
+S: 2|Cứ thử tiếp, vì ảnh thường tự đúng nếu chịu khó làm tới lần thứ mười
+## 36
+Q: Ảnh 3.000 × 2.000 điểm in khổ 50 × 33 cm: 3.000 ÷ 19,7 inch ≈ 152 điểm mỗi inch. Nhìn từ 2 mét thì đủ, cầm tay đọc gần thì chưa nét. Nhà in xác nhận chừa lề 3 mm.
+L: Dùng ảnh tải từ mạng xã hội => ảnh đã bị nén, tìm tệp gốc. // Duyệt trên điện thoại rồi in cả nghìn tờ => cầm bản in thử ra ánh sáng ban ngày.
+B: Đọc lại giá, số điện thoại, địa chỉ thành tiếng cùng một người khác trước khi duyệt in.
+S: 2|Vì nhà in nào cũng bắt buộc khách phải in thử trước một bản
+## 37
+Q: Giỏ mây tách từ nền xanh: đủ quai, còn vệt xanh ở ba khe đan. Đặt lên nền đen thấy ngay. Sửa tay ba chỗ, lưu tệp nền trong suốt, dùng lại cho năm mẫu ảnh.
+L: Lưu thành JPG làm mất nền trong suốt => lưu dạng PNG. // Đổ bóng cũ dính theo sản phẩm => xóa bóng cũ, thêm bóng mới theo nền.
+B: Với đồ có lông, tua hoặc trong suốt, chụp sẵn hai nền sáng và tối để có đường lui.
+S: 2|Nhờ AI vẽ một chiếc quai mới có hình dáng tương tự vào đúng chỗ bị mất
+## 38
+Q: Nhóm 1 “tự dùng mỗi ngày”: bình trên bàn làm việc, 8 giờ sáng, “Đủ nước tới trưa”. Nhóm 2 “mua tặng”: bình cạnh thiệp viết tay, “Quà cô giáo dùng mỗi ngày”. Tin hỏi gói quà: ảnh hai 9, ảnh một 1.
+L: Đổi cả giá lẫn ưu đãi giữa hai ảnh => chỉ đổi bối cảnh và chữ. // Vẽ nhóm khách theo định kiến => tả theo việc họ cần làm.
+B: Thêm chữ khác nhau vào lời mời, ví dụ nhắn BÀN hoặc nhắn QUÀ, để biết tin đến từ ảnh nào.
+S: 1|Tổng số lượt thích và lượt theo dõi của cả trang trong tuần đó
+## 39
+Q: “Ảnh 1 biết hình dáng. Ảnh 2, 3 không biết thêm gì. Chưa thấy: mặt sau, lót trong, độ dày, lúc đang đeo, hộp đựng.” Shop thay ảnh 2, 3 bằng mặt sau và lúc đang đeo.
+L: Hỏi “ảnh có đẹp không” => hỏi “còn thiếu gì để dám mua”. // Bổ sung thêm mà không bớt => thay ảnh trùng ý bằng ảnh mới.
+B: Đối chiếu với tin nhắn khách: ba câu hỏi về hình dáng nhiều nhất đã có ảnh trả lời chưa?
+S: 1|Nhờ AI vẽ mặt sau theo mô tả, vì tem nào nhìn cũng gần giống nhau
+## 40
+Q: 90 phút: 20 phút dọn và dựng, 40 phút chụp (chính, cận, thước đo, các màu, đang dùng), 20 phút chỉnh nền hai ảnh bằng AI, 10 phút soát. Ảnh cận và ảnh thước đo giữ nguyên, không qua AI.
+L: Chụp xong mới nhớ thiếu ảnh thước đo => in danh sách bảy ảnh, chụp tới đâu gạch tới đó. // Chỉnh mỗi ảnh một tông => áp dụng một công thức cho cả bộ.
+B: Tuần sau so số câu khách hỏi về kích thước, màu, chất liệu với tuần trước. Giảm là bộ ảnh đang làm việc.
+S: 1|Phần nền trang trí phía sau và các vật phụ đặt xung quanh

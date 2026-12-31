@@ -1,0 +1,200 @@
+## 1
+Q: Cho shop bán áo thấm hút: “9 giờ sáng, xe buýt, tay vịn mà ngại giơ lên.” Cho shop bán nồi: “7 giờ tối, cơm chín mà canh chưa sôi.” Cả hai đều có giờ, có nơi, chưa nhắc tên hàng.
+L: Cảnh quá hiếm gặp => chọn việc xảy ra ít nhất mỗi tuần. // Câu hỏi “Bạn có mệt mỏi không?” => đổi thành hành động nhìn thấy được.
+B: Đọc câu mở rồi hỏi: “Lúc đó khách đang đứng ở đâu?”. Không trả lời được thì cảnh chưa rõ.
+S: 1|“Sản phẩm chất lượng cao dành cho mọi gia đình Việt”
+## 2
+Q: Đáy phẳng | không lật khi đặt xuống | rót một tay được | “Bế con vẫn rót được cốc nước” | video rót một tay. Thép dày 0,5 mm | lâu móp | quá đà nếu viết “dùng cả đời”.
+L: Dừng ở “tiện lợi, thoải mái” => hỏi thêm một lần “tiện ở việc gì?”. // Mỗi bài nhồi năm lợi ích => mỗi bài chỉ một.
+B: Ghi bằng chứng cần chụp ngay cạnh câu viết. Chưa có bằng chứng thì chưa đăng câu đó.
+S: 2|“Trọng lượng được tối ưu cho trải nghiệm sử dụng cả ngày”
+## 3
+Q: “Chị H. (đã đổi tên) mua gối thứ ba trong năm. Hai cái trước xẹp sau vài tuần. Chị hỏi thẳng: ‘Cái này xẹp thì sao?’ Shop gửi ảnh cái đang dùng 5 tháng. Sáu tuần sau chị nhắn: ‘Vẫn ổn, nhưng hơi cao với chồng mình.’”
+L: Kể xong toàn khen => giữ lại một điểm chưa ưng, bài đáng tin hơn. // Đăng rồi mới báo khách => gửi khách duyệt trước.
+B: Lưu tin nhắn đồng ý kèm ngày. Nếu khách đổi ý, gỡ bài ngay trong ngày.
+S: 1|Nhờ AI nghĩ ra một khách hàng giống thật, rồi đổi tên cho an toàn
+## 4
+Q: Thông điệp: chọn đúng cỡ. “Đo bằng áo đang mặc, khỏi cần thước.” “Vì sao mặc M mà vẫn chật vai?” “3 số đo, 1 phút, đúng cỡ.” Câu cuối đòi hỏi bài phải có đúng ba số đo.
+L: Tiêu đề gói ba lợi ích => chọn một, hai cái kia thành bài khác. // Tiêu đề hay mà bài không trả lời => viết bài xong rồi chọn tiêu đề.
+B: Gửi riêng tiêu đề cho một người quen, hỏi: “Bạn nghĩ bài này nói gì?”. Đoán sai thì viết lại.
+S: 2|Đổi thành “10 cách” cho hấp dẫn rồi bổ sung nội dung sau
+## 5
+Q: Mới biết: “Nhắn chữ CỠ, em gửi cách đo bằng áo cũ.” Đang so sánh: “Gửi em món chị đang xem, em chỉ chỗ khác nhau.” Sẵn sàng: “Nhắn chiều cao và địa chỉ, em báo ngày nhận.”
+L: Mời nhắn mà hai tiếng sau mới trả lời => ghi giờ shop trực ngay trong bài. // Bắt khách gửi năm thông tin => xin một tới hai điều trước.
+B: Tự làm thử lời mời bằng điện thoại người khác. Quá 10 giây hoặc phải suy nghĩ thì rút gọn.
+S: 2|Bài đang quá ngắn, nên viết thêm để khách hiểu vì sao cần cả ba việc
+## 6
+Q: “Mặc M có rộng không? Nếu bạn 50 tới 55 ký, M vừa, hơi thoải mái ở eo. Lý do: dáng này may suông. Riêng vai trên 39 cm thì nên lấy L. Gửi mình số đo vai nếu bạn chưa chắc.”
+L: Viết câu hỏi theo cách shop nói => giữ nguyên chữ khách gõ, kể cả viết tắt dễ hiểu. // Trả lời “tùy người” => đưa mốc cụ thể trước, ngoại lệ sau.
+B: Lưu bài vào mẫu trả lời nhanh. Mỗi lần khách hỏi, gửi hai câu đầu kèm đường dẫn bài.
+S: 1|Để bài trông ngắn hơn, vì khách bây giờ chỉ lướt qua chứ không còn thích đọc những bài dài
+## 7
+Q: “Nồi gang: nóng chậm, giữ nhiệt lâu, nặng 4 ký. Nồi inox: nhẹ, rửa máy được, nguội nhanh. Chọn gang nếu hay hầm. Chọn inox nếu nấu nhanh mỗi tối. Chưa cần mua nếu nồi cũ đáy vẫn phẳng.”
+L: Chọn tiêu chí mà món mình chắc chắn thắng => lấy tiêu chí khách hay hỏi. // Bỏ dòng “chưa cần mua” vì tiếc => đây là dòng khiến người đọc tin các dòng trên.
+B: Kiểm tra: đổi tên hai món cho nhau, bài còn công bằng không? Nếu nghe như chê thì sửa lại.
+S: 1|Khi món của shop mình thắng ở mọi tiêu chí được đưa ra so sánh
+## 8
+Q: “6 giờ sáng, em soi từng quai túi dưới đèn bàn. Hôm nay 24 cái, bỏ 2 cái vì chỉ lỏng ở góc trái. Ảnh là cái bị bỏ. Mọi người muốn xem khâu gói hay khâu chọn vải trước?”
+L: Dàn cảnh cho đẹp => chụp đúng chỗ đang làm, bừa một chút vẫn được. // Kể khâu ai cũng làm => chọn khâu khách không ngờ tới.
+B: Giữ thói quen chụp một ảnh lúc đang làm việc mỗi ngày. Cuối tuần có sẵn chất liệu để viết.
+S: 1|“Chúng tôi luôn tận tâm, đặt cả tấm lòng vào từng sản phẩm”
+## 9
+Q: “2. Lật mặt trong đường may. Đường may đều, không hở chỉ là được. Tránh: chỗ nối ở đáy chỉ có một đường chỉ.” Mục tiết kiệm: “Đang có túi còn tốt? Thay quai chừng 40.000đ là dùng tiếp.”
+L: Mục nào cũng là lời khuyên chung => mỗi mục phải làm được bằng mắt hoặc tay. // Danh sách 12 mục => năm mục là đủ nhớ.
+B: Tự làm theo danh sách với món của đối thủ và món của mình. Mục nào không phân biệt được thì bỏ.
+S: 1|Khi bài có nhiều biểu tượng, màu sắc và trình bày thật bắt mắt
+## 10
+Q: Tiếp cận 1.800, bấm xem thêm 31, tin nhắn 0. Nghi ngờ nhất: hai dòng đầu (căn cứ: chỉ 1,7% bấm xem thêm). Ba phiên bản mới đều mở bằng một cảnh. Lần sau bấm xem thêm lên 96.
+L: Sửa cả ảnh, chữ, giờ đăng cùng lúc => không biết điều gì có tác dụng. // Kết luận sau hai giờ => đợi đủ 48 giờ.
+B: Ghi lại phần đã sửa và kết quả vào một bảng. Mười lần sửa sẽ cho bạn quy luật riêng của trang mình.
+S: 2|Viết lại toàn bộ bài từ đầu theo một hướng hoàn toàn khác
+## 11
+Q: Trước: một khối 96 chữ. Sau: “Hộp cơm ba ngăn, không lẫn mùi. / Ngăn canh có ron riêng, dốc ngược không rỉ. / Giá 165.000đ / Nhắn số người ăn, shop chỉ cỡ.” Người thử tìm ra giá trong 3 giây.
+L: Xuống dòng sau mỗi chữ cho “nghệ” => hai câu một đoạn là dễ đọc nhất. // Giá nằm giữa đoạn => cho giá đứng riêng một dòng.
+B: Đọc bài khi giảm độ sáng màn hình và cầm một tay. Đó là cách khách thật sự đọc.
+S: 1|Khi đặt ở đầu mỗi dòng để cả bài trông sinh động hơn
+## 12
+Q: “Giao nhanh” đổi thành “26/30 đơn nội thành gần nhất tới trong ngày, tính đơn đặt trước 14 giờ”. “Bền” đổi thành “đã gập mở 500 lần, bản lề chưa lỏng, thử tại shop”.
+L: Dùng con số của nhà sản xuất như tự đo => ghi rõ “theo nhà sản xuất”. // Số cũ hai năm => ghi thời điểm đo, đo lại mỗi sáu tháng.
+B: Chụp ảnh lúc đang đo. Con số kèm ảnh thuyết phục hơn con số đứng một mình.
+S: 1|Thêm chữ “lên đến” ở phía trước để shop được an toàn hơn
+## 13
+Q: “‘Mua online nhỡ rộng thì sao?’ Hỏi vậy là đúng, vì cỡ mỗi nơi một khác. Bên em gửi số đo thật từng cỡ, rộng thì đổi trong 7 ngày, phí gửi về shop chịu. Nếu chị cần mặc ngay ngày mai thì nên ra cửa hàng thử.”
+L: Nhắc nỗi lo khách chưa từng nghĩ tới => chỉ dùng nỗi lo có trong tin nhắn. // Trả lời xong lại chào giảm giá => giữ bài về đúng một nỗi lo.
+B: Đếm số tin hỏi câu này một tuần trước và một tuần sau khi đăng.
+S: 2|“Từ trước tới giờ chưa có khách nào phàn nàn về chuyện đó cả”
+## 14
+Q: “Ghế này 890.000đ. Trong đó có: khung sắt sơn tĩnh điện, thay ốc miễn phí 12 tháng, chở tận nhà nội thành. Nếu bạn chỉ ngồi 30 phút mỗi ngày, ghế nhựa 250.000đ là đủ dùng.”
+L: Kể công nhọc nhằn để biện minh giá => nói khách nhận được gì. // Ghi giá rồi thêm “giá này chỉ hôm nay” khi không đúng => khách sẽ quay lại kiểm tra.
+B: Có phí nào ngoài giá, như phí giao hay phí lắp, thì ghi luôn dưới giá.
+S: 1|Nên viết vậy, vì khách phải nhắn tin thì shop mới có cơ hội tư vấn
+## 15
+Q: “Lần đầu mua kính bơi? Chỉ cần biết: có cận không, mặt to hay nhỏ, bơi hồ hay biển. Chưa cần quan tâm lớp phủ. Bạn nhắn ba điều đó, shop gửi hai mẫu, chọn xong báo giá, giao trong 2 ngày.”
+L: Mở bằng thông số => mở bằng câu người mới hay hỏi. // Giải thích hết mọi loại => chỉ đưa đủ để họ nhắn được tin đầu tiên.
+B: Đưa bài cho người chưa từng mua. Đánh dấu từ họ phải hỏi lại, thay bằng lời thường.
+S: 1|Cứ dùng bình thường để khách thấy shop mình có chuyên môn
+## 16
+Q: Ngày 7: “Bình lọc dùng ổn không chị? Tuần đầu nước hơi có mùi là bình thường, tráng thêm hai lần ạ.” Ngày 90: “Lõi lọc thường thay sau 3 tháng. Nhà mình ít người thì để thêm hai tuần cũng được. Không cần nhắc nữa thì chị nhắn DỪNG ạ.”
+L: Gửi cùng một ngày cho mọi khách => tính theo ngày từng người nhận hàng. // Nhắc mua khi khách còn nhiều => tính theo lượng dùng.
+B: Ghi ngày cần nhắc ngay khi giao hàng. Đợi tới lúc nhớ ra thì thường đã muộn.
+S: 1|Mỗi ngày một tin ngắn, để khách không quên tên shop mình
+## 17
+Q: “Shop xin lỗi. 14 đơn đặt ngày 3 và 4 bị giao trễ hai ngày do shop xếp nhầm kiện. Đơn sẽ tới trước 18 giờ ngày 7. Ai không cần nữa, shop hoàn tiền trong ngày. Shop đã nhắn riêng từng người, chưa thấy tin thì gọi số…”
+L: Chờ biết hết mọi chuyện mới nói => báo điều đã chắc, hẹn giờ cập nhật. // Hứa đền quá khả năng => chỉ hứa điều làm được hôm nay.
+B: Đúng hạn đã hứa, đăng cập nhật “đã xong”. Bỏ bước này thì lời xin lỗi mất tác dụng.
+S: 1|“Shop thành thật xin lỗi nếu có ai cảm thấy bất tiện về việc này”
+## 18
+Q: Trước Tết, khách phải: dọn tủ, rửa nồi, chia đồ ăn. “29 Tết, tủ lạnh chật, nồi thịt không biết để đâu.” Bài này hợp hộp đựng xếp chồng. Với shop bán vợt cầu lông, AI ghi thẳng: gượng, nên chỉ chúc.
+L: Viết trước ngày lễ một hôm => khách đã mua xong, hãy đăng sớm hai tới ba tuần. // Dùng ảnh pháo hoa, hoa mai có sẵn => chụp cảnh thật ở nhà bạn.
+B: Lưu bài kèm ngày và kết quả. Năm sau mở lại, bạn đã có sẵn một nửa.
+S: 2|Tạo một chương trình giảm giá lớn để bài đăng có lý do hợp dịp
+## 19
+Q: “Bên em bán giày bệt cho người đứng cả ngày. Mỗi đôi có ảnh lót giày bổ đôi để chị xem bên trong. Nhắn số giờ chị đứng mỗi ngày, em chỉ đôi hợp.” Người lạ nói lại đúng: “bán giày cho người phải đứng nhiều.”
+L: Câu hai ghi “tận tâm, uy tín” => thay bằng điều khách kiểm tra được. // Cho rằng ai cũng là khách => câu một phải có “cho ai”.
+B: Đọc cho người không biết shop, đợi 10 giây rồi hỏi họ nhớ gì. Họ nhớ sai ý nào thì sửa ý đó.
+S: 1|“Uy tín số một, được hàng nghìn khách hàng tin tưởng lựa chọn”
+## 20
+Q: “Nhiều người nghĩ chảo chống dính cứ nóng thật già mới tốt. Nghĩ vậy vì quen dùng chảo gang. Thực tế loại này nên để lửa vừa (theo hướng dẫn của hãng, trang 3). Tự xem: nhỏ giọt nước, lăn nhẹ là đủ nóng.”
+L: Nguồn là một bài đăng khác => tìm tài liệu của nhà sản xuất hoặc cơ quan chuyên môn. // Biến thành bài chê đối thủ => chỉ nói về điều hiểu lầm.
+B: Ghi luôn trường hợp điều khách nghĩ vẫn đúng. Người đọc sẽ thấy bạn công bằng.
+S: 1|Nghĩ một tiêu đề thật gây sốc để nhiều người bấm vào đọc
+## 21
+Q: Bài 1: “Vì sao quai hay đứt ở gần khóa?” Bài 2: “Đi bộ 5 cây số nên chọn đế nào?” Bài 3: một đôi bị loại và lý do. Bài 4: “Đau gót tuần đầu có sao không?” Bài 5: mang đi làm rồi đi chơi tối.
+L: Năm bài cùng lời mời => mỗi bài mời một việc khác nhau. // Đăng liền năm ngày => xen bài về món khác cho đỡ ngán.
+B: Xem bài nào có nhiều tin nhắn nhất rồi viết thêm hai bài cùng câu hỏi đó, bỏ góc yếu nhất.
+S: 2|Để đăng theo thứ tự nào cũng được, khỏi cần lên kế hoạch trước
+## 22
+Q: “Shop sắp nhập 30 bình màu mới, chỉ đủ tiền một màu. 1 xanh rêu, 2 cam đất. Nhắn số giúp shop nhé, thứ Sáu shop báo kết quả.” Thứ Sáu: “41 người chọn 1, 23 người chọn 2. Shop nhập xanh rêu.”
+L: Hỏi “mọi người thích gì?” => đưa hai tới ba lựa chọn. // Kết quả khác ý mình rồi làm ngược mà không nói => giải thích lý do thật.
+B: Nhắn riêng cho vài người đã góp ý khi hàng về. Họ là khách đầu tiên của màu đó.
+S: 1|Không sao cả, vì mọi người thường quên ngay sau khi bình luận
+## 23
+Q: Ý lõi: “đo cỡ bằng áo cũ”. Chữ trên ảnh: “Lấy áo cũ ra đo”. Tin nhắn: “Chị trải áo đang mặc vừa ra, đo ngang ngực giúp em ạ.” Thăm dò: “Bạn chọn cỡ bằng 1 bảng cỡ, 2 áo cũ?”
+L: Đăng cả năm định dạng trong một ngày => cách nhau vài ngày. // Chọn bài mình thích để làm lại => chọn bài có nhiều tin nhắn nhất.
+B: Sau ba tháng, bài tốt có thể đăng lại với ví dụ mới. Người theo dõi mới chưa từng thấy.
+S: 1|Để shop tốn thêm công sức, như vậy nội dung mới có giá trị
+## 24
+Q: Ảnh: cốc trên bàn gỗ. Chú thích số đo: “Cao 9 cm, đầy là 280 ml.” Cảm giác: “Quai lọt hai ngón tay, cầm nóng không bỏng.” Mẹo: “Tráng nước ấm trước khi rót trà.” Hai câu đầu cần bạn đo lại.
+L: Chú thích dài hơn 30 chữ => chuyển phần dư vào bài viết. // Câu nào cũng khen đẹp => mỗi chú thích một thông tin mới.
+B: Che ảnh, đọc chú thích. Rồi che chú thích, nhìn ảnh. Hai thứ phải bổ sung cho nhau.
+S: 1|“Chiếc áo màu xanh đang được treo ngay ngắn trên móc gỗ”
+## 25
+Q: Bốn câu hỏi: “Dùng cho việc gì? Cỡ nào vừa bếp nhà tôi? Rửa có cực không? Bao lâu phải thay?” Câu dẫn cuối phần hai: “Chọn đúng cỡ rồi, việc khiến nhiều người bỏ nồi lại là khâu rửa.”
+L: Mở bài bằng 80 chữ dẫn dắt => trả lời câu hỏi đầu tiên ngay. // Tiêu đề phụ kiểu “Giới thiệu” => viết thành câu hỏi hoặc câu trả lời.
+B: Chỉ đọc các tiêu đề phụ từ trên xuống. Hiểu được 70% bài thì cấu trúc đã tốt.
+S: 1|Khi muốn trang trông chuyên nghiệp và có chiều sâu hơn đối thủ
+## 26
+Q: “Đơn 200.000đ, hoa hồng 12% là 24.000đ, trả ngày 5 tháng sau, đơn hoàn thì không tính. Tuần đầu nhiều bạn chưa có đơn nào. Không phù hợp nếu bạn cần tiền gấp trong tháng này.”
+L: Giấu chuyện đơn hoàn => nói ngay trong ví dụ tính tiền. // Thu tiền “giữ chỗ” hoặc bắt mua hàng trước => không làm, vừa mất tin vừa rủi ro pháp lý.
+B: Gửi kèm tài liệu một trang: được nói gì, không được nói gì, hỏi ai khi khách hỏi khó.
+S: 1|“Shop trả hoa hồng vào ngày 5 hằng tháng qua chuyển khoản”
+## 27
+Q: Mẫu theo nỗi lo: “Mua nệm mà không được nằm thử? Bên em cho dùng 30 đêm, không hợp shop tới lấy về.” Tiêu đề: “Nằm thử 30 đêm”. Trang đích mở đầu đúng bằng điều kiện 30 đêm.
+L: Bốn mẫu dẫn về trang chủ => dẫn thẳng tới món đang nói. // Tắt sau nửa ngày vì sốt ruột => đặt trước ngân sách và số ngày thử.
+B: Ghi mức chi tối đa cho mỗi đơn, tính từ lãi. Vượt mức này trong ba ngày thì dừng để sửa.
+S: 1|Tăng thêm ngân sách để có nhiều người bấm vào quảng cáo hơn
+## 28
+Q: “Trị dứt mùi hôi” | công dụng chưa chứng minh | đổi thành “khử mùi giày sau một đêm trong thử nghiệm của shop, tùy loại giày”. “Rẻ nhất khu vực” | cần bằng chứng | đổi thành “giá 59.000đ”.
+L: Chỉ soát chữ, bỏ qua chữ trên ảnh và lời nói trong video => soát cả ba. // Xin AI kết luận “có hợp pháp không” => dùng AI để tìm câu nghi ngờ, còn quyết định thì hỏi người có chuyên môn.
+B: Lập danh sách từ cấm của riêng shop, dán vào mọi prompt viết bài.
+S: 1|Thêm phía sau cụm từ “theo đánh giá của khách hàng tại shop”
+## 29
+Q: Chuyện: khách trả áo vì tay ngắn. Bài: “Hôm nay shop học được: người tay dài nên đo thêm một số.” Viết 9 phút, 78 chữ, kèm ảnh thước dây đo tay áo. Hai người hỏi cách đo ngay tối đó.
+L: Chờ chuyện lớn mới viết => chuyện nhỏ gần với khách hơn. // Kể chuyện khiến một khách nhận ra mình => đổi chi tiết hoặc xin phép.
+B: Để một ghi chú tên “Hôm nay ở shop” ngay màn hình chính điện thoại. Có chuyện là gõ vài chữ.
+S: 1|Đăng tạm một ảnh sản phẩm kèm giá để trang không bị trống
+## 30
+Q: Đặc điểm 2: “Nói trước điều dở”. Nên: “Vải này nhanh nhăn, bù lại mát.” Không nên: “Vải hơi có xu hướng nhăn nhẹ không đáng kể.” Bài mới của nhân viên lệch hai câu, sửa đúng hai câu đó.
+L: Viết lại cả bài theo ý mình => sửa tối thiểu để người viết học được. // Bảng giọng dài ba trang => một trang, bốn đặc điểm.
+B: Mỗi tháng thêm một câu tốt và một câu chưa tốt lấy từ bài thật vào bảng.
+S: 1|“Trẻ trung, năng động, gần gũi nhưng vẫn giữ được sự sang trọng”
+## 31
+Q: “Cái ghế này á / em cho mẹ em ngồi trước rồi / Mẹ em nói lưng đỡ mỏi nhưng ghế hơi thấp / nên ai cao trên mét bảy / thì khoan mua nha.” Bản từ khóa: mẹ ngồi thử, đỡ mỏi, hơi thấp, cao 1m70, khoan mua.
+L: Học thuộc từng chữ => chỉ nhớ năm từ khóa rồi nói. // Quay 20 lần cho hoàn hảo => lần thứ hai hoặc thứ ba thường tự nhiên nhất.
+B: Đặt ảnh một khách quen cạnh ống kính và nói với người đó, đừng nói với máy.
+S: 2|Thêm vài từ hoa mỹ để câu nói nghe cuốn hút và có cảm xúc hơn
+## 32
+Q: Góc hỏi đáp: 4 bài, 6.100 lượt xem, 31 tin nhắn, 9 đơn, tức 5 tin mỗi 1.000 lượt. Góc ảnh đẹp: 5 bài, 14.000 lượt, 8 tin, 1 đơn. Tháng tới: thêm hai bài hỏi đáp, bớt hai bài ảnh.
+L: Không biết đơn từ bài nào => hỏi khách một câu “chị thấy shop ở bài nào ạ?”. // Xóa bài ít thích => xem số tin nhắn trước khi xóa.
+B: Xem bảng vào một ngày cố định mỗi tháng, chỉ ra hai quyết định, không hơn.
+S: 1|Từ nay chỉ đăng góc đó, vì cả hai lần thử đều cho kết quả tốt
+## 33
+Q: Hỏi đáp: “Giặt máy có xù không?”, cần ảnh sau 5 lần giặt, 10 phút. Hậu trường: “Vì sao shop bỏ màu vàng?”, 15 phút. So sánh: “Vải này với vải áo mưa”, cần hai mẫu vải. Có 6 ý đánh dấu làm nhanh.
+L: Ý chỉ có tiêu đề chung => ghi luôn câu mở và ảnh cần có. // Lập xong không mở lại => mỗi tối Chủ nhật chọn ba ý cho tuần mới.
+B: Mỗi khi khách hỏi câu mới, thêm ngay vào ngân hàng. Như vậy danh sách không bao giờ cạn.
+S: 2|Thêm nhiều mã giảm giá và ưu đãi để các bài bán bớt nhàm chán
+## 34
+Q: “1. Giao mất mấy ngày? (hỏi 14 lần) Nội thành 1 ngày, tỉnh khác 3 tới 5 ngày. 2. Đổi cỡ được không? (11 lần) Được trong 7 ngày, còn tem, shop chịu phí lần đầu. Cập nhật ngày 5.”
+L: Trả lời “tùy trường hợp, liên hệ shop” => đưa mốc phổ biến trước. // Trang 40 câu => 8 tới 12 câu là đủ, còn lại trả lời riêng.
+B: Mỗi tháng đếm lại: câu nào khách vẫn hỏi dù đã có trên trang thì câu trả lời chưa rõ, viết lại.
+S: 1|“Shop được thành lập từ năm nào và câu chuyện ra sao?”
+## 35
+Q: “Em xem ba mẫu đèn. Mẫu một đẹp nhưng công tắc ở chân cắm, với không tới. Mẫu hai nóng sau 20 phút. Mẫu này còn lại, 210.000đ, chỉ có một mức sáng. Ai cần chỉnh nhiều mức thì khoan mua nhé.”
+L: Kể lý do loại nghe như nói xấu nơi khác => chỉ nói điều kiểm tra được, không nêu tên hãng. // Hàng chưa về đã đăng => chờ có hàng trong tay để chụp thật.
+B: Chụp cả món bị loại, chỉ đúng chỗ chưa đạt, che nhãn hiệu. Ảnh này làm bài đáng tin hẳn.
+S: 1|“Hàng mới vừa về siêu xinh, cả nhà nhanh tay kẻo hết nha”
+## 36
+Q: “Bàn gấp gỗ 60×40, giá 220.000đ. Dùng 4 tháng, xước nhẹ một góc (ảnh 2). Lấy tại [khu vực] sau 18 giờ, hoặc gửi xe ôm người mua trả phí.” 41 chữ, đúng nội quy “phải ghi giá và khu vực”.
+L: Dòng đầu là lời chào => dòng đầu là món và giá. // Bán xong không gỡ => sửa tin thành “đã bán” để khỏi phiền người sau.
+B: Trả lời hết câu hỏi dưới tin trước khi đăng ở nhóm khác. Người trong nhóm nhìn cách bạn trả lời.
+S: 2|Không sao, miễn là mỗi nhóm đổi một tấm ảnh khác cho đỡ giống
+## 37
+Q: “Chị M., dùng 2 tháng, nhà có mèo: ‘Ghế chắc, mà hộp dán băng keo gì gỡ muốn khóc.’ Shop: cảm ơn chị, từ tuần này shop đổi sang băng có mép xé.” Không sửa chữ nào của khách.
+L: Cắt mất phần góp ý, chỉ đăng phần khen => đăng cả hai hoặc không đăng. // Dùng ảnh chụp tin nhắn còn tên => che tên, ảnh đại diện, số điện thoại.
+B: Làm một thư mục phản hồi đã xin phép: ngày, câu nguyên văn, được dùng ở đâu.
+S: 1|Sửa lại cho đúng chính tả, tiện thể thêm vài lời khen cho hay
+## 38
+Q: “Dung tích 1,2 lít, chừng bốn cốc uống trà đá” (gần đúng, đã rót thử). “Vải 180 gsm, dày như áo phông đồng phục” (gợi cảm giác). “Cứng như thép”: dễ gây hiểu nhầm, bỏ.
+L: So với vật khách không quen => dùng thứ có trong bếp hoặc trong túi. // Bỏ luôn con số => giữ số gốc bên cạnh so sánh.
+B: Đặt hai vật cạnh nhau, chụp một ảnh. Ảnh này dùng được cho cả bài đăng lẫn trả lời khách.
+S: 1|“Dày bằng ba tờ giấy in”, sau khi shop đã dùng thước để đo
+## 39
+Q: Bài gốc: “Thảm chùi chân 85.000đ, đẹp.” Khách sẽ hỏi: có trượt không, giặt máy được không, cỡ bao nhiêu. Bài mới: “Thảm 40×60, đáy cao su không trượt trên gạch ướt, giặt máy được. 85.000đ.” Thêm 15 chữ, đủ ý.
+L: Thêm chuyện lập shop cho dài => chỉ thêm câu trả lời. // Trả lời cả mười câu hỏi => ba câu quan trọng nhất, còn lại để ở trang hỏi đáp.
+B: Đọc lại và gạch thử từng câu. Bỏ câu nào mà khách vẫn mua được thì câu đó thừa.
+S: 1|Viết thêm vài lời khen sản phẩm để bài có độ dài hợp lý hơn
+## 40
+Q: Tuần 1: thứ Ba hỏi đáp “đo cỡ”, thứ Năm hậu trường “loại 2 món”, Chủ nhật bài bán. Chất liệu cần: ảnh thước dây, ảnh món lỗi. Danh sách soát: giá, tên, lời hứa, bằng chứng, lời mời, bản quyền ảnh.
+L: Xếp đủ 12 bài nhưng chưa có ảnh => ghi ngày chụp vào lịch. // Lịch cứng, có chuyện mới không chen vào được => để trống hai ô mỗi tháng.
+B: Cuối tháng giữ ba bài tốt nhất vào thư mục mẫu. Đó là bài mẫu cho AI ở tháng sau.
+S: 1|Đăng bù bốn bài trong cùng một ngày để vẫn đủ kế hoạch tháng

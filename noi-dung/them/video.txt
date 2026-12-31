@@ -1,0 +1,200 @@
+## 1
+Q: Câu hỏi: “Bình có rỉ khi để trong cặp không?” Trả lời: “Không, nếu vặn tới tiếng tách.” Cảnh chứng minh: đổ đầy nước, vặn, dốc ngược trên khăn giấy khô 10 giây. Tổng 18 giây, một góc máy.
+L: Trả lời ba câu trong một video => mỗi video một câu. // Nói nhiều mà không cho xem => bắt buộc có một cảnh chứng minh.
+B: Ghi lại 10 câu khách hỏi gần nhất, đánh dấu câu nào có thể trả lời bằng tay. Đó là lịch quay hai tuần.
+S: 1|“Shop mở cửa tới mấy giờ và cuối tuần có làm việc không?”
+## 2
+Q: Giây 0: bàn tay kéo mạnh quai balo treo 8 ký gạo. Chữ: “8 ký, một quai”. Lời: “Quai này hay đứt nhất.” Tắt tiếng vẫn hiểu: đang thử độ chắc của quai.
+L: Logo shop chạy hai giây đầu => bỏ, đặt logo ở khung cuối. // Mở bằng cảnh đẹp nhưng tĩnh => mở bằng hành động đang diễn ra.
+B: Chụp màn hình khung đầu tiên, gửi cho một người và hỏi “Bạn đoán video nói gì?”.
+S: 1|Vì lời chào ở đầu video bị xem là bất lịch sự với người xem mới
+## 3
+Q: Cảnh 1: cận đáy nồi, 3 giây. Cảnh 2: nam châm hút, 4 giây. Cảnh 3: đặt lên bếp, đèn sáng, 5 giây. Quay theo thứ tự 1, 2 (cùng bàn), rồi 3 (ở bếp). Dự phòng: tay lau nồi, nước sôi. Xong trong 14 phút.
+L: Cảnh dài 15 giây khó cắt => mỗi cảnh dưới 6 giây. // Quên quay khoảng dư => bấm máy trước hai giây, tắt sau hai giây.
+B: In bảng cảnh hoặc mở trên máy khác, quay xong cảnh nào gạch cảnh đó.
+S: 1|Để tạo sự bất ngờ cho người xem khi các cảnh nối vào nhau
+## 4
+Q: Máy dựa vào chồng sách, tay xoay hộp chậm một vòng 5 giây: hình đứng yên. Cảnh từ trên xuống: gác máy giữa hai ghế cao, có thun giữ chặt. Ba kiểu dùng tốt: cố định, từ trên xuống, tay cầm vật.
+L: Đi theo sản phẩm bằng tay duỗi => khép khuỷu tay vào sườn, bước ngắn. // Kê máy cheo leo trên thành chậu nước => ưu tiên chỗ thấp, chắc.
+B: Bật khung lưới, canh mép bàn song song mép hình trước khi bấm quay.
+S: 2|Cầm máy chạy theo sản phẩm thật nhanh để người xem không kịp thấy
+## 5
+Q: Thử ba chỗ: quầy (nghe rõ quạt), phòng kho có vải (rõ nhất), ngoài hiên (xe). Thu lời trong kho, mic cách miệng một gang tay, ghép vào cảnh quay ở quầy. Nghe lại bằng loa điện thoại vẫn rõ từng số.
+L: Đứng xa máy hai mét mà thu trực tiếp => lại gần hoặc dùng tai nghe có mic. // Chỉ nghe bằng tai nghe tốt => khách nghe bằng loa điện thoại, hãy thử bằng loa đó.
+B: Đọc giá và tên món chậm hơn phần còn lại. Đây là chỗ khách hay nghe nhầm nhất.
+S: 2|Bật một bản nhạc thật to để che đi toàn bộ tiếng ồn phía sau
+## 6
+Q: Đọc 100 chữ hết 32 giây, tức khoảng 3,1 chữ mỗi giây. Video 20 giây trừ 10% nghỉ còn 18 giây, tối đa 56 chữ. Bản đầu 71 chữ, bỏ hai câu dẫn, còn 54 chữ, đọc thử 19 giây.
+L: Đo khi đọc thầm => phải đọc thành tiếng như lúc quay. // Viết số bằng chữ số rồi đếm thiếu => 289.000 đọc thành nhiều tiếng, hãy đếm theo cách đọc.
+B: Ghi tốc độ đọc của bạn vào tờ thông tin shop, dán vào mọi yêu cầu viết lời thoại.
+S: 2|Giữ nguyên lời và tăng tốc giọng nói lên cho vừa với hình
+## 7
+Q: Tự động: “ghế này hai trăm tám chính nghìn / trân gấp gọn”. Sửa: “Ghế này 289.000đ / chân gấp gọn”. Từ nổi: 289.000đ, gấp gọn. AI đánh dấu 289.000 để bạn đối chiếu với bảng giá.
+L: Phụ đề nằm sát mép dưới bị nút che => đặt cao hơn, khoảng một phần tư từ dưới lên. // Tin AI sửa đúng tên riêng => tự soát tên và số.
+B: Xem một lần khi tắt tiếng. Câu nào đọc không kịp thì rút chữ, đừng tăng thời gian cả video.
+S: 2|“Giá” / “chỉ” / “289” / “nghìn” / “đã” / “gồm” / “phí” / “gửi”
+## 8
+Q: Từ khóa tìm: “guitar mộc, nhẹ, 90 nhịp, không lời”. Bảng: bản A, thư viện thương mại của nền tảng, được dùng để bán, chỉ trong nền tảng đó. Đăng nơi khác phải chọn bản khác.
+L: Tài khoản cá nhân dùng nhạc hot rồi chuyển sang bán hàng => kiểm tra lại nhạc trong video cũ. // Nhạc to hơn lời => hạ nhạc tới khi nghe rõ từng chữ bằng loa điện thoại.
+B: Giữ danh sách năm bản đã được phép dùng, xoay vòng cho cả tháng.
+S: 2|Có, miễn là ghi đầy đủ tên bài hát và ca sĩ trong phần mô tả
+## 9
+Q: Phút 0–5 ghép cảnh. 5–9 cắt thừa, từ 41 giây còn 24. 9–13 lời đọc. 13–17 phụ đề. 17–19 nhạc nhỏ. 19–20 xem lại. Đạt khi: hiểu được dù tắt tiếng, không có đoạn đứng hình.
+L: Chọn hiệu ứng trước khi cắt => cắt xong mới tính tới hiệu ứng. // Sửa đi sửa lại màu => chỉnh một lần, áp dụng cho mọi cảnh.
+B: Lưu bản dựng này làm khuôn. Video sau thay cảnh, giữ kiểu chữ và nhạc.
+S: 2|Khi cảnh quay bị xấu hoặc mờ, cần che bớt đi cho người xem khỏi chú ý
+## 10
+Q: Giây 0–4: hộp còn băng dán. 4–12: rạch, mở nắp, quay liền. 12–22: lấy bình, ron dự phòng, tờ hướng dẫn. 22–30: “Nhận hàng, bạn dốc thử với nước trước, rỉ là nhắn shop đổi.”
+L: Tay che mất thứ vừa lấy ra => đặt xuống bàn, rút tay về rồi mới nói. // Dùng hộp mới tinh khác hộp gửi khách => lấy đúng một đơn đang chờ gửi, che địa chỉ.
+B: Gửi video này cho khách ngay sau khi báo đã giao cho đơn vị vận chuyển, khách biết trước mình nhận gì.
+S: 2|Không sao, vì có thêm quà thì video trông hấp dẫn hơn
+## 11
+Q: Mở: ly cà phê đã xong, 3 giây. Bước 1: tráng nước nóng. Bước 2: 20 gram bột, gạt phẳng (hay sai: nén quá chặt). Bước 3: 30 ml nước, đợi 30 giây. Người mới làm theo được, chỉ hỏi lại lượng nước.
+L: Quay từ phía đối diện làm người xem bị ngược tay => quay qua vai người làm. // Nói “một ít” => ghi số gram, số giây.
+B: Bước nào người mới hỏi lại thì thêm chữ trên hình ở đúng bước đó, không thêm vào mô tả.
+S: 2|Tua nhanh cả 7 bước để vừa 35 giây, ai cần thì tự dừng hình xem
+## 12
+Q: Cảnh: kéo cửa cuốn, soi quai túi, phát hiện một cái lỏng, để riêng, gói đơn, đưa cho người giao. Lời: “Sáng nay mười hai đơn. Cái này quai lỏng, em để lại. Mười một đơn đi trước, một đơn em gọi xin chị thêm một ngày.”
+L: Quay ngày hoàn hảo => giữ một trục trặc nhỏ, người xem thấy thật. // Lộ địa chỉ trên đơn => úp đơn xuống hoặc che trước khi quay.
+B: Đặt nhắc giờ quay 10 lần trong ngày, mỗi lần 5 giây. Đợi rảnh mới quay thì sẽ không có gì.
+S: 1|Vẫn đăng, vì cảnh chạy rất nhanh nên không ai đọc kịp địa chỉ
+## 13
+Q: Phép thử: nhỏ 10 giọt nước, chờ 30 giây. Loại A thấm, loại B đọng thành giọt. Lời kết: “Cần thấm mồ hôi thì chọn A. Hay đi mưa nhỏ thì chọn B. Phép thử này không nói loại nào bền hơn.”
+L: Đổ mạnh tay hơn cho loại muốn chê => dùng cùng dụng cụ đong. // Thử một lần rồi quay => thử ba lần trước, chỉ quay khi kết quả ổn định.
+B: Ghi điều kiện thử ở phần mô tả để ai cũng làm lại được.
+S: 1|Nên đổ thật nhiều nước hơn nữa thì kết luận mới chắc chắn
+## 14
+Q: “Có bạn hỏi: giặt máy có ra màu không? Có, lần đầu ra nhẹ. Đây là nước giặt lần một, đây là lần ba. Nên giặt riêng hai lần đầu nhé. Còn thắc mắc gì cứ hỏi tiếp.” 17 giây, không hiện tên người hỏi.
+L: Trả lời kiểu mỉa mai để vui => giữ giọng như đang nói với khách trước mặt. // Chờ một tuần mới trả lời => quay trong hai ngày khi còn nhiều người theo dõi.
+B: Trả lời bằng chữ ngay dưới bình luận trước, rồi báo “shop quay cho dễ thấy nhé”.
+S: 1|Xóa bình luận đó đi trước khi có thêm nhiều người nhìn thấy
+## 15
+Q: Thứ tự: ảnh 4 (câu hỏi “Bàn nhỏ để được gì?”), ảnh 2 (cận mặt bàn), 6 (đo cỡ), 1 (đang dùng), 5 (giá). Bỏ ảnh 3 vì trùng ảnh 1. Còn thiếu: ảnh lúc gấp lại.
+L: Mỗi ảnh đứng một giây => không kịp đọc, để 2 tới 3 giây. // Chữ dài như bài viết => dưới 7 chữ mỗi ảnh, phần còn lại để lời đọc.
+B: Chọn ảnh cùng hướng sáng. Ảnh vàng ảnh xanh xen nhau làm video trông chắp vá.
+S: 1|Vẫn đăng, vì chuyển động lạ mắt sẽ giữ người xem ở lại lâu hơn
+## 16
+Q: “Hiên nhà Việt Nam lúc sáng sớm, mưa nhỏ, giọt nước rơi từ mái tôn, máy đứng yên, sáng xám dịu, dọc 9:16, 4 giây, không người, không chữ.” Sau đó cắt sang cảnh thật: tay cầm áo mưa giũ nước.
+L: Cảnh AI dài hơn cảnh thật => tối đa một phần tư video. // Cảnh nền kiểu nước ngoài => tả rõ vật quen ở Việt Nam.
+B: Soát cảnh AI ở từng giây: vật tự biến mất, chữ lạ, tay thừa ngón. Thấy lỗi thì cắt ngắn hoặc bỏ.
+S: 1|Vì hiện nay chưa có công cụ AI nào tạo được video có sản phẩm
+## 17
+Q: “Cảnh hiên mưa: AI tạo, giống thật, cần nhãn. Giọng đọc: AI, quy định dán ngày 9 có nhắc, cần nhãn. Cảnh sản phẩm: quay thật. Ghi chú: ‘Cảnh mở do AI tạo, sản phẩm quay thật.’”
+L: Ghi chú ở cuối phần mô tả bị ẩn => đặt ở dòng đầu hoặc trên hình. // Dựa vào quy định nghe kể => mở trang quy định, ghi ngày xem.
+B: Tạo bảng theo dõi: video nào có AI, phần nào, đã gắn nhãn chưa. Khi quy định đổi, bạn sửa rất nhanh.
+S: 1|Không, vì các quy định hiện nay chỉ áp dụng cho phần hình ảnh
+## 18
+Q: Dạng chọn: từ trên xuống, tay soạn đơn trên khăn ca rô xanh, giọng thật. Câu mở: “Đơn này khách dặn không gói nơ.” Sau năm video, người xem nhận ra khăn ca rô trước khi nghe tên shop.
+L: Gương, ấm nước bóng phản chiếu mặt => soi hình trước khi quay. // Móng tay, mặt bàn bẩn => lau sạch, vì đó là thứ người xem nhìn suốt video.
+B: Giữ đúng một dấu hiệu nhận diện ít nhất một tháng rồi mới tính chuyện đổi.
+S: 1|Dùng ảnh của một người lạ trông dễ mến để làm gương mặt cho shop
+## 19
+Q: Tập 1: “Ngày đầu mang giày mới, đau ở đâu?” Tập 3: “Đi mưa một lần.” Tập 6: “Đế mòn bao nhiêu sau 7 ngày?” Câu mở cố định: “Đôi giày này, ngày thứ…” Tập 6 cần ảnh đế ngày 1 để so.
+L: Hứa 30 tập rồi bỏ giữa chừng => bắt đầu với 5 tới 6 tập. // Tập sau chỉ hiểu khi xem tập trước => nhắc lại bối cảnh trong ba giây.
+B: Ghi dữ liệu mỗi ngày ngay từ ngày 1. Quên chụp thì không quay lại được.
+S: 1|Quay trước với kết quả dự đoán, sau này sai thì đính chính
+## 20
+Q: “Giặt giày vải không ố vàng: 3 bước”. Mô tả: “Dùng bàn chải mềm, giấy trắng bọc khi phơi. Áp dụng cho vải canvas, không dùng cho da lộn.” Cụm phỏng đoán: “giặt giày vải bị ố”.
+L: Tiêu đề chỉ có tên món => thêm việc khách muốn làm. // 20 thẻ => ba tới năm thẻ đúng nội dung.
+B: Gõ cụm chính vào ô tìm kiếm. Gợi ý hiện ra gần giống là bạn đang dùng đúng lời của khách.
+S: 1|Giúp video lên xu hướng và từ đó tăng số đơn hàng mỗi ngày
+## 21
+Q: Quay dọc, túi nằm trong ô vuông giữa hình, chữ ở nửa trên. Bản dọc: đăng nguyên. Bản vuông: cắt hai đầu, vẫn đủ túi và chữ. Mục “thời lượng tối đa của kênh B” để trống vì chưa tra.
+L: Tải video từ kênh này về đăng kênh khác còn nguyên dấu => xuất từ bản dựng gốc. // Chữ ở sát đáy => để chừa một phần năm phía dưới.
+B: Khi quay, dán hai miếng băng mờ lên màn hình đánh dấu ô vuông ở giữa.
+S: 1|Vì phần lớn nền tảng hiện nay cấm đăng video có chữ trên hình
+## 22
+Q: Cảnh: nước dùng chan vào tô (3 giây, sáng từ sau), gắp bún kéo cao, bẻ đôi chả nghe giòn, ớt rơi. Giá hiện ở giây 14. Quay trong lúc làm tô thật cho khách, không làm lại.
+L: Hơi nước làm mờ ống kính => đặt máy lệch sang bên, lau giữa các cảnh. // Bật nhạc che hết tiếng món ăn => để tiếng thật lớn, nhạc rất nhỏ.
+B: Tắt quạt và máy hút mùi 30 giây khi quay cận để bắt được tiếng thật, rồi bật lại ngay.
+S: 2|Không cần âm thanh nào cả, vì người xem thường tắt tiếng khi lướt
+## 23
+Q: “Vào cửa là phòng khách 3,2 × 4 mét. Cửa sổ hướng tây, chiều nắng gắt, em nói trước. Bếp nhỏ, tủ lạnh trên 60 cm là không lọt. Phòng ngủ yên, em đứng im 5 giây cho mình nghe.”
+L: Lướt nhanh chỗ xấu => dừng lại và nói thẳng. // Quay buổi tối bật hết đèn => quay ban ngày để thấy sáng thật.
+B: Đo và ghi số ngay trên hình ở từng phòng. Người xem tự biết đồ của mình có vừa không.
+S: 1|Nên dùng, vì phòng trông rộng thì sẽ có nhiều người hẹn tới xem
+## 24
+Q: “Lúc đầu chị ngại gì?” “Ngại nặng, mà nặng thật.” “Vậy sao chị vẫn dùng?” “Vì đáy dày, kho cá không cháy.” Bản 25 giây giữ cả hai vế. Cuối video: “Chị H. được shop tặng nắp thủy tinh.”
+L: Gật đầu nói “đúng rồi” chen vào lời khách => im lặng, chỉ gật. // Đưa câu trả lời viết sẵn => chỉ gửi trước chủ đề.
+B: Gửi khách bản cắt trước ngày đăng một hôm, hỏi rõ “đoạn này có đúng ý chị không?”.
+S: 2|Được, miễn là khách không xem lại hoặc không phàn nàn gì sau đó
+## 25
+Q: Giây 0: 100%, giây 3: 71%, giây 6: 38%, giây 20: 25%. Rơi mạnh nhất từ giây 3 tới 6, đúng câu “Shop mình thành lập từ…”. Bản mới bỏ câu đó, giây 6 còn 58%.
+L: Sửa phần cuối trong khi người xem rời ở đầu => sửa từ chỗ rơi sớm nhất. // So hai video khác chủ đề => so bản cũ và bản sửa của cùng một ý.
+B: Ghi điều đã học thành một câu, ví dụ “không giới thiệu shop trước giây 10”, dán vào mẫu kịch bản.
+S: 1|Lời mời mua hàng và thông tin liên hệ ở những giây cuối video
+## 26
+Q: Máy đặt chéo bàn gói. Tay gấp áo, miệng nói ba ý: “Vải này nhăn. Nên em cuộn chứ không gấp. Về nhà treo trong phòng tắm lúc xả nước nóng là phẳng.” 31 giây, quay lần thứ hai là được.
+L: Tay làm một việc, miệng nói chuyện khác => chọn việc tay minh họa cho lời. // Nhìn xuống giấy liên tục => viết ba từ khóa thật to dán cạnh ống kính.
+B: Để sẵn góc máy này cố định cả ngày. Có câu hỏi hay là bấm quay luôn.
+S: 1|Dừng lại, xóa đi và quay từ đầu cho tới khi không còn vấp chữ nào
+## 27
+Q: “Sợ mua nệm về nằm đau lưng? Em nằm thử thế này: nằm ngửa, luồn tay dưới thắt lưng. Lọt vừa bàn tay là ổn, lọt cả nắm tay là nệm cứng quá với bạn. Đang đau lưng điều trị thì hỏi bác sĩ trước nhé.”
+L: Dọa hậu quả để khách sợ => chỉ nêu điều cần kiểm tra. // Nói cách kiểm tra mà không làm mẫu => làm luôn trên hình.
+B: Đếm số tin hỏi về nỗi lo này trước và sau khi đăng. Giảm thì ghim video lên đầu trang.
+S: 2|Không có lợi gì, vì nói như vậy chỉ khiến mình mất thêm khách mua
+## 28
+Q: “Người nhận hay uống nóng hay lạnh? Để bàn hay mang đi? Bàn tay to hay nhỏ? Ba câu này bạn trả lời được mà không cần hỏi họ. Không hợp thì đổi trong 15 ngày, giữ nguyên hộp.”
+L: “Quà cho nữ thì chọn màu hồng” => hỏi về thói quen dùng, không đoán theo giới. // Quên nói cách gói => cho xem hộp quà thật trong 3 giây.
+B: Đăng trước dịp lễ khoảng hai tuần và nói rõ ngày cuối đặt để kịp giao.
+S: 1|Toàn bộ quy trình sản xuất để người mua thấy món quà có giá trị
+## 29
+Q: 0:00 bạn sẽ biết chọn, dùng, giặt. 0:15 chọn cỡ (video 2). 0:50 mang lần đầu (video 5). 1:30 giặt (video 1). 2:20 khi nào thay (video 7). Bỏ video 4 vì trùng video 5. Quay thêm ba câu nối.
+L: Ghép nguyên cả câu chào của từng video => cắt hết phần mở và kết lẻ. // Âm lượng mỗi đoạn một kiểu => chỉnh về cùng mức trước khi xuất.
+B: Dùng bản dài làm câu trả lời gửi khách mới, kèm đúng mốc họ cần xem.
+S: 1|Giữ cả hai để video đủ dài và trông có nhiều nội dung hơn
+## 30
+Q: “5 ngày bàn làm việc gọn: mỗi ngày bỏ 3 món. Chụp trước và sau, che giấy tờ riêng. Không cần mua gì. Shop bốc ngẫu nhiên 2 bạn tặng khay gỗ, công bố 20 giờ Chủ nhật, quay lại lúc bốc.”
+L: Luật dài cả trang => ba dòng, ai cũng nhắc lại được. // Đăng lại bài của khách mà chưa hỏi => nhắn xin phép từng người.
+B: Tự làm đủ năm ngày trước và đăng cùng mọi người. Shop không làm thì ít ai làm theo.
+S: 1|Không có rủi ro gì, vì đây là cách công bằng và phổ biến nhất
+## 31
+Q: “Phải sửa: chữ ghi 259.000, lời nói 289.000. Nên sửa: ‘chất liệu’ gõ thành ‘chất lượng’. Tự nhìn: giây 9 thấy biển số xe.” Sửa ba chỗ mất 4 phút.
+L: Soát ngay sau khi dựng nên mắt đã quen => nghỉ 10 phút hoặc nhờ người khác. // Chỉ soát hình => soát cả mô tả, tiêu đề, bình luận ghim.
+B: Dán danh sách ba lần xem ở chỗ dựng video: tắt tiếng, nhắm mắt nghe, soát số.
+S: 1|Khách luôn tin lời nói hơn, nên chữ sai một chút cũng không sao
+## 32
+Q: Nhóm bàn gói: video 1, 3, 5 (35 phút). Nhóm cửa sổ: 2, 4 (30 phút). Nghỉ 10 phút. Cảnh chung: tay mở hộp, kệ hàng, ký giấy giao. Trễ thì bỏ video 4. Tối trước: sạc hai máy, dọn 10 GB.
+L: Quay 5 video cùng một áo rồi đăng liền => mang hai áo đổi, hoặc quay tay không lộ người. // Hết pin giữa buổi => cắm sạc khi đổi góc máy.
+B: Cuối buổi đổi tên từng cảnh hoặc đọc to số video đầu mỗi cảnh. Lúc dựng tìm rất nhanh.
+S: 1|Quay thật nhanh tất cả cho kịp giờ, chỗ nào chưa đẹp thì dựng bù
+## 33
+Q: “289.000đ” viết thành “hai trăm tám mươi chín nghìn đồng”. “SP-12” thành “mẫu mười hai”. “size M” thành “sai em”. Nghỉ ngắn sau “gấp gọn”. Nghe lại hết 20 giây, sửa một chỗ đọc sai dấu.
+L: Giọng đọc quá nhanh, đều đều => chia câu ngắn, thêm chỗ nghỉ. // Dùng giọng AI cho lời kể trải nghiệm cá nhân => lời kể của bạn thì nên dùng giọng thật.
+B: Lưu bảng “cách viết để đọc đúng” cho tên món của shop, dùng lại mọi lần.
+S: 1|Được, miễn là giọng chỉ hơi giống chứ không giống hoàn toàn
+## 34
+Q: Bóp mép cốc silicone rồi thả, bật lại: độ mềm. Lật đáy: thấy chân chống trượt. Đặt cạnh lon nước: cỡ. Gõ nhẹ: âm thanh. Bốn chuyển động, 12 giây, không cần lời.
+L: Xoay sản phẩm liên tục cho đẹp => mỗi chuyển động phải trả lời một câu hỏi. // Tay run khi làm chậm => tựa cổ tay lên mép bàn.
+B: Hỏi: “Bỏ chuyển động này đi, khách mất thông tin gì?”. Không mất gì thì bỏ.
+S: 1|Không mất gì cả, vì xoay nhanh trông năng động và hiện đại hơn
+## 35
+Q: “Giặt giày”: 900 xem, 14 tin, 6 đơn, 40 phút làm, tức 6,7 đơn mỗi 1.000 xem. “Nhảy vui”: 20.000 xem, 3 tin, 1 đơn, 90 phút. Làm tiếp hai video hướng dẫn, dừng kiểu nhảy.
+L: Tính đơn trong ngày đăng => theo dõi ít nhất 14 ngày. // Quên giờ làm => ghi phút quay và dựng cho từng video.
+B: Đặt từ khóa riêng cho video, ví dụ nhắn GIẶT. Bạn biết ngay tin đến từ đâu.
+S: 1|Chắc chắn nên, vì triệu lượt xem nghĩa là shop đang được yêu thích
+## 36
+Q: Một đèn: đèn bàn trắng hắt vào tường bên trái, giấy trắng bên phải. Bóng mềm, áo trắng ra trắng. Khi bật thêm đèn trần vàng, nửa phải ngả vàng ngay, nên tắt.
+L: Đèn chiếu thẳng tạo đốm chói => quay đèn vào tường hoặc trần trắng. // Hình nhấp nháy sọc => đổi đèn khác hoặc chỉnh tốc độ quay trong máy.
+B: Chụp một tờ giấy trắng trước khi quay. Giấy ra trắng thì màu hàng mới đáng tin.
+S: 1|Bật hết tất cả các đèn lên để hình sáng rõ nhất có thể
+## 37
+Q: Nội dung: chọn cỡ nón. Bình luận: “Đầu bạn bao nhiêu cm? Ghi xuống, mình chỉ cỡ.” Lưu lại: “Lưu để lúc mua khỏi đo lại.” Khung cuối: thước dây quanh đầu, giữ 2,5 giây.
+L: Lời mời nói quá nhanh khi hình đã tắt => giữ khung cuối ít nhất hai giây. // Video nào cũng “mua ngay” => đổi theo điều người xem vừa học.
+B: Trả lời hết bình luận trong ngày đầu. Mời người ta nói rồi im lặng thì lần sau họ không nói nữa.
+S: 2|“Đừng quên theo dõi, thích, chia sẻ và bình luận ủng hộ shop nhé”
+## 38
+Q: Video cũ: “Nồi này dùng bếp từ được không?” 11 đơn. Bản mới: người hỏi là mẹ chồng, thử bằng nam châm tủ lạnh, thêm thông tin đáy dưới 12 cm có thể không nhận. Đăng sau 5 tuần.
+L: Chỉ đổi nhạc và tiêu đề => phải có thông tin hoặc ví dụ mới. // Cho rằng đã biết chắc vì sao video cũ tốt => mỗi bản mới chỉ đổi một phần để học.
+B: Đọc bình luận của video cũ. Câu hỏi còn bỏ ngỏ ở đó chính là góc cho bản mới.
+S: 2|Tài khoản sẽ bị khóa ngay, vì nền tảng cấm đăng lại nội dung cũ
+## 39
+Q: A cầm máy, soát tiếng. B trình bày, giữ đồ. A quyết định cảnh đạt. Tín hiệu: “Máy chạy”, đếm thầm hai giây, bắt đầu. Sau mỗi cảnh A hỏi: “Giá đúng chưa?” Xong 6 cảnh trong 40 phút.
+L: Cả hai cùng chỉ đạo => chỉ một người chốt trong buổi quay. // Để cuối buổi mới xem lại => xem ngay sau mỗi cảnh.
+B: Sau buổi quay, mỗi người nói một điều nên giữ và một điều nên đổi. Hai phút là đủ.
+S: 1|Dừng lại và bàn cho tới khi cả hai cùng đồng ý mới quay tiếp
+## 40
+Q: Câu hỏi: “Có rỉ không?” Thông điệp: vặn tới tiếng tách. 6 cảnh, quay 25 phút, dựng 20 phút, soát 5 phút. Sau 3 ngày: 640 xem, 9 tin, 2 đơn. Mẫu một trang được lưu tên “Video thử thật”.
+L: Mua đèn, mic, chân máy trước khi quay video đầu => làm năm video bằng thứ đang có. // Xem số liệu mỗi giờ => hẹn đúng ngày thứ ba.
+B: Làm lại đúng quy trình này với câu hỏi thứ hai trong tuần. Lần thứ hai thường nhanh hơn hẳn.
+S: 1|Chưa nên, hãy chờ tới khi quay được một video thật hoàn hảo

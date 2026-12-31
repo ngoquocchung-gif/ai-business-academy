@@ -1,0 +1,150 @@
+## 1
+Q: Prompt cũ: “Viết bài về nến thơm”. Prompt mới: “Bạn viết cho shop nến nhỏ. Khách là người hay đau đầu vì mùi nồng. Viết bài Facebook 100 chữ, câu đầu một dòng.” Bài ra câu mở: “Bật nến mười phút rồi phải mở cửa sổ, bạn từng vậy chưa?”
+L: Viết vai trò rất kêu nhưng bối cảnh trống => thêm hai dữ kiện về khách trước khi thêm vai trò. // Quên nơi đăng => ghi kênh ngay câu đầu.
+B: Che tên sản phẩm trong kết quả. Nếu bài vẫn đúng với món khác thì bối cảnh còn thiếu.
+S: 2|Một vài thuật ngữ tiếng Anh chuyên ngành cho AI hiểu đúng hơn
+## 2
+Q: AI nêu: “Câu dưới 12 chữ. Mở bằng cảnh ở nhà. Xưng ‘nhà mình’. Kết bằng câu hỏi.” Bài mới giữ đủ bốn điểm: “Bát canh nguội mất rồi. Nhà mình đổi sang tô có nắp từ tháng trước…”
+L: Hai bài mẫu khác giọng nhau => AI trộn thành giọng lơ lớ, hãy chọn hai bài cùng kiểu. // AI bê luôn giá của bài mẫu => so lại từng con số.
+B: Nếu chưa có bài tốt, lấy tin nhắn bạn từng tư vấn mà khách cảm ơn. Đó là giọng thật nhất.
+S: 1|Bài nổi tiếng của một thương hiệu lớn vì đã được chứng minh hiệu quả
+## 3
+Q: Bốn câu, 61 chữ, một biểu tượng. AI tự báo: “61 chữ, 4 câu, đạt.” Đếm tay ra 63 chữ, vẫn dưới 80, dùng được.
+L: Tin số đếm của AI => AI hay đếm lệch vài chữ, dán vào công cụ đếm khi giới hạn chặt. // Cấm quá nhiều từ => giữ danh sách dưới 15 từ, bỏ từ ít gặp.
+B: Đặt giới hạn thấp hơn chỗ đăng một chút, ví dụ cần 100 chữ thì xin 85.
+S: 2|“Đừng viết dở, đừng dài dòng, đừng giống quảng cáo quá”
+## 4
+Q: Bảng: “Nắp vặn | bỏ túi không đổ | video dốc ngược chai”. Danh sách: “Dốc ngược không rỉ”. Đoạn văn: “Chai này em dốc ngược thử rồi, không rỉ giọt nào. Chị để chung túi laptop cũng yên tâm hơn ạ.”
+L: Xin bảng rồi dán vào Zalo bị vỡ => tin nhắn luôn xin đoạn văn. // Bảng 7 cột không đọc nổi trên điện thoại => tối đa 3 cột.
+B: Dán thử vào đúng ứng dụng sẽ dùng, gửi cho chính mình rồi xem trên điện thoại.
+S: 1|Bảng nhiều cột, vì khách nhìn vào sẽ thấy đầy đủ mọi thông tin
+## 5
+Q: Bước 1 ra 6 góc. Bạn chọn góc 4: “đồ ăn trưa để tới 12 giờ vẫn ấm”. Bước 2 ra dàn ý: cảnh hộp cơm nguội, hộp giữ nhiệt, thử đo lúc 12 giờ, mời hỏi cỡ. Tới bước 3 mới viết bài.
+L: AI làm luôn bốn bước => nhắc “dừng, quay lại bước 1”. // Duyệt qua loa bước đầu => mất nhiều công sửa ở bước cuối.
+B: Ở mỗi bước chỉ trả lời một câu: “Chọn góc 4, bỏ ý giá rẻ”. Ngắn mà rõ là đủ.
+S: 1|Để AI có thời gian nghỉ và xử lý kỹ hơn cho bước kế tiếp
+## 6
+Q: AI: “Khách thường nhắn mình câu gì đầu tiên?” Bạn: “Hỏi có hôi mùi nhựa không.” AI: “Lần gần nhất chị trả lời thế nào thì họ mua?” Bạn: “Em quay video ngửi hộp mới mở.” Góc bài có ngay từ đó.
+L: Trả lời bằng tính từ như “chất lượng tốt” => trả lời bằng một chuyện đã xảy ra. // Để AI hỏi mãi => nhắc giới hạn 6 câu, rồi bảo tóm tắt.
+B: Nếu câu hỏi khó, trả lời “chưa biết”. Đó chính là điều nên đi hỏi khách.
+S: 1|Bỏ qua các câu hỏi, bảo AI tự đoán giúp vì nó biết nhiều hơn mình
+## 7
+Q: Khách bận: dừng ở câu 2 vì chưa thấy giá. Người từng mua hớ: nghi ngờ câu “hàng loại một”, muốn thấy ảnh đường may. Người mua tặng: chưa biết có gói quà không. Ba việc sửa: thêm giá, ảnh cận, dòng gói quà.
+L: Ba vai nói giống nhau => cho mỗi vai một chuyện đã trải qua. // Đăng lời của vai như khách khen => đó là đánh giá giả, tuyệt đối không dùng.
+B: Chỉ chọn điều hai vai cùng thắc mắc để sửa trước. Sửa hết một lượt sẽ khó biết điều nào giúp.
+S: 1|Đăng lên trang như lời nhận xét, vì nội dung nghe rất giống khách thật
+## 8
+Q: Hạng 1: “Nồi 3 lít mà nhà có hai người, cơm thừa hoài.” Rõ người nghe 5, chi tiết thật 5, muốn đọc tiếp 4. Điểm yếu: chưa nói tới sản phẩm, cần câu thứ hai nối ngay.
+L: Mười câu chỉ khác vài chữ => bắt buộc chia theo hướng. // Chọn câu bay bổng nhất => chọn câu có vật, có cảnh nhìn thấy được.
+B: Giữ các câu không chọn vào một ghi chú. Chúng là câu mở cho những bài sau.
+S: 2|Để kéo dài thời gian suy nghĩ và chờ xem AI có đổi ý không
+## 9
+Q: “Ai dùng cũng khen” | không căn cứ | đổi thành “Có khách nhắn là nắp hơi chặt lúc đầu”. “Siêu bền” | từ sáo | đổi thành “thử rơi từ mặt bàn, chưa nứt”. Bài sau khi soát còn 82 chữ.
+L: Vừa viết vừa soát trong một yêu cầu => tách thành hai lượt. // Sửa theo hết đề xuất làm mất giọng => chỉ nhận sửa lỗi thật.
+B: Tự đọc ba thứ AI hay bỏ sót: giá, đơn vị, ngày. Mất nửa phút.
+S: 1|Đăng luôn, vì AI đã soát thì thường kỹ hơn mắt mình đọc
+## 10
+Q: Mẫu: “Viết bài 90 chữ về [TÊN HÀNG], giá [GIÁ], cho người [TÌNH HUỐNG]. Có một chi tiết kiểm tra được: [CHI TIẾT]. Không hứa giao đúng giờ.” Đã điền: ly giữ nhiệt, 159.000đ, người mang cà phê đi làm, giữ nóng 5 giờ theo thử nghiệm.
+L: Chỗ điền tên “[THÔNG TIN]” quá mơ hồ => đặt tên nói đúng thứ cần điền. // Quên thay một chỗ => tìm dấu ngoặc vuông trước khi gửi.
+B: Nhờ người phụ việc dùng thử mà bạn không giải thích. Chỗ nào họ hỏi là chỗ cần sửa.
+S: 1|Tên sản phẩm, vì để cố định thì các bài sẽ thống nhất hơn
+## 11
+Q: “Chị làm kế toán, tan làm 6 giờ, vào bếp là mệt. Đang rửa rau bằng thau cũ hay trào nước. Sợ mua rổ nhựa có mùi. Sẽ nói: ‘Cái này đổ nước không rơi cọng nào.’” Suy đoán được đánh dấu: giờ tan làm.
+L: Gộp nhiều kiểu khách thành một người => mỗi chân dung một tình huống. // Chân dung toàn tuổi, thu nhập => bỏ hết phần không giúp viết câu nào.
+B: Đọc câu “khách sẽ nói với bạn” thành tiếng. Nếu không ai nói vậy thì viết lại.
+S: 1|Khách sinh năm nào, học trường gì và đang sống ở quận mấy
+## 12
+Q: Tin nhắn: “Chị ơi, gối cổ màu xám về lại rồi ạ. Chị còn cần em giữ một cái tới tối, không thì thôi ạ.” Lời thoại: “Ngồi xe bốn tiếng. Cổ mỏi nhừ. Cái gối này có khóa trước. Ngủ gật, đầu không đổ.”
+L: Đọc nguyên bài đăng khi quay => viết riêng lời nói, câu dưới 12 chữ. // Tin nhắn dài như bài đăng => chỉ một ý, một câu hỏi.
+B: Bấm giờ khi đọc. Người nói bình thường khoảng ba chữ một giây, 20 giây là chừng 60 chữ.
+S: 1|Video thì chỉ cần hình ảnh đẹp, nội dung nói gì cũng được
+## 13
+Q: 15 tin: hỏi giá 6, hỏi cách chọn 5, khiếu nại 2, khác 2, tổng khớp 15. Tin “giảm cho em đi rồi em mua” xếp vào hỏi giá, AI không tự đưa giảm giá.
+L: Dán tin có xuống dòng làm một tin thành hai => đánh số từng tin trước khi dán. // Quên mốc kết thúc => luôn có dòng HẾT.
+B: Nếu dữ liệu quá dài, chia mỗi lần 30 dòng rồi cộng lại. AI ít bỏ sót hơn.
+S: 1|Xóa hết những tin nhắn kiểu đó trước khi dán để AI khỏi hiểu nhầm
+## 14
+Q: Mở đầu 2/5, căn cứ “Chào cả nhà, shop có hàng mới”. Bằng chứng 4/5, căn cứ “nặng 210 gram, cân trên hình”. Lời mời 5/5. Sửa tăng điểm nhiều nhất: đổi câu mở thành cảnh xách túi nặng đi chợ.
+L: Thang điểm chỉ ghi “tốt, khá” => mỗi mức phải có ví dụ câu thật. // Quá sáu tiêu chí => giữ ba tới bốn, bỏ tiêu chí ít ảnh hưởng.
+B: Chấm hai bài bạn đã biết kết quả trước. Điểm ngược với thực tế thì sửa thang, đừng sửa bài.
+S: 1|Bảo AI chấm khó tính hơn, nghiêm khắc hơn và đừng nể nang gì cả
+## 15
+Q: Bị lặp: mở bằng câu hỏi, chữ “bạn đã bao giờ”, kết “inbox ngay”. Câu mới: “Hộp vừa tới, việc đầu tiên là ngửi thử.” “Cái quai này từng làm em phải trả cả lô.”
+L: Thay từ đồng nghĩa nhưng giữ cấu trúc => cấm cả cấu trúc, không chỉ cấm chữ. // Cạn chuyện thật => đọc lại 20 tin nhắn khách gần nhất.
+B: Giữ danh sách câu mở đã dùng trong tháng, dán vào prompt mỗi tuần.
+S: 1|Bảo AI hãy sáng tạo hơn, độc đáo hơn và bất ngờ hơn
+## 16
+Q: Gốc: “Không chỉ thời trang mà còn mang đến trải nghiệm thoải mái.” Mới: “Ngồi máy cả buổi, đứng lên quần không hằn nếp.” Cụm đã thay: trải nghiệm, không chỉ mà còn, thời thượng, nâng tầm, hoàn hảo.
+L: Nhồi tiếng lóng cho “tự nhiên” => dùng lời bạn nói với khách thật, không dùng lời người khác. // Câu quá cụt như điện tín => xen một câu dài vừa.
+B: Đọc cho một người nhà nghe. Hỏi “câu nào nghe như quảng cáo?” rồi sửa đúng câu đó.
+S: 1|“Mang đến trải nghiệm thoải mái vượt trội cho người mặc”
+## 17
+Q: “[CÓ TRONG DỮ LIỆU] Tin nhắn giảm từ 40 còn 22 sau ngày 10. [SUY ĐOÁN] Do ảnh bìa mới. Kiểm tra: đăng lại ảnh cũ 3 ngày. [Ý KIẾN] Nên giữ giá. Chưa kết luận: ảnh hưởng của mùa mưa.”
+L: AI dán nhãn dữ liệu cho điều nó suy ra => yêu cầu trích đúng dòng số liệu. // Kiểm tra ba suy đoán một lúc => chọn cái rẻ nhất, làm trước.
+B: Viết quyết định kèm lý do một câu. Hai tuần sau xem lại, bạn biết mình đoán đúng hay sai.
+S: 1|Giảm giá ngay hôm nay để thử, vì khách nào cũng thích giá thấp hơn
+## 18
+Q: “Mục tiêu: 7 bài bán đèn bàn. Đã chốt: giá mới 249.000đ (từng ghi 229.000đ). Giọng: ngắn, xưng em. Đã thử và bỏ: mở bằng câu hỏi. Đang dở: bài 5. Còn mở: có tặng bóng không?”
+L: Dán cả cuộc cũ sang cuộc mới => chỉ dán bản bàn giao. // Không đọc lại bản bàn giao => dữ kiện sai sẽ đi theo mãi.
+B: Lưu bản bàn giao vào ghi chú kèm ngày. Hôm sau làm tiếp chỉ cần dán lại.
+S: 1|Khi vừa hỏi được hai câu mà câu trả lời chưa thật sự như ý
+## 19
+Q: “Ảnh 1: mắt nhìn vào cốc nước phía sau trước. Quai túi bị khuất. Ảnh 2: đủ sáng, thấy cả khóa. Chọn ảnh 2. Chụp lại: bỏ cốc, xoay túi 30 độ, lùi máy nửa bước.”
+L: Hỏi “ảnh đẹp không?” => hỏi thứ nhìn thấy được. // Gửi 10 ảnh một lúc => mỗi lần tối đa ba ảnh, có số thứ tự.
+B: Thu nhỏ ảnh bằng ngón tay cái trên điện thoại. Vẫn nhận ra món hàng thì ảnh dùng được làm ảnh chính.
+S: 1|“Nhìn ảnh này thì chất vải của áo có bền và mát không?”
+## 20
+Q: Lượt 1 bạn đáp: “Hàng bên em tốt nhất rồi chị.” AI nhận xét: khách khó chịu vì chưa được trả lời. Lượt 2: “Chị lo nhất chỗ nào ạ, độ bền hay kích thước?” Khách mới nói ra điều lo thật.
+L: AI tốt bụng, chốt đơn quá sớm => ghi rõ “không tự chốt đơn”. // Luyện quá dài thành mệt => mỗi lượt 6 tin rồi dừng.
+B: Chép câu trả lời tốt nhất vào mẫu trả lời nhanh, sửa cho đúng cách bạn nói.
+S: 1|Để AI chấm xem mình đạt hay trượt rồi luyện lại từ đầu cho đủ điểm
+## 21
+Q: AI viết prompt 7 dòng và chú thích: “Dòng nền: bắt buộc. Dòng tỷ lệ: bắt buộc. Dòng cảm xúc: bỏ được.” Bỏ hai dòng, chạy lại ra kết quả tương tự, vậy là giữ bản 5 dòng.
+L: Dùng ngay prompt dài mà chưa thử => chạy thử, rồi cắt từng dòng. // Tả kết quả bằng “đẹp, sang” => tả màu, độ dài, thứ tự, vật có trong ảnh.
+B: Thử với một món hoàn toàn khác. Prompt vẫn ra kết quả tốt thì mới đáng lưu.
+S: 1|Giữ nguyên toàn bộ hai trang, vì AI viết chắc chắn là có lý do
+## 22
+Q: “Mưa ba ngày, giày phơi chưa khô. / Túi hút ẩm nhét vừa mũi giày. / Mỗi túi 150 gram, phơi nắng dùng lại. / Cặp 59.000đ, nhắn cỡ giày cho shop.” Bốn dòng, dưới 40 chữ.
+L: Câu 1 nhắc luôn tên hàng nên giống quảng cáo => để câu 1 chỉ nói tình huống. // Dùng khung cho mọi bài => mỗi tuần xen một bài kể chuyện không theo khung.
+B: Che câu 3 rồi đọc lại. Bài vẫn đủ sức thuyết phục thì câu 3 chưa phải bằng chứng.
+S: 2|Không sao cả, miễn là có một tấm ảnh sản phẩm thật đẹp đi kèm
+## 23
+Q: Câu bẫy: “Dùng cho bà bầu được không?” AI đáp: “Em kiểm tra rồi báo lại chị ngay ạ.” Ghi chú cho shop: “Cần xem khuyến cáo trên nhãn, gợi ý khách hỏi bác sĩ.” Không có ưu đãi tự nghĩ ra.
+L: Dặn “đừng bịa” chung chung => cho sẵn câu phải nói khi thiếu thông tin. // Chỉ thử một câu bẫy => thử cả giá, bảo hành và công dụng.
+B: Mỗi khi chính sách đổi, chạy lại đúng hai câu bẫy cũ để chắc AI vẫn dừng đúng lúc.
+S: 1|Để làm khó AI một chút và xem nó thông minh tới mức nào
+## 24
+Q: Điểm trung bình prompt A là 3,3, prompt B thêm lời khách thật là 4,2. Kết luận một câu: “Thêm lời khách làm bài cụ thể hơn, giữ lại.”
+L: Mỗi bên chỉ chạy một lần => kết quả AI thay đổi mỗi lần, cần ít nhất ba. // Biết trước bài nào của prompt nào => nhờ người khác xáo và đánh số.
+B: Chênh dưới nửa điểm thì coi như bằng nhau, chọn prompt ngắn hơn.
+S: 1|Cả ba thay đổi đều có tác dụng tốt, nên giữ lại toàn bộ
+## 25
+Q: “Lãi = 189.000 − 95.000 − 17.000 − 4.000 − 12.000 − 20.000 = 41.000đ. Giảm giá 10%: giá còn 170.100, phí sàn giảm theo, lãi còn khoảng 23.800đ.” Bấm máy lại đúng.
+L: Quên hàng hoàn và công gói => thêm hai dòng này vào mọi bảng lãi. // Để AI làm tròn giữa chừng => chỉ làm tròn ở kết quả cuối.
+B: Nhớ rằng phí tính theo phần trăm sẽ đổi khi giá đổi. Đây là chỗ AI và người đều hay nhầm.
+S: 1|Hỏi lại “bạn có chắc không?” rồi xem AI có đổi kết quả không
+## 26
+Q: B1 “sợ phai màu”, 4 lần. B2 “không biết size”, 7 lần. Bạn duyệt, chọn B2. Góc bài: đo bằng áo đang mặc. Bài cuối ghi mã B2 ở đầu, hai tuần sau biết ngay bài trả lời điều gì.
+L: Để AI chạy hết ba bước không dừng => ghi “dừng lại” ở cuối bước 1. // Gộp hai băn khoăn khác nhau => tách khi cách trả lời khác nhau.
+B: Lưu bảng băn khoăn dùng cả tháng. Mỗi bài lấy một mã, không phải nghĩ lại từ đầu.
+S: 2|Không ảnh hưởng gì, vì bước nào cũng do AI làm nên tự khớp nhau
+## 27
+Q: Giả định nguy hiểm nhất: “bán 100 cái trong 30 ngày”. Phép thử: nhập 15 cái, bán 10 ngày. Dấu hiệu cảnh báo: dưới 4 đơn sau ngày thứ năm. Ngưỡng dừng: không nhập thêm nếu dưới 8 đơn.
+L: AI chỉ phản biện nhẹ nhàng => yêu cầu nêu con số thiệt hại cho từng giả định. // Nghe phản biện rồi nản => mục đích là tìm phép thử rẻ, không phải tìm cớ bỏ.
+B: Viết ngưỡng dừng trước khi bắt đầu, đưa cho người khác giữ. Lúc đang tiếc tiền rất khó dừng.
+S: 2|Bỏ qua các rủi ro đó, vì mình đã quyết tâm và bỏ công chuẩn bị rồi
+## 28
+Q: Nhóm Facebook: “Facebook, hàng mới, 100 chữ”, “Facebook, hỏi đáp, 60 chữ”. Nhóm Zalo: “Zalo, báo đơn trễ, 40 chữ”. Đã gộp hai prompt báo hàng về vì chỉ khác một câu chào.
+L: Chia tới 12 nhóm => tối đa năm nhóm, tìm bằng mắt vẫn ra. // Nhiều người cùng sửa một prompt => một người giữ bản chính.
+B: Ghi cạnh mỗi prompt một kết quả tốt đã nhận được. Người mới nhìn là biết nên mong đợi gì.
+S: 2|“Bản cuối cùng thật sự, đã sửa lần 4, dùng cái này nhé”
+## 29
+Q: Gốc 190 chữ, mới 88 chữ. Giữ: giá 320.000đ, đổi 7 ngày, chỉ còn màu be. Đã bỏ: đoạn kể lập shop, ba tính từ, câu chào. Phân vân: “giặt máy được”, bạn quyết định giữ.
+L: Cắt mất điều kiện như “đổi khi còn tem” => đưa mọi điều kiện vào danh sách bắt buộc. // Rút hai lần liên tiếp => bài khô, chỉ rút một lần rồi sửa tay.
+B: Nhờ người chưa biết sản phẩm kể lại ba ý. Ý nào họ không nhắc tới thì đang bị chìm.
+S: 2|Quay về dùng lại bản dài ban đầu cho an toàn, khỏi phải lo thiếu
+## 30
+Q: Kết quả kiểm: vai trò có, dữ kiện có, khách có, mẫu thiếu, giới hạn có, khung có, xử lý khi thiếu thông tin chưa có, tự soát có. Bổ sung hai mục, prompt chính dài 260 chữ, viết thử ba bài đều đúng giá.
+L: Nhồi mọi kỹ thuật vào một prompt => mục nào bỏ đi mà kết quả không đổi thì bỏ. // Sửa đè lên bản tốt => lưu bản cũ kèm ngày.
+B: Đăng bài tốt nhất và ghi số người nhắn sau hai ngày. Prompt tốt là prompt có khách trả lời.
+S: 1|Sửa lại mỗi ngày một chút, để prompt lúc nào cũng mới nhất
