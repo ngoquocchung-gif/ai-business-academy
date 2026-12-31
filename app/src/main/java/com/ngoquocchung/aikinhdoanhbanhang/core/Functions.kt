@@ -142,7 +142,8 @@ object Blanks {
 
     fun slots(template: String): List<Slot> = hole.findAll(template).mapIndexed { i, m ->
         val name = m.groupValues[1].lowercase().replaceFirstChar { it.uppercase() }
-        val before = template.substring(0, m.range.first).substringAfterLast('\n').split(Regex("[.;:!?] ")).last().replace(Regex("[{}]|\\[[^\\]]*\\]"), "").trim().takeLast(46).let { s -> if (s.length == 46) s.substringAfter(' ') else s }
+        val before = template.substring(0, m.range.first).substringAfterLast('\n').substringAfterLast(']').trim(' ', ',', ':', '.', ';', '(', '“').split(Regex("[.;:!?,] ")).last()
+            .replace(Regex("[{}]"), "").trim().takeLast(46).let { s -> if (s.length == 46) s.substringAfter(' ') else s }
         Slot(i, if (name in listOf("Ghi", "Dán", "Số", "Liệt kê", "Tả")) (before.ifEmpty { "Nội dung" }).replaceFirstChar { it.uppercase() } else name, if (name == "Dán") "Dán nội dung vào đây" else name)
     }.toList()
 
