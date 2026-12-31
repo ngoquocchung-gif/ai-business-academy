@@ -215,13 +215,13 @@ fun PromptPaper(pieces: List<PromptEngine.Piece>) {
 @Composable
 fun Gap(w: Int) = Spacer(Modifier.width(w.dp))
 
-data class Tool(val id: String, val name: String, val cost: String, val url: String)
+data class Tool(val id: String, val name: String, val use: String, val cost: String, val url: String)
 val tools = listOf(
-    Tool("chatgpt", "ChatGPT", "Có gói miễn phí, tạo ảnh có giới hạn lượt", "https://chatgpt.com/"),
-    Tool("claude", "Claude", "Có gói miễn phí, giới hạn lượt dùng", "https://claude.ai/new"),
-    Tool("gemini", "Gemini", "Có gói miễn phí, giới hạn lượt dùng", "https://gemini.google.com/app"),
-    Tool("canva", "Canva", "Có gói miễn phí, một số mẫu cần trả phí", "https://www.canva.com/"),
-    Tool("capcut", "CapCut", "Có bản miễn phí, một số hiệu ứng cần trả phí", "https://www.capcut.com/"),
+    Tool("chatgpt", "ChatGPT", "Viết bài và tạo ảnh", "Có gói miễn phí, tạo ảnh có giới hạn lượt", "https://chatgpt.com/"),
+    Tool("claude", "Claude", "Viết bài, kịch bản, lên kế hoạch", "Có gói miễn phí, giới hạn lượt dùng", "https://claude.ai/new"),
+    Tool("gemini", "Gemini", "Viết bài và tạo ảnh", "Có gói miễn phí, giới hạn lượt dùng", "https://gemini.google.com/app"),
+    Tool("canva", "Canva", "Ghép ảnh, thêm chữ, làm bảng giá", "Có gói miễn phí, một số mẫu cần trả phí", "https://www.canva.com/"),
+    Tool("capcut", "CapCut", "Cắt ghép video, thêm phụ đề", "Có bản miễn phí, một số hiệu ứng cần trả phí", "https://www.capcut.com/"),
 )
 fun toolOf(id: String) = tools.firstOrNull { it.id == id } ?: tools.first()
 

@@ -84,6 +84,13 @@ class CoreTest {
         val thu5 = java.time.LocalDate.of(2026, 12, 31).toEpochDay(); assertEquals(java.time.LocalDate.of(2026, 12, 28).toEpochDay(), Habit.monday(thu5)); assertEquals(Habit.monday(thu5), Habit.monday(thu5 - 3))
         for (d in 0L..40L) assertEquals(3, Habit.tasks(d).map { it.id }.toSet().size)
     }
+    @Test fun `moi prompt mo duoc nhieu cong cu, prompt tao anh khong goi Claude`() {
+        assertEquals(listOf("chatgpt", "gemini"), AiTools.suggest("Đổi nền ảnh {san_pham}", "chatgpt"))
+        assertEquals(listOf("claude", "chatgpt", "gemini"), AiTools.suggest("Viết kịch bản", "claude"))
+        assertEquals(listOf("chatgpt", "claude", "gemini", "capcut"), AiTools.suggest("Tôi có các ảnh", "capcut"))
+        assertTrue(pack.prompts.all { AiTools.suggest(it.template, it.tool).size >= 2 })
+        assertTrue(AiTools.makesImage(pack.prompts.first { it.id == "anh_doi_nen" }.template))
+    }
     @Test fun `mat mang thi PRO con giu 7 ngay`() {
         val day = 86_400_000L; val g = Grant(100 * day, true)
         assertEquals(g, AccessPolicy.remembered(g, 106 * day)); assertNull(AccessPolicy.remembered(g, 107 * day))

@@ -60,7 +60,7 @@
   {
    "type": "prompt",
    "title": "Prompt viết kịch bản",
-   "body": "Dùng được với cả Claude và ChatGPT. Cần sửa thông tin thì vào mục Tạo prompt.",
+   "body": "Dùng được với cả Claude, ChatGPT và Gemini. Cần sửa thông tin thì vào mục Tạo prompt.",
    "template": "Viết kịch bản TikTok 30 giây cho {san_pham}, giá {gia}. Khách là {khach}. Ưu điểm có thật: {uu_diem}.\n\nChia 5 cảnh có mốc giây: mở đầu 0-3, giới thiệu 3-10, quay cận 10-18, cách dùng 18-25, mời mua 25-30. Mỗi cảnh ghi: hình cần quay bằng điện thoại, lời thoại đọc vừa thời gian, chữ trên màn hình.\n\nCuối cùng viết một caption dưới 150 ký tự và 3 hashtag. Không dùng thông tin tôi chưa cung cấp.",
    "tool": "claude"
   },

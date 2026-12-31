@@ -24,8 +24,11 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
+import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -48,6 +51,7 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.material3.AlertDialog
 import com.ngoquocchung.aikinhdoanhbanhang.BuildConfig
 import com.ngoquocchung.aikinhdoanhbanhang.core.AccessPolicy
+import com.ngoquocchung.aikinhdoanhbanhang.core.AiTools
 import com.ngoquocchung.aikinhdoanhbanhang.core.Habit
 import com.ngoquocchung.aikinhdoanhbanhang.core.LessonMeta
 import com.ngoquocchung.aikinhdoanhbanhang.core.PromptEngine
@@ -278,17 +282,35 @@ fun PromptDetail(u: Ui, id: String, back: () -> Unit) {
         TopLine(p?.title ?: "Mẫu prompt", back)
         if (p == null) { T("Mẫu này cần gói PRO.", Modifier.padding(20.dp)); return@Column }
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(12.dp)) { PromptPaper(PromptEngine.pieces(p.template, u.vars)) }
-        Foot { PromptButtons(u.fill(p.template), p.tool) }
+        Foot { PromptButtons(u.fill(p.template), AiTools.suggest(p.template, p.tool)) }
     }
 }
 
+/** [ids] là các công cụ chạy được prompt này. Chạm một công cụ thì prompt được chép sẵn rồi mới mở. */
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun PromptButtons(text: String, tool: String) {
+fun PromptButtons(text: String, ids: List<String>) {
     val c = LocalContext.current
     var copied by remember(text) { mutableStateOf(false) }
+    var pick by remember { mutableStateOf(false) }
     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        Main(if (copied) "Đã sao chép" else "Sao chép prompt", Modifier.weight(1.25f)) { c.copy(text); copied = true }
-        Second("Mở ${toolOf(tool).name}", Modifier.weight(1f)) { c.openUrl(toolOf(tool).url) }
+        Main(if (copied) "Đã sao chép" else "Sao chép prompt", Modifier.weight(1.1f)) { c.copy(text); copied = true }
+        Second("Mở công cụ AI", Modifier.weight(1f)) { pick = true }
+    }
+    if (pick) ModalBottomSheet({ pick = false }, sheetState = rememberModalBottomSheetState(true), containerColor = hue.bg) {
+        Column(Modifier.verticalScroll(rememberScrollState()).padding(20.dp, 0.dp, 20.dp, 28.dp), Arrangement.spacedBy(12.dp)) {
+            H2("Dùng prompt này ở đâu?")
+            T("Chọn công cụ bạn quen. Prompt được chép sẵn, mở ra là dán.", color = hue.muted)
+            Group {
+                ids.map { toolOf(it) }.forEachIndexed { i, t ->
+                    Row(Modifier.fillMaxWidth().clickable(role = Role.Button) { c.copy(text); copied = true; pick = false; c.openUrl(t.url) }.heightIn(min = 68.dp).padding(18.dp, 10.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+                        Column(Modifier.weight(1f)) { T(t.name, style = type.titleMedium); T(if (t.id == "canva" || t.id == "capcut") "Dùng sau khi AI đã viết xong. ${t.use}" else t.use, style = type.bodySmall, color = hue.muted) }
+                        Ico("open", hue.muted, box = 18.dp)
+                    }
+                    if (i < ids.lastIndex) Rule(Modifier.padding(start = 18.dp))
+                }
+            }
+        }
     }
 }
 
@@ -317,7 +339,7 @@ fun BuilderScreen(u: Ui, vm: MainViewModel, back: () -> Unit) {
             H2("Prompt của bạn"); PromptPaper(PromptEngine.pieces(g.template, u.vars))
             T("Prompt được ghép ngay trên máy, không gửi thông tin đi đâu.", style = type.bodySmall, color = hue.muted)
         }
-        Foot { PromptButtons(u.fill(g.template), "chatgpt") }
+        Foot { PromptButtons(u.fill(g.template), AiTools.suggest(g.template, "chatgpt")) }
     }
 }
 
@@ -373,7 +395,7 @@ fun PracticeScreen(u: Ui, vm: MainViewModel, go: Go) {
                 Group {
                     tools.forEach { t ->
                         Row(Modifier.fillMaxWidth().clickable(role = Role.Button) { c.openUrl(t.url) }.heightIn(min = 66.dp).padding(18.dp, 10.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-                            Column(Modifier.weight(1f)) { T(t.name, style = type.titleMedium); T(t.cost, style = type.bodySmall, color = hue.muted) }; Ico("open", hue.muted, box = 18.dp)
+                            Column(Modifier.weight(1f)) { T(t.name, style = type.titleMedium); T("${t.use}. ${t.cost}", style = type.bodySmall, color = hue.muted) }; Ico("open", hue.muted, box = 18.dp)
                         }
                         if (t != tools.last()) Rule(Modifier.padding(start = 18.dp))
                     }

@@ -64,7 +64,7 @@
   {
    "type": "prompt",
    "title": "Prompt cho từng tình huống",
-   "body": "Chọn tình huống, sao chép rồi dán vào ChatGPT. Xóa tên và số điện thoại của khách trước khi dán.",
+   "body": "Chọn tình huống, sao chép rồi dán vào ChatGPT, Claude hoặc Gemini. Xóa tên và số điện thoại của khách trước khi dán.",
    "template": "Bạn là nhân viên tư vấn của một shop nhỏ bán {san_pham}, giá {gia}. Thông tin có thật: {uu_diem}.\n\nKhách nhắn: “{tinh_huong}”\n\nViết 3 câu trả lời, mỗi câu tối đa 3 dòng. Ghi nhận ý khách trước rồi mới tư vấn, kết thúc bằng một câu hỏi dễ trả lời. Không nói xấu shop khác, không tạo khan hiếm giả, không hứa điều tôi chưa cung cấp.",
    "tool": "chatgpt",
    "bullets": [

@@ -52,6 +52,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
+import com.ngoquocchung.aikinhdoanhbanhang.core.AiTools
 import com.ngoquocchung.aikinhdoanhbanhang.core.Lesson
 import com.ngoquocchung.aikinhdoanhbanhang.core.PromptEngine
 import com.ngoquocchung.aikinhdoanhbanhang.core.Step
@@ -132,7 +133,7 @@ private fun Running(u: Ui, vm: MainViewModel, l: Lesson, n: Int, close: () -> Un
             }
             Foot {
                 when {
-                    s.type == "prompt" -> PromptButtons(PromptEngine.fill(s.template, vars), s.tool)
+                    s.type == "prompt" -> PromptButtons(PromptEngine.fill(s.template, vars), AiTools.suggest(s.template, s.tool))
                     s.type == "result" -> Main("Lưu và tiếp tục", enabled = text.isNotBlank()) { if (!saved) vm.saveJournal(JournalRow(lessonId = l.id, title = u.fill(s.saveTitle), content = text.trim(), createdAt = System.currentTimeMillis())); saved = true; next() }
                     s.type == "plan" -> { Main(if (saved) "Đã đưa vào Lịch đăng" else "Đưa cả tuần vào Lịch đăng", enabled = !saved) { vm.planWeek(s.days); saved = true }; Second("Tiếp tục", onClick = next) }
                     last -> Main("Hoàn thành bài ${l.order}") { onDone(l) }
@@ -163,8 +164,13 @@ private fun Intro(u: Ui, l: Lesson, s: Step) {
         T(u.fill(s.example), Modifier.padding(18.dp), type.bodyLarge)
     }
     Group {
-        Fact("star", "Mục tiêu", l.goal); Fact("doc", "Bạn nhận được", l.outcome); Fact("calendar", "Thời gian và công cụ", "Khoảng ${l.minutes} phút, dùng ${toolOf(l.tool).name}", true)
+        Fact("star", "Mục tiêu", l.goal); Fact("doc", "Bạn nhận được", l.outcome); Fact("calendar", "Thời gian và công cụ", "Khoảng ${l.minutes} phút, dùng ${toolNames(l)}", true)
     }
+}
+
+private fun toolNames(l: Lesson): String {
+    val names = AiTools.suggest(l.steps.firstOrNull { it.type == "prompt" }?.template.orEmpty(), l.tool).map { toolOf(it).name }
+    return names.dropLast(1).joinToString(", ") + (if (l.tool == "canva" || l.tool == "capcut") " và " else " hoặc ") + names.last()
 }
 
 @Composable

@@ -34,7 +34,7 @@
   {
    "type": "prompt",
    "title": "Prompt đổi phông nền",
-   "body": "Mở ChatGPT, đính kèm ảnh của bạn, dán prompt rồi gửi. Bản miễn phí có giới hạn lượt tạo ảnh; hết lượt thì ChatGPT báo khi nào dùng lại được.",
+   "body": "Mở ChatGPT hoặc Gemini, đính kèm ảnh của bạn, dán prompt rồi gửi. Bản miễn phí có giới hạn lượt tạo ảnh; hết lượt thì đổi sang công cụ kia.",
    "template": "Dùng ảnh {san_pham} tôi đính kèm. Chỉ thay phông nền thành {boi_canh}. Đặt sản phẩm ở giữa, chừa khoảng trống phía trên để tôi tự thêm chữ. Ánh sáng tự nhiên, bóng đổ đúng hướng.\n\nGiữ nguyên hoàn toàn: {giu_nguyen}. Không thêm chữ, không thêm vật làm khách hiểu sai về sản phẩm.",
    "tool": "chatgpt"
   },
