@@ -9,6 +9,10 @@ object AiTools {
 
     fun makesVideo(template: String) = template.startsWith("Tạo video")
 
+    /** Gemini trong app chỉ nhận chữ: prompt tạo ảnh, tạo video hoặc cần gửi kèm ảnh, tệp thì phải mở công cụ ngoài. */
+    fun runsInApp(template: String) = !makesImage(template) && !makesVideo(template) && !needsFile.containsMatchIn(template)
+    private val needsFile = Regex("(ảnh|tài liệu|phiếu|bảng)[^.\\n]{0,60}đính kèm|\\[ĐÍNH KÈM\\]|^Tôi (gửi \\[SỐ\\] ảnh|đính kèm)|^Đây là ảnh", RegexOption.IGNORE_CASE)
+
     /** [own] là công cụ ghi trong bài. Canva và CapCut dùng sau khi AI đã viết xong nên đứng cuối. */
     fun suggest(template: String, own: String): List<String> {
         val chat = if (makesVideo(template)) listOf("flow", "gemini") else if (makesImage(template)) listOf("chatgpt", "gemini") + if (own == "flow") listOf("flow") else emptyList() else listOf("chatgpt", "claude", "gemini")

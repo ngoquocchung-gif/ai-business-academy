@@ -36,11 +36,11 @@ PRO
 DỮ LIỆU CỦA BẠN
 
 • Không cần tạo tài khoản
-• Thông tin shop, nhật ký và tiến độ chỉ lưu trên điện thoại
+• Thông tin shop, nhật ký và tiến độ lưu trên điện thoại, chỉ gửi tới Google khi bạn tự chạy câu lệnh với Gemini
 
 CẦN BIẾT
 
-• App dạy cách dùng AI và viết sẵn câu lệnh, không tự tạo ảnh hay video trong app
+• App dạy cách dùng AI và viết sẵn câu lệnh. Muốn chạy Gemini ngay trong app, bạn dán API key Google của mình. App không tự tạo ảnh hay video
 • ChatGPT, Claude, Gemini, Google Flow, Canva, CapCut thuộc các công ty khác, có thể thu phí riêng và không liên kết với app
 • AI có thể sai, bạn cần kiểm tra trước khi đăng. App không cam kết doanh thu
 • Dành cho người từ 18 tuổi

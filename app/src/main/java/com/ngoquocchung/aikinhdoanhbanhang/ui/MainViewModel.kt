@@ -5,7 +5,11 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.ngoquocchung.aikinhdoanhbanhang.AcademyApp
 import com.ngoquocchung.aikinhdoanhbanhang.core.AccessPolicy
+import com.ngoquocchung.aikinhdoanhbanhang.core.AiError
+import com.ngoquocchung.aikinhdoanhbanhang.core.AiException
 import com.ngoquocchung.aikinhdoanhbanhang.core.Catalog
+import com.ngoquocchung.aikinhdoanhbanhang.core.Gemini
+import com.ngoquocchung.aikinhdoanhbanhang.core.Turn
 import com.ngoquocchung.aikinhdoanhbanhang.core.Day
 import com.ngoquocchung.aikinhdoanhbanhang.core.Grant
 import com.ngoquocchung.aikinhdoanhbanhang.core.Habit
@@ -26,6 +30,9 @@ import com.ngoquocchung.aikinhdoanhbanhang.data.Settings
 import com.ngoquocchung.aikinhdoanhbanhang.data.TaskRow
 import com.ngoquocchung.aikinhdoanhbanhang.work.Reminder
 import java.time.LocalDate
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.withContext
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -56,6 +63,13 @@ data class Ui(
     /** Điền cho lời giảng và ví dụ, không dùng cho prompt gửi đi. */
     fun demo(s: String) = PromptEngine.fill(s, PromptEngine.demo(profile, industry))
 }
+
+/** Cuộc trò chuyện với Gemini. Chỉ giữ trong lúc app mở; muốn giữ lâu thì lưu vào nhật ký. */
+data class GeminiChat(
+    val id: Long = 0, val title: String = "", val lessonId: String = "", val draft: String = "", val turns: List<Turn> = emptyList(),
+    val busy: Boolean = false, val error: AiError? = null, val cut: Boolean = false,
+)
+data class KeyState(val busy: Boolean = false, val ok: Boolean = false, val message: String = "")
 
 sealed interface LessonLoad {
     data object Loading : LessonLoad
@@ -154,6 +168,49 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         // Bấm hai lần không tạo việc trùng.
         box.dao.putSchedule(rows.filter { r -> u.schedule.none { it.day == r.day && it.title == r.title } })
     }
+
+    private val _chat = MutableStateFlow(GeminiChat())
+    val chat: StateFlow<GeminiChat> = _chat
+    private val _keyState = MutableStateFlow(KeyState())
+    val keyState: StateFlow<KeyState> = _keyState
+    private var asking: Job? = null
+
+    fun openChat(title: String, prompt: String, lessonId: String = "") {
+        // Mở lại đúng câu lệnh vừa chạy thì thấy lại câu trả lời cũ, không tốn thêm lượt.
+        if (_chat.value.let { it.draft == prompt && it.title == title && it.turns.isNotEmpty() }) return
+        asking?.cancel(); _chat.value = GeminiChat(System.nanoTime(), title, lessonId, prompt)
+    }
+    fun send(text: String) { _chat.update { it.copy(turns = it.turns + Turn(true, text)) }; retry() }
+    fun retry() {
+        val key = box.vault.key.value ?: return
+        val now = _chat.value
+        asking?.cancel(); _chat.update { it.copy(busy = true, error = null, cut = false) }
+        asking = viewModelScope.launch {
+            val r = withContext(Dispatchers.IO) { runCatching { box.gemini.ask(key, now.turns) } }
+            _chat.update { c ->
+                if (c.id != now.id) c
+                else r.fold({ c.copy(turns = c.turns + Turn(false, it.text), busy = false, cut = it.cut) }, { c.copy(busy = false, error = (it as? AiException)?.error ?: AiError.OTHER) })
+            }
+        }
+    }
+    fun hide(text: String) = _chat.update { c -> c.copy(turns = c.turns.map { if (!it.mine && it.text == text) it.copy(text = "Nội dung đã ẩn.") else it }) }
+
+    fun saveKey(raw: String) {
+        val key = Gemini.findKey(raw)
+        if (key == null) { _keyState.value = KeyState(message = "Chưa thấy API key trong nội dung vừa dán. Key bắt đầu bằng AIza hoặc AQ., hãy sao chép lại cả chuỗi."); return }
+        _keyState.value = KeyState(busy = true)
+        viewModelScope.launch {
+            val e = withContext(Dispatchers.IO) { box.gemini.check(key) }
+            // Hết lượt hoặc quá tải vẫn là key đúng, chỉ là chưa chạy được ngay.
+            _keyState.value = when (e) {
+                null, AiError.QUOTA, AiError.BUSY -> if (box.vault.save(key)) KeyState(ok = true, message = if (e == null) "Key dùng được và đã lưu." else "Đã lưu key. ${e.text}") else KeyState(ok = true, message = "Key dùng được, nhưng máy không lưu được. Lần sau mở app bạn cần dán lại.")
+                AiError.NETWORK -> KeyState(message = "Chưa kiểm tra được vì không có mạng. Key chưa được lưu.")
+                else -> KeyState(message = e.text)
+            }
+        }
+    }
+    fun clearKey() { box.vault.clear(); _keyState.value = KeyState() }
+    fun clearKeyState() { _keyState.value = KeyState() }
 
     fun loadProPrompts() {
         if (_ui.value.grant == null || _ui.value.pro != null) return

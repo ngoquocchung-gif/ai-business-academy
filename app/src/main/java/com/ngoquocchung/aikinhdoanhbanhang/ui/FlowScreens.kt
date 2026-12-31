@@ -93,7 +93,7 @@ fun SetupScreen(u: Ui, first: Boolean, save: (Profile) -> Unit, close: () -> Uni
                     Card { listOf("Ngành" to ind.name, "Sản phẩm" to p.product.ifBlank { ind.products.first() }, "Kênh bán" to p.channels.joinToString(", ").ifEmpty { "Chưa chọn" }, "Trình độ AI" to p.level, "Mục tiêu" to p.goal).forEach { (a, b) -> Row(Modifier.padding(vertical = 5.dp), Arrangement.spacedBy(12.dp)) { T(a, Modifier.width(100.dp), color = hue.muted); T(b, Modifier.weight(1f), type.labelMedium) } } }
                     if (first) {
                         T(advice[p.goal].orEmpty())
-                        T("Không cần đăng nhập. 5 bài đầu luôn miễn phí. Mọi thứ bạn ghi chỉ lưu trên máy này.", style = type.bodySmall, color = hue.muted)
+                        T("Không cần đăng nhập. 5 bài đầu luôn miễn phí. Thông tin bạn ghi lưu trên máy này, chỉ gửi đi khi bạn tự chạy với Gemini.", style = type.bodySmall, color = hue.muted)
                     }
                 }
             }
@@ -332,7 +332,8 @@ fun LegalScreen(kind: String, back: () -> Unit) = Column(Modifier.fillMaxSize().
     }
 }
 val privacy = listOf(
-    "Dữ liệu nằm trên máy bạn" to "Sản phẩm, giá, khách hàng, nhật ký, lịch đăng và prompt chỉ lưu trên điện thoại này. App không gửi chúng đi. Gỡ app là xóa khỏi máy.",
+    "Dữ liệu nằm trên máy bạn" to "Sản phẩm, giá, khách hàng, nhật ký, lịch đăng và prompt lưu trên điện thoại này. App chỉ gửi đi phần bạn tự bấm gửi cho Gemini. Gỡ app là xóa khỏi máy.",
+    "Gemini trong app" to "Nếu bạn dán API key Gemini, key được mã hóa và chỉ nằm trên máy này. Khi bạn bấm gửi, câu lệnh và cuộc trò chuyện đó đi thẳng tới Google bằng key của bạn, không qua máy chủ nào của app. Với key miễn phí, Google có thể dùng nội dung để cải thiện sản phẩm và có người xem lại. Đừng gửi thông tin riêng của khách. Xóa key ở mục Cá nhân, Gemini trong app.",
     "Không thu số liệu" to "App không có máy chủ riêng, không yêu cầu đăng nhập và không ghi lại việc bạn học gì để gửi đi nơi khác.",
     "Sao lưu của Android" to "Nếu bạn bật sao lưu của Google trên máy, tiến độ và nhật ký có thể được lưu vào tài khoản Google của chính bạn để dùng khi đổi máy.",
     "Mua PRO" to "Google Play xử lý thanh toán. App không thấy số thẻ, chỉ hỏi Google Play trên máy xem gói còn hiệu lực không.",

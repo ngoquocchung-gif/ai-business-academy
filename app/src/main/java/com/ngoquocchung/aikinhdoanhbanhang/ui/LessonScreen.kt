@@ -83,12 +83,12 @@ fun LessonScreen(u: Ui, vm: MainViewModel, id: String, load: LessonLoad, go: Go,
         LessonLoad.Loading -> Box(Modifier.fillMaxSize().background(hue.bg), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
         LessonLoad.Locked -> LockedScreen(u, id, go, close)
         LessonLoad.Failed -> Notice("wifi", "Chưa mở được bài này", "Bấm mở lại. Nếu vẫn vậy, hãy cập nhật app trong Google Play.", "Tiến độ và nhật ký của bạn vẫn còn nguyên.", "Mở lại bài", { vm.openLesson(id) }, "Về trang trước", close)
-        is LessonLoad.Ready -> if (load.lesson.id == id) Running(u, vm, load.lesson, load.step, close, onDone)
+        is LessonLoad.Ready -> if (load.lesson.id == id) Running(u, vm, load.lesson, load.step, go, close, onDone)
     }
 }
 
 @Composable
-private fun Running(u: Ui, vm: MainViewModel, l: Lesson, n: Int, close: () -> Unit, onDone: (Lesson) -> Unit) {
+private fun Running(u: Ui, vm: MainViewModel, l: Lesson, n: Int, go: Go, close: () -> Unit, onDone: (Lesson) -> Unit) {
     val s = l.steps[n]
     val last = n == l.steps.lastIndex
     val next = { vm.goStep(n + 1) }
@@ -149,7 +149,7 @@ private fun Running(u: Ui, vm: MainViewModel, l: Lesson, n: Int, close: () -> Un
             }
             Foot {
                 when {
-                    s.type == "prompt" -> PromptButtons(PromptEngine.fill(s.template, vars), AiTools.suggest(s.template, s.tool))
+                    s.type == "prompt" -> PromptEngine.fill(s.template, vars).let { p -> PromptButtons(p, AiTools.suggest(s.template, s.tool), if (AiTools.runsInApp(s.template)) ({ vm.openChat(l.title, p, l.id); go("gemini") }) else null) }
                     s.type == "result" -> Main("Lưu và tiếp tục", enabled = text.isNotBlank()) { if (!saved) vm.saveJournal(JournalRow(lessonId = l.id, title = u.fill(s.saveTitle), content = text.trim(), createdAt = System.currentTimeMillis())); saved = true; next() }
                     s.type == "plan" -> { Main(if (saved) "Đã đưa vào Lịch đăng" else "Đưa cả tuần vào Lịch đăng", enabled = !saved) { vm.planWeek(s.days); saved = true }; Second("Tiếp tục", onClick = next) }
                     last -> Main("Hoàn thành bài ${l.order}") { onDone(l) }

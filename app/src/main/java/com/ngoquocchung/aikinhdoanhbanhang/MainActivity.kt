@@ -58,7 +58,9 @@ import com.ngoquocchung.aikinhdoanhbanhang.ui.AcademyTheme
 import com.ngoquocchung.aikinhdoanhbanhang.ui.BuilderScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.CourseScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.DoneScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.GeminiScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.HomeScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.KeyScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.Ico
 import com.ngoquocchung.aikinhdoanhbanhang.ui.JournalScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.LegalScreen
@@ -155,8 +157,10 @@ class MainActivity : ComponentActivity() {
                     }
                 }
                 composable("done/{id}") { DoneScreen(u, it.arguments?.getString("id").orEmpty(), go) { nav.open("home") } }
-                composable("prompt/{id}") { PromptDetail(u, it.arguments?.getString("id").orEmpty(), go, back) }
-                composable("builder") { BuilderScreen(u, vm, back) }
+                composable("prompt/{id}") { PromptDetail(u, vm, it.arguments?.getString("id").orEmpty(), go, back) }
+                composable("builder") { BuilderScreen(u, vm, go, back) }
+                composable("gemini") { GeminiScreen(vm, go, back) }
+                composable("key") { KeyScreen(vm, back) }
                 composable("journal/{id}") { JournalScreen(u, it.arguments?.getString("id")?.toLongOrNull() ?: 0, vm, back) }
                 composable("setup") { SetupScreen(u, false, { vm.saveProfile(it); back() }, back) }
                 composable("pro") { ProScreen(u, offers, state, { box.billing.buy(this@MainActivity, it) }, { box.billing.queryOffers() }, go, back) { box.billing.clearState() } }

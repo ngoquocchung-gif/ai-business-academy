@@ -53,6 +53,7 @@ import androidx.compose.material3.AlertDialog
 import com.ngoquocchung.aikinhdoanhbanhang.BuildConfig
 import com.ngoquocchung.aikinhdoanhbanhang.core.AccessPolicy
 import com.ngoquocchung.aikinhdoanhbanhang.core.AiTools
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.ngoquocchung.aikinhdoanhbanhang.core.Habit
 import com.ngoquocchung.aikinhdoanhbanhang.core.LessonMeta
 import com.ngoquocchung.aikinhdoanhbanhang.core.PromptEngine
@@ -285,7 +286,7 @@ fun PromptScreen(u: Ui, vm: MainViewModel, go: Go) {
 }
 
 @Composable
-fun PromptDetail(u: Ui, id: String, go: Go, back: () -> Unit) {
+fun PromptDetail(u: Ui, vm: MainViewModel, id: String, go: Go, back: () -> Unit) {
     val p = (u.free.prompts + u.pro?.prompts.orEmpty()).firstOrNull { it.id == id }
     Column(Modifier.fillMaxSize().background(hue.bg)) {
         TopLine(p?.title ?: "Mẫu prompt", back)
@@ -295,17 +296,18 @@ fun PromptDetail(u: Ui, id: String, go: Go, back: () -> Unit) {
             if ("[" in p.template) T("Phần trong ngoặc vuông, bạn điền trước khi gửi.", style = type.bodySmall, color = hue.muted)
             if ("{gia}" in p.template && u.profile.product.isNotBlank() && u.profile.price.isBlank() || "{uu_diem}" in p.template && u.profile.product.isNotBlank() && u.profile.advantage.isBlank()) Second("Điền giá và ưu điểm của bạn") { go("builder") }
         }
-        Foot { PromptButtons(u.fill(p.template), AiTools.suggest(p.template, p.tool)) }
+        Foot { PromptButtons(u.fill(p.template), AiTools.suggest(p.template, p.tool), if (AiTools.runsInApp(p.template)) ({ vm.openChat(p.title, u.fill(p.template)); go("gemini") }) else null) }
     }
 }
 
 /** [ids] là các công cụ chạy được prompt này. Chạm một công cụ thì prompt được chép sẵn rồi mới mở. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun PromptButtons(text: String, ids: List<String>) {
+fun PromptButtons(text: String, ids: List<String>, run: (() -> Unit)? = null) {
     val c = LocalContext.current
     var copied by remember(text) { mutableStateOf(false) }
     var pick by remember { mutableStateOf(false) }
+    if (run != null) Main("Chạy với Gemini", gold = true, onClick = run)
     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         Main(if (copied) "Đã sao chép" else "Sao chép prompt", Modifier.weight(1.1f)) { c.copy(text); copied = true }
         Second("Mở công cụ AI", Modifier.weight(1f)) { pick = true }
@@ -341,7 +343,7 @@ fun ProductFields(u: Ui, vm: MainViewModel) {
 }
 
 @Composable
-fun BuilderScreen(u: Ui, vm: MainViewModel, back: () -> Unit) {
+fun BuilderScreen(u: Ui, vm: MainViewModel, go: Go, back: () -> Unit) {
     var goal by rememberSaveable { mutableIntStateOf(0) }
     val g = u.free.goals.getOrNull(goal) ?: return
     Column(Modifier.fillMaxSize().background(hue.bg).imePadding()) {
@@ -350,9 +352,9 @@ fun BuilderScreen(u: Ui, vm: MainViewModel, back: () -> Unit) {
             ProductFields(u, vm)
             T("Mục tiêu", style = type.labelMedium); Chips(u.free.goals.map { it.name }, goal) { goal = it }
             H2("Prompt của bạn"); PromptPaper(PromptEngine.pieces(g.template, u.vars))
-            T("Prompt được ghép ngay trên máy, không gửi thông tin đi đâu.", style = type.bodySmall, color = hue.muted)
+            T("Prompt được ghép ngay trên máy. Chỉ gửi đi khi bạn bấm chạy với Gemini hoặc tự dán vào công cụ khác.", style = type.bodySmall, color = hue.muted)
         }
-        Foot { PromptButtons(u.fill(g.template), AiTools.suggest(g.template, "chatgpt")) }
+        Foot { PromptButtons(u.fill(g.template), AiTools.suggest(g.template, "chatgpt"), if (AiTools.runsInApp(g.template)) ({ vm.openChat(g.name, u.fill(g.template)); go("gemini") }) else null) }
     }
 }
 
@@ -479,7 +481,7 @@ fun JournalScreen(u: Ui, id: Long, vm: MainViewModel, back: () -> Unit) {
 
 @Composable
 fun ProfileScreen(u: Ui, vm: MainViewModel, go: Go, askNotify: (() -> Unit) -> Unit, privacyAds: (() -> Unit)?, review: (String) -> Boolean) {
-    val c = LocalContext.current; val s = u.settings
+    val c = LocalContext.current; val s = u.settings; val hasKey = vm.box.vault.key.collectAsStateWithLifecycle().value != null
     // Bấm dòng phiên bản 5 lần để mở ô nhập mã dành cho người xét duyệt của Google Play.
     var taps by remember { mutableIntStateOf(0) }; var code by remember { mutableStateOf("") }
     if (taps >= 5) AlertDialog(
@@ -515,6 +517,7 @@ fun ProfileScreen(u: Ui, vm: MainViewModel, go: Go, askNotify: (() -> Unit) -> U
                     H2("Học tập")
                     Group {
                         Toggle("Nhắc học lúc 20:30", "Tối đa một lần mỗi ngày, bỏ qua nếu bạn đã học", s.reminder) { on -> if (on) askNotify { vm.saveSettings(s.copy(reminder = true)) } else vm.saveSettings(s.copy(reminder = false)) }
+                        Line("Gemini trong app", if (hasKey) "Đã nối" else "Chưa nối", lead = "spark") { go("key") }
                         Line("Ngành, sản phẩm, mục tiêu", lead = "shop") { go("setup") }
                         Line("Giao diện", when (s.theme) { "light" -> "Sáng"; "dark" -> "Tối"; else -> "Theo máy" }, lead = "moon", last = true) { vm.saveSettings(s.copy(theme = when (s.theme) { "system" -> "light"; "light" -> "dark"; else -> "system" })) }
                     }

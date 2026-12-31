@@ -69,6 +69,8 @@ shot('lo_trinh'); tap('Vào học', True); find('5 bài miễn phí'); shot('tra
 link('nm01'); find('Viết bài bán hàng Facebook', scroll=0); shot('bai1_mo_dau')
 tap('Bắt đầu', True); tap('Tiếp tục', True); shot('bai1_bieu_mau'); tap('Tiếp tục', True); find('Son dưỡng', scroll=1); find('[điền giá bán]', scroll=0); shot('bai1_prompt')
 adb('shell', 'input', 'keyevent', '4'); time.sleep(1.5); find('Giá bán', scroll=0); tap('Tiếp tục', True)  # nút Quay lại của máy chỉ lùi một bước
+tap('Chạy với Gemini', True, 0); find('Nối Gemini để gửi', scroll=0); shot('gemini_cau_lenh'); tap('Nối Gemini để gửi', True, 0); find('Mở Google AI Studio'); shot('gemini_key')
+for _ in range(2): adb('shell', 'input', 'keyevent', '4'); time.sleep(1.5)
 tap('Sao chép prompt', True); tap('Mở công cụ AI', True); find('Claude', True, 0); find('Gemini', True, 0); shot('chon_cong_cu'); adb('shell', 'input', 'keyevent', '4'); time.sleep(1.5); tap('Tôi đã có kết quả', True)
 tap('Bôi kem xong mặt bóng', scroll=1); shot('bai1_chon'); tap('Tiếp tục', True); tap('Xóa đi, thay bằng', scroll=1); tap('Tiếp tục', True)
 box = [x for x in nodes() if 'EditText' in x[2]][0][1]; adb('shell', 'input', 'tap', str(sum(box[::2]) // 2), str(sum(box[1::2]) // 2)); time.sleep(1)

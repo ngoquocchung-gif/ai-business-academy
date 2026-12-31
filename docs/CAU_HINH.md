@@ -23,3 +23,10 @@ Khi tài khoản được duyệt, điền `academy.admobAppId` và `academy.adm
 
 ## 4. Google Play
 Cần trang chính sách quyền riêng tư công khai (nội dung có trong app, mục Cá nhân), ảnh chụp màn hình, phần An toàn dữ liệu, khai báo có quảng cáo, và đợt thử nghiệm kín nếu tài khoản của bạn bị yêu cầu.
+
+## 5. Gemini trong app
+Mỗi người dùng tự dán API key Gemini của họ (mục Cá nhân, Gemini trong app). Chủ app không cần key, không tốn phí. **Không đưa key của bạn vào mã nguồn.**
+
+Trước khi phát hành bản có Gemini: sửa trang chính sách quyền riêng tư trên web cho khớp mục "Gemini trong app" ở màn hình Quyền riêng tư, và khai lại phần An toàn dữ liệu trên Play Console (nội dung người dùng tự gửi tới Google).
+
+Danh sách bản Gemini nằm ở `core/Gemini.kt`, mục `models`. Google gỡ bản nào thì app tự sang bản kế.

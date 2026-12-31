@@ -97,6 +97,54 @@ class CoreTest {
         for (p in all) assertFalse(p.id, "Sản phẩm: {san_pham}" in p.template.substringBefore("\n\n"))
         assertTrue(AiTools.makesImage(all.first { it.id == "chung_4_039" }.template)); assertTrue(AiTools.makesImage(all.first { it.id == "chung_4_042" }.template))
     }
+    /** Máy chủ giả: trả lần lượt từng câu trong [replies], ghi lại yêu cầu nhận được. */
+    private fun fake(vararg replies: Pair<Int, String>, test: (Gemini, List<String>) -> Unit) {
+        val seen = java.util.Collections.synchronizedList(mutableListOf<String>())
+        java.net.ServerSocket(0, 50, java.net.InetAddress.getByName("127.0.0.1")).use { server ->
+            Thread {
+                runCatching {
+                    for ((code, text) in replies) server.accept().use { s ->
+                        val input = s.getInputStream(); val head = StringBuilder()
+                        while (!head.endsWith("\r\n\r\n")) head.append(input.read().toChar())
+                        val size = Regex("(?i)content-length: (\\d+)").find(head)?.groupValues?.get(1)?.toInt() ?: 0
+                        val body = ByteArray(size); var at = 0; while (at < size) at += input.read(body, at, size - at)
+                        seen += "$head${String(body)}"; val out = text.toByteArray()
+                        s.getOutputStream().run { write("HTTP/1.1 $code X\r\nContent-Length: ${out.size}\r\nConnection: close\r\n\r\n".toByteArray()); write(out); flush() }
+                    }
+                }
+            }.start()
+            test(Gemini("http://127.0.0.1:${server.localPort}/models"), seen)
+        }
+    }
+    private fun ok(text: String, end: String = "STOP") = 200 to """{"candidates":[{"content":{"parts":[{"text":"nghĩ thầm","thought":true},{"text":"$text"}]},"finishReason":"$end"}]}"""
+    private fun fails(e: AiError, run: () -> Unit) = try { run(); fail("phải báo $e") } catch (x: AiException) { assertEquals(e, x.error) }
+
+    @Test fun `gemini tra loi va nho ca cuoc tro chuyen`() = fake(ok("**Chào** chị")) { g, seen ->
+        assertEquals(Reply("Chào chị", false), g.ask("AIzaKHOA", listOf(Turn(true, "Viết \"bài\""), Turn(false, "Bài 1"), Turn(true, "ngắn hơn"))))
+        assertTrue(seen[0], "POST /models/${Gemini.models[0]}:generateContent" in seen[0] && "x-goog-api-key: AIzaKHOA" in seen[0] && "\"role\":\"model\"" in seen[0] && "Viết \\\"bài\\\"" in seen[0])
+    }
+    @Test fun `gemini het luot hoac bi go thi sang ban ke`() = fake(429 to "{}", 404 to "{}", ok("Xong", "MAX_TOKENS"), ok("Tiếp")) { g, seen ->
+        assertEquals(Reply("Xong", true), g.ask("k", listOf(Turn(true, "a"))))
+        // Lần sau dùng ngay bản vừa chạy được.
+        g.ask("k", listOf(Turn(true, "a"))); assertTrue(seen[3], Gemini.models[2] in seen[3])
+    }
+    @Test fun `gemini bao dung loai loi`() {
+        fake(400 to "API_KEY_INVALID") { g, _ -> fails(AiError.KEY) { g.ask("k", listOf(Turn(true, "a"))) } }
+        fake(429 to "", 503 to "", 429 to "", 404 to "") { g, _ -> fails(AiError.QUOTA) { g.ask("k", listOf(Turn(true, "a"))) } }
+        fake(200 to """{"promptFeedback":{"blockReason":"SAFETY"}}""") { g, _ -> fails(AiError.BLOCKED) { g.ask("k", listOf(Turn(true, "a"))) } }
+        fake(200 to "hỏng") { g, _ -> fails(AiError.OTHER) { g.ask("k", listOf(Turn(true, "a"))) } }
+        fake(200 to "{}") { g, _ -> assertNull(g.check("k")) }; fake(403 to "") { g, _ -> assertEquals(AiError.KEY, g.check("k")) }
+    }
+    @Test fun `lay key ra khoi doan chu vua dan`() {
+        val k = "AIza" + "x".repeat(35)
+        assertEquals(k, Gemini.findKey(" key: $k \n")); assertNull(Gemini.findKey("AIza ngắn")); assertFalse(k in Gemini.mask(k))
+    }
+    @Test fun `prompt can anh hoac tep thi khong chay trong app`() {
+        val all = json.decodeFromString(PromptPack.serializer(), File(dir, "prompts_pro.json").readText()).prompts.associateBy { it.id }
+        for (id in listOf("b_nm13", "b_vp19", "b_tt12", "b_ha08", "b_ha09", "b_ha39", "b_gf01", "b_td21", "chung_4_047", "chung_4_039")) assertFalse(id, AiTools.runsInApp(all.getValue(id).template))
+        for (id in listOf("chung_1_001", "b_td25", "chung_3_080", "b_nd01")) assertTrue(id, AiTools.runsInApp(all.getValue(id).template))
+        assertTrue(all.values.count { AiTools.runsInApp(it.template) } > 1900)
+    }
     @Test fun `tich roi bo tich khong tinh la ngay hoc`() { assertFalse(Habit.active(0, 0)); assertTrue(Habit.active(1, 0)); assertTrue(Habit.active(0, 10)) }
     @Test fun `chuoi ngay hoc`() {
         assertEquals(3, Habit.streak(listOf(8, 9, 10), 10)); assertEquals(2, Habit.streak(listOf(8, 9), 10)); assertEquals(0, Habit.streak(listOf(7, 8), 10))
