@@ -50,7 +50,9 @@ def pro():
         # Câu hỏi: chọn phương án đầu tiên.
         o = [x for x in nodes() if 'EditText' not in x[2] and x[1][1] > 500 and len(x[0]) > 20 and x[1][3] < 2000]; adb('shell', 'input', 'tap', '500', str((o[0][1][1] + o[0][1][3]) // 2)); time.sleep(1); shot(id + '_5')
     adb('shell', 'am', 'force-stop', PKG); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(5); alive()
-    tap('Học viện', True, 0); shot('pro_hoc_vien'); tap('Tạo video bằng Google Flow', True); shot('pro_khoa_flow'); adb('shell', 'input', 'keyevent', '4'); time.sleep(1); tap('Kho Prompt', True, 0); time.sleep(3); shot('pro_kho'); swipe(); shot('pro_kho_2'); tap('Cá nhân', True, 0); shot('pro_ca_nhan')
+    tap('Học viện', True, 0); shot('pro_hoc_vien'); tap('Tạo video bằng Google Flow', True); shot('pro_khoa_flow'); adb('shell', 'input', 'keyevent', '4'); time.sleep(1); tap('Kho Prompt', True, 0); time.sleep(3); shot('pro_kho'); tap('Xưởng video', True, 0); find('Chọn ảnh sản phẩm', True, 0); shot('xuong_video'); tap('Có người mẫu', True); tap('Dạo phố', True); tap('10 giây', True); shot('xuong_video_2'); tap('Nối Gemini để dùng', True, 0); find('Mở Google AI Studio')
+    for _ in range(2): adb('shell', 'input', 'keyevent', '4'); time.sleep(1.5)
+    swipe(); shot('pro_kho_2'); tap('Cá nhân', True, 0); shot('pro_ca_nhan')
     print('ĐẠT PRO', n, 'ảnh')
 
 adb('logcat', '-c', '-b', 'all')
@@ -87,6 +89,7 @@ tap('Xem gói PRO', True); find('Mở đủ 410 bài', scroll=0); find('199.000�
 adb('shell', 'am', 'force-stop', PKG); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(4); alive()
 find('5 bài miễn phí')
 for t, name in (('Học viện', 'hoc_vien'), ('Kho Prompt', 'kho_prompt'), ('Thực hành', 'thuc_hanh'), ('Cá nhân', 'ca_nhan')): tap(t, True, 0); shot(name)
+tap('Kho Prompt', True, 0); tap('Xưởng video PRO', True, 0); find('Xưởng video thuộc gói PRO', scroll=0); shot('xuong_video_khoa'); adb('shell', 'input', 'keyevent', '4'); time.sleep(1.5)
 tap('Thực hành', True, 0); tap('Tuần sau', True); shot('lich_tuan_sau'); [swipe(False) for _ in range(3)]
 tap('Học viện', True, 0); tap('Kỹ thuật viết prompt', True); shot('khoa_hoc'); adb('shell', 'input', 'keyevent', '4'); time.sleep(1); tap('Cá nhân', True, 0)
 tap('Phiên bản'); [tap('Phiên bản') for _ in range(4)]; find('Mã xét duyệt', True, 0); shot('ma_xet_duyet'); tap('OK', True, 0); find('Mã xét duyệt', True, 0); tap('Đóng', True, 0); [swipe(False) for _ in range(4)]

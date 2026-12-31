@@ -113,7 +113,7 @@ class CoreTest {
                     }
                 }
             }.start()
-            test(Gemini("http://127.0.0.1:${server.localPort}/models"), seen)
+            test(Gemini("http://127.0.0.1:${server.localPort}", 1), seen)
         }
     }
     private fun ok(text: String, end: String = "STOP") = 200 to """{"candidates":[{"content":{"parts":[{"text":"nghĩ thầm","thought":true},{"text":"$text"}]},"finishReason":"$end"}]}"""
@@ -134,6 +134,30 @@ class CoreTest {
         fake(200 to """{"promptFeedback":{"blockReason":"SAFETY"}}""") { g, _ -> fails(AiError.BLOCKED) { g.ask("k", listOf(Turn(true, "a"))) } }
         fake(200 to "hỏng") { g, _ -> fails(AiError.OTHER) { g.ask("k", listOf(Turn(true, "a"))) } }
         fake(200 to "{}") { g, _ -> assertNull(g.check("k")) }; fake(403 to "") { g, _ -> assertEquals(AiError.KEY, g.check("k")) }
+    }
+    private val spec = VideoSpec(Cast.MODEL, VideoStudio.of(Cast.MODEL).take(2), 10, "9:16", "Áo \"thun\"", "")
+    @Test fun `xuong video viet prompt tu anh`() = fake(ok("[{\\\"name\\\":\\\"Dạo phố\\\",\\\"prompt\\\":\\\"10-second **video**\\\",\\\"meaning\\\":\\\"Đi bộ\\\",\\\"tip\\\":\\\"\\\"}]")) { g, seen ->
+        assertEquals(listOf(VideoPrompt("Dạo phố", "10-second **video**", "Đi bộ", "")), g.videoPrompts("k", byteArrayOf(1, 2, 3), spec))
+        assertTrue(seen[0], "\"data\":\"AQID\"" in seen[0] && "10-second video, 9:16." in seen[0] && "Never show children" in seen[0])
+        for (c in Cast.entries) assertTrue(VideoStudio.of(c).size >= VideoStudio.MAX_STYLES)
+    }
+    @Test fun `tao video roi tai ve, chi sang ban khac khi ban dau khong co`() {
+        val f = File.createTempFile("v", ".mp4")
+        fake(404 to "{}", 200 to """{"id":"abc","status":"in_progress"}""", 200 to """{"id":"abc","status":"in_progress"}""",
+            200 to """{"status":"completed","steps":[{"type":"model_output","content":[{"type":"video","uri":"https://noi-khac.example/v1beta/files/xyz-1:download"}]}]}""",
+            200 to """{"state":"PROCESSING"}""", 200 to """{"state":"ACTIVE"}""", 200 to "VIDEO") { g, seen ->
+            assertEquals("abc", g.startVideo("k", byteArrayOf(1), "p", "9:16", Cast.MODEL)); g.fetchVideo("k", "abc", f)
+            assertEquals("VIDEO", f.readText()); assertTrue(seen[1], "reference_to_video" in seen[1] && Gemini.videoModels[1] in seen[1])
+            assertTrue(seen[6], "GET /files/xyz-1:download?alt=media" in seen[6])
+        }
+        f.delete()
+    }
+    @Test fun `tao video loi thi khong tu gui lai`() {
+        fun start(g: Gemini) = g.startVideo("k", byteArrayOf(1), "p", "9:16", Cast.PRODUCT)
+        fake(429 to "", 200 to """{"id":"x"}""") { g, seen -> fails(AiError.BILLING) { start(g) }; assertEquals(1, seen.size) }
+        fake(503 to "", 200 to """{"id":"x"}""") { g, seen -> fails(AiError.UNSURE) { start(g) }; assertEquals(1, seen.size) }
+        fake(400 to "API_KEY_INVALID") { g, _ -> fails(AiError.KEY) { start(g) } }
+        fake(200 to """{"status":"failed"}""") { g, _ -> fails(AiError.BLOCKED) { g.fetchVideo("k", "a", File("khong-ghi")) } }
     }
     @Test fun `lay key ra khoi doan chu vua dan`() {
         val k = "AIza" + "x".repeat(35)

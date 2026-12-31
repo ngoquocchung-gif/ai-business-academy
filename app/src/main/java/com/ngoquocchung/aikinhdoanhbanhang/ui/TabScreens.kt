@@ -267,7 +267,10 @@ fun PromptScreen(u: Ui, vm: MainViewModel, go: Go) {
     val shown = remember(all.size, u.industry.id, u.favorites, g, find) { PromptLibrary.pick(all, g, u.industry.id, u.favorites, find) }
     LazyColumn(Modifier.fillMaxSize()) {
         item { Head("Kho Prompt", if (u.grant == null) "Dùng được với ChatGPT, Claude, Gemini và các AI khác" else "${"%,d".format(java.util.Locale.GERMANY, all.size)} mẫu, tự điền sản phẩm của bạn") }
-        item { Box(Modifier.padding(horizontal = 20.dp)) { Banner("Tạo prompt từ sản phẩm", "Viết bài, ảnh người mẫu, video sản phẩm", "pen") { go("builder") } } }
+        item { Column(Modifier.padding(horizontal = 20.dp), Arrangement.spacedBy(10.dp)) {
+            Banner("Tạo prompt từ sản phẩm", "Viết bài, ảnh người mẫu, video sản phẩm", "pen") { go("builder") }
+            Banner(if (u.grant == null) "Xưởng video PRO" else "Xưởng video", "Đưa ảnh món hàng, AI viết loạt prompt video", "video") { go("studio") }
+        } }
         item { Column(Modifier.padding(20.dp, 16.dp, 20.dp, 8.dp), Arrangement.spacedBy(12.dp)) { Field("Tìm mẫu prompt", find, "ví dụ: Facebook, khách", icon = "search") { find = it }; Chips(groups, pick) { pick = it } } }
         if (shown.isEmpty()) item { T(if (g == "Yêu thích") "Chạm hình trái tim ở một mẫu để lưu vào đây." else "Chưa có mẫu nào khớp.", Modifier.padding(20.dp), color = hue.muted) }
         items(shown, key = { it.id }) { p ->

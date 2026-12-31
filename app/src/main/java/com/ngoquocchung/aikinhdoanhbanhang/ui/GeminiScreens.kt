@@ -160,7 +160,7 @@ fun GeminiScreen(vm: MainViewModel, go: Go, back: () -> Unit) {
     }
 }
 
-private fun Context.reportAi(text: String) {
+fun Context.reportAi(text: String) {
     val mail = Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:")).putExtra(Intent.EXTRA_EMAIL, arrayOf("tradescope.support@gmail.com"))
         .putExtra(Intent.EXTRA_SUBJECT, "Báo nội dung AI không phù hợp - AI Kinh Doanh Bán Hàng").putExtra(Intent.EXTRA_TEXT, "Lý do: \n\nCâu trả lời của Gemini:\n${text.take(4000)}")
     runCatching { startActivity(mail) }.onFailure { copy(text); Toast.makeText(this, "Đã chép nội dung. Gửi giúp tới tradescope.support@gmail.com", Toast.LENGTH_LONG).show() }

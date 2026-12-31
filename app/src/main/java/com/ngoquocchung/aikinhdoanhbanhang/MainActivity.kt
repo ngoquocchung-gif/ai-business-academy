@@ -74,6 +74,7 @@ import com.ngoquocchung.aikinhdoanhbanhang.ui.PromptScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.RestoreScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.Rule
 import com.ngoquocchung.aikinhdoanhbanhang.ui.SetupScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.StudioScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.Ui
 import com.ngoquocchung.aikinhdoanhbanhang.ui.hue
 import com.ngoquocchung.aikinhdoanhbanhang.ui.type
@@ -160,6 +161,7 @@ class MainActivity : ComponentActivity() {
                 composable("prompt/{id}") { PromptDetail(u, vm, it.arguments?.getString("id").orEmpty(), go, back) }
                 composable("builder") { BuilderScreen(u, vm, go, back) }
                 composable("gemini") { GeminiScreen(vm, go, back) }
+                composable("studio") { StudioScreen(u, vm, go, back) }
                 composable("key") { KeyScreen(vm, back) }
                 composable("journal/{id}") { JournalScreen(u, it.arguments?.getString("id")?.toLongOrNull() ?: 0, vm, back) }
                 composable("setup") { SetupScreen(u, false, { vm.saveProfile(it); back() }, back) }
