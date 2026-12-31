@@ -88,6 +88,8 @@ class CoreTest {
         assertEquals(listOf("chatgpt", "gemini"), AiTools.suggest("Đổi nền ảnh {san_pham}", "chatgpt"))
         assertEquals(listOf("claude", "chatgpt", "gemini"), AiTools.suggest("Viết kịch bản", "claude"))
         assertEquals(listOf("chatgpt", "claude", "gemini", "capcut"), AiTools.suggest("Tôi có các ảnh", "capcut"))
+        assertEquals(listOf("flow", "gemini"), AiTools.suggest(pack.goals.first { it.id == "video_chuyen_dong" }.template, "chatgpt"))
+        assertEquals(listOf("chatgpt", "gemini"), AiTools.suggest(pack.goals.first { it.id == "anh_nguoi_mau" }.template, "chatgpt"))
         assertTrue(pack.prompts.all { AiTools.suggest(it.template, it.tool).size >= 2 })
         assertTrue(AiTools.makesImage(pack.prompts.first { it.id == "anh_doi_nen" }.template))
     }

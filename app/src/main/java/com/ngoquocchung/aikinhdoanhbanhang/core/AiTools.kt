@@ -7,9 +7,11 @@ object AiTools {
     /** Prompt yêu cầu AI trả về một bức ảnh. */
     fun makesImage(template: String) = image.containsMatchIn(template)
 
+    fun makesVideo(template: String) = template.startsWith("Tạo video")
+
     /** [own] là công cụ ghi trong bài. Canva và CapCut dùng sau khi AI đã viết xong nên đứng cuối. */
     fun suggest(template: String, own: String): List<String> {
-        val chat = if (makesImage(template)) listOf("chatgpt", "gemini") else listOf("chatgpt", "claude", "gemini")
-        return if (own in chat) listOf(own) + (chat - own) else if (own == "canva" || own == "capcut") chat + own else chat
+        val chat = if (makesVideo(template)) listOf("flow", "gemini") else if (makesImage(template)) listOf("chatgpt", "gemini") else listOf("chatgpt", "claude", "gemini")
+        return if (makesVideo(template)) chat else if (own in chat) listOf(own) + (chat - own) else if (own == "canva" || own == "capcut") chat + own else chat
     }
 }

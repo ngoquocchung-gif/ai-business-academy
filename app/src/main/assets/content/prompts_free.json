@@ -62,6 +62,16 @@
    "template": "Viết một bài quảng cáo khoảng 120 chữ cho {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Mở đầu bằng một tình huống khách hay gặp, kết thúc bằng lời mời nhắn tin.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi."
   },
   {
+   "id": "anh_nguoi_mau",
+   "name": "Ảnh có người mẫu",
+   "template": "Tạo ảnh dọc 9:16 từ ảnh {san_pham} tôi đính kèm: một người mẫu trưởng thành do AI tạo ra, không giống người thật nào, đang dùng đúng {san_pham} này. Thấy trọn sản phẩm, dáng đứng tự nhiên, da và cơ thể bình thường.\n\nBối cảnh: {boi_canh}. Giữ nguyên hoàn toàn: {giu_nguyen}. Không thêm chữ, không hứa công dụng.\n\nThiếu gì thì hỏi lại tôi. Khi đăng, tôi sẽ ghi rõ ảnh có dùng AI."
+  },
+  {
+   "id": "video_chuyen_dong",
+   "name": "Video sản phẩm chuyển động",
+   "template": "Tạo video dọc 9:16, 8 giây, lấy ảnh {san_pham} tôi đính kèm làm khung hình đầu. {san_pham} tự chuyển động nhẹ nhàng, xoay một vòng cho khách thấy đủ các mặt rồi dừng lại. Máy quay đứng yên, sản phẩm luôn ở giữa và nằm trọn trong khung.\n\nBối cảnh: {boi_canh}. Giữ nguyên hoàn toàn: {giu_nguyen}. Không có người, không có bàn tay, không có chữ, không làm sản phẩm biến dạng."
+  },
+  {
    "id": "video",
    "name": "Kịch bản video",
    "template": "Viết kịch bản video dọc 30 giây, chia 5 cảnh có mốc giây, cho {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Mỗi cảnh ghi hình quay và lời thoại.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi."

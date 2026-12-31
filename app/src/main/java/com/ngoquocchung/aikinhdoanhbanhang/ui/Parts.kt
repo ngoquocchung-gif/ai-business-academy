@@ -220,6 +220,7 @@ val tools = listOf(
     Tool("chatgpt", "ChatGPT", "Viết bài và tạo ảnh", "Có gói miễn phí, tạo ảnh có giới hạn lượt", "https://chatgpt.com/"),
     Tool("claude", "Claude", "Viết bài, kịch bản, lên kế hoạch", "Có gói miễn phí, giới hạn lượt dùng", "https://claude.ai/new"),
     Tool("gemini", "Gemini", "Viết bài và tạo ảnh", "Có gói miễn phí, giới hạn lượt dùng", "https://gemini.google.com/app"),
+    Tool("flow", "Google Flow", "Tạo video từ ảnh", "Có tín dụng miễn phí mỗi ngày, hết thì chờ hoặc trả phí", "https://flow.google.com/"),
     Tool("canva", "Canva", "Ghép ảnh, thêm chữ, làm bảng giá", "Có gói miễn phí, một số mẫu cần trả phí", "https://www.canva.com/"),
     Tool("capcut", "CapCut", "Cắt ghép video, thêm phụ đề", "Có bản miễn phí, một số hiệu ứng cần trả phí", "https://www.capcut.com/"),
 )
