@@ -52,6 +52,7 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navDeepLink
 import com.ngoquocchung.aikinhdoanhbanhang.core.AccessPolicy
+import com.ngoquocchung.aikinhdoanhbanhang.core.Plans
 import com.ngoquocchung.aikinhdoanhbanhang.ui.AcademyScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.AcademyTheme
 import com.ngoquocchung.aikinhdoanhbanhang.ui.BuilderScreen
@@ -128,7 +129,7 @@ class MainActivity : ComponentActivity() {
         Column(Modifier.fillMaxSize().background(hue.bg)) {
             Box(Modifier.weight(1f)) {
             NavHost(nav, "home", Modifier.fillMaxSize(), enterTransition = { fadeIn(tween(180)) }, exitTransition = { fadeOut(tween(120)) }) {
-                composable("home") { HomeScreen(u, vm, go) }
+                composable("home") { HomeScreen(u, vm, offers.firstOrNull { it.planId == Plans.MONTHLY }?.price ?: Plans.vnd(Plans.list.first().vnd), go) }
                 composable("academy") { AcademyScreen(u, go) }
                 composable("prompts") { PromptScreen(u, vm, go) }
                 composable("practice") { PracticeScreen(u, vm, go) }
@@ -158,7 +159,7 @@ class MainActivity : ComponentActivity() {
                 composable("builder") { BuilderScreen(u, vm, back) }
                 composable("journal/{id}") { JournalScreen(u, it.arguments?.getString("id")?.toLongOrNull() ?: 0, vm, back) }
                 composable("setup") { SetupScreen(u, false, { vm.saveProfile(it); back() }, back) }
-                composable("pro") { ProScreen(u, offers, state, { box.billing.buy(this@MainActivity, it) }, go, back) { box.billing.clearState() } }
+                composable("pro") { ProScreen(u, offers, state, { box.billing.buy(this@MainActivity, it) }, { box.billing.queryOffers() }, go, back) { box.billing.clearState() } }
                 composable("restore") { RestoreScreen(u, state, { box.billing.refresh(true) }, go) { box.billing.clearState(); back() } }
                 composable("legal/{kind}") { LegalScreen(it.arguments?.getString("kind").orEmpty(), back) }
             }

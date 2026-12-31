@@ -76,7 +76,7 @@ for id, name, steps in (('nm02', 'so_sanh', 2), ('nm03', 'kich_ban', 1), ('nm04'
     shot(f'{id}_{name}')
 link('nm06'); find('Bài này mở với PRO', scroll=0); shot('bai6_khoa')
 assert not [x for x in nodes() if x[0] == 'Bắt đầu'], 'bài 6 bị mở'
-tap('Xem gói PRO', True); find('Mở đủ 400 bài', scroll=0); shot('pro')
+tap('Xem gói PRO', True); find('Mở đủ 400 bài', scroll=0); find('199.000đ', scroll=0); find('1.990.000đ', scroll=0); shot('pro')
 adb('shell', 'am', 'force-stop', PKG); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(4); alive()
 find('5 bài miễn phí')
 for t, name in (('Học viện', 'hoc_vien'), ('Kho Prompt', 'kho_prompt'), ('Thực hành', 'thuc_hanh'), ('Cá nhân', 'ca_nhan')): tap(t, True, 0); shot(name)

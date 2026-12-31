@@ -16,6 +16,7 @@ import com.android.billingclient.api.QueryProductDetailsParams
 import com.android.billingclient.api.QueryPurchasesParams
 import com.ngoquocchung.aikinhdoanhbanhang.core.AccessPolicy
 import com.ngoquocchung.aikinhdoanhbanhang.core.Grant
+import com.ngoquocchung.aikinhdoanhbanhang.core.Plans
 import com.ngoquocchung.aikinhdoanhbanhang.core.PurchaseCheck
 import com.ngoquocchung.aikinhdoanhbanhang.data.Prefs
 import kotlinx.coroutines.CoroutineScope
@@ -36,7 +37,7 @@ enum class BuyState { IDLE, WORKING, PENDING, ACTIVE, FAILED, NOTHING_TO_RESTORE
 class BillingManager(
     context: Context, private val prefs: Prefs, private val check: PurchaseCheck, private val open: Boolean, private val scope: CoroutineScope,
 ) : PurchasesUpdatedListener {
-    companion object { const val PRODUCT = "pro"; const val FOREVER = "pro_tron_doi"; const val MONTHLY = "pro-thang"; const val YEARLY = "pro-nam" }
+    companion object { const val PRODUCT = "pro"; const val FOREVER = Plans.FOREVER; const val MONTHLY = Plans.MONTHLY; const val YEARLY = Plans.YEARLY }
 
     private val _offers = MutableStateFlow<List<PlanOffer>>(emptyList())
     private val _grant = MutableStateFlow<Grant?>(null)
@@ -66,6 +67,7 @@ class BillingManager(
     }
 
     fun queryOffers() {
+        if (open) return
         for ((id, kind) in listOf(PRODUCT to BillingClient.ProductType.SUBS, FOREVER to BillingClient.ProductType.INAPP)) {
             val q = QueryProductDetailsParams.newBuilder().setProductList(
                 listOf(QueryProductDetailsParams.Product.newBuilder().setProductId(id).setProductType(kind).build()),

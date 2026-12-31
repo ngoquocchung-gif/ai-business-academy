@@ -1,6 +1,6 @@
 # Việc chủ app cần cấu hình
 
-Khi chưa làm các bước này, app vẫn chạy 5 bài miễn phí. Màn hình PRO ghi "Chưa lấy được gói từ Google Play" và bản phát hành không có quảng cáo.
+Khi chưa làm các bước này, app vẫn chạy 5 bài miễn phí. Màn hình PRO vẫn hiện bảng giá nhưng nút mua ghi "Chưa mở bán" và bản phát hành không có quảng cáo.
 
 ## 1. Khóa ký (cần để có AAB)
 `keytool -genkeypair -v -keystore release.jks -keyalg RSA -keysize 2048 -validity 10000 -alias academy`
@@ -12,7 +12,7 @@ Play Console > Kiếm tiền > Gói thuê bao: tạo sản phẩm mã `pro`, hai
 
 Play Console > Kiếm tiền > Sản phẩm mua một lần: tạo sản phẩm mã `pro_tron_doi` (1.990.000đ).
 
-Đây là giá khách trả, đã gồm thuế. Kiểm tra lại giá hiển thị cho Việt Nam trong Play Console trước khi bật bán. App tự lấy giá từ Google Play, đổi giá không cần sửa app.
+Đây là giá khách trả, đã gồm thuế. Kiểm tra lại giá hiển thị cho Việt Nam trong Play Console trước khi bật bán. App tự lấy giá từ Google Play, đổi giá không cần sửa app. Riêng bảng giá niêm yết hiện khi chưa kết nối được Google Play nằm ở `core/Plans.kt`, đổi giá thì sửa cả ở đó.
 
 Nên làm thêm: Play Console > Kiếm tiền > Thiết lập kiếm tiền, chép khóa giấy phép (khóa công khai) vào `academy.playLicenseKey` trong `gradle.properties`. App sẽ từ chối giao dịch giả chữ ký.
 

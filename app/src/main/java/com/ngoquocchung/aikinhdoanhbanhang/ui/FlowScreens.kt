@@ -50,6 +50,7 @@ import com.ngoquocchung.aikinhdoanhbanhang.billing.BuyState
 import com.ngoquocchung.aikinhdoanhbanhang.billing.PlanOffer
 import com.ngoquocchung.aikinhdoanhbanhang.core.AccessPolicy
 import com.ngoquocchung.aikinhdoanhbanhang.core.Lesson
+import com.ngoquocchung.aikinhdoanhbanhang.core.Plans
 
 private val platforms = listOf("Facebook", "TikTok Shop", "Shopee", "Zalo", "Tiếp thị liên kết", "Cửa hàng tại chỗ")
 private val levels = listOf("Chưa dùng bao giờ", "Có thử vài lần", "Dùng hằng tuần", "Dùng hằng ngày")
@@ -63,7 +64,7 @@ fun SetupScreen(u: Ui, first: Boolean, save: (com.ngoquocchung.aikinhdoanhbanhan
     Column(Modifier.fillMaxSize().background(hue.bg).imePadding()) {
         if (n == 0 && first) Row(Modifier.fillMaxWidth().statusBarsPadding().padding(20.dp, 16.dp, 20.dp, 8.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
             Column(Modifier.size(44.dp).clip(R12).background(Leaf)) { Awning(height = 14.dp); Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { Ico("spark", Mango, box = 20.dp) } }
-            Column(Modifier.weight(1f)) { T("AI Kinh Doanh Bán Hàng", style = type.titleMedium); T("Học dùng AI ngay với món bạn đang bán", style = type.bodySmall, color = hue.muted) }
+            Column(Modifier.weight(1f)) { T("AI Kinh Doanh Bán Hàng", style = type.titleMedium); T("Dùng được với ChatGPT, Claude, Gemini và các AI khác", style = type.bodySmall, color = hue.muted) }
         }
         else Row(Modifier.fillMaxWidth().statusBarsPadding().padding(8.dp, 8.dp, 20.dp, 0.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
             IconBtn("back", "Quay lại") { if (n > 0) n-- else close() }
@@ -182,11 +183,14 @@ fun LockedScreen(u: Ui, id: String, go: Go, close: () -> Unit) {
 }
 
 @Composable
-fun ProScreen(u: Ui, offers: List<PlanOffer>, state: BuyState, buy: (PlanOffer) -> Unit, go: Go, close: () -> Unit, clear: () -> Unit) {
+fun ProScreen(u: Ui, offers: List<PlanOffer>, state: BuyState, buy: (PlanOffer) -> Unit, ask: () -> Unit, go: Go, close: () -> Unit, clear: () -> Unit) {
     if (state == BuyState.PENDING) { Notice("wait", "Đang chờ Google Play xác nhận", "PRO sẽ tự mở khi thanh toán xong. Bạn có thể học tiếp bài miễn phí.", "Nếu bạn trả tiền tại cửa hàng hoặc qua ngân hàng, việc xác nhận có thể mất thêm thời gian. Đừng đăng ký lần hai.", "Học tiếp trong lúc chờ", { clear(); close() }, "Kiểm tra lại", { go("restore") }); return }
     if (u.grant != null) { Notice("open", "PRO đã mở trên máy này", "Bạn học được cả 400 bài, dùng đủ 2.000 mẫu prompt và không thấy quảng cáo.", if (u.grant.forever) "Gói trọn đời: bạn đã trả một lần, không gia hạn." else "Quản lý hoặc hủy thuê bao trong Google Play lúc nào cũng được.", "Vào học viện", { clear(); go("academy") }, "Đóng", { clear(); close() }); return }
+    LaunchedEffect(Unit) { ask() }
     var pick by rememberSaveable { mutableStateOf(BillingManager.YEARLY) }
     val chosen = offers.firstOrNull { it.planId == pick } ?: offers.firstOrNull()
+    // Chưa hỏi được Google Play thì vẫn cho xem bảng giá, chỉ chưa bấm mua được.
+    val plans = if (offers.isEmpty()) Plans.list.map { Row3(it.planId, Plans.vnd(it.vnd), it.vnd * 1_000_000, "VND") } else offers.map { Row3(it.planId, it.price, it.micros, it.currency) }
     Column(Modifier.fillMaxSize().background(hue.bg)) {
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState())) {
             Column(Modifier.background(hue.hero).statusBarsPadding()) {
@@ -200,29 +204,33 @@ fun ProScreen(u: Ui, offers: List<PlanOffer>, state: BuyState, buy: (PlanOffer) 
                 }
             }
             Column(Modifier.padding(20.dp), Arrangement.spacedBy(24.dp)) {
-                if (offers.isEmpty()) Card(color = hue.tip) { T("Chưa lấy được gói từ Google Play", style = type.titleMedium); T("Kiểm tra mạng và tài khoản Google Play trên máy rồi mở lại. Nếu vẫn vậy, gói PRO có thể chưa mở bán.") }
-                val monthly = offers.firstOrNull { it.planId == BillingManager.MONTHLY }
-                if (offers.isNotEmpty()) Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    H2("Chọn gói")
-                    offers.forEach { o ->
-                        val on = o == chosen; val year = o.planId == BillingManager.YEARLY
+                val monthly = plans.firstOrNull { it.id == BillingManager.MONTHLY }
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    H2("Bảng giá PRO")
+                    plans.forEach { o ->
+                        val on = o.id == (chosen?.planId ?: pick); val year = o.id == BillingManager.YEARLY
                         val less = if (year && monthly != null && monthly.currency == o.currency) (monthly.micros * 12 - o.micros) / 1_000_000 else 0
-                        Row(Modifier.fillMaxWidth().clip(R20).background(if (on) hue.good else hue.card).border(if (on) 2.dp else 1.dp, if (on) hue.accent else hue.line, R20).selectable(on, role = Role.RadioButton) { pick = o.planId }.padding(18.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
+                        Row(Modifier.fillMaxWidth().clip(R20).background(if (on) hue.good else hue.card).border(if (on) 2.dp else 1.dp, if (on) hue.accent else hue.line, R20).selectable(on, role = Role.RadioButton) { pick = o.id }.padding(18.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
                             Box(Modifier.size(24.dp).clip(Pill).background(if (on) hue.accent else Color.Transparent).border(1.5.dp, if (on) hue.accent else hue.muted, Pill), contentAlignment = Alignment.Center) { if (on) Ico("tick", hue.onAccent, box = 13.dp) }
-                            Column(Modifier.weight(1f)) { T(planName(o), style = type.titleMedium); T(if (o.planId == BillingManager.FOREVER) "Trả một lần, dùng mãi" else if (less > 0) "Ít hơn ${"%,d".format(java.util.Locale.GERMANY, less)} ${if (o.currency == "VND") "đ" else o.currency} so với trả 12 tháng" else if (year) "Trả một lần mỗi năm" else "Trả từng tháng", style = type.bodySmall, color = hue.muted) }
+                            Column(Modifier.weight(1f)) {
+                                T(Plans.name(o.id), style = type.titleMedium)
+                                T(if (o.id == BillingManager.FOREVER) "Trả một lần, dùng mãi" else if (less > 0) "Ít hơn ${"%,d".format(java.util.Locale.GERMANY, less)} ${if (o.currency == "VND") "đ" else o.currency} so với trả 12 tháng" else if (year) "Trả một lần mỗi năm" else "Trả từng tháng, hủy lúc nào cũng được", style = type.bodySmall, color = hue.muted)
+                            }
                             T(o.price, style = type.titleLarge)
                         }
                     }
+                    if (offers.isEmpty()) T("Giá niêm yết. Hiện chưa mua được: Google Play chưa trả về gói nào. Kiểm tra mạng và tài khoản Google Play rồi mở lại màn hình này.", style = type.bodySmall, color = hue.muted)
                 }
                 when (state) {
                     BuyState.FAILED -> Card(color = hue.bad) { T("Giao dịch chưa xong. Bạn chưa được mở PRO; thử lại hoặc xem trạng thái đơn trong Google Play.") }
                     else -> Unit
                 }
+                Card { T("Dùng được với AI bạn đang quen", style = type.titleMedium); T("ChatGPT, Claude, Gemini, Canva, CapCut và các AI khác nhận câu lệnh bằng chữ.", color = hue.muted) }
                 Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                     H2("Miễn phí và PRO khác gì nhau")
                     Group {
                         Compare("", "Miễn phí", "PRO", true)
-                        Compare("Bài học", "5", "400"); Compare("Mẫu prompt", "${u.free.prompts.size}", "2.000"); Compare("Khóa học", "1 phần", "12")
+                        Compare("Bài học", "5", "400"); Compare("Mẫu prompt", "${u.free.prompts.size}", "2.000"); Compare("Khóa học", "1 phần", "12"); Compare("Dùng với mọi AI", "Có", "Có")
                         Compare("Học khi mất mạng", "Có", "Có"); Compare("Quảng cáo", "Có thể có", "Không", last = true)
                     }
                     T("Tên của cả 400 bài nằm sẵn trong Học viện. Xem trước rồi hãy quyết định.", style = type.bodySmall, color = hue.muted)
@@ -238,13 +246,14 @@ fun ProScreen(u: Ui, offers: List<PlanOffer>, state: BuyState, buy: (PlanOffer) 
             }
         }
         Foot {
-            if (chosen != null) Main(if (state == BuyState.WORKING) "Đang xử lý..." else "${if (chosen.planId == BillingManager.FOREVER) "Mua" else "Đăng ký"} ${planName(chosen).lowercase()} ${chosen.price}", enabled = state != BuyState.WORKING) { buy(chosen) }
+            if (chosen != null) Main(if (state == BuyState.WORKING) "Đang xử lý..." else "${if (chosen.planId == BillingManager.FOREVER) "Mua" else "Đăng ký"} ${Plans.name(chosen.planId).lowercase()} ${chosen.price}", enabled = state != BuyState.WORKING) { buy(chosen) }
+            else Main("Chưa mở bán", enabled = false) { }
             Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween) { Quiet("Khôi phục gói đã mua") { go("restore") }; Quiet("Để sau", onClick = close) }
         }
     }
 }
 
-private fun planName(o: PlanOffer) = when (o.planId) { BillingManager.YEARLY -> "Gói năm"; BillingManager.FOREVER -> "Gói trọn đời"; else -> "Gói tháng" }
+private data class Row3(val id: String, val price: String, val micros: Long, val currency: String)
 
 @Composable
 private fun Compare(what: String, free: String, pro: String, head: Boolean = false, last: Boolean = false) = Column {

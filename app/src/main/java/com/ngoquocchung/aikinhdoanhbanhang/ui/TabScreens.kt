@@ -66,28 +66,36 @@ typealias Go = (String) -> Unit
 private val weekday = listOf("Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy", "Chủ nhật")
 
 @Composable
-fun HomeScreen(u: Ui, vm: MainViewModel, go: Go) = LazyColumn(Modifier.fillMaxSize()) {
+fun HomeScreen(u: Ui, vm: MainViewModel, monthPrice: String, go: Go) = LazyColumn(Modifier.fillMaxSize()) {
     item {
         val d = LocalDate.ofEpochDay(u.today)
         Head("Hôm nay của shop", "${weekday[d.dayOfWeek.value - 1]} ${dayText(u.today)}, ngành ${u.industry.name.lowercase()}") {
-            if (u.streak > 0) Row(Modifier.padding(start = 10.dp).clip(Pill).background(hue.tip).padding(horizontal = 12.dp, vertical = 7.dp), Arrangement.spacedBy(5.dp), Alignment.CenterVertically) {
+            if (u.grant == null) ProPill(go) else if (u.streak > 0) Row(Modifier.padding(start = 10.dp).clip(Pill).background(hue.tip).padding(horizontal = 12.dp, vertical = 7.dp), Arrangement.spacedBy(5.dp), Alignment.CenterVertically) {
                 Ico("flame", hue.tones[2].second, box = 18.dp); T("${u.streak} ngày", style = type.labelMedium)
             }
         }
     }
     item {
         Column(Modifier.padding(horizontal = 20.dp), Arrangement.spacedBy(28.dp)) {
-            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) { NextCard(u, go); Goal(u) }
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                NextCard(u, go)
+                if (u.grant == null) Banner("Nâng cấp PRO", "400 bài, 2.000 mẫu, không quảng cáo. Từ $monthPrice mỗi tháng", "star") { go("pro") }
+                Goal(u)
+            }
             Path(u, go)
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 H2("Việc hôm nay cho shop")
                 val tasks = Habit.tasks(u.today)
                 Group { tasks.forEach { t -> Check(u.taskDone(t.id), t.text, "+${t.xp} XP", t == tasks.last()) { vm.toggleTask(t) } } }
             }
-            if (u.grant == null) Banner("Mở đủ 400 bài với PRO", "Xem có gì cho ngành ${u.industry.name.lowercase()}", "star") { go("pro") }
             Box(Modifier.height(4.dp))
         }
     }
+}
+
+@Composable
+private fun ProPill(go: Go) = Row(Modifier.padding(start = 10.dp).heightIn(min = 48.dp).clip(Pill).clickable(role = Role.Button) { go("pro") }.padding(vertical = 6.dp).clip(Pill).background(Mango).padding(horizontal = 14.dp, vertical = 8.dp), Arrangement.spacedBy(6.dp), Alignment.CenterVertically) {
+    Ico("star", Night, box = 16.dp, filled = true); T("Mua PRO", style = type.labelMedium, color = Night)
 }
 
 /** Gian hàng của hôm nay: điểm nhấn duy nhất của trang chủ. */
@@ -128,7 +136,7 @@ private fun Goal(u: Ui) = Card {
             if (part >= 1f) Ico("tick", fill, box = 20.dp) else T("${u.minutesToday}", style = type.titleMedium)
         }
         Column(Modifier.weight(1f), Arrangement.spacedBy(8.dp)) {
-            T(if (part >= 1f) "Đã đủ 10 phút hôm nay" else "Đã học ${u.minutesToday}/10 phút hôm nay", style = type.labelMedium)
+            T(if (part >= 1f) "Đã đủ 10 phút hôm nay" else "Đã học ${u.minutesToday}/10 phút hôm nay" + if (u.streak > 1) ", ${u.streak} ngày liền" else "", style = type.labelMedium)
             val mon = Habit.monday(u.today); val learned = u.days.map { it.day }.toSet()
             Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween) {
                 week.forEachIndexed { i, name ->
@@ -191,7 +199,7 @@ fun AcademyScreen(u: Ui, go: Go) {
     var find by rememberSaveable { mutableStateOf("") }
     val cat = u.catalog ?: return
     LazyColumn(Modifier.fillMaxSize()) {
-        item { Head("Học viện", "${cat.courses.size} khóa, ${cat.totalLessons} bài. Bạn đã xong ${u.done.size} bài.") }
+        item { Head("Học viện", "${cat.courses.size} khóa, ${cat.totalLessons} bài. Bạn đã xong ${u.done.size} bài.") { if (u.grant == null) ProPill(go) } }
         item { Box(Modifier.padding(20.dp, 0.dp, 20.dp, 8.dp)) { Field("Tìm bài học", find, "ví dụ: khách, ảnh, prompt", icon = "search") { find = it } } }
         if (find.isNotBlank()) {
             val hits = u.lessons.filter { it.title.contains(find.trim(), true) }.take(60)
@@ -271,7 +279,7 @@ fun PromptScreen(u: Ui, vm: MainViewModel, go: Go) {
                 IconBtn("heart", if (on) "Bỏ khỏi yêu thích" else "Lưu vào yêu thích", if (on) Pink else hue.muted, on) { vm.toggleFavorite(p.id) }
             }
         }
-        if (u.grant == null) item { Box(Modifier.padding(20.dp)) { Second("Xem 2.000 mẫu của PRO") { go("pro") } } }
+        if (u.grant == null) item { Box(Modifier.padding(20.dp)) { Second("Mua PRO để mở 2.000 mẫu") { go("pro") } } }
     }
 }
 
@@ -461,7 +469,7 @@ fun ProfileScreen(u: Ui, vm: MainViewModel, go: Go, askNotify: (() -> Unit) -> U
         item {
             Column(Modifier.padding(horizontal = 20.dp), Arrangement.spacedBy(28.dp)) {
                 Card { Row { listOf("${u.xp}" to "điểm", "${u.streak}" to "ngày học liền", "${u.done.size}" to "bài đã xong").forEach { (a, b) -> Column(Modifier.weight(1f)) { T(a, style = type.headlineMedium); T(b, style = type.bodySmall, color = hue.muted) } } } }
-                if (u.grant == null) Banner("Gói miễn phí", "Xem PRO có gì cho ngành ${u.industry.name.lowercase()}", "star") { go("pro") }
+                if (u.grant == null) Banner("Nâng cấp PRO", "Bạn đang dùng gói miễn phí. Xem bảng giá", "star") { go("pro") }
                 else Card(color = hue.good) { T("PRO đang mở", style = type.titleMedium); T(if (u.grant.forever) "Gói trọn đời, không cần gia hạn." else if (u.grant.renews) "Google Play tự gia hạn cho đến khi bạn hủy." else "Bạn đã hủy gia hạn. PRO vẫn mở đến hết kỳ đã trả.") }
                 Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                     val badges = Habit.badges(u.done, u.days.map { it.day }, u.journal.size)
