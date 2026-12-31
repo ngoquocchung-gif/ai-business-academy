@@ -1,4 +1,4 @@
-"""Chạy thử app trên máy ảo: chào mừng, học bài 1, các tab, khóa bài 6, giao diện tối. Dừng với lỗi nếu app văng."""
+"""Chạy thử app trên máy ảo: khai báo, bấm từng kiểu ra kết quả, công cụ, lịch, khóa PRO, giao diện tối. Dừng với lỗi nếu app văng."""
 import os, re, subprocess, sys, time, xml.etree.ElementTree as ET
 BASE = 'com.ngoquocchung.aikinhdoanhbanhang'; PKG = BASE + os.environ.get('DUOI', '')
 OUT = 'anh'; os.makedirs(OUT, exist_ok=True); n = 0
@@ -38,62 +38,42 @@ def find(text, exact=False, scroll=5):
 def tap(text, exact=False, scroll=5):
     b = find(text, exact, scroll)[1]
     adb('shell', 'input', 'tap', str((b[0] + b[2]) // 2), str((b[1] + b[3]) // 2)); time.sleep(1.2); alive()
-def link(id): adb('shell', 'am', 'start', '-W', '-a', 'android.intent.action.VIEW', '-d', f'aikinhdoanhbanhang://lesson/{id}', PKG); time.sleep(2.5); alive()
+def back(n=1):
+    for _ in range(n): adb('shell', 'input', 'keyevent', '4'); time.sleep(1.5)
+def top(): [swipe(False) for _ in range(6)]
+def start():
+    tap('Mỹ phẩm', True); tap('Tiếp tục', True)
+    # Xoay máy giữa lúc khai báo: ngành vừa chọn phải còn.
+    adb('shell', 'settings', 'put', 'system', 'accelerometer_rotation', '0')
+    for v in ('1', '0'): adb('shell', 'settings', 'put', 'system', 'user_rotation', v); time.sleep(3); alive()
+    tap('Son dưỡng', True); tap('Tiếp tục', True); shot('khai_bao'); tap('Bắt đầu', True); find('Chụp món hàng của bạn'); shot('tao')
 
 def pro():
-    # Bản .thu mở sẵn PRO: đi hết các bước của vài bài để xem bằng mắt.
-    tap('Tiếp tục', True)
-    for _ in range(4): tap('Tiếp tục', True)
-    tap('Vào học', True); time.sleep(2); shot('pro_trang_chu')
-    for id in ('nm06', 'ha12', 'gf03'):
-        link(id); shot(id + '_1'); tap('Bắt đầu', True); shot(id + '_2'); tap('Tiếp tục', True); shot(id + '_3'); tap('Tôi đã có kết quả', True); shot(id + '_4'); tap('Tiếp tục', True)
-        # Câu hỏi: chọn phương án đầu tiên.
-        o = [x for x in nodes() if 'EditText' not in x[2] and x[1][1] > 500 and len(x[0]) > 20 and x[1][3] < 2000]; adb('shell', 'input', 'tap', '500', str((o[0][1][1] + o[0][1][3]) // 2)); time.sleep(1); shot(id + '_5')
-    adb('shell', 'am', 'force-stop', PKG); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(5); alive()
-    tap('Học viện', True, 0); shot('pro_hoc_vien'); tap('Tạo video bằng Google Flow', True); shot('pro_khoa_flow'); adb('shell', 'input', 'keyevent', '4'); time.sleep(1); tap('Kho Prompt', True, 0); time.sleep(3); shot('pro_kho'); tap('Xưởng video', True, 0); find('Chọn ảnh sản phẩm', True, 0); shot('xuong_video'); tap('Có người mẫu', True); tap('Dạo phố', True); tap('10 giây', True); shot('xuong_video_2'); tap('Nối Gemini để dùng', True, 0); find('Mở Google AI Studio')
-    for _ in range(2): adb('shell', 'input', 'keyevent', '4'); time.sleep(1.5)
-    swipe(); shot('pro_kho_2'); tap('Cá nhân', True, 0); shot('pro_ca_nhan')
+    # Bản .thu mở sẵn PRO như APK dùng thử.
+    start(); tap('Nắng sớm trên bàn gỗ', True); find('Gửi sang ChatGPT', True, 0); find('dùng đúng sản phẩm'); shot('pro_ket_qua_anh'); back()
+    top(); tap('Có người mẫu', True); tap('9:16', True); tap('Dạo phố', True); find('Gửi sang ChatGPT', True, 0); find('tỷ lệ 9:16'); shot('pro_nguoi_mau'); back()
+    top(); tap('Làm video', True); tap('Chỉ bàn tay', True); tap('10 giây', True); tap('Vuốt chất liệu', True); find('Chép và mở Google Flow', True, 0); find('dài 10 giây'); shot('pro_video'); back()
+    top(); tap('Viết bài', True); tap('Khách chê đắt', True); find('Gửi sang ChatGPT', True, 0); shot('pro_viet_bai'); tap('Lưu lại', True); back()
+    tap('Công cụ', True, 0); time.sleep(3); shot('pro_cong_cu')
+    box = [x for x in nodes() if 'EditText' in x[2]][0][1]; adb('shell', 'input', 'tap', str(sum(box[::2]) // 2), str(sum(box[1::2]) // 2)); time.sleep(1)
+    adb('shell', 'input', 'text', 'giao%stre%sva%scach'); back(); time.sleep(2); tap('Giao hàng trễ và cách báo trước', True); shot('pro_o_dien'); find('Lý do đã xác minh'); tap('Tạo câu lệnh', True, 0); find('Gửi sang ChatGPT', True, 0); shot('pro_cong_cu_xong'); back(2)
+    tap('Lịch đăng', True, 0); shot('pro_lich'); find('Khách chê đắt'); tap('Cá nhân', True, 0); find('bản dùng thử mở sẵn PRO'); shot('pro_ca_nhan')
     print('ĐẠT PRO', n, 'ảnh')
 
 adb('logcat', '-c', '-b', 'all')
 adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(6); alive()
 find('Bạn kinh doanh ngành nào?', scroll=0)
 if os.environ.get('DUOI'): pro(); sys.exit()
-shot('chao_mung')
-tap('Mỹ phẩm', True)
-tap('Tiếp tục', True)
-# Xoay máy giữa lúc khai báo: ngành vừa chọn phải còn.
-adb('shell', 'settings', 'put', 'system', 'accelerometer_rotation', '0')
-for v in ('1', '0'): adb('shell', 'settings', 'put', 'system', 'user_rotation', v); time.sleep(3); alive()
-tap('Son dưỡng', True)
-for _ in range(4): tap('Tiếp tục', True)
-shot('lo_trinh'); tap('Vào học', True); find('5 bài miễn phí'); shot('trang_chu')
-link('nm01'); find('Viết bài bán hàng Facebook', scroll=0); shot('bai1_mo_dau')
-tap('Bắt đầu', True); tap('Tiếp tục', True); shot('bai1_bieu_mau'); tap('Tiếp tục', True); find('Son dưỡng', scroll=1); find('[điền giá bán]', scroll=0); shot('bai1_prompt')
-adb('shell', 'input', 'keyevent', '4'); time.sleep(1.5); find('Giá bán', scroll=0); tap('Tiếp tục', True)  # nút Quay lại của máy chỉ lùi một bước
-tap('Chạy với Gemini', True, 0); find('Nối Gemini để gửi', scroll=0); shot('gemini_cau_lenh'); tap('Nối Gemini để gửi', True, 0); find('Mở Google AI Studio'); shot('gemini_key')
-for _ in range(2): adb('shell', 'input', 'keyevent', '4'); time.sleep(1.5)
-tap('Sao chép prompt', True); tap('Mở công cụ AI', True); find('Claude', True, 0); find('Gemini', True, 0); shot('chon_cong_cu'); adb('shell', 'input', 'keyevent', '4'); time.sleep(1.5); tap('Tôi đã có kết quả', True)
-tap('Bôi kem xong mặt bóng', scroll=1); shot('bai1_chon'); tap('Tiếp tục', True); tap('Xóa đi, thay bằng', scroll=1); tap('Tiếp tục', True)
-box = [x for x in nodes() if 'EditText' in x[2]][0][1]; adb('shell', 'input', 'tap', str(sum(box[::2]) // 2), str(sum(box[1::2]) // 2)); time.sleep(1)
-adb('shell', 'input', 'text', 'Bai%sthu'); adb('shell', 'input', 'keyevent', '4'); time.sleep(1); tap('Lưu và tiếp tục', True)
-tap('Câu đầu nói đúng', scroll=1); shot('bai1_tu_cham'); tap('Hoàn thành bài 1', True); find('Xong bài 1!', scroll=0); shot('bai1_xong')
-for id, name, steps in (('nm02', 'so_sanh', 2), ('nm03', 'kich_ban', 1), ('nm04', 'tinh_huong', 1), ('nm05', 'ke_hoach', 1)):
-    link(id); tap('Bắt đầu', True)
-    for _ in range(steps - 1): tap('Tiếp tục', True)
-    if id == 'nm05': tap('Đưa cả tuần vào Lịch đăng', True)
-    shot(f'{id}_{name}')
-link('nm06'); find('Bài này mở với PRO', scroll=0); shot('bai6_khoa')
-assert not [x for x in nodes() if x[0] == 'Bắt đầu'], 'bài 6 bị mở'
-tap('Xem gói PRO', True); find('Mở đủ 410 bài', scroll=0); find('199.000đ', scroll=0); find('1.990.000đ', scroll=0); shot('pro')
-adb('shell', 'am', 'force-stop', PKG); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(4); alive()
-find('5 bài miễn phí')
-for t, name in (('Học viện', 'hoc_vien'), ('Kho Prompt', 'kho_prompt'), ('Thực hành', 'thuc_hanh'), ('Cá nhân', 'ca_nhan')): tap(t, True, 0); shot(name)
-tap('Kho Prompt', True, 0); tap('Xưởng video PRO', True, 0); find('Xưởng video thuộc gói PRO', scroll=0); shot('xuong_video_khoa'); adb('shell', 'input', 'keyevent', '4'); time.sleep(1.5)
-tap('Thực hành', True, 0); tap('Tuần sau', True); shot('lich_tuan_sau'); [swipe(False) for _ in range(3)]
-tap('Học viện', True, 0); tap('Kỹ thuật viết prompt', True); shot('khoa_hoc'); adb('shell', 'input', 'keyevent', '4'); time.sleep(1); tap('Cá nhân', True, 0)
-tap('Phiên bản'); [tap('Phiên bản') for _ in range(4)]; find('Mã xét duyệt', True, 0); shot('ma_xet_duyet'); tap('OK', True, 0); find('Mã xét duyệt', True, 0); tap('Đóng', True, 0); [swipe(False) for _ in range(4)]
-tap('Giao diện', True); tap('Giao diện', True, 0); shot('ca_nhan_toi'); tap('Trang chủ', True, 0); shot('trang_chu_toi')
+shot('chao_mung'); start()
+tap('Nền trắng đăng sàn', True); find('Gửi sang ChatGPT', True, 0); find('Nối Gemini', True); shot('ket_qua'); tap('Nối Gemini', True); find('Mở Google AI Studio', True); shot('noi_gemini'); back(2)
+find('Quảng cáo nền màu', True); tap('Quảng cáo nền màu', True); find('Mở hết công cụ', scroll=0); find('199.000đ', scroll=0); find('1.990.000đ', scroll=0); shot('khoa_pro'); back()
+adb('shell', 'am', 'force-stop', PKG); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(4); alive(); find('Chụp món hàng của bạn', scroll=0)
+tap('Chọn từ máy', True, 0); time.sleep(3); alive(); shot('chon_anh'); back()
+if not [x for x in nodes() if x[0] == 'Công cụ']: back()
+tap('Công cụ', True, 0); shot('cong_cu'); tap('Trả lời khách chê đắt', True); shot('cong_cu_mo'); back()
+tap('Lịch đăng', True, 0); tap('Tuần sau', True); shot('lich'); tap('Cá nhân', True, 0); shot('ca_nhan')
+tap('Phiên bản'); [tap('Phiên bản') for _ in range(4)]; find('Mã xét duyệt', True, 0); tap('OK', True, 0); find('Mã xét duyệt', True, 0); tap('Đóng', True, 0); top()
+tap('Giao diện', True); tap('Giao diện', True, 0); shot('ca_nhan_toi'); tap('Tạo', True, 0); shot('tao_toi')
 adb('shell', 'settings', 'put', 'system', 'font_scale', '1.3'); time.sleep(4); alive(); shot('chu_to')
 adb('shell', 'settings', 'put', 'system', 'font_scale', '1.0')
 print('ĐẠT', n, 'ảnh')

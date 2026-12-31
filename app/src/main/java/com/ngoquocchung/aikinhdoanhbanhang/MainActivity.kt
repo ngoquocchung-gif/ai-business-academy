@@ -1,11 +1,11 @@
 package com.ngoquocchung.aikinhdoanhbanhang
 
 import android.Manifest
-import android.content.Intent
 import android.os.Build
 import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -29,7 +29,6 @@ import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
-import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
@@ -41,7 +40,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.dp
-import androidx.core.util.Consumer
 import androidx.core.view.WindowCompat
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavGraph.Companion.findStartDestination
@@ -50,31 +48,24 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
-import androidx.navigation.navDeepLink
 import com.ngoquocchung.aikinhdoanhbanhang.core.AccessPolicy
-import com.ngoquocchung.aikinhdoanhbanhang.core.Plans
-import com.ngoquocchung.aikinhdoanhbanhang.ui.AcademyScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.AcademyTheme
-import com.ngoquocchung.aikinhdoanhbanhang.ui.BuilderScreen
-import com.ngoquocchung.aikinhdoanhbanhang.ui.CourseScreen
-import com.ngoquocchung.aikinhdoanhbanhang.ui.DoneScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.GeminiScreen
-import com.ngoquocchung.aikinhdoanhbanhang.ui.HomeScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.KeyScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.Ico
 import com.ngoquocchung.aikinhdoanhbanhang.ui.JournalScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.LegalScreen
-import com.ngoquocchung.aikinhdoanhbanhang.ui.LessonScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.MainViewModel
+import com.ngoquocchung.aikinhdoanhbanhang.ui.MakeScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.PracticeScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.ProScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.ProfileScreen
-import com.ngoquocchung.aikinhdoanhbanhang.ui.PromptDetail
-import com.ngoquocchung.aikinhdoanhbanhang.ui.PromptScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.RestoreScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.ResultScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.Rule
 import com.ngoquocchung.aikinhdoanhbanhang.ui.SetupScreen
-import com.ngoquocchung.aikinhdoanhbanhang.ui.StudioScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.ToolScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.ToolsScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.Ui
 import com.ngoquocchung.aikinhdoanhbanhang.ui.hue
 import com.ngoquocchung.aikinhdoanhbanhang.ui.type
@@ -91,7 +82,7 @@ class MainActivity : ComponentActivity() {
             AcademyTheme(u.settings.theme) {
                 when {
                     !u.ready -> Box(Modifier.fillMaxSize().background(hue.bg), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
-                    !u.profile.onboarded -> { BarIcons(light = hue.dark); SetupScreen(u, true, { vm.finishOnboarding(it) }, {}) }
+                    !u.profile.onboarded -> { BarIcons(light = hue.dark); SetupScreen(u, true, { vm.saveProfile(it.copy(onboarded = true)) }, {}) }
                     else -> Shell(u)
                 }
             }
@@ -107,19 +98,22 @@ class MainActivity : ComponentActivity() {
         }
     }
 
+    /** Người dùng miễn phí rời màn hình kết quả thì có thể thấy quảng cáo, cách nhau ít nhất 10 phút. */
+    @Composable
+    private fun WithAds(u: Ui, back: () -> Unit, content: @Composable (() -> Unit) -> Unit) {
+        val ads = AccessPolicy.showAds(u.grant)
+        LaunchedEffect(ads) { if (ads) vm.box.ads.prepare(this@MainActivity) }
+        val leave = { vm.box.ads.afterResult(this@MainActivity, AccessPolicy.showAds(vm.box.billing.grant.value), back) }
+        BackHandler(ads) { leave() }
+        content(leave)
+    }
+
     @Composable
     private fun Shell(u: Ui) {
         val nav = rememberNavController()
         val go: (String) -> Unit = { nav.open(it) }
         val back: () -> Unit = { if (!nav.popBackStack()) nav.open("home") }
-        // App đang mở mà bấm đường dẫn bài học thì Android gửi vào onNewIntent.
-        DisposableEffect(nav) {
-            val onLink = Consumer<Intent> { nav.handleDeepLink(it) }
-            addOnNewIntentListener(onLink)
-            onDispose { removeOnNewIntentListener(onLink) }
-        }
         val box = vm.box
-        val load by vm.lesson.collectAsStateWithLifecycle()
         val offers by box.billing.offers.collectAsStateWithLifecycle()
         val state by box.billing.state.collectAsStateWithLifecycle()
         var afterAsk by remember { mutableStateOf<(() -> Unit)?>(null) }
@@ -128,14 +122,16 @@ class MainActivity : ComponentActivity() {
         }
         val route = nav.currentBackStackEntryAsState().value?.destination?.route
         // Đầu trang màu đậm thì biểu tượng giờ, pin phải sáng.
-        BarIcons(light = hue.dark || route == "done/{id}" || (route == "pro" && u.grant == null))
+        BarIcons(light = hue.dark || (route == "pro" && u.grant == null))
         Column(Modifier.fillMaxSize().background(hue.bg)) {
             Box(Modifier.weight(1f)) {
             NavHost(nav, "home", Modifier.fillMaxSize(), enterTransition = { fadeIn(tween(180)) }, exitTransition = { fadeOut(tween(120)) }) {
-                composable("home") { HomeScreen(u, vm, offers.firstOrNull { it.planId == Plans.MONTHLY }?.price ?: Plans.vnd(Plans.list.first().vnd), go) }
-                composable("academy") { AcademyScreen(u, go) }
-                composable("prompts") { PromptScreen(u, vm, go) }
-                composable("practice") { PracticeScreen(u, vm, go) }
+                composable("home") { MakeScreen(u, vm, go) }
+                composable("tools") { ToolsScreen(u, vm, go) }
+                composable("tool/{id}") { ToolScreen(u, vm, it.arguments?.getString("id").orEmpty(), go, back) }
+                composable("result") { WithAds(u, back) { leave -> ResultScreen(vm, go, leave) } }
+                composable("gemini") { WithAds(u, back) { leave -> GeminiScreen(vm, go, leave) } }
+                composable("plan") { PracticeScreen(u, vm, go) }
                 composable("me") {
                     ProfileScreen(u, vm, go, { then ->
                         if (Reminder.allowed(this@MainActivity)) then()
@@ -143,25 +139,6 @@ class MainActivity : ComponentActivity() {
                         else Toast.makeText(this@MainActivity, "Bật thông báo cho app trong Cài đặt máy trước", Toast.LENGTH_LONG).show()
                     }, if (box.ads.privacyOptionsNeeded) ({ box.ads.showPrivacyOptions(this@MainActivity) }) else null, box.billing::unlockForReview)
                 }
-                composable("course/{id}") { CourseScreen(u, it.arguments?.getString("id").orEmpty(), go, back) }
-                // Mở bằng deep link vẫn đi qua openLesson, nơi kiểm tra quyền.
-                composable("lesson/{id}", deepLinks = listOf(navDeepLink { uriPattern = "aikinhdoanhbanhang://lesson/{id}" })) { e ->
-                    val id = e.arguments?.getString("id").orEmpty()
-                    LaunchedEffect(id) { if (AccessPolicy.showAds(u.grant)) box.ads.prepare(this@MainActivity) }
-                    LessonScreen(u, vm, id, load, go, back) { l ->
-                        vm.finishLesson(l.id) {
-                            // Sau bài 5 là màn hình tổng kết và PRO, nên không chèn quảng cáo.
-                            box.ads.afterLesson(this@MainActivity, AccessPolicy.showAds(box.billing.grant.value) && l.id != "nm05") {
-                                nav.navigate("done/${l.id}") { popUpTo("lesson/{id}") { inclusive = true } }
-                            }
-                        }
-                    }
-                }
-                composable("done/{id}") { DoneScreen(u, it.arguments?.getString("id").orEmpty(), go) { nav.open("home") } }
-                composable("prompt/{id}") { PromptDetail(u, vm, it.arguments?.getString("id").orEmpty(), go, back) }
-                composable("builder") { BuilderScreen(u, vm, go, back) }
-                composable("gemini") { GeminiScreen(vm, go, back) }
-                composable("studio") { StudioScreen(u, vm, go, back) }
                 composable("key") { KeyScreen(vm, back) }
                 composable("journal/{id}") { JournalScreen(u, it.arguments?.getString("id")?.toLongOrNull() ?: 0, vm, back) }
                 composable("setup") { SetupScreen(u, false, { vm.saveProfile(it); back() }, back) }
@@ -180,7 +157,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-private val tabs = listOf(Triple("home", "Trang chủ", "home"), Triple("academy", "Học viện", "book"), Triple("prompts", "Kho Prompt", "receipt"), Triple("practice", "Thực hành", "pen"), Triple("me", "Cá nhân", "person"))
+private val tabs = listOf(Triple("home", "Tạo", "spark"), Triple("tools", "Công cụ", "bolt"), Triple("plan", "Lịch đăng", "calendar"), Triple("me", "Cá nhân", "person"))
 
 private fun NavHostController.open(route: String) = navigate(route) {
     launchSingleTop = true

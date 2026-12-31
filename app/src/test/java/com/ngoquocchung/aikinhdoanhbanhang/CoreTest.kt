@@ -14,63 +14,45 @@ class CoreTest {
     private val dir = File("src/main/assets/content")
     private val json = Json
     private val industries = json.decodeFromString(ListSerializer(Industry.serializer()), File(dir, "industries.json").readText())
-    private val lessons = AccessPolicy.freeIds.map { json.decodeFromString(Lesson.serializer(), File(dir, "lessons/$it.json").readText()) }
-    private val catalog = json.decodeFromString(Catalog.serializer(), File(dir, "catalog.json").readText())
     private val pack = json.decodeFromString(PromptPack.serializer(), File(dir, "prompts_free.json").readText())
 
-    @Test fun `du 405 bai PRO va hon 2000 mau doc duoc`() {
-        val names = industries.map { it.id }.toSet() + ""
-        val metas = catalog.lessons.filter { !it.free }
-        assertEquals(405, metas.size)
-        for (m in metas) {
-            val text = File(dir, "lessons/${m.id}.json").readText()
-            val l = json.decodeFromString(Lesson.serializer(), text)
-            assertEquals(m.id, l.id)
-            assertEquals(l.id, listOf("intro", "guide", "prompt", "sample", "choice", "result", "checklist"), l.steps.map { it.type })
-            assertTrue(l.id, l.steps[1].bullets.size >= 4 && l.steps[3].example.length > 60 && l.steps[3].bullets.isNotEmpty())
-            val o = l.steps[4].options; assertTrue("${l.id}: đáp án đúng dễ đoán", o.count { it.ok } == 1 && !o.maxBy { it.text.length }.ok)
-            for (i in industries) for (s in l.steps) assertFalse("${l.id} ${i.id}", PromptEngine.fill(s.template + s.body, PromptEngine.vars(Profile(industry = i.id), i)).contains(Regex("\\{\\w+\\}")))
-        }
-        val all = json.decodeFromString(PromptPack.serializer(), File(dir, "prompts_pro.json").readText()).prompts
-        assertEquals(2010, all.map { it.id }.toSet().size)
-        assertTrue(all.all { it.industry in names })
-        val mine = PromptLibrary.pick(all, PromptLibrary.ALL, "ca_phe", emptySet(), "")
-        val other = PromptLibrary.pick(all, PromptLibrary.OTHER, "ca_phe", emptySet(), "")
-        assertEquals(2010, mine.size + other.size)
-        assertTrue(PromptLibrary.pick(all, PromptLibrary.MINE, "ca_phe", emptySet(), "").all { it.industry == "ca_phe" })
-        assertTrue(PromptLibrary.pick(all, "Theo nghề", "ca_phe", emptySet(), "tiệm hoa").size >= 10)
-        assertTrue(PromptLibrary.groups(all, "ca_phe").size <= 21)
-    }
+    private val pro = json.decodeFromString(PromptPack.serializer(), File(dir, "prompts_pro.json").readText()).prompts
 
-    @Test fun `dung 5 bai mien phi trong 410 bai`() {
-        assert(lessons.size == 5 && catalog.lessons.count { it.free } == 5)
-        assertEquals(410, catalog.courses.sumOf { it.count })
-        assertEquals(AccessPolicy.freeIds, catalog.lessons.filter { it.free }.map { it.id }.toSet())
+    @Test fun `kho cong cu du va loc dung nganh`() {
+        val names = industries.map { it.id }.toSet() + ""; val all = pack.prompts + pro
+        assertEquals(2010, pro.size); assertEquals(all.size, all.map { it.id }.toSet().size); assertTrue(all.all { it.industry in names })
+        val mine = PromptLibrary.pick(all, PromptLibrary.ALL, "ca_phe", emptySet(), ""); val other = PromptLibrary.pick(all, PromptLibrary.OTHER, "ca_phe", emptySet(), "")
+        assertEquals(all.size, mine.size + other.size); assertTrue(PromptLibrary.pick(all, PromptLibrary.MINE, "ca_phe", emptySet(), "").all { it.industry == "ca_phe" })
+        // Gõ không dấu cũng ra, và tìm cả trong nội dung.
+        assertTrue(PromptLibrary.pick(all, PromptLibrary.ALL, "khac", emptySet(), "khach").size > 200)
+        assertEquals(PromptLibrary.pick(all, PromptLibrary.ALL, "khac", emptySet(), "đổi nền"), PromptLibrary.pick(all, PromptLibrary.ALL, "khac", emptySet(), "doi nen"))
+        for (i in industries) for (p in all) assertFalse(p.id, Regex("\\{[a-z_]+\\}").containsMatchIn(PromptEngine.fill(p.template, PromptEngine.vars(Profile(industry = i.id), i))))
     }
-    @Test fun `khong mo duoc bai 6 neu chua co PRO`() {
-        assertTrue(AccessPolicy.canOpen("nm05", null)); assertFalse(AccessPolicy.canOpen("nm06", null)); assertFalse(AccessPolicy.canOpen("nm1", null))
-        val g = Grant(9, true)
-        assertTrue(AccessPolicy.canOpen("nm06", g)); assertFalse(AccessPolicy.showAds(g)); assertTrue(AccessPolicy.showAds(null))
-    }
-    @Test fun `app co du bai trong danh muc`() = assertEquals(catalog.lessons.map { it.id }.toSet(), File(dir, "lessons").list()!!.map { it.removeSuffix(".json") }.toSet())
-
-    @Test fun `moi bai du phan bat buoc`() = lessons.forEach { l ->
-        val types = l.steps.map { it.type }
-        for (t in listOf("intro", "prompt", "choice", "result", "checklist")) assertTrue("${l.id} thieu $t", t in types)
-        assertEquals("checklist", types.last())
-        l.steps.filter { it.type == "choice" }.forEach { assertEquals(1, it.options.count { o -> o.ok }) }
-        l.steps.flatMap { it.scenes }.let { s -> if (s.isNotEmpty()) { assertEquals(0, s.first().start); assertEquals(30, s.last().end) } }
-    }
-    @Test fun `khong nganh nao con cho trong chua dien`() {
-        for (i in industries) {
-            val v = PromptEngine.vars(Profile(industry = i.id), i)
-            for (l in lessons) for (s in l.steps) {
-                val all = listOf(s.title, s.body, s.example, s.tip, s.saveTitle, if (s.bullets.isEmpty() || s.type != "prompt") s.template else "") + s.bullets + s.options.flatMap { listOf(it.text, it.why) } +
-                    s.scenes.flatMap { listOf(it.shoot, it.say) } + s.chats.flatMap { listOf(it.message, it.good, it.bad, it.whyGood, it.whyBad) } + s.days.flatMap { listOf(it.title, it.detail) }
-                all.forEach { t -> val out = PromptEngine.fill(t, v); assertFalse("${i.id}/${l.id}: $out", "[CẦN ĐIỀN]" in out || Regex("\\{[a-z_]+\\}").containsMatchIn(out)) }
+    @Test fun `moi kieu bam mot cai la ra ket qua`() {
+        assertEquals(Functions.all.size, Functions.all.map { it.id }.toSet().size)
+        val i = industries.first(); val v = PromptEngine.vars(Profile(product = "Mũ len"), i)
+        for (k in listOf(Kind.IMAGE, Kind.VIDEO)) for (c in Cast.entries) { val list = Functions.of(k, c); assertTrue(list.size >= 5); assertEquals(1, list.count { it.free }.coerceAtMost(1)) }
+        assertTrue(Functions.of(Kind.TEXT, null).size >= 12)
+        for (f in Functions.all) {
+            val o = Options(ratio = "1:1", seconds = 10, backdrop = "Quán cà phê", note = "màu be"); val ready = Functions.ready(f, o, v)
+            assertTrue(f.id, f.idea in ready && "màu be" in ready)
+            when (f.kind) {
+                Kind.TEXT -> assertTrue(f.id, "Mũ len" in ready && "Nhìn kỹ ảnh" in Functions.writeRequest(f, o, v, true) && "ảnh" !in Functions.writeRequest(f, o, v, false).substringBefore(f.idea))
+                Kind.VIDEO -> { assertTrue(f.id, "dài 10 giây" in ready && "Không có trẻ em" in ready && f.cast!!.rule in ready); assertTrue(f.id, "10-second video, 9:16." in Functions.promptRequest(f, o, "Mũ len")) }
+                Kind.IMAGE -> { assertTrue(f.id, "tỷ lệ 1:1" in ready && "quán cà phê" in ready); assertTrue(f.id, "Mũ len" in Functions.promptRequest(f, o, "Mũ len") && "JSON" in Functions.promptRequest(f, o, "Mũ len")) }
             }
-            pack.prompts.forEach { p -> assertFalse(p.id, "[CẦN ĐIỀN]" in PromptEngine.fill(p.template, v)) }
         }
+    }
+    @Test fun `kieu mien phi dung duoc, kieu PRO phai mua`() {
+        val g = Grant(9, true)
+        assertTrue(Functions.all.filter { it.free }.all { AccessPolicy.canRun(it, null) }); assertTrue(Functions.all.filter { !it.free }.none { AccessPolicy.canRun(it, null) })
+        assertTrue(Functions.all.all { AccessPolicy.canRun(it, g) }); assertFalse(AccessPolicy.showAds(g)); assertTrue(AccessPolicy.showAds(null))
+    }
+    @Test fun `mau co ngoac vuong thanh o dien`() {
+        val t = "Bán {san_pham}. Giá bán: [SỐ]. Lý do trễ [GHI], bình luận [DÁN]."; val s = Blanks.slots(t)
+        assertEquals(listOf("Giá bán", "Lý do trễ", "Bình luận"), s.map { it.label.trimEnd(':', ' ') })
+        assertEquals("Bán {san_pham}. Giá bán: 5\$. Lý do trễ [GHI], bình luận hay.", Blanks.fill(t, listOf("5\$", " ", "hay")))
+        for (p in pro) { val n = Blanks.slots(p.template); assertTrue(p.id, n.all { it.label.isNotBlank() }); assertEquals(p.id, p.template, Blanks.fill(p.template, List(n.size) { "" })) }
     }
     @Test fun `thong tin nguoi dung thay cho vi du`() {
         val i = industries.first(); val v = PromptEngine.vars(Profile(product = " Áo dài lụa ", price = "900.000đ"), i)
@@ -83,10 +65,6 @@ class CoreTest {
             val v = PromptEngine.vars(Profile(industry = i.id, product = mon), i)
             assertEquals(mon, v["san_pham"]); assertEquals("[điền giá bán]", v["gia"]); assertEquals("[điền ưu điểm có thật]", v["uu_diem"])
             assertNotEquals(i.vars["giu_nguyen"], v["giu_nguyen"]); assertNotEquals(i.vars["hoi_tu_van"], v["hoi_tu_van"])
-            // Ví dụ trong bài: hoặc trọn món mẫu, hoặc trọn món của người dùng.
-            val d = PromptEngine.demo(Profile(industry = i.id, product = mon), i)
-            assertEquals(i.products.first(), d["san_pham"]); assertEquals(i.price, d["gia"]); assertEquals(i.advantage, d["uu_diem"])
-            assertEquals(mon, PromptEngine.demo(Profile(industry = i.id, product = mon, price = "1đ", advantage = "a"), i)["san_pham"])
         }
         val i = industries.first(); assertEquals(i.price, PromptEngine.vars(Profile(), i)["gia"])
         val all = json.decodeFromString(PromptPack.serializer(), File(dir, "prompts_pro.json").readText()).prompts
@@ -147,37 +125,21 @@ class CoreTest {
         fake(200 to "hỏng") { g, _ -> fails(AiError.OTHER) { g.ask("k", listOf(Turn(true, "a"))) } }
         fake(200 to "{}") { g, _ -> assertNull(g.check("k")) }; fake(403 to "") { g, _ -> assertEquals(AiError.KEY, g.check("k")) }
     }
-    private val spec = VideoSpec(Cast.MODEL, VideoStudio.of(Cast.MODEL).take(2), 10, "9:16", "Áo \"thun\"", "")
-    @Test fun `xuong video viet prompt tu anh`() = fake(ok("[{\\\"name\\\":\\\"Dạo phố\\\",\\\"prompt\\\":\\\"10-second **video**\\\",\\\"meaning\\\":\\\"Đi bộ\\\",\\\"tip\\\":\\\"\\\"}]")) { g, seen ->
-        assertEquals(listOf(VideoPrompt("Dạo phố", "10-second **video**", "Đi bộ", "")), g.videoPrompts("k", byteArrayOf(1, 2, 3), spec))
-        assertTrue(seen[0], "\"data\":\"AQID\"" in seen[0] && "10-second video, 9:16." in seen[0] && "Never show children" in seen[0])
-        for (c in Cast.entries) assertTrue(VideoStudio.of(c).size >= VideoStudio.MAX_STYLES)
+    @Test fun `gemini nhin anh roi viet prompt`() = fake(ok("{\\\"prompt\\\":\\\"Tạo một ảnh **mũ len**\\\",\\\"meaning\\\":\\\"Mũ trên bàn\\\",\\\"tip\\\":\\\"\\\"}"), ok("Bài")) { g, seen ->
+        assertEquals(Made("Tạo một ảnh **mũ len**", "Mũ trên bàn", ""), g.make("k", byteArrayOf(1, 2, 3), "việc"))
+        assertTrue(seen[0], "\"data\":\"AQID\"" in seen[0] && "application/json" in seen[0])
+        g.ask("k", listOf(Turn(true, "viết"), Turn(false, "a"), Turn(true, "ngắn hơn")), byteArrayOf(1, 2, 3)); assertEquals(1, Regex("AQID").findAll(seen[1]).count())
     }
     @Test fun `lay key ra khoi doan chu vua dan`() {
         val k = "AIza" + "x".repeat(35)
         assertEquals(k, Gemini.findKey(" key: $k \n")); assertNull(Gemini.findKey("AIza ngắn")); assertFalse(k in Gemini.mask(k))
     }
     @Test fun `prompt can anh hoac tep thi khong chay trong app`() {
-        val all = json.decodeFromString(PromptPack.serializer(), File(dir, "prompts_pro.json").readText()).prompts.associateBy { it.id }
+        val all = pro.associateBy { it.id }
         for (id in listOf("b_nm13", "b_vp19", "b_tt12", "b_ha08", "b_ha09", "b_ha39", "b_gf01", "b_td21", "chung_4_047", "chung_4_039")) assertFalse(id, AiTools.runsInApp(all.getValue(id).template))
         for (id in listOf("chung_1_001", "b_td25", "chung_3_080", "b_nd01")) assertTrue(id, AiTools.runsInApp(all.getValue(id).template))
         assertTrue(all.values.count { AiTools.runsInApp(it.template) } > 1900)
-    }
-    @Test fun `tich roi bo tich khong tinh la ngay hoc`() { assertFalse(Habit.active(0, 0)); assertTrue(Habit.active(1, 0)); assertTrue(Habit.active(0, 10)) }
-    @Test fun `chuoi ngay hoc`() {
-        assertEquals(3, Habit.streak(listOf(8, 9, 10), 10)); assertEquals(2, Habit.streak(listOf(8, 9), 10)); assertEquals(0, Habit.streak(listOf(7, 8), 10))
-        assertEquals(3, Habit.longest(listOf(1, 5, 6, 7, 9)))
-        val thu5 = java.time.LocalDate.of(2026, 12, 31).toEpochDay(); assertEquals(java.time.LocalDate.of(2026, 12, 28).toEpochDay(), Habit.monday(thu5)); assertEquals(Habit.monday(thu5), Habit.monday(thu5 - 3))
-        for (d in 0L..40L) assertEquals(3, Habit.tasks(d).map { it.id }.toSet().size)
-    }
-    @Test fun `moi prompt mo duoc nhieu cong cu, prompt tao anh khong goi Claude`() {
-        assertEquals(listOf("chatgpt", "gemini"), AiTools.suggest("Đổi nền ảnh {san_pham}", "chatgpt"))
-        assertEquals(listOf("claude", "chatgpt", "gemini"), AiTools.suggest("Viết kịch bản", "claude"))
-        assertEquals(listOf("chatgpt", "claude", "gemini", "capcut"), AiTools.suggest("Tôi có các ảnh", "capcut"))
-        assertEquals(listOf("flow", "gemini"), AiTools.suggest(pack.goals.first { it.id == "video_chuyen_dong" }.template, "chatgpt"))
-        assertEquals(listOf("chatgpt", "gemini"), AiTools.suggest(pack.goals.first { it.id == "anh_nguoi_mau" }.template, "chatgpt"))
-        assertTrue(pack.prompts.all { AiTools.suggest(it.template, it.tool).size >= 2 })
-        assertTrue(AiTools.makesImage(pack.prompts.first { it.id == "anh_doi_nen" }.template))
+        for (id in listOf("b_nm13", "b_ha08", "b_ha09", "b_ha39", "chung_4_047")) assertTrue(id, AiTools.readsPhoto(all.getValue(id).template)); assertFalse(AiTools.readsPhoto(all.getValue("b_td25").template))
     }
     @Test fun `mat mang thi PRO con giu 7 ngay`() {
         val day = 86_400_000L; val g = Grant(100 * day, true)

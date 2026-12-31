@@ -199,19 +199,6 @@ fun Field(label: String, value: String, hint: String, modifier: Modifier = Modif
     colors = OutlinedTextFieldDefaults.colors(focusedContainerColor = hue.card, unfocusedContainerColor = hue.card),
 )
 
-/** Tờ phiếu prompt: phần tô vàng là thông tin của người dùng. */
-@Composable
-fun PromptPaper(pieces: List<PromptEngine.Piece>) {
-    val h = hue
-    val text = buildAnnotatedString {
-        pieces.forEach { p -> if (p.filled) withStyle(SpanStyle(background = h.mark, fontWeight = FontWeight.SemiBold)) { append(p.text) } else append(p.text) }
-    }
-    Column(Modifier.fillMaxWidth().clip(R20).background(h.card).border(1.dp, h.line, R20)) {
-        Row(Modifier.fillMaxWidth().background(h.tip).padding(horizontal = 18.dp, vertical = 10.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) { Ico("spark", h.ink, box = 18.dp); T("Phần tô vàng là thông tin của bạn", style = type.labelSmall) }
-        Text(text, Modifier.padding(18.dp), color = h.ink, style = type.bodyMedium.copy(lineHeight = type.bodyLarge.lineHeight))
-    }
-}
-
 @Composable
 fun Gap(w: Int) = Spacer(Modifier.width(w.dp))
 

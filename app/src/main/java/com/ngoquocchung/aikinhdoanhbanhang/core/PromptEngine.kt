@@ -24,14 +24,6 @@ object PromptEngine {
         )
     }
 
-    /** Dùng cho ví dụ trong bài. Món của người dùng chưa đủ giá và ưu điểm thì cả ví dụ dùng món mẫu, để không ghép nhầm. */
-    fun demo(profile: Profile, industry: Industry): Map<String, String> {
-        val own = isSample(profile, industry) || (profile.price.isNotBlank() && profile.advantage.isNotBlank())
-        val p = if (own) profile else profile.copy(product = "", price = "", customer = "", advantage = "")
-        fun pick(mine: String, sample: String) = mine.trim().ifEmpty { sample }
-        return build(p, industry.vars, pick(p.product, industry.products.first()), pick(p.price, industry.price), pick(p.customer, industry.customer), pick(p.advantage, industry.advantage))
-    }
-
     private fun build(profile: Profile, base: Map<String, String>, product: String, price: String, customer: String, advantage: String): Map<String, String> {
         return base + mapOf(
             "san_pham" to product, "gia" to price, "khach" to customer, "uu_diem" to advantage,

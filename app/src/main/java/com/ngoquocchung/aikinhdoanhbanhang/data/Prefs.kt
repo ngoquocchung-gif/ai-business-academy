@@ -23,7 +23,7 @@ class Prefs(private val context: Context) {
         val onboarded = booleanPreferencesKey("onboarded"); val industry = stringPreferencesKey("industry")
         val product = stringPreferencesKey("product"); val price = stringPreferencesKey("price")
         val customer = stringPreferencesKey("customer"); val advantage = stringPreferencesKey("advantage")
-        val channels = stringSetPreferencesKey("channels"); val level = stringPreferencesKey("level"); val goal = stringPreferencesKey("goal")
+        val channels = stringSetPreferencesKey("channels")
         val theme = stringPreferencesKey("theme"); val reminder = booleanPreferencesKey("reminder")
         val proChecked = longPreferencesKey("pro_checked"); val proRenews = booleanPreferencesKey("pro_renews"); val proForever = booleanPreferencesKey("pro_forever")
     }
@@ -32,7 +32,7 @@ class Prefs(private val context: Context) {
         val d = Profile()
         Profile(
             p[K.onboarded] ?: false, p[K.industry] ?: d.industry, p[K.product].orEmpty(), p[K.price].orEmpty(), p[K.customer].orEmpty(),
-            p[K.advantage].orEmpty(), p[K.channels] ?: d.channels, p[K.level] ?: d.level, p[K.goal] ?: d.goal,
+            p[K.advantage].orEmpty(), p[K.channels] ?: d.channels,
         )
     }
     val settings: Flow<Settings> = context.store.data.map {
@@ -43,7 +43,7 @@ class Prefs(private val context: Context) {
     suspend fun saveProfile(v: Profile) {
         context.store.edit {
             it[K.onboarded] = v.onboarded; it[K.industry] = v.industry; it[K.product] = v.product; it[K.price] = v.price
-            it[K.customer] = v.customer; it[K.advantage] = v.advantage; it[K.channels] = v.channels; it[K.level] = v.level; it[K.goal] = v.goal
+            it[K.customer] = v.customer; it[K.advantage] = v.advantage; it[K.channels] = v.channels
         }
     }
     suspend fun saveSettings(v: Settings) {

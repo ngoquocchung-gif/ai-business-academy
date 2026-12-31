@@ -70,7 +70,7 @@ def trung(ten, ds, nguong):
             x, y = bo[a][1], bo[b][1]
             if len(x & y) / max(1, len(x | y)) > nguong and difflib.SequenceMatcher(None, ds[a][1], ds[b][1]).ratio() > nguong: loi.append(f'{ten} giống nhau: {ds[b][0]} / {ds[a][0]}: {ds[a][1][:70]}')
 
-cat = json.load(open(A + 'catalog.json')); free = [l for l in cat['lessons'] if l['free']]; bai = []
+bai = []
 for c, d, ten, so in KHOA:
     b = doc(N + f'bai/{c}.txt', c, d, 6 if c == 'nhap_mon' else 1); co = len(b) + (5 if c == 'nhap_mon' else 0)
     if b and co != so: loi.append(f'{ten}: có {co}/{so} bài')
@@ -106,7 +106,7 @@ def them(id, title, channel, group, template, tool, industry=''):
     group = GOM.get(group, 'Theo nghề')
     mau.append(dict(id=id, title=title, channel=channel, group=group, template=template, tool=tool, industry=industry))
 NHOM = dict(nm='Cơ bản', vp='Viết prompt', tt='Nghiên cứu', sp='Sản phẩm', nd='Viết quảng cáo', ha='Ảnh', vd='Video', gf='Video', fz='Facebook, Zalo', tk='TikTok', sh='Sàn bán hàng', cd='Chăm sóc khách', td='Quản trị')
-for l in bai: them('b_' + l['id'], l['title'], 'Bài học', NHOM[l['id'][:2]], l['steps'][2]['template'], l['tool'])
+for l in bai: them('b_' + l['id'], l['title'], 'Mọi kênh', NHOM[l['id'][:2]], l['steps'][2]['template'], l['tool'])
 # noi-dung/mau/<ngành hoặc chung>_*.txt: dòng "## Nhóm | Kênh | công cụ", rồi mỗi dòng "Tên mẫu :: nội dung". Viết yêu cầu trước, gọi món bằng {san_pham}; dòng thông tin @SP để riêng ở cuối sau \\n\\n, không chèn @SP giữa câu.
 import glob
 for f in sorted(glob.glob(N + 'mau/*.txt')):
@@ -126,13 +126,6 @@ for x in bai + mau:
     if la: loi.append(f'{x["id"]}: chỗ điền lạ {la}')
 
 if loi: print('\n'.join(loi)); sys.exit(f'{len(loi)} lỗi')
-for l in bai: ghi(R + f'lessons/{l["id"]}.json', l)
-ls = [{k: v for k, v in l.items() if k != 'sha256'} for l in free] + [dict(id=l['id'], courseId=l['courseId'], order=l['order'], title=l['title'], minutes=l['minutes'], free=False, version=l['version']) for l in bai]
-cu = open(R + 'prompts_pro.json').read() if os.path.exists(R + 'prompts_pro.json') else ''
-mau_doi = json.loads(cu or '{}') != dict(prompts=mau)
 ghi(R + 'prompts_pro.json', dict(prompts=mau))
-if len(ls) != 410 or len(mau) != 2010: sys.exit(f'Cần đủ 410 bài và 2010 mẫu, đang có {len(ls)} và {len(mau)}')
-moi = dict(contentVersion=cat['contentVersion'], totalLessons=410, totalPrompts=2010, courses=[dict(id=c, name=t, count=s) for c, _, t, s in KHOA], lessons=ls)
-if moi['lessons'] != cat['lessons'] or mau_doi: moi['contentVersion'] += 1
-ghi(A + 'catalog.json', moi)
-print(f'{len(free) + len(bai)} bài, {len(mau)} mẫu prompt, không trùng')
+if len(bai) != 405 or len(mau) != 2010: sys.exit(f'Cần đủ 405 mẫu theo bài và 2010 mẫu, đang có {len(bai)} và {len(mau)}')
+print(f'{len(mau)} mẫu prompt, không trùng')

@@ -39,6 +39,8 @@ android {
     buildTypes {
         debug {
             applicationIdSuffix = ".debug"
+            // APK tải về để dùng thử mở sẵn PRO. Bản đưa lên Google Play là bản release, vẫn khóa PRO.
+            buildConfigField("boolean", "OPEN_PRO", "true")
             buildConfigField("String", "AD_INTERSTITIAL_ID", "\"$testInterstitial\"")
             manifestPlaceholders["admobAppId"] = testAppId
         }

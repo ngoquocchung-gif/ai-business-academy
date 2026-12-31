@@ -4,14 +4,15 @@ import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
-import android.os.SystemClock
 import android.widget.Toast
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -32,18 +33,15 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
-import androidx.lifecycle.Lifecycle
-import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import androidx.lifecycle.repeatOnLifecycle
 import com.ngoquocchung.aikinhdoanhbanhang.core.AiError
 import com.ngoquocchung.aikinhdoanhbanhang.core.Gemini
-import com.ngoquocchung.aikinhdoanhbanhang.data.JournalRow
-import kotlinx.coroutines.delay
-
-private val blank = Regex("\\[[^\\]\\n]{1,80}\\]")
 
 /** Người dùng tự dán API key Gemini của mình. Chưa có key thì mọi phần khác của app vẫn dùng bình thường. */
 @Composable
@@ -58,7 +56,7 @@ fun KeyScreen(vm: MainViewModel, back: () -> Unit) {
         TopLine("Nối Gemini", back)
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(14.dp)) {
             if (key != null) Card(color = hue.good) { T("Gemini đã nối", style = type.titleMedium); T("Key ${Gemini.mask(key.orEmpty())} đang lưu trên máy này, đã mã hóa.") }
-            else T("Nối một lần, sau đó chạy câu lệnh ngay trong app, không phải chép qua lại.", color = hue.muted)
+            else T("Nối một lần, miễn phí. Sau đó AI nhìn được ảnh món hàng và viết ngay trong app.", color = hue.muted)
             Step("1", "Mở trang lấy key của Google", "Đăng nhập Gmail cá nhân. Google yêu cầu từ 18 tuổi.") { Second("Mở Google AI Studio") { c.openUrl("https://aistudio.google.com/apikey") } }
             Step("2", "Bấm Create API key rồi sao chép", "Đã có sẵn key thì dùng luôn. Key bắt đầu bằng AIza hoặc AQ.") { }
             Step("3", "Quay lại đây và dán", "App kiểm tra với Google rồi mới lưu.") {
@@ -87,78 +85,64 @@ private fun Step(n: String, title: String, body: String, more: @Composable () ->
     T("$n. $title", style = type.titleMedium); T(body, style = type.bodySmall, color = hue.muted); more()
 }
 
-/** Chạy câu lệnh trong app và hỏi tiếp cho tới khi ưng. */
+/** Bài Gemini viết, và chỗ nhắn tiếp để sửa cho tới khi ưng. */
 @Composable
 fun GeminiScreen(vm: MainViewModel, go: Go, back: () -> Unit) {
     val c = LocalContext.current
     val chat by vm.chat.collectAsStateWithLifecycle()
     val key by vm.box.vault.key.collectAsStateWithLifecycle()
-    var draft by rememberSaveable(chat.id) { mutableStateOf(chat.draft) }
+    var draft by rememberSaveable(chat.id) { mutableStateOf("") }
     var saved by rememberSaveable(chat.id) { mutableStateOf(-1) }
     var report by remember { mutableStateOf<String?>(null) }
     val list = rememberLazyListState()
-    val owner = LocalLifecycleOwner.current
-    LaunchedEffect(owner) {
-        owner.repeatOnLifecycle(Lifecycle.State.RESUMED) {
-            var at = SystemClock.elapsedRealtime()
-            try { while (true) { delay(10_000); val now = SystemClock.elapsedRealtime(); vm.study(now - at); at = now } } finally { vm.study(SystemClock.elapsedRealtime() - at) }
-        }
-    }
-    LaunchedEffect(chat.turns.size, chat.busy) { if (chat.turns.isNotEmpty()) list.animateScrollToItem(chat.turns.size) }
-    val first = chat.turns.isEmpty()
-    val holes = if (first) blank.findAll(draft).count() else 0
-    fun send(text: String) { if (key == null) go("key") else if (text.isNotBlank() && !chat.busy) { vm.send(text.trim()); draft = "" } }
+    LaunchedEffect(chat.turns.size) { if (chat.turns.size > 2) list.animateScrollToItem(chat.turns.size - 1) }
     Column(Modifier.fillMaxSize().background(hue.bg).imePadding()) {
-        TopLine(chat.title.ifEmpty { "Gemini" }, back)
-        if (first) Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(12.dp)) {
-            T("Xem lại câu lệnh rồi gửi. Bạn sửa thẳng trong khung này được.", color = hue.muted)
-            if (holes > 0) Card(color = hue.tip) { T("Còn $holes chỗ trong ngoặc vuông chưa điền. Điền càng đủ, bài càng đúng món của bạn.") }
-            Field("Câu lệnh", draft, "Bạn muốn Gemini làm gì?", lines = 10) { draft = it }
-            T("Gửi tới Google bằng key của bạn. Đừng ghi tên, số điện thoại, địa chỉ của khách.", style = type.bodySmall, color = hue.muted)
-        }
-        else LazyColumn(Modifier.weight(1f).fillMaxWidth().padding(horizontal = 20.dp), list, verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        TopLine(chat.title.ifEmpty { "Kết quả" }, back)
+        LazyColumn(Modifier.weight(1f).fillMaxWidth().padding(horizontal = 20.dp), list, verticalArrangement = Arrangement.spacedBy(12.dp)) {
             itemsIndexed(chat.turns) { i, t ->
-                if (t.mine) Card(Modifier.padding(start = 40.dp, top = if (i == 0) 8.dp else 0.dp), hue.good) { T(t.text.let { if (i == 0 && it.length > 220) it.take(220) + "…" else it }, style = type.bodySmall) }
-                else Card {
-                    SelectionContainer { T(t.text, style = type.bodyLarge) }
-                    if (i == chat.turns.lastIndex && chat.cut) T("Câu trả lời bị cắt vì quá dài. Nhắn “viết tiếp” để nhận phần còn lại.", style = type.bodySmall, color = hue.muted)
-                    Row(Modifier.padding(top = 6.dp), Arrangement.spacedBy(10.dp)) {
-                        Second("Sao chép", Modifier.weight(1f)) { c.copy(t.text) }
-                        Second(if (saved == i) "Đã lưu" else "Lưu nhật ký", Modifier.weight(1f)) {
-                            if (saved != i) { saved = i; vm.saveJournal(JournalRow(lessonId = chat.lessonId, title = chat.title.ifEmpty { "Bài viết từ Gemini" }, content = t.text, createdAt = System.currentTimeMillis())) }
+                when {
+                    i == 0 -> chat.photo?.let { Image(it.bitmap.asImageBitmap(), "Ảnh món hàng", Modifier.fillMaxWidth().height(170.dp).clip(R20).background(Color.White), contentScale = ContentScale.Fit) }
+                    t.mine -> Card(Modifier.padding(start = 40.dp), hue.good) { T(t.text) }
+                    else -> Card {
+                        SelectionContainer { T(t.text, style = type.bodyLarge) }
+                        if (i == chat.turns.lastIndex && chat.cut) T("Câu trả lời bị cắt vì quá dài. Nhắn “viết tiếp” để nhận phần còn lại.", style = type.bodySmall, color = hue.muted)
+                        Row(Modifier.padding(top = 6.dp), Arrangement.spacedBy(8.dp)) {
+                            Main("Sao chép", Modifier.weight(1f)) { c.copy(t.text) }
+                            Second(if (saved == i) "Đã lưu" else "Lưu lại", Modifier.weight(1f)) { if (saved != i) { saved = i; vm.saveResult(chat.title.ifEmpty { "Bài viết" }, t.text) } }
                         }
+                        Row { Quiet("Chia sẻ") { c.shareText(t.text) }; Quiet("Báo nội dung xấu") { report = t.text } }
                     }
-                    Quiet("Báo nội dung không phù hợp") { report = t.text }
                 }
             }
             item {
                 Column(Modifier.padding(bottom = 16.dp), Arrangement.spacedBy(12.dp)) {
-                    if (chat.busy) Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) { CircularProgressIndicator(Modifier.size(22.dp)); T("Gemini đang viết, có thể mất tới một phút...", color = hue.muted) }
+                    if (chat.turns.isEmpty()) T("Kết quả này đã đóng. Quay lại và bấm một kiểu để làm mới.", color = hue.muted)
+                    if (chat.busy) Card { Wait(if (chat.photo != null) "Đang nhìn ảnh và viết..." else "Đang viết...") }
                     chat.error?.let { e ->
                         Card(color = hue.bad) { T(e.text) }
                         if (e == AiError.KEY) Second("Mở phần API key") { go("key") }
-                        Second("Gửi lại") { if (key == null) go("key") else vm.retry() }
+                        Second("Thử lại") { if (key == null) go("key") else vm.retry() }
                     }
-                    if (!chat.busy && chat.error == null) T("${if (chat.model.isEmpty()) "" else "Bản ${chat.model}. "}AI có thể sai. Kiểm tra giá, thông tin sản phẩm trước khi đăng.", style = type.bodySmall, color = hue.muted)
+                    if (!chat.busy && chat.error == null && chat.turns.isNotEmpty()) T("${if (chat.model.isEmpty()) "" else "Bản ${chat.model}. "}AI có thể sai. Kiểm tra giá, thông tin sản phẩm trước khi đăng.", style = type.bodySmall, color = hue.muted)
                 }
             }
         }
-        Foot {
-            if (first) Main(if (key == null) "Nối Gemini để gửi" else "Gửi cho Gemini", enabled = key == null || draft.isNotBlank()) { send(draft) }
-            else {
-                Field("Nhắn tiếp", draft, "ví dụ: ngắn hơn, giọng vui hơn") { draft = it }
-                Main("Gửi", enabled = draft.isNotBlank() && !chat.busy && chat.error == null) { send(draft) }
-            }
+        if (chat.turns.size > 1) Foot {
+            Chips(listOf("Ngắn hơn", "Vui hơn", "Viết bản khác", "Thêm lời mời mua"), -1) { if (!chat.busy && key != null) vm.send(listOf("Viết ngắn hơn.", "Viết giọng vui hơn.", "Viết một bản khác hẳn.", "Thêm lời mời mua rõ hơn ở cuối.")[it]) }
+            Field("Muốn sửa gì?", draft, "ví dụ: thêm giá, bỏ hashtag") { draft = it }
+            Main("Gửi", enabled = draft.isNotBlank() && !chat.busy && chat.error == null) { if (key == null) go("key") else { vm.send(draft.trim()); draft = "" } }
         }
     }
     report?.let { bad ->
         AlertDialog(
             onDismissRequest = { report = null }, containerColor = hue.card, title = { T("Báo nội dung không phù hợp", style = type.titleLarge) },
-            text = { T("App sẽ soạn sẵn email kèm câu trả lời này để bạn gửi cho nhà phát triển. Nội dung bị ẩn khỏi cuộc trò chuyện.") },
+            text = { T("App sẽ soạn sẵn email kèm câu trả lời này để bạn gửi cho nhà phát triển. Nội dung bị ẩn khỏi màn hình.") },
             confirmButton = { Quiet("Soạn email và ẩn") { vm.hide(bad); c.reportAi(bad); report = null } }, dismissButton = { Quiet("Đóng") { report = null } },
         )
     }
 }
+
+private fun Context.shareText(text: String) = startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text), "Chia sẻ bài"))
 
 fun Context.reportAi(text: String) {
     val mail = Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:")).putExtra(Intent.EXTRA_EMAIL, arrayOf("tradescope.support@gmail.com"))

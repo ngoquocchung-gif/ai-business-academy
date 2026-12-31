@@ -10,12 +10,9 @@ import java.util.Base64
 data class Grant(val checkedAt: Long, val renews: Boolean, val forever: Boolean = false)
 
 object AccessPolicy {
-    const val FREE_LESSONS = 5
     private const val OFFLINE_MS = 7 * 86_400_000L
 
-    /** Danh sách cố định trong mã, không lấy từ dữ liệu, để không ai mở thêm bài bằng cách sửa danh mục. */
-    val freeIds = (1..FREE_LESSONS).map { "nm%02d".format(it) }.toSet()
-    fun canOpen(lessonId: String, grant: Grant?): Boolean = lessonId in freeIds || grant != null
+    fun canRun(f: Fn, grant: Grant?): Boolean = f.free || grant != null
     fun showAds(grant: Grant?): Boolean = grant == null
 
     /** Không hỏi được Google Play thì lần xác nhận cũ còn giá trị 7 ngày; gói trọn đời thì không hết. Chỉnh đồng hồ lùi lại thì phải hỏi lại. */

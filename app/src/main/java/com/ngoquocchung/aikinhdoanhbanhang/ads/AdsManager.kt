@@ -13,7 +13,7 @@ import com.google.android.ump.ConsentInformation
 import com.google.android.ump.ConsentRequestParameters
 import com.google.android.ump.UserMessagingPlatform
 
-/** Quảng cáo chỉ hiện sau khi học xong một bài, cách nhau ít nhất 10 phút, và không bao giờ mở khóa bài PRO. */
+/** Quảng cáo chỉ hiện sau khi xem xong một kết quả, cách nhau ít nhất 10 phút, và không bao giờ mở khóa PRO. */
 class AdsManager(context: Context, private val unitId: String) {
     private val app = context.applicationContext
     private val consent: ConsentInformation = UserMessagingPlatform.getConsentInformation(app)
@@ -24,7 +24,7 @@ class AdsManager(context: Context, private val unitId: String) {
     val privacyOptionsNeeded: Boolean
         get() = enabled && consent.privacyOptionsRequirementStatus == ConsentInformation.PrivacyOptionsRequirementStatus.REQUIRED
 
-    /** Gọi khi người dùng miễn phí vào bài học, không gọi lúc mở app. */
+    /** Gọi khi người dùng miễn phí mở một kết quả, không gọi lúc mở app. */
     fun prepare(activity: Activity) {
         if (!enabled) return
         consent.requestConsentInfoUpdate(
@@ -43,7 +43,7 @@ class AdsManager(context: Context, private val unitId: String) {
         })
     }
 
-    fun afterLesson(activity: Activity, allowed: Boolean, next: () -> Unit) {
+    fun afterResult(activity: Activity, allowed: Boolean, next: () -> Unit) {
         val ready = ad
         val now = System.currentTimeMillis()
         if (!allowed || ready == null || now - lastShown < 10 * 60_000L) { next(); return }

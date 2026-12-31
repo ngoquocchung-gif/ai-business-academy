@@ -7,6 +7,10 @@ object PromptLibrary {
     const val MINE = "Ngành của tôi"
     const val OTHER = "Ngành khác"
 
+    private val folded = HashMap<String, String>()
+    /** Bỏ dấu để gõ "khach" cũng ra "khách". */
+    fun fold(s: String) = java.text.Normalizer.normalize(s.lowercase(), java.text.Normalizer.Form.NFD).replace(Regex("\\p{Mn}+"), "").replace('đ', 'd')
+
     fun groups(all: List<PromptItem>, industry: String): List<String> = buildList {
         add(ALL); add(FAVORITE)
         if (all.any { it.industry == industry }) add(MINE)
@@ -15,7 +19,7 @@ object PromptLibrary {
     }
 
     fun pick(all: List<PromptItem>, group: String, industry: String, favorites: Set<String>, query: String): List<PromptItem> {
-        val q = query.trim()
+        val q = fold(query.trim())
         return all.filter { p ->
             val fits = p.industry.isEmpty() || p.industry == industry
             val inGroup = when (group) {
@@ -25,7 +29,7 @@ object PromptLibrary {
                 OTHER -> !fits
                 else -> fits && p.group == group
             }
-            inGroup && (q.isEmpty() || p.title.contains(q, true) || p.channel.contains(q, true) || p.group.contains(q, true))
+            inGroup && (q.isEmpty() || q in folded.getOrPut(p.id) { fold("${p.title} ${p.channel} ${p.group} ${p.template}") })
         }
     }
 }

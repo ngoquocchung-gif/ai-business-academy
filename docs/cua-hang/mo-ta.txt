@@ -1,47 +1,35 @@
 AI Kinh Doanh Bán Hàng
 
-Học dùng AI để bán hàng: viết bài, làm ảnh, quay video, trả lời khách mỗi ngày.
+Chụp món hàng, bấm một kiểu, có ngay bài bán hàng và câu lệnh làm ảnh, video.
 
-Chụp hàng bằng điện thoại mà khách vẫn lướt qua? App chỉ bạn từng bước dùng AI để viết bài bán hàng, làm ảnh đẹp, dựng video và trả lời tin nhắn, theo đúng món bạn đang bán.
+Chụp hàng bằng điện thoại mà khách vẫn lướt qua? Đưa ảnh món hàng vào app, chọn kiểu bạn thích. AI nhìn ảnh rồi viết bài, hoặc soạn sẵn câu lệnh để ChatGPT, Gemini, Google Flow làm ra ảnh và video.
 
-CHỌN NGÀNH, GHI MÓN, CÓ NGAY CÂU LỆNH
+CHỤP, BẤM, CÓ KẾT QUẢ
 
-• Có ví dụ cho thời trang, mỹ phẩm, quán ăn, cà phê, bất động sản, nội thất, nông sản và ngành khác
-• App điền sẵn tên sản phẩm, giá, khách hàng, ưu điểm vào câu lệnh
-• Bạn chép rồi dán vào ChatGPT, Claude, Gemini hoặc công cụ AI bạn đang quen
+• Làm ảnh: nền trắng đăng sàn, nền màu, người mẫu nữ, người mẫu nam, dạo phố, cầm trên tay, không khí Tết
+• Làm video: xoay sản phẩm, dạo phố, soi gương, mở hộp, vuốt chất liệu. Chọn 4, 6, 8 hoặc 10 giây
+• Viết bài: Facebook, caption, kịch bản TikTok, tên và mô tả đăng sàn, tin Zalo, trả lời khách chê đắt, lời livestream
+• Chọn khung ảnh, bối cảnh, giọng viết. Chưa ưng thì bấm viết bản khác
 
-HỌC BẰNG CÁCH LÀM
+HƠN 2.000 CÔNG CỤ
 
-• Mỗi bài khoảng 10 phút: xem ví dụ, làm theo từng bước, tự chấm kết quả
-• Có kết quả mẫu và lỗi hay gặp để so với bài của bạn
-• Kéo ảnh trước và sau, đọc kịch bản video theo từng giây, tập trả lời khách khó
-• Lịch đăng bài và nhật ký thực hành ngay trong app
-• Bài học nằm sẵn trên máy, mất mạng vẫn học được
-
-5 BÀI MIỄN PHÍ
-
-• Viết bài bán hàng Facebook
-• Biến ảnh sản phẩm thành ảnh quảng cáo
-• Viết kịch bản TikTok 30 giây
-• Trả lời khách chê đắt, khách im lặng
-• Lập kế hoạch bán hàng 7 ngày
+• Mỗi công cụ một việc: điền vài ô là xong
+• Có công cụ riêng cho thời trang, mỹ phẩm, quán ăn, cà phê, bất động sản, nội thất, nông sản và nhiều nghề khác
+• Lịch đăng bài, nhắc mỗi sáng, lưu lại bài đã làm
 
 PRO
 
-• 410 bài học trong 13 khóa: viết nội dung, ảnh, video, Facebook và Zalo, TikTok Shop, Shopee, chốt đơn, quản lý shop
-• Khóa riêng 10 bài: tạo video bằng Google Flow, từ một tấm ảnh thành video quảng cáo
-• Xưởng video: đưa ảnh món hàng, chọn kiểu (người mẫu, chỉ sản phẩm, chỉ bàn tay) và thời lượng, AI viết loạt câu lệnh cho Google Flow. Cần API key Gemini của bạn
-• Hơn 2.000 câu lệnh mẫu, không quảng cáo
+• Mở hết các kiểu ảnh, video, bài viết và hơn 2.000 công cụ, không quảng cáo
 • Có gói tháng, gói năm (tự gia hạn) và gói trọn đời (trả một lần). Giá hiện rõ trước khi mua, hủy gia hạn lúc nào cũng được trong Google Play
 
 DỮ LIỆU CỦA BẠN
 
 • Không cần tạo tài khoản
-• Thông tin shop, nhật ký và tiến độ lưu trên điện thoại, chỉ gửi tới Google khi bạn tự chạy câu lệnh với Gemini
+• Thông tin shop, bài đã lưu và lịch đăng lưu trên điện thoại. Ảnh và nội dung chỉ gửi tới Google khi bạn bấm một kiểu và đã nối Gemini
 
 CẦN BIẾT
 
-• App dạy cách dùng AI và viết sẵn câu lệnh. Muốn chạy Gemini ngay trong app, bạn dán API key Google của mình. App không tự tạo ảnh hay video
-• ChatGPT, Claude, Gemini, Google Flow, Canva, CapCut thuộc các công ty khác, có thể thu phí riêng và không liên kết với app
+• Để AI nhìn ảnh và viết trong app, bạn dán API key Gemini của mình. Key miễn phí dùng được, có giới hạn lượt
+• App không tự tạo ảnh hay video. Ảnh, video do ChatGPT, Gemini, Google Flow làm ra từ câu lệnh, các công cụ này có thể thu phí riêng và không liên kết với app
 • AI có thể sai, bạn cần kiểm tra trước khi đăng. App không cam kết doanh thu
 • Dành cho người từ 18 tuổi

@@ -1,6 +1,6 @@
 # Việc chủ app cần cấu hình
 
-Khi chưa làm các bước này, app vẫn chạy 5 bài miễn phí. Màn hình PRO vẫn hiện bảng giá nhưng nút mua ghi "Chưa mở bán" và bản phát hành không có quảng cáo.
+Khi chưa làm các bước này, app vẫn chạy phần miễn phí. Màn hình PRO vẫn hiện bảng giá nhưng nút mua ghi "Chưa mở bán" và bản phát hành không có quảng cáo.
 
 ## 1. Khóa ký (cần để có AAB)
 `keytool -genkeypair -v -keystore release.jks -keyalg RSA -keysize 2048 -validity 10000 -alias academy`
@@ -31,5 +31,5 @@ Trước khi phát hành bản có Gemini: sửa trang chính sách quyền riê
 
 Danh sách bản Gemini nằm ở `core/Gemini.kt`, mục `models`: chỉ gồm bản có lượt miễn phí, mới nhất đứng trước. Hết lượt thì app lùi xuống bản kế, hết lượt trong ngày thì hôm sau tự quay lại bản mới. Bản Flash mới Google ra sau này app tự thấy; dòng tên khác (như Helium) thì cần thêm vào danh sách.
 
-### Xưởng video (PRO)
-Người dùng đưa ảnh món hàng, chọn kiểu và thời lượng, Gemini viết loạt prompt. App chép prompt và mở Google Flow, người dùng dán vào, tạo video và tải xuống trong Flow bằng credit miễn phí của họ. Flow không có API chính thức nên app không tự làm các bước đó được.
+### Làm ảnh và video
+App viết prompt rồi gửi kèm ảnh sang ChatGPT hoặc Gemini, hoặc chép prompt và mở Google Flow. Flow không có API chính thức nên người dùng tự dán và tải xuống trong Flow.

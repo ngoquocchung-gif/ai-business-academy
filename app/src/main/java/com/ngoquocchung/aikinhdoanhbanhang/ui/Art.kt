@@ -41,16 +41,6 @@ fun Awning(modifier: Modifier = Modifier, height: Dp = 28.dp, a: Color = Pink, b
 }
 
 /** Cửa cuốn đang đóng: bài hoặc khóa PRO. */
-@Composable
-fun Shutter(modifier: Modifier = Modifier) {
-    val h = hue
-    Canvas(modifier) {
-        drawRect(h.sunk)
-        var y = 10.dp.toPx()
-        while (y < size.height) { drawLine(h.shade, Offset(0f, y), Offset(size.width, y), 1.dp.toPx()); y += 10.dp.toPx() }
-    }
-}
-
 private val Cream = Color(0xFFF7F1DC)
 private val shapes: Map<String, List<Pair<String, Color?>>> = mapOf(
     "thoi_trang" to listOf("M22 28L41 17C46 25 54 25 59 17L78 28L92 56L76 63L71 53V88H29V53L24 63L8 56Z" to Cream, "M50 24V88M43 18L50 32L57 18" to null, "M54 44h1M54 57h1M54 70h1" to null),
@@ -82,25 +72,6 @@ fun ProductArt(id: String, label: String, modifier: Modifier = Modifier, back: C
         val b = m * zoom
         product(id, b, Offset(center.x - b / 2, center.y - b / 2))
     }
-}
-
-/** Cùng một hình sản phẩm vẽ hai lần, chỉ phông nền thay đổi. */
-fun DrawScope.beforeScene(id: String) {
-    val w = size.width; val h = size.height
-    drawRect(Color(0xFF8E9691)); drawRect(Color(0xFF6D7571), Offset(0f, h * .76f), Size(w, h * .24f))
-    drawRect(Color(0xFF5B625E), Offset(w * .05f, h * .45f), Size(w * .2f, h * .37f))
-    drawCircle(Color(0xFF565D59), w * .12f, Offset(w * .88f, h * .85f))
-    drawLine(Color(0xFF6D7571), Offset(w * .86f, 0f), Offset(w * .86f, h * .3f), w * .017f)
-    val b = h * .56f; product(id, b, Offset(w / 2 - b / 2, h * .25f))
-    drawRect(Night.copy(alpha = .26f))
-}
-fun DrawScope.afterScene(id: String) {
-    val w = size.width; val h = size.height
-    drawRect(Mint)
-    val ray = Path().apply { moveTo(w * .1f, 0f); lineTo(w * .45f, 0f); lineTo(w * .2f, h * .82f); lineTo(0f, h * .82f); lineTo(0f, h * .3f); close() }
-    drawPath(ray, Color(0xFFD8EFE5)); drawRect(Leaf, Offset(0f, h * .82f), Size(w, h * .18f))
-    drawRoundRect(Mango, Offset(w * .24f, h * .77f), Size(w * .52f, h * .08f), CornerRadius(8f, 8f))
-    val b = h * .56f; product(id, b, Offset(w / 2 - b / 2, h * .25f))
 }
 
 private val icons = mapOf(

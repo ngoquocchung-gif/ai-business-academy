@@ -70,31 +70,37 @@ class Gemini(private val root: String = "https://generativelanguage.googleapis.c
         fun findKey(text: String): String? = key.find(text)?.value
         fun mask(k: String) = k.take(4) + "…" + k.takeLast(4)
 
-        fun body(turns: List<Turn>): String = buildJsonObject {
+        /** [photo] là ảnh JPEG, gửi kèm lượt đầu tiên. */
+        fun body(turns: List<Turn>, photo: ByteArray? = null): String = buildJsonObject {
             put("systemInstruction", buildJsonObject { putJsonArray("parts") { addJsonObject { put("text", RULES) } } })
             putJsonArray("contents") {
-                turns.forEach { t -> addJsonObject { put("role", if (t.mine) "user" else "model"); putJsonArray("parts") { addJsonObject { put("text", t.text) } } } }
+                turns.forEachIndexed { i, t ->
+                    addJsonObject { put("role", if (t.mine) "user" else "model"); putJsonArray("parts") {
+                        if (i == 0 && photo != null) addJsonObject { putJsonObject("inlineData") { put("mimeType", "image/jpeg"); put("data", b64(photo)) } }
+                        addJsonObject { put("text", t.text) }
+                    } }
+                }
             }
         }.toString()
 
-        fun videoBody(jpeg: ByteArray, request: String): String = buildJsonObject {
+        fun madeBody(photo: ByteArray, request: String): String = buildJsonObject {
             putJsonArray("contents") { addJsonObject { put("role", "user"); putJsonArray("parts") {
-                addJsonObject { putJsonObject("inlineData") { put("mimeType", "image/jpeg"); put("data", b64(jpeg)) } }; addJsonObject { put("text", request) }
+                addJsonObject { putJsonObject("inlineData") { put("mimeType", "image/jpeg"); put("data", b64(photo)) } }; addJsonObject { put("text", request) }
             } } }
             putJsonObject("generationConfig") {
                 put("responseMimeType", "application/json")
-                putJsonObject("responseSchema") { put("type", "ARRAY"); putJsonObject("items") {
-                    put("type", "OBJECT"); putJsonObject("properties") { listOf("name", "prompt", "meaning", "tip").forEach { k -> putJsonObject(k) { put("type", "STRING") } } }
-                    putJsonArray("required") { listOf("name", "prompt", "meaning", "tip").forEach { add(JsonPrimitive(it)) } }
-                } }
+                putJsonObject("responseSchema") {
+                    put("type", "OBJECT"); putJsonObject("properties") { listOf("prompt", "meaning", "tip").forEach { k -> putJsonObject(k) { put("type", "STRING") } } }
+                    putJsonArray("required") { listOf("prompt", "meaning", "tip").forEach { add(JsonPrimitive(it)) } }
+                }
             }
         }.toString()
 
-        fun readPrompts(text: String): List<VideoPrompt> {
-            val list = json.parseToJsonElement(text.trim().removePrefix("```json").removePrefix("```").removeSuffix("```")) as? JsonArray ?: throw AiException(AiError.OTHER)
-            fun part(o: JsonObject, k: String) = (o[k] as? JsonPrimitive)?.contentOrNull.orEmpty().trim()
-            return list.filterIsInstance<JsonObject>().map { VideoPrompt(part(it, "name"), part(it, "prompt"), part(it, "meaning"), part(it, "tip")) }
-                .filter { it.prompt.isNotEmpty() }.ifEmpty { throw AiException(AiError.OTHER) }
+        fun readMade(text: String): Made {
+            val e = json.parseToJsonElement(text.trim().removePrefix("```json").removePrefix("```").removeSuffix("```"))
+            val o = (e as? JsonArray)?.firstOrNull() as? JsonObject ?: e as? JsonObject ?: throw AiException(AiError.OTHER)
+            fun part(k: String) = (o[k] as? JsonPrimitive)?.contentOrNull.orEmpty().trim()
+            return Made(part("prompt").ifEmpty { throw AiException(AiError.OTHER) }, part("meaning"), part("tip"))
         }
 
         private fun b64(b: ByteArray) = java.util.Base64.getEncoder().encodeToString(b)
@@ -145,10 +151,11 @@ class Gemini(private val root: String = "https://generativelanguage.googleapis.c
     }
 
     /** Gọi trên luồng nền. Ném [AiException] khi mọi bản Gemini đều không trả lời. */
-    fun ask(apiKey: String, turns: List<Turn>): Reply = run(apiKey, body(turns), true)
+    fun ask(apiKey: String, turns: List<Turn>, photo: ByteArray? = null): Reply = run(apiKey, body(turns, photo), true)
 
-    fun videoPrompts(apiKey: String, jpeg: ByteArray, spec: VideoSpec): List<VideoPrompt> =
-        try { readPrompts(run(apiKey, videoBody(jpeg, VideoStudio.request(spec)), false).text) } catch (e: IllegalArgumentException) { throw AiException(AiError.OTHER) }
+    /** Gemini nhìn ảnh rồi viết ra một prompt làm ảnh hoặc làm video. */
+    fun make(apiKey: String, photo: ByteArray, request: String): Made =
+        try { readMade(run(apiKey, madeBody(photo, request), false).text) } catch (e: IllegalArgumentException) { throw AiException(AiError.OTHER) }
 
     private fun run(apiKey: String, body: String, tidy: Boolean): Reply {
         var last = AiError.OTHER
