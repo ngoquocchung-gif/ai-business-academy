@@ -2,7 +2,7 @@ name: Chạy thử trên máy ảo
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [xem-anh]
     paths: ['app/**', 'tools/chay_thu.py', '.github/workflows/chay-thu.yml', '*.kts', 'gradle.properties']
 permissions:
   contents: read
@@ -37,6 +37,17 @@ jobs:
             python3 tools/chay_thu.py
             adb install app/build/outputs/apk/thu/app-thu.apk
             DUOI=.thu python3 tools/chay_thu.py
+      - name: Ghép ảnh
+        if: always()
+        run: |
+          pip install -q pillow
+          python3 - <<'P'
+          import glob,base64,io
+          from PIL import Image
+          for k,x in enumerate(sorted(glob.glob('anh/*.png'))):
+              i=Image.open(x).convert('RGB'); b=io.BytesIO(); i.save(b,'JPEG',quality=88); t=base64.b64encode(b.getvalue()).decode()
+              for c in range(0,len(t),4000): print(f'ANH{k}:'+t[c:c+4000])
+          P
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: anh-chay-thu, path: anh, retention-days: 7 }
