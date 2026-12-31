@@ -18,6 +18,7 @@ import com.ngoquocchung.aikinhdoanhbanhang.core.AccessPolicy
 import com.ngoquocchung.aikinhdoanhbanhang.core.Grant
 import com.ngoquocchung.aikinhdoanhbanhang.core.Plans
 import com.ngoquocchung.aikinhdoanhbanhang.core.PurchaseCheck
+import com.ngoquocchung.aikinhdoanhbanhang.core.ReviewCode
 import com.ngoquocchung.aikinhdoanhbanhang.data.Prefs
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -46,6 +47,8 @@ class BillingManager(
     val grant: StateFlow<Grant?> = _grant
     val state: StateFlow<BuyState> = _state
     private val lock = Mutex()
+    /** Người xét duyệt đã nhập đúng mã: mở PRO tới khi tắt app, không lưu lại. */
+    @Volatile private var review = false
     private val kinds = listOf(BillingClient.ProductType.SUBS, BillingClient.ProductType.INAPP)
 
     private val client = BillingClient.newBuilder(context.applicationContext).setListener(this)
@@ -117,13 +120,14 @@ class BillingManager(
             else if (byUser) _state.value = BuyState.FAILED
         }
     }
+    fun unlockForReview(code: String): Boolean = ReviewCode.ok(code).also { if (it) { review = true; _grant.value = _grant.value ?: Grant(System.currentTimeMillis(), false) } }
     fun clearState() { _state.value = BuyState.IDLE }
 
     private suspend fun handle(purchases: List<Purchase>, byUser: Boolean) = lock.withLock {
         val good = purchases.filter { it.purchaseState == Purchase.PurchaseState.PURCHASED && (PRODUCT in it.products || FOREVER in it.products) && check.genuine(it.originalJson, it.signature) }
         val paid = good.firstOrNull { FOREVER in it.products } ?: good.firstOrNull()
         val now = paid?.let { Grant(System.currentTimeMillis(), it.isAutoRenewing, FOREVER in it.products) }
-        prefs.saveGrant(now); _grant.value = now
+        prefs.saveGrant(now); _grant.value = now ?: if (review) Grant(System.currentTimeMillis(), false) else null
         // Google hoàn tiền sau 3 ngày nếu app không xác nhận đã nhận giao dịch; chưa được thì lần mở app sau làm lại.
         good.filter { !it.isAcknowledged }.forEach { client.acknowledgePurchase(AcknowledgePurchaseParams.newBuilder().setPurchaseToken(it.purchaseToken).build()) { } }
         when {

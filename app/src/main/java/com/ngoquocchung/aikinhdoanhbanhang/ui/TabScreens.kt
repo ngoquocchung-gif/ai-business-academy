@@ -457,8 +457,15 @@ fun JournalScreen(u: Ui, id: Long, vm: MainViewModel, back: () -> Unit) {
 }
 
 @Composable
-fun ProfileScreen(u: Ui, vm: MainViewModel, go: Go, askNotify: (() -> Unit) -> Unit, privacyAds: (() -> Unit)?) {
+fun ProfileScreen(u: Ui, vm: MainViewModel, go: Go, askNotify: (() -> Unit) -> Unit, privacyAds: (() -> Unit)?, review: (String) -> Boolean) {
     val c = LocalContext.current; val s = u.settings
+    // Bấm dòng phiên bản 5 lần để mở ô nhập mã dành cho người xét duyệt của Google Play.
+    var taps by remember { mutableIntStateOf(0) }; var code by remember { mutableStateOf("") }
+    if (taps >= 5) AlertDialog(
+        onDismissRequest = { taps = 0 }, containerColor = hue.card,
+        title = { T("Mã xét duyệt", style = type.titleLarge) }, text = { Field("Review code", code, "") { code = it } },
+        confirmButton = { Quiet("OK") { if (review(code)) { taps = 0; code = "" } } }, dismissButton = { Quiet("Đóng") { taps = 0 } },
+    )
     LazyColumn(Modifier.fillMaxSize()) {
         item {
             Row(Modifier.statusBarsPadding().padding(20.dp), Arrangement.spacedBy(16.dp), Alignment.CenterVertically) {
@@ -499,7 +506,7 @@ fun ProfileScreen(u: Ui, vm: MainViewModel, go: Go, askNotify: (() -> Unit) -> U
                         if (privacyAds != null) Line("Lựa chọn quảng cáo", lead = "person") { privacyAds() }
                         Line("Quyền riêng tư", lead = "shield") { go("legal/privacy") }; Line("Điều khoản sử dụng", lead = "doc", last = true) { go("legal/terms") }
                     }
-                    T("Phiên bản ${BuildConfig.VERSION_NAME}", Modifier.padding(bottom = 24.dp), type.bodySmall, hue.muted)
+                    T("Phiên bản ${BuildConfig.VERSION_NAME}", Modifier.clickable(null, null) { taps++ }.padding(top = 8.dp, bottom = 24.dp), type.bodySmall, hue.muted)
                 }
             }
         }

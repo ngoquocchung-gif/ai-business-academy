@@ -289,6 +289,8 @@ fun LegalScreen(kind: String, back: () -> Unit) = Column(Modifier.fillMaxSize().
     TopLine(if (kind == "privacy") "Quyền riêng tư" else "Điều khoản sử dụng", back)
     Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).navigationBarsPadding().padding(20.dp), Arrangement.spacedBy(12.dp)) {
         (if (kind == "privacy") privacy else terms).forEach { (h, t) -> H2(h); T(t) }
+        val c = LocalContext.current
+        Second("Xem bản đầy đủ trên trang web") { c.openUrl("https://ngoquocchung-gif.github.io/ai-kinh-doanh-ban-hang/${if (kind == "privacy") "privacy" else "terms"}/vi/") }
     }
 }
 val privacy = listOf(

@@ -138,7 +138,7 @@ class MainActivity : ComponentActivity() {
                         if (Reminder.allowed(this@MainActivity)) then()
                         else if (Build.VERSION.SDK_INT >= 33) { afterAsk = then; ask.launch(Manifest.permission.POST_NOTIFICATIONS) }
                         else Toast.makeText(this@MainActivity, "Bật thông báo cho app trong Cài đặt máy trước", Toast.LENGTH_LONG).show()
-                    }, if (box.ads.privacyOptionsNeeded) ({ box.ads.showPrivacyOptions(this@MainActivity) }) else null)
+                    }, if (box.ads.privacyOptionsNeeded) ({ box.ads.showPrivacyOptions(this@MainActivity) }) else null, box.billing::unlockForReview)
                 }
                 composable("course/{id}") { CourseScreen(u, it.arguments?.getString("id").orEmpty(), go, back) }
                 // Mở bằng deep link vẫn đi qua openLesson, nơi kiểm tra quyền.

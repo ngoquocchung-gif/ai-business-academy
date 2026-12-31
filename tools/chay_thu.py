@@ -81,6 +81,7 @@ adb('shell', 'am', 'force-stop', PKG); adb('shell', 'am', 'start', '-W', '-n', f
 find('5 bài miễn phí')
 for t, name in (('Học viện', 'hoc_vien'), ('Kho Prompt', 'kho_prompt'), ('Thực hành', 'thuc_hanh'), ('Cá nhân', 'ca_nhan')): tap(t, True, 0); shot(name)
 tap('Học viện', True, 0); tap('Kỹ thuật viết prompt', True); shot('khoa_hoc'); adb('shell', 'input', 'keyevent', '4'); time.sleep(1); tap('Cá nhân', True, 0)
+tap('Phiên bản'); [tap('Phiên bản') for _ in range(4)]; find('Mã xét duyệt', True, 0); shot('ma_xet_duyet'); tap('OK', True, 0); find('Mã xét duyệt', True, 0); tap('Đóng', True, 0); [swipe(False) for _ in range(4)]
 tap('Giao diện', True); tap('Giao diện', True, 0); shot('ca_nhan_toi'); tap('Trang chủ', True, 0); shot('trang_chu_toi')
 adb('shell', 'settings', 'put', 'system', 'font_scale', '1.3'); time.sleep(4); alive(); shot('chu_to')
 adb('shell', 'settings', 'put', 'system', 'font_scale', '1.0')

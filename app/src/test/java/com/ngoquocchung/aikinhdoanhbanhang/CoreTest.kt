@@ -99,6 +99,7 @@ class CoreTest {
         assertNull(AccessPolicy.remembered(g, 99 * day)); assertNull(AccessPolicy.remembered(null, day))
         val f = Grant(100 * day, false, true); assertEquals(f, AccessPolicy.remembered(f, 900 * day))
     }
+    @Test fun `ma xet duyet sai thi khong mo PRO`() = listOf("", "SAI", "AIKDBH").forEach { assertFalse(ReviewCode.ok(it)) }
     @Test fun `giao dich gia chu ky thi khong mo PRO`() {
         val kp = KeyPairGenerator.getInstance("RSA").apply { initialize(2048) }.generateKeyPair()
         val sig = Base64.getEncoder().encodeToString(Signature.getInstance("SHA1withRSA").run { initSign(kp.private); update("{a}".toByteArray()); sign() })

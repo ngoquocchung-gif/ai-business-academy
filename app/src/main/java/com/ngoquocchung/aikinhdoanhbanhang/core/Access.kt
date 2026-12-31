@@ -31,3 +31,10 @@ class PurchaseCheck(licenseKey: String) {
         Signature.getInstance("SHA1withRSA").run { initVerify(key); update(json.toByteArray()); verify(Base64.getDecoder().decode(signature)) }
     }.getOrDefault(false)
 }
+
+/** Mã cho người xét duyệt của Google Play xem hết phần PRO. Mã gốc chỉ nằm trong Play Console; ở đây chỉ có dấu vân tay SHA-256. */
+object ReviewCode {
+    private const val PRINT = "afa28b5293d6e4bcaecf05a784f96275e751b7d837a9f439af72381b69dd2f1f"
+    fun ok(code: String): Boolean =
+        java.security.MessageDigest.getInstance("SHA-256").digest("aikdbh:${code.trim().uppercase(java.util.Locale.ROOT)}".toByteArray()).joinToString("") { "%02x".format(it) } == PRINT
+}
