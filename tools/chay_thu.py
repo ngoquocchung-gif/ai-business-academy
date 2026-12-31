@@ -27,8 +27,10 @@ def swipe(up=True): adb('shell', 'input', 'swipe', '500', '1500' if up else '700
 def find(text, exact=False, scroll=5):
     for i in range(scroll + 1):
         # Máy ảo chậm đôi khi báo một app khác không phản hồi; bấm Wait rồi thử tiếp.
-        w = [x for x in nodes() if x[0] == 'Wait']
-        if w: adb('shell', 'input', 'tap', str(sum(w[0][1][::2]) // 2), str(sum(w[0][1][1::2]) // 2)); time.sleep(8)
+        for _ in range(6):
+            w = [x for x in nodes() if x[0] == 'Wait']
+            if not w: break
+            adb('shell', 'input', 'tap', str(sum(w[0][1][::2]) // 2), str(sum(w[0][1][1::2]) // 2)); time.sleep(8)
         hit = [x for x in nodes() if (x[0] == text if exact else text in x[0])]
         if hit: return hit[-1]
         if i < scroll: swipe()
