@@ -1,0 +1,179 @@
+# Hỏi lại khi AI trả lời chưa đúng ý
+M: Sửa câu trả lời bằng một phản hồi cụ thể thay vì viết lại prompt từ đầu
+V: AI viết bài cho {san_pham} nhưng dài và sáo. Người bán nhắn: “Giữ câu đầu. Thân bài còn 3 câu, bỏ hết từ tuyệt vời, đẳng cấp.” Bản thứ hai dùng được.
+B: Đánh dấu phần giữ lại và phần cần sửa. // Nói rõ sai ở đâu: độ dài, giọng, thông tin hay thứ tự. // Đưa một câu mẫu bạn thích để AI bắt chước nhịp văn.
+P: Đây là bản nháp bạn viết cho tôi: [DÁN BẢN NHÁP]\nGiữ nguyên: [PHẦN GIỮ LẠI]\nSửa: [PHẦN CẦN SỬA VÀ LÝ DO]\nGiọng tôi muốn giống câu này: [MỘT CÂU BẠN THÍCH]\nChỉ viết lại phần cần sửa, sau đó cho xem bản đầy đủ và liệt kê những chỗ đã đổi.
+H: AI viết bài quá dài. Phản hồi nào giúp sửa nhanh nhất?
++ “Rút còn 80 chữ, giữ câu đầu và giá” => Có con số và phần cần giữ nên AI biết cắt chỗ nào.
+- “Chưa hay, viết lại đi” => AI không biết bạn chê điểm nào, dễ ra một bản khác nhưng vẫn dở.
+- Mở cuộc trò chuyện mới và hỏi y hệt => Bạn mất phần đã đúng và phải làm lại từ đầu.
+T: Lấy một bài AI từng viết cho bạn, phản hồi hai lượt theo cách trên. Lưu bản cuối kèm câu phản hồi hiệu quả nhất.
+C: Phản hồi chỉ ra đúng chỗ cần sửa // Phần đã tốt không bị đổi // Bản cuối đọc như lời bạn nói
+
+# Nhận ra khi AI bịa thông tin
+M: Biết loại câu nào phải kiểm tra trước khi đăng hoặc nói với khách
+V: Hỏi về {san_pham}, AI viết “được 9/10 khách hài lòng”. Shop chưa từng khảo sát. Con số nghe thật nhưng do AI tự nghĩ ra.
+B: Gạch chân mọi con số, tên riêng, chứng nhận và câu trích dẫn. // Hỏi AI: thông tin này lấy từ đâu, phần nào bạn suy đoán. // Tự mở nguồn gốc để đối chiếu; không tìm thấy thì xóa.
+P: Đọc đoạn sau: [DÁN ĐOẠN VĂN]\nLập danh sách từng thông tin cần kiểm chứng gồm: câu gốc, loại (số liệu, tên, chứng nhận, công dụng), mức rủi ro nếu sai, nơi tôi có thể tự kiểm tra. Đánh dấu rõ câu nào là suy đoán. Sau cùng viết lại đoạn văn, bỏ mọi câu chưa có nguồn.
+H: AI đưa kèm đường dẫn cho một số liệu. Bạn tin ngay không?
++ Mở đường dẫn, tìm đúng con số đó rồi mới dùng => AI có thể đưa đường dẫn hỏng hoặc trang không có số liệu ấy.
+- Tin, vì đã có nguồn => Có đường dẫn chưa có nghĩa là nội dung khớp.
+- Hỏi AI “chắc không” rồi dùng => AI trả lời chắc chắn không làm thông tin thành đúng.
+T: Chọn một bài quảng cáo đã nhờ AI viết, tìm ít nhất ba thông tin cần kiểm chứng và ghi kết quả kiểm tra.
+C: Mọi con số đều có nguồn bạn đã mở xem // Không còn chứng nhận chưa có giấy tờ // Câu suy đoán đã xóa hoặc ghi rõ là ý kiến
+
+# Chọn ChatGPT, Claude hay Gemini cho từng việc
+M: Tự so ba công cụ bằng việc thật của shop, không chọn theo lời đồn
+V: Một shop giao cùng một yêu cầu viết bài về {san_pham} cho ba công cụ. Họ chấm điểm rồi chọn một công cụ chính và một công cụ dự phòng khi hết lượt.
+B: Chọn ba việc bạn làm mỗi tuần, ví dụ viết bài, trả lời khách, đọc bảng số. // Gửi cùng một prompt cho từng công cụ trong cùng ngày. // Chấm theo ba điểm: đúng thông tin, đúng giọng, ít phải sửa.
+P: Tôi muốn thử bạn với ba việc của shop. @SP\nViệc 1: viết 3 câu mở đầu bài bán hàng, mỗi câu dưới 15 chữ.\nViệc 2: trả lời khách hỏi “{hoi_tu_van}” trong 3 dòng.\nViệc 3: nêu 5 thông tin bạn còn thiếu để tư vấn tốt hơn.\nTrả lời ngắn, đánh số từng việc để tôi so với công cụ khác.
+H: Cách so sánh nào công bằng nhất?
++ Cùng prompt, cùng dữ liệu, chấm cùng tiêu chí => Chỉ có công cụ thay đổi nên kết quả mới so được.
+- Mỗi công cụ hỏi một việc khác nhau => Bạn không biết khác biệt do công cụ hay do câu hỏi.
+- Xem người khác khen công cụ nào => Việc của họ chưa chắc giống việc của shop bạn, và công cụ thay đổi thường xuyên.
+T: Lập bảng điểm ba công cụ cho ba việc của bạn. Ghi công cụ chính, công cụ dự phòng và ngày bạn chấm.
+C: Cả ba công cụ nhận cùng một prompt // Có điểm cho từng tiêu chí // Có lịch chấm lại sau vài tháng
+
+# Đưa bảng giá và mô tả hàng cho AI đọc
+M: Trình bày dữ liệu hàng hóa gọn để AI đọc đúng và trả lời đúng
+V: Shop dán bảng giá ba cột: tên, giá, còn hay hết. Khi hỏi món nào dưới một mức giá, AI lọc đúng vì mỗi dòng chỉ có một món.
+B: Mỗi món một dòng, cột cách nhau bằng dấu gạch đứng. // Ghi đơn vị tính, ngày cập nhật và tình trạng còn hàng. // Hỏi thử ba câu đã biết đáp án để xem AI đọc đúng chưa.
+P: Đây là bảng hàng của shop, cập nhật ngày [NGÀY]:\nTên | Giá | Còn hàng | Ghi chú\n[DÁN TỪNG DÒNG]\nNhiệm vụ: 1) Nhắc lại có bao nhiêu món và món nào thiếu thông tin. 2) Trả lời câu hỏi của khách chỉ dựa vào bảng. 3) Không có trong bảng thì nói “cần hỏi lại shop”. Câu hỏi đầu tiên: [CÂU HỎI]
+H: Khách hỏi món không có trong bảng, AI nên làm gì?
++ Nói cần hỏi lại shop => Thà chậm một chút còn hơn báo sai giá.
+- Đoán giá theo món tương tự => Khách sẽ bắt bẻ khi shop báo giá khác.
+- Bảo là hết hàng => Có thể mất khách vì một thông tin không đúng.
+T: Lập bảng cho 10 món bán chạy và hỏi thử ba câu. Lưu bảng để dùng lại.
+C: Mỗi món nằm trên một dòng // Có ngày cập nhật giá // AI trả lời đúng cả ba câu thử
+
+# Những thông tin khách hàng không nên dán vào AI
+M: Che thông tin riêng tư trước khi nhờ AI xử lý tin nhắn hay đơn hàng
+V: Trước khi dán tin nhắn, shop đổi “Chị Lan, 09xx, số 12 đường…” thành “Khách A, ở nội thành”. AI vẫn viết được câu trả lời.
+B: Tìm tên đầy đủ, số điện thoại, địa chỉ, tài khoản và ảnh giấy tờ. // Thay bằng Khách A, [SỐ], [ĐỊA CHỈ]. // Chỉ giữ chi tiết cần cho câu trả lời, ví dụ khu vực giao hoặc nhu cầu.
+P: Tôi sẽ dán một đoạn chat đã che thông tin riêng. Trước khi làm việc khác, hãy kiểm tra xem còn sót tên đầy đủ, số điện thoại, địa chỉ, số tài khoản hay mã đơn không và báo tôi vị trí cần che, không nhắc lại nội dung đó. Nếu đã sạch, tóm tắt nhu cầu của Khách A trong 3 dòng và đề xuất câu trả lời tiếp theo.\nĐoạn chat: [DÁN ĐOẠN ĐÃ CHE]
+H: Muốn nhờ AI trả lời khách phàn nàn giao chậm, cần dán gì?
++ Nội dung phàn nàn, ngày đặt và khu vực => Đủ để viết câu trả lời mà không lộ khách là ai.
+- Toàn bộ ảnh chụp màn hình đơn hàng => Ảnh thường có số điện thoại và địa chỉ của khách.
+- Tệp danh sách khách tháng này => AI không cần người khác để trả lời một khách.
+T: Lấy một đoạn chat cũ, che thông tin rồi nhờ AI kiểm tra còn sót không. Viết ba quy tắc che thông tin cho shop.
+C: Không còn tên, số điện thoại, địa chỉ // Nội dung vẫn đủ để trả lời // Người phụ việc đọc quy tắc là làm được
+
+# Lưu thông tin shop để khỏi nhập lại mỗi lần
+M: Tạo một tờ giới thiệu shop dán vào đầu mọi cuộc trò chuyện
+V: Tờ này gồm món chính là {san_pham}, giá {gia}, khách là {khach}, giọng nói thân mật và ba điều không được hứa. Mỗi lần mở AI chỉ cần dán một lần.
+B: Ghi shop bán gì, bán cho ai, giao ở đâu. // Ghi giọng văn kèm hai câu mẫu bạn từng viết. // Ghi chính sách và những điều không được hứa.
+P: Giúp tôi viết tờ “Thông tin shop” tối đa 200 chữ để dán vào đầu mỗi cuộc trò chuyện với AI. @SP Kênh bán: {kenh}.\nHỏi tôi lần lượt từng câu về: khu vực giao, chính sách đổi trả, giọng văn, từ hay dùng, từ cần tránh, điều không được hứa. Khi đủ thông tin, trình bày thành các dòng ngắn có tiêu đề.
+H: Phần nào làm tờ thông tin shop hữu ích nhất?
++ Dữ kiện thật kèm điều không được hứa => AI vừa có chất liệu vừa biết giới hạn.
+- Thật nhiều lời khen về shop => Lời khen không giúp AI viết cụ thể hơn.
+- Toàn bộ lịch sử thành lập shop => Dài mà ít khi cần cho một bài bán hàng.
+T: Hoàn thành tờ thông tin shop và thử với một yêu cầu viết bài. Lưu bản cuối vào Nhật ký.
+C: Dưới 200 chữ // Có chính sách và điều không được hứa // AI viết đúng giọng ngay lần đầu
+
+# Nhờ AI tóm tắt cuộc trò chuyện dài với khách
+M: Rút một đoạn chat dài thành nhu cầu, lời đã hứa và việc cần làm
+V: Đoạn chat 60 tin về {san_pham} rút lại còn: khách cần gì, đang lo “{lo_ngai}”, shop đã hứa gửi ảnh thật, hạn trả lời là chiều nay.
+B: Che thông tin riêng rồi dán đoạn chat theo thứ tự thời gian. // Yêu cầu tách riêng điều khách nói và điều AI suy ra. // Chép lời đã hứa vào danh sách việc của bạn.
+P: Tóm tắt đoạn chat giữa shop (S) và khách (K) dưới đây thành bảng: nhu cầu, mức giá khách nhắc tới, điều khách lo, điều shop đã hứa, việc cần làm và hạn. Cột cuối ghi câu gốc làm bằng chứng. Mục nào không thấy trong chat thì để “chưa rõ”, không đoán. Sau bảng, đề xuất một tin nhắn tiếp theo dưới 40 chữ.\n[DÁN CHAT ĐÃ CHE THÔNG TIN]
+H: Bản tóm tắt ghi “khách sẽ mua”, nhưng khách chỉ nói “để mình xem”. Sửa thế nào?
++ Yêu cầu kèm câu gốc cho từng ý => Có câu gốc thì suy đoán lộ ra ngay.
+- Để vậy cho lạc quan => Bạn sẽ chăm sóc sai cách vì tưởng khách đã chốt.
+- Bỏ luôn việc tóm tắt => Bạn mất công cụ tốt chỉ vì thiếu một yêu cầu.
+T: Tóm tắt một đoạn chat trên 20 tin. Đối chiếu từng ý với đoạn chat và sửa ý sai.
+C: Mỗi ý có câu gốc // Lời hứa của shop không bị sót // Tin nhắn tiếp theo trả lời đúng điều khách lo
+
+# Đọc ảnh chụp hóa đơn và phiếu nhập hàng
+M: Chuyển ảnh hóa đơn thành bảng và bắt được chỗ AI đọc sai
+V: Ảnh phiếu nhập có 12 dòng. AI đọc nhầm số 7 thành số 1 ở một dòng, tổng lệch nên người bán phát hiện ngay.
+B: Chụp thẳng, đủ sáng, thấy cả tổng tiền; che tài khoản và số điện thoại. // Yêu cầu AI đánh dấu ô không chắc. // Cộng lại từng dòng rồi so với tổng trên phiếu.
+P: Đọc ảnh phiếu nhập hàng tôi đính kèm. Xuất bảng: tên hàng, đơn vị, số lượng, đơn giá, thành tiền. Ô nào mờ thì ghi “không chắc” và nêu các khả năng. Tính lại số lượng × đơn giá cho từng dòng, cộng tổng, so với tổng ghi trên phiếu và chỉ ra dòng bị lệch. Không tự sửa số cho khớp.
+H: Tổng AI tính khác tổng trên phiếu. Làm gì trước?
++ Dò từng dòng bị đánh dấu với ảnh gốc => Phần lớn lỗi nằm ở chữ số bị đọc nhầm.
+- Lấy tổng trên phiếu cho nhanh => Bạn vẫn giữ số lượng hoặc đơn giá sai trong bảng.
+- Nhờ AI chỉnh cho khớp => Số khớp nhưng có thể sai cả hai chỗ.
+T: Chụp một phiếu nhập thật, chuyển thành bảng, kiểm tra tổng. Ghi lại số ô AI đọc sai.
+C: Tổng từng dòng và tổng phiếu khớp // Ô không chắc đã xem lại ảnh // Thông tin tài khoản đã che
+
+# Viết lại một nội dung theo ba giọng khác nhau
+M: Tìm ra giọng hợp với shop và mô tả được giọng đó cho AI
+V: Cùng ý “{cau_mo_dau}”, bản một nói như bạn thân, bản hai như người có nghề, bản ba ngắn và hài. Khách của shop trả lời nhiều nhất ở bản như bạn thân.
+B: Chọn một đoạn 3 đến 4 câu đã đúng thông tin. // Yêu cầu ba giọng, giữ nguyên dữ kiện. // Đọc to, chọn một bản và ghi lại đặc điểm của giọng đó.
+P: Viết lại đoạn sau thành 3 bản: A) như bạn thân nhắn tin, B) như người có nghề giải thích, C) ngắn gọn, dí dỏm nhẹ. Giữ nguyên mọi dữ kiện và giá.\nĐoạn gốc: [DÁN ĐOẠN]\nSau mỗi bản, nêu 3 đặc điểm của giọng: độ dài câu, cách xưng hô, loại từ dùng. Cuối cùng viết một mô tả giọng dưới 40 chữ để tôi dùng lại.
+H: Ba bản khác giọng nhưng bản C đổi luôn giá bán. Vấn đề nằm ở đâu?
++ Cần nhắc giữ nguyên dữ kiện và kiểm tra lại số => Đổi giọng chỉ được đổi cách nói.
+- Giọng hài thì sai số chút cũng được => Khách sẽ đòi mua theo giá đã đăng.
+- AI không viết được giọng hài => Lỗi là thiếu ràng buộc, không phải giọng.
+T: Làm ba bản cho một bài đang có, hỏi hai người quen thích bản nào. Lưu mô tả giọng được chọn.
+C: Ba bản cùng dữ kiện // Có mô tả giọng dưới 40 chữ // Đọc to không thấy gượng
+
+# Dịch mô tả hàng nhập sang tiếng Việt tự nhiên
+M: Có mô tả tiếng Việt dễ hiểu mà không sai thông số
+V: Mô tả gốc ghi “free size”. Bản dịch hay ghi rõ khoảng số đo in trên nhãn thay vì chỉ để “size tự do”.
+B: Dán nguyên văn cả bảng thông số, giữ đơn vị gốc. // Yêu cầu danh sách từ chuyên ngành còn nghi ngờ. // Đối chiếu số đo và chất liệu với nhãn thật.
+P: Dịch mô tả sản phẩm sau sang tiếng Việt cho người mua phổ thông: [DÁN MÔ TẢ GỐC]\nYêu cầu: 1) Bảng thông số giữ nguyên số, đổi đơn vị sang cm, kg và ghi cả đơn vị gốc. 2) Đoạn mô tả 60 chữ, câu ngắn. 3) Liệt kê từ có nhiều cách dịch và lý do bạn chọn. 4) Đánh dấu công dụng cần giấy tờ chứng minh khi quảng cáo.
+H: Bản gốc ghi công dụng “chữa đau lưng”. Đăng thế nào?
++ Bỏ câu đó, trừ khi có giấy tờ cho phép => Quảng cáo công dụng chữa bệnh có quy định riêng, dịch lại không làm nó hợp lệ.
+- Dịch nguyên vì nhà sản xuất nói vậy => Người đăng vẫn chịu trách nhiệm.
+- Đổi thành “hỗ trợ chữa” => Vẫn là công dụng y tế chưa chứng minh.
+T: Dịch một mô tả hàng nhập, so từng thông số với nhãn. Ghi lại các từ bạn quyết định dịch khác AI.
+C: Thông số khớp với nhãn thật // Không còn công dụng thiếu giấy tờ // Người chưa biết món này đọc vẫn hiểu
+
+# Dùng giọng nói để ra việc cho AI
+M: Nói yêu cầu lúc rảnh tay rồi biến thành việc rõ ràng
+V: Đang đóng hàng, người bán nói một phút về {san_pham}. AI sắp lại thành ý chính và một bài nháp, dù lúc nói rất lộn xộn.
+B: Nói theo thứ tự: tôi cần gì, cho ai, gồm những ý nào. // Đọc lại tên riêng, giá và số lượng vì dễ nghe nhầm. // Bảo AI nhắc lại yêu cầu trước khi làm.
+P: Tôi vừa đọc yêu cầu bằng giọng nói nên có thể lộn xộn hoặc sai chữ: [DÁN HOẶC ĐỌC NỘI DUNG]\nBước 1: viết lại yêu cầu thành: mục tiêu, người nhận, ý bắt buộc, độ dài. Bước 2: liệt kê từ nghi nghe nhầm, nhất là giá, tên và số. Bước 3: đợi tôi trả lời “đúng” rồi mới viết. Bỏ các từ đệm và phần tôi tự sửa lại giữa chừng.
+H: Đọc giá bằng giọng nói xong, việc quan trọng nhất là gì?
++ Nhìn lại con số AI ghi được => Số rất dễ bị nghe nhầm và sai giá là sai lớn.
+- Nói to hơn ở lần sau => Có ích nhưng không sửa được số vừa ghi sai.
+- Cho AI viết luôn để tiết kiệm thời gian => Lỗi giá sẽ đi thẳng vào bài đăng.
+T: Ra một việc bằng giọng nói trong một phút. Ghi lại những chỗ nghe nhầm và cách nói rõ hơn lần sau.
+C: Giá và tên đã đối chiếu // AI nhắc lại đúng yêu cầu // Kết quả dùng được sau tối đa một lần sửa
+
+# Biến ý tưởng lộn xộn thành danh sách việc
+M: Gom ghi chú rời rạc thành việc có thứ tự và làm được trong tuần
+V: Ghi chú “chụp lại ảnh, hỏi mối mới, livestream?, trả lời chị B” được tách thành hai việc hôm nay, một việc trong tuần và một ý tưởng để sau.
+B: Viết hết ý trong đầu, không cần gọn. // Cho AI biết mỗi ngày bạn có bao nhiêu phút. // Chỉ giữ tối đa ba việc cho ngày mai.
+P: Đây là ghi chú lộn xộn của tôi: [DÁN GHI CHÚ]\nMỗi ngày tôi có [SỐ PHÚT] phút cho việc này, làm một mình. Hãy: 1) tách mỗi ý thành việc bắt đầu bằng động từ, 2) ước lượng phút và ghi rõ đó là ước lượng, 3) chia ba nhóm: ngày mai (tối đa 3 việc), trong tuần, ý tưởng để sau, 4) chỉ ra việc nào phải xong trước việc nào. Không thêm việc tôi chưa nhắc.
+H: Danh sách có 14 việc cho ngày mai. Nên sửa ra sao?
++ Đặt giới hạn ba việc và số phút thật => Giới hạn buộc AI phải xếp ưu tiên.
+- Dậy sớm hơn để làm hết => Quá tải một ngày rồi thường bỏ cả tuần.
+- Làm việc dễ trước cho vui => Việc quan trọng dễ bị đẩy mãi.
+T: Đổ hết ý trong đầu ra, làm danh sách và hoàn thành ba việc của ngày mai. Ghi việc nào lâu hơn dự tính.
+C: Mỗi việc bắt đầu bằng động từ // Ngày mai có tối đa ba việc // Không có việc AI tự thêm
+
+# Dùng gói miễn phí sao cho đủ
+M: Gộp yêu cầu và để dành lượt dùng cho việc đáng giá
+V: Thay vì hỏi 10 lần, shop gộp tiêu đề, bài đăng và ba câu trả lời khách về {san_pham} vào một yêu cầu có đánh số.
+B: Ghi những việc AI bạn làm trong ba ngày. // Gộp việc cùng một sản phẩm vào một prompt. // Việc nặng như tạo ảnh thì chuẩn bị kỹ yêu cầu trước khi gửi.
+P: Làm một lượt các việc sau cho cùng một sản phẩm, đánh số rõ để tôi chép từng phần. @SP\n1) 5 tiêu đề dưới 12 chữ. 2) Bài đăng 90 chữ. 3) Bản rút gọn 30 chữ cho tin nhắn. 4) Ba câu trả lời cho câu hỏi “{hoi_tu_van}”. 5) Hai ý ảnh chụp bằng điện thoại. Trước khi viết, hỏi tôi tối đa 3 câu nếu thiếu thông tin quan trọng.
+H: Khi nào đáng cân nhắc trả phí?
++ Khi thường xuyên hết lượt và biết rõ việc nào cần thêm => Bạn trả tiền cho nhu cầu đo được.
+- Ngay từ ngày đầu cho chắc => Bạn chưa biết mình cần tính năng nào.
+- Khi thấy người khác khoe đã mua => Nhu cầu của họ không phải của bạn.
+T: Ghi lại số lần dùng AI trong ba ngày, gộp thành ít yêu cầu hơn. Lưu prompt gộp tốt nhất.
+C: Các việc liên quan đã gộp // Mỗi phần chép ra dùng được ngay // Biết rõ việc nào hay làm hết lượt
+
+# Kiểm tra bản quyền ảnh và chữ trước khi đăng
+M: Có danh sách kiểm tra trước khi dùng ảnh, nhạc và chữ
+V: Shop thấy ảnh {san_pham} đẹp trên mạng nhưng không đăng. Họ tự chụp ba tấm cạnh cửa sổ rồi nhờ AI đổi phông nền.
+B: Ghi nguồn của từng ảnh, nhạc và đoạn chữ. // Đọc điều khoản nơi bạn lấy, chú ý mục dùng để bán hàng. // Không rõ nguồn thì thay bằng đồ tự làm.
+P: Giúp tôi lập bảng kiểm tra trước khi đăng. Nội dung gồm: [LIỆT KÊ ẢNH, NHẠC, CHỮ VÀ NGUỒN]. Bảng gồm: tài liệu, nguồn, ai tạo ra, tôi có bằng chứng được dùng để bán hàng chưa, rủi ro, cách thay thế. Đánh dấu logo thương hiệu, gương mặt người thật, nhân vật nổi tiếng và nhạc phổ biến. Đây là danh sách để tôi tự kiểm tra, không phải tư vấn pháp lý.
+H: Nhờ AI vẽ lại ảnh của shop khác cho hơi khác đi thì sao?
++ Không nên, hãy bắt đầu từ ảnh của chính bạn => Bản vẽ lại vẫn dựa trên tác phẩm của người khác và sai hàng của bạn.
+- Được, vì AI đã vẽ mới => Đổi vài chi tiết không tự biến nó thành của bạn.
+- Được, nếu ghi nguồn => Ghi nguồn không thay cho sự cho phép.
+T: Kiểm tra năm bài đăng gần nhất, ghi nguồn từng ảnh. Thay ít nhất một ảnh chưa rõ nguồn.
+C: Mỗi ảnh có nguồn ghi lại // Không dùng ảnh của shop khác // Người thật trong ảnh đã đồng ý
+
+# Tổng kết: bộ công cụ AI riêng cho shop của bạn
+M: Gom thông tin shop, prompt tốt và quy tắc vào một chỗ dùng hằng ngày
+V: Bộ công cụ của một shop gồm một tờ thông tin, bảy prompt hay dùng, ba quy tắc an toàn và công cụ cho từng việc. Người phụ việc mở ra là làm theo được.
+B: Lấy lại tờ thông tin shop và các prompt bạn đã lưu. // Giữ prompt đã dùng thật, bỏ prompt chưa từng ra kết quả. // Ghi mỗi prompt dùng khi nào và phải kiểm tra gì.
+P: Giúp tôi sắp xếp bộ công cụ AI cho shop. @SP\nCác prompt đang có: [DÁN TÊN VÀ NỘI DUNG]\nHãy: 1) nhóm theo việc: viết bài, ảnh, video, trả lời khách, quản lý; 2) chỉ ra prompt trùng nhau và đề xuất giữ bản nào; 3) ghi cho mỗi prompt: khi nào dùng, cần điền gì, phải kiểm tra gì; 4) nêu hai việc hằng tuần của tôi chưa có prompt. Trình bày một trang dễ in.
+H: Prompt nào nên nằm trong bộ công cụ?
++ Prompt đã cho kết quả dùng được ít nhất hai lần => Đã qua thực tế thì mới đáng dùng lại.
+- Càng nhiều càng tốt => Bộ quá dày thì tìm lâu hơn viết mới.
+- Prompt dài nhất => Độ dài không nói lên kết quả.
+T: Hoàn thành bộ công cụ một trang và dùng trọn một ngày. Ghi lại chỗ còn thiếu để bổ sung.
+C: Tối đa mười prompt // Mỗi prompt ghi rõ khi nào dùng // Có quy tắc về giá và thông tin khách

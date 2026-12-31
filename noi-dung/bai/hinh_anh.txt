@@ -1,0 +1,486 @@
+# Chụp ảnh gốc tốt bằng điện thoại
+M: Có ảnh nguồn đủ nét và đúng màu để AI xử lý
+V: Shop đặt {san_pham} cạnh cửa sổ lúc 9 giờ, tắt đèn vàng. Màu trong ảnh gần với màu thật hơn hẳn.
+B: Lau ống kính, đứng cạnh cửa sổ, tắt đèn trong phòng. // Chạm vào sản phẩm để lấy nét, giảm sáng nếu bị cháy. // Chụp thẳng, chéo và cận, mỗi góc 3 tấm.
+P: Tôi gửi 3 ảnh {san_pham} chụp bằng điện thoại. Chấm từng ảnh theo: độ nét, ánh sáng, màu có bị ám, sản phẩm có bị cắt, nền có rối. Chỉ dựa vào điều nhìn thấy. Chọn một ảnh làm ảnh gốc, nói lý do, rồi cho tôi 3 chỉnh sửa khi chụp lại mà không cần mua thêm đồ.
+H: Ảnh gốc mờ thì nên làm gì?
++ Chụp lại => AI làm nét bằng cách đoán chi tiết, dễ sai sản phẩm.
+- Nhờ AI làm nét thật mạnh => Chi tiết mới có thể không có thật.
+- Phủ chữ lên chỗ mờ => Khách vẫn không thấy rõ hàng.
+T: Chụp lại một món theo ba góc và lưu ảnh gốc tốt nhất.
+C: Nét ở chi tiết chính // Màu gần với hàng thật // Không cắt mất phần nào
+
+# Chọn ánh sáng hợp với chất liệu
+M: Đặt sản phẩm đúng hướng sáng để lộ chất liệu
+V: Ánh sáng xiên từ bên cạnh làm rõ bề mặt {san_pham}. Đèn chiếu thẳng khiến mọi thứ phẳng lì.
+B: Đặt sản phẩm cạnh cửa sổ, xoay một vòng và quan sát. // Dùng tờ giấy trắng hắt sáng vào phía tối. // Đồ bóng thì che cửa sổ bằng rèm mỏng.
+P: Hướng dẫn tôi chụp {san_pham} bằng ánh sáng cửa sổ. Chất liệu: [VẢI, KIM LOẠI, THỦY TINH, GỖ, THỰC PHẨM…]. Tả vị trí cửa sổ, sản phẩm, máy và giấy hắt sáng theo mặt đồng hồ. Đưa 2 cách đặt: làm rõ bề mặt và làm mềm bóng. Nêu dấu hiệu nhìn trên màn hình cho biết sáng đang sai và cách sửa.
+H: Muốn thấy rõ vân của vải, sáng nên từ đâu?
++ Từ bên cạnh => Bóng nhỏ trong sợi vải làm vân hiện lên.
+- Từ thẳng phía trước => Bóng mất nên vải trông phẳng.
+- Từ phía sau máy bằng đèn flash => Dễ cháy sáng và mất chi tiết.
+T: Chụp cùng món với ba hướng sáng và chọn hướng hợp nhất.
+C: Nhìn ra chất liệu // Bóng không quá gắt // Có ghi vị trí để chụp lại
+
+# Xóa vật thừa mà không đụng vào sản phẩm
+M: Dọn nền ảnh và kiểm tra viền sản phẩm
+V: Shop xóa dây điện sau {san_pham}. Phóng to thấy AI ăn mất một góc sản phẩm nên phải làm lại.
+B: Dọn đồ trước khi chụp nếu có thể. // Yêu cầu xóa đúng vật, tả vị trí. // Phóng to viền sản phẩm so với ảnh gốc.
+P: Trong ảnh {san_pham} đính kèm, chỉ xóa: [VẬT THỪA VÀ VỊ TRÍ]. Lấp chỗ trống bằng nền xung quanh. Không thay đổi sản phẩm: {giu_nguyen}. Giữ nguyên màu, kích thước, bóng đổ và khung hình. Nếu vật thừa chạm vào sản phẩm, báo cho tôi thay vì tự vẽ phần bị che.
+H: Vật thừa che mất một phần sản phẩm. Làm sao?
++ Chụp lại, vì phần bị che AI phải tự đoán => Phần vẽ thêm có thể khác hàng thật.
+- Để AI vẽ bù => Khách sẽ thấy khác khi nhận hàng.
+- Cắt mất phần đó => Khách không thấy đủ sản phẩm.
+T: Dọn nền một ảnh và so bốn góc viền với ảnh gốc.
+C: Sản phẩm không đổi // Nền lấp tự nhiên // Phần bị che được chụp lại
+
+# Tạo nền đơn sắc hợp với màu sản phẩm
+M: Chọn màu nền làm sản phẩm nổi bật
+V: {san_pham} màu sáng đặt trên nền xanh đậm dễ thấy hơn nền trắng ngà.
+B: Xem sản phẩm sáng hay tối. // Thử ba nền: tương phản, cùng tông, trung tính. // Thu nhỏ ảnh còn cỡ con tem để so.
+P: Tạo 3 phiên bản nền đơn sắc cho {san_pham} trong ảnh đính kèm: tương phản, cùng tông, xám trung tính. Giữ nguyên {giu_nguyen}. Bóng đổ mềm đúng hướng sáng của ảnh gốc, không họa tiết, không chữ. Khung vuông, sản phẩm chiếm khoảng 70% chiều cao. Ghi tên màu nền của từng ảnh để tôi dùng lại.
+H: Làm sao biết nền nào nổi bật hơn?
++ Thu nhỏ ảnh và xem cái nào nhận ra nhanh nhất => Khách thường thấy ảnh ở cỡ nhỏ trước.
+- Chọn màu mình thích => Sở thích không cho biết khách thấy rõ không.
+- Chọn màu đang thịnh => Có thể chìm mất sản phẩm.
+T: Làm ba nền, hỏi 5 người thấy ảnh nào trước.
+C: Sản phẩm nổi bật khi thu nhỏ // Bóng tự nhiên // Có tên màu để dùng lại
+
+# Đặt sản phẩm vào bối cảnh sử dụng
+M: Tạo cảnh giúp khách hình dung lúc dùng
+V: {san_pham} đặt trong bối cảnh {boi_canh} giúp khách tưởng tượng dễ hơn ảnh chụp rời.
+B: Chọn nơi khách thật sự dùng món này. // Tối đa ba vật phụ có liên quan. // Kiểm tra tỷ lệ so với vật xung quanh.
+P: Đặt {san_pham} từ ảnh đính kèm vào cảnh: {boi_canh}. Cảnh phù hợp nhà hoặc cửa hàng phổ biến ở Việt Nam, sáng tự nhiên, tối đa 3 vật phụ. Kích thước thật của sản phẩm: [DÀI x RỘNG x CAO], giữ đúng tỷ lệ với bàn ghế. Giữ nguyên {giu_nguyen}. Không thêm phụ kiện khiến khách tưởng được tặng kèm.
+H: Sản phẩm cao 20 cm trông to bằng ghế. Vấn đề gì?
++ Sai tỷ lệ, khách sẽ hiểu nhầm kích thước => Phải ghi số đo và làm lại.
+- Trông ấn tượng nên giữ => Khách nhận hàng sẽ thất vọng.
+- Thêm chữ “ảnh minh họa” => Không sửa được hiểu nhầm.
+T: Tạo một cảnh sử dụng và đo lại tỷ lệ với một vật quen.
+C: Đúng tỷ lệ // Tối đa ba vật phụ // Không gây hiểu nhầm quà tặng
+
+# Bố cục để chừa chỗ cho chữ
+M: Lên khung ảnh trước khi thêm tiêu đề
+V: Shop để {san_pham} lệch phải, chừa phần trái trống cho tiêu đề và giá {gia}.
+B: Quyết định chữ nằm đâu trước khi chụp. // Chừa một phần ba khung hình. // Tránh vùng bị nút hoặc tên tài khoản che.
+P: Tạo ảnh quảng cáo {san_pham} từ ảnh đính kèm, tỷ lệ [1:1, 4:5 hoặc 9:16]. Đặt sản phẩm ở bên phải, chừa khoảng một phần ba bên trái là nền trơn để tôi tự thêm chữ. Không viết chữ vào ảnh. Giữ nguyên {giu_nguyen}. Tả vùng trống bắt đầu từ đâu đến đâu theo phần trăm chiều ngang và chiều cao.
+H: Vì sao nên tự thêm chữ thay vì để AI viết vào ảnh?
++ Chữ tiếng Việt do AI vẽ dễ sai dấu và khó sửa => Thêm bằng công cụ thiết kế thì sửa giá rất nhanh.
+- Vì ảnh có chữ bị cấm => Nhiều nơi vẫn cho phép.
+- Vì chữ làm ảnh xấu => Chữ rõ ràng giúp khách hiểu.
+T: Làm một ảnh có vùng trống và thêm tiêu đề dưới 7 chữ.
+C: Chữ không đè sản phẩm // Đọc được khi thu nhỏ // Dấu tiếng Việt đúng
+
+# Đặt chữ lên ảnh cho dễ đọc
+M: Chọn cỡ, màu và số lượng chữ hợp lý
+V: Ảnh {san_pham} chỉ có tiêu đề 6 chữ và giá. Nhìn 2 giây là hiểu.
+B: Tối đa hai cỡ chữ. // Chữ tối trên nền sáng hoặc ngược lại. // Đọc thử khi ảnh rộng bằng hai ngón tay.
+K: canva
+P: Tôi sẽ thêm chữ lên ảnh {san_pham} bằng công cụ thiết kế. Viết 5 bộ chữ, mỗi bộ gồm tiêu đề dưới 7 chữ, dòng phụ dưới 10 chữ, dòng giá {gia}. Đề xuất chữ nào lớn nhất, vị trí, màu tương phản với nền [MÀU NỀN]. Nêu lỗi hay gặp khi đặt chữ tiếng Việt có dấu, nhất là khoảng cách dòng.
+H: Ảnh có 40 chữ. Nên làm gì?
++ Giữ tiêu đề và giá, chuyển phần còn lại xuống bài viết => Khách không đọc đoạn văn trên ảnh.
+- Thu nhỏ chữ cho vừa => Trên điện thoại sẽ không đọc được.
+- Thêm nền mờ => Vẫn quá nhiều chữ.
+T: Thiết kế một ảnh có dưới 15 chữ và nhờ người khác đọc trong 3 giây.
+C: Dưới 15 chữ // Dấu không bị cắt // Đọc được trong 3 giây
+
+# Làm ảnh trước và sau trung thực
+M: So sánh cùng điều kiện để khách tin
+V: Hai ảnh dùng {san_pham} chụp cùng chỗ, cùng giờ, cùng góc. Shop ghi rõ khoảng thời gian giữa hai lần.
+B: Đánh dấu vị trí máy và sản phẩm. // Giữ nguyên ánh sáng, góc, khoảng cách. // Ghi thời gian và những gì đã làm.
+P: Kiểm tra cặp ảnh trước và sau tôi đính kèm về {san_pham}. Liệt kê mọi khác biệt không do sản phẩm: ánh sáng, góc, khoảng cách, tư thế, màu. Cho biết cặp ảnh có so sánh công bằng không. Viết chú thích dưới 30 chữ gồm thời gian, điều kiện. Nhắc tôi nếu loại hàng này có quy định riêng về ảnh trước và sau.
+H: Ảnh “sau” được chụp sáng hơn. Có dùng được không?
++ Không, phải chụp lại cùng điều kiện => Khác biệt có thể đến từ ánh sáng.
+- Được, vì trông đẹp hơn => Đẹp hơn nhưng gây hiểu nhầm.
+- Được, nếu chỉnh ảnh “trước” tối đi => Càng sai lệch thêm.
+T: Chụp một cặp ảnh đúng điều kiện hoặc loại bỏ cặp ảnh cũ chưa đạt.
+C: Cùng góc và ánh sáng // Có thời gian // Không chỉnh riêng một ảnh
+
+# Tạo bộ ảnh đồng bộ cho cả gian hàng
+M: Giữ nền, ánh sáng, bố cục giống nhau giữa các món
+V: Shop dùng cùng màu nền và góc chụp cho {san_pham} và các món khác. Gian hàng nhìn gọn như một cửa hàng thật.
+B: Chọn một công thức: màu nền, góc, khoảng trống. // Viết công thức thành prompt cố định. // Đặt 6 ảnh cạnh nhau để soát.
+P: Đây là ảnh mẫu tôi ưng ý. Tả lại công thức gồm: màu nền, hướng sáng, độ mềm của bóng, góc máy, tỷ lệ sản phẩm trong khung, khoảng trống. Sau đó áp dụng đúng công thức cho ảnh {san_pham} thứ hai đính kèm, giữ nguyên {giu_nguyen}. Viết công thức thành đoạn dưới 80 chữ để tôi dùng cho mọi món.
+H: Bộ ảnh lệch màu nền giữa các món. Sửa hiệu quả nhất bằng cách nào?
++ Dùng cùng đoạn công thức và ảnh mẫu cho mọi lần => Đầu vào giống nhau cho kết quả gần nhau.
+- Sửa từng ảnh bằng mắt => Tốn công và vẫn lệch.
+- Phủ bộ lọc mạnh => Màu sản phẩm cũng sai theo.
+T: Làm bộ 4 ảnh theo một công thức và lưu công thức đó.
+C: Nền cùng màu // Sản phẩm cùng tỷ lệ // Có công thức viết ra
+
+# Thiết kế ảnh bìa cho trang bán hàng
+M: Làm ảnh bìa nói rõ shop bán gì trong ba giây
+V: Ảnh bìa có {san_pham}, một câu giới thiệu và cách liên hệ. Phần quan trọng nằm giữa nên không bị cắt trên điện thoại.
+B: Tra kích thước hiện hành của nền tảng. // Đặt nội dung chính vào giữa. // Xem thử trên cả điện thoại và máy tính.
+K: canva
+P: Lên ý tưởng 3 ảnh bìa cho shop bán {san_pham} trên [NỀN TẢNG], kích thước tôi đã tra: [RỘNG x CAO]. Mỗi ý gồm: hình chính, vị trí, câu giới thiệu dưới 9 chữ, màu nền, vùng an toàn ở giữa. Một ý dùng sản phẩm, một ý dùng cảnh sử dụng, một ý dùng cảnh shop thật. Nói phần nào có thể bị cắt trên điện thoại.
+H: Chữ trong ảnh bìa bị ảnh đại diện che. Vì sao?
++ Chưa chừa vùng an toàn => Phải xem thử trên từng loại màn hình.
+- Do ảnh quá nét => Độ nét không liên quan.
+- Do chữ quá ít => Vị trí mới là vấn đề.
+T: Thiết kế ảnh bìa mới và chụp màn hình trên hai thiết bị.
+C: Biết shop bán gì trong 3 giây // Không bị che // Kích thước đúng hiện hành
+
+# Tạo ảnh thể hiện kích thước thật
+M: Giúp khách hình dung độ lớn trước khi mua
+V: {san_pham} chụp cạnh bàn tay và cây thước. Câu hỏi “to cỡ nào” giảm hẳn.
+B: Chọn vật quen thuộc để đặt cạnh. // Chụp ngang tầm, tránh góc rộng làm méo. // Ghi số đo lên ảnh.
+P: Giúp tôi lên 4 ảnh cho thấy kích thước {san_pham}: [SỐ ĐO]. Mỗi ảnh gồm vật so sánh phù hợp, cách đặt, góc máy để không méo, chữ số đo cần ghi. Không dùng AI để phóng to hoặc đặt người vào ảnh nếu không chắc tỷ lệ. Chọn một ảnh dễ hiểu nhất và viết chú thích dưới 20 chữ.
+H: Vì sao không nên để AI tự ghép tay người vào cạnh sản phẩm?
++ AI có thể vẽ sai tỷ lệ => Khách sẽ hiểu nhầm độ lớn thật.
+- Vì tay người không đẹp => Lý do là độ chính xác.
+- Vì tốn lượt tạo ảnh => Không phải nguyên nhân chính.
+T: Chụp một ảnh kích thước thật và thêm số đo.
+C: Vật so sánh ai cũng biết // Không méo góc // Số đo đúng
+
+# Làm ảnh cận cảnh chi tiết
+M: Cho khách thấy chất lượng ở chỗ họ hay soi
+V: Shop {quay_can} rồi đặt ảnh này ở vị trí thứ hai trong bài.
+B: Hỏi khách hay kiểm tra chỗ nào khi cầm hàng. // Lại gần hoặc cắt từ ảnh nét, hạn chế zoom số. // Không dùng AI để thêm chi tiết.
+P: Khách mua {san_pham} thường soi kỹ những chi tiết nào? Đề xuất 5 ảnh cận, mỗi ảnh gồm: chi tiết, lý do khách quan tâm, hướng sáng, khoảng cách, chú thích dưới 12 chữ. Chỉ ra chi tiết nào nên chụp cả khi chưa hoàn hảo để khách biết trước. Không đề xuất chỉnh sửa làm thay đổi bề mặt thật.
+H: Ảnh cận lộ một vết nhỏ là đặc điểm tự nhiên của chất liệu. Làm gì?
++ Giữ lại và giải thích => Khách hiểu trước sẽ không cho là hàng lỗi.
+- Xóa bằng AI => Khách sẽ thấy vết đó khi nhận hàng.
+- Không đăng ảnh cận => Khách vẫn sẽ hỏi.
+T: Chụp ba ảnh cận và thay một ảnh trong bài đang đăng.
+C: Nét ở chi tiết // Không xóa đặc điểm thật // Có chú thích
+
+# Tạo ảnh cho dịp lễ mà không rối
+M: Thêm không khí dịp lễ nhưng sản phẩm vẫn là chính
+V: Ảnh {san_pham} chỉ thêm một cành hoa và đổi màu nền, không phủ kín họa tiết.
+B: Chọn một biểu tượng và một màu của dịp. // Đặt ở rìa khung hình. // So với ảnh thường xem còn nhận ra shop không.
+P: Chỉnh ảnh {san_pham} đính kèm cho dịp [TÊN DỊP]. Thêm tối đa 2 chi tiết trang trí ở rìa khung, màu nền [MÀU]. Giữ nguyên {giu_nguyen}, sản phẩm vẫn chiếm phần lớn sự chú ý. Không dùng hình ảnh tôn giáo, quốc kỳ hay nhân vật có bản quyền. Không thêm quà tặng khi tôi không có chương trình tặng.
+H: Ảnh lễ có hộp quà nhưng shop không tặng quà?
++ Bỏ hộp quà => Khách có thể tưởng mua hàng được tặng.
+- Giữ vì cho đẹp => Gây hiểu nhầm về ưu đãi.
+- Ghi chú rất nhỏ => Nhiều người sẽ không thấy.
+T: Làm một ảnh dịp lễ và hỏi người khác thấy gì đầu tiên.
+C: Thấy sản phẩm trước tiên // Tối đa hai chi tiết // Không gợi ý quà không có
+
+# Viết prompt tả ánh sáng và góc máy
+M: Dùng từ cụ thể để AI hiểu ảnh bạn muốn
+V: “Ảnh đẹp, sang” cho kết quả may rủi. “Máy ngang tầm {san_pham}, sáng mềm từ trái, nền {boi_canh}” thì ổn định hơn.
+B: Tả theo thứ tự: chủ thể, nền, sáng, góc, khung. // Dùng từ quan sát được. // Mỗi lần chỉ đổi một yếu tố.
+P: Viết lại mô tả ảnh mơ hồ sau thành prompt rõ: “[MÔ TẢ CỦA TÔI]”. Áp dụng cho {san_pham}. Cấu trúc: chủ thể và phần phải giữ nguyên, nền, hướng và độ mềm của sáng, độ cao góc máy, tỷ lệ khung, khoảng trống, điều không được có. Đưa 3 phiên bản chỉ khác hướng sáng để tôi so.
+H: Từ nào AI khó hiểu nhất?
++ “Sang chảnh” => Không tả được điều gì nhìn thấy.
+- “Sáng từ bên trái” => Cụ thể và kiểm tra được.
+- “Góc ngang tầm sản phẩm” => Nói rõ vị trí máy.
+T: Viết một prompt đủ sáu phần và tạo ba ảnh chỉ khác hướng sáng.
+C: Không còn từ mơ hồ // Chỉ đổi một yếu tố // Lưu prompt tốt nhất
+
+# Sửa màu cho giống hàng thật
+M: Đưa màu trong ảnh về gần với màu khách sẽ nhận
+V: {san_pham} trong ảnh bị ám vàng. Shop chỉnh theo tờ giấy trắng chụp cùng khung.
+B: Đặt tờ giấy trắng cạnh sản phẩm khi chụp. // Chỉnh tới khi giấy trông trắng. // So ảnh với hàng thật dưới ánh sáng ban ngày.
+P: Ảnh {san_pham} đính kèm có tờ giấy trắng làm chuẩn. Cho biết ảnh đang ám màu gì và mức độ. Hướng dẫn tôi chỉnh bằng ứng dụng ảnh trên điện thoại theo thứ tự: cân bằng trắng, độ sáng, độ bão hòa; ghi nên tăng hay giảm. Không tự đổi màu sản phẩm thành phiên bản khác. Viết câu lưu ý về màu cho khách.
+H: Màn hình mỗi người một khác. Có cần chỉnh màu nữa không?
++ Có, chỉnh gần nhất có thể và ghi thêm mô tả màu => Giảm bớt sai lệch dù không hết hẳn.
+- Không, vì đằng nào cũng lệch => Ảnh ám nặng sẽ gây đổi trả.
+- Tăng màu cho rực => Càng xa màu thật.
+T: Chỉnh ba ảnh theo giấy trắng và so với hàng thật.
+C: Giấy trông trắng // Màu gần hàng thật // Có mô tả màu bằng chữ
+
+# Tạo ảnh ghép nhiều phiên bản
+M: Cho khách thấy đủ lựa chọn trong một ảnh
+V: Bốn phiên bản {san_pham} xếp cùng góc, cùng cỡ, mỗi món có tên. Khách nhắn “cho em số 2” là xong.
+B: Chụp từng món cùng vị trí. // Xếp lưới đều, đánh số. // Kiểm tra tên và số khớp với hàng.
+K: canva
+P: Tôi có [SỐ] ảnh các phiên bản {san_pham}. Đề xuất cách xếp trong một ảnh vuông: số cột, khoảng cách, vị trí số thứ tự, tên từng phiên bản: [LIỆT KÊ]. Giữ kích thước tương đối đúng. Viết tiêu đề dưới 8 chữ, câu hướng dẫn khách nhắn số. Nêu số lượng tối đa để vẫn nhìn rõ trên điện thoại.
+H: Có 15 phiên bản, nên làm gì?
++ Chia nhiều ảnh theo nhóm => Mỗi ảnh ít món thì khách mới nhìn rõ.
+- Nhét hết vào một ảnh => Mỗi món quá nhỏ.
+- Chỉ đăng một món => Khách không biết còn lựa chọn khác.
+T: Làm một ảnh ghép tối đa 6 món và nhờ khách chọn bằng số.
+C: Cùng góc và cỡ // Số khớp với hàng // Nhìn rõ trên điện thoại
+
+# Làm ảnh có người mà vẫn tự nhiên
+M: Dùng người thật đã đồng ý thay cho người AI vẽ
+V: Người quen của shop đồng ý cầm {san_pham} chụp vài tấm. Ảnh nhìn thật hơn người do AI tạo.
+B: Xin đồng ý bằng tin nhắn, ghi rõ dùng ở đâu. // Cho họ làm một việc thay vì tạo dáng. // Không dùng AI đổi mặt hay dáng.
+P: Lên kế hoạch buổi chụp 30 phút với người thật dùng {san_pham}. Gồm: tin nhắn xin phép sử dụng hình ảnh nêu rõ nơi đăng và thời hạn, 6 hành động tự nhiên để chụp, góc máy cho từng hành động, đồ cần chuẩn bị, cách chụp không lộ mặt nếu người đó muốn. Không đề xuất chỉnh sửa khuôn mặt hoặc cơ thể.
+H: Dùng người mẫu AI mặc sản phẩm có rủi ro gì?
++ Sản phẩm trên người có thể khác thật và khách bị hiểu nhầm => Độ rủ, độ dài do AI tự vẽ ra.
+- Không có rủi ro => Khách mua dựa trên hình ảnh đó.
+- Chỉ tốn thời gian => Vấn đề lớn hơn là sai lệch.
+T: Chụp ba ảnh có người thật và lưu tin nhắn đồng ý.
+C: Có đồng ý bằng chữ // Hành động tự nhiên // Không chỉnh mặt và dáng
+
+# Tạo ảnh đồ ăn, đồ uống hấp dẫn mà thật
+M: Làm món trông ngon nhưng đúng phần khách nhận
+V: Với {san_pham}, shop chụp đúng phần bán ra, chỉ lau sạch mép tô và chọn góc sáng đẹp.
+B: Chụp ngay khi món vừa xong. // Góc 45 độ cho tô dĩa, ngang cho ly cao. // Không thêm nguyên liệu khách không nhận.
+P: Hướng dẫn chụp [MÓN ĂN HOẶC ĐỒ UỐNG] bằng điện thoại tại quán. Gồm: thứ tự chuẩn bị trong 3 phút, góc máy, vị trí cửa sổ, cách giữ hơi nóng hoặc đá, 2 vật phụ hợp lý. Sau đó viết prompt chỉ làm sạch nền và ánh sáng, giữ nguyên lượng đồ ăn, nguyên liệu, tô dĩa. Áp dụng cho phần giá {gia}.
+H: Ảnh có 5 con tôm, phần bán có 3 con. Nên sửa gì?
++ Chụp lại đúng 3 con => Ảnh là lời hứa về phần ăn.
+- Ghi “hình minh họa” => Khách vẫn thấy bị hụt.
+- Tăng giá cho đủ 5 con => Có thể, nhưng ảnh hiện tại vẫn sai với phần đang bán.
+T: Chụp một món đúng phần bán và so với ảnh cũ.
+C: Đúng lượng thật // Sáng tự nhiên // Mép tô dĩa sạch
+
+# Dựng ảnh thực đơn hoặc bảng giá
+M: Trình bày nhiều món và giá để khách tìm nhanh
+V: Bảng giá có {san_pham} ở nhóm đầu, giá thẳng hàng bên phải. Khách tìm món trong 5 giây.
+B: Nhóm món, mỗi nhóm tối đa 7 dòng. // Căn giá thẳng cột. // Ghi ngày áp dụng.
+K: canva
+P: Sắp xếp danh sách sau thành bảng giá một trang: [DÁN MÓN VÀ GIÁ]. Chia nhóm hợp lý, mỗi nhóm tối đa 7 món, đặt tên nhóm dễ hiểu. Mô tả món dưới 8 chữ khi cần. Chỉ ra món thiếu giá hoặc tên trùng. Gợi ý bố cục, cỡ chữ tiêu đề và chữ thường, chỗ ghi ngày áp dụng, phụ phí nếu có.
+H: Phụ phí nên ghi ở đâu?
++ Ngay cạnh món hoặc cuối nhóm, chữ đọc được => Khách biết trước tổng tiền.
+- Không ghi, báo khi thanh toán => Khách sẽ bực vì bị tính thêm.
+- Góc ảnh, chữ nhỏ nhất => Có ghi mà như không.
+T: Làm lại bảng giá và nhờ một người tìm ba món trong 15 giây.
+C: Giá thẳng cột // Có ngày áp dụng // Phụ phí ghi rõ
+
+# Tạo hình minh họa thay cho ảnh khó chụp
+M: Dùng hình vẽ khi cần giải thích, không giả làm ảnh thật
+V: Shop vẽ ba bước dùng {san_pham} bằng hình đơn giản, ghi rõ là hình minh họa.
+B: Dùng hình vẽ cho quy trình, so sánh, khái niệm. // Dùng ảnh thật cho sản phẩm khách sẽ nhận. // Chọn phong cách riêng, không nhại tác giả.
+P: Vẽ hình minh họa đơn giản giải thích [QUY TRÌNH HOẶC Ý] liên quan {san_pham}. Phong cách nét đều, 3 màu, nền trơn, không chữ. Chia [SỐ] khung cùng bố cục, mỗi khung một hành động: [GHI]. Không bắt chước phong cách của họa sĩ hay nhân vật có sẵn. Hình phải nhìn rõ là tranh vẽ, không giống ảnh chụp.
+H: Khi nào không nên dùng hình vẽ?
++ Khi khách cần thấy hàng thật để quyết định => Họ cần ảnh chụp món sẽ nhận.
+- Khi giải thích cách dùng => Hình vẽ rất hợp.
+- Khi tả quy trình giao hàng => Hình vẽ dễ hiểu.
+T: Làm một hình minh họa ba bước cho câu hỏi hay gặp.
+C: Rõ là hình vẽ // Mỗi khung một hành động // Không bắt chước nhân vật có sẵn
+
+# Làm ảnh quảng cáo theo ba tầng thông tin
+M: Sắp xếp thứ tự mắt khách nhìn vào ảnh
+V: Mắt nhìn {san_pham} trước, rồi tới câu “{cau_mo_dau}”, cuối cùng là giá và nút nhắn tin.
+B: Viết ra ba thông tin theo thứ tự quan trọng. // Thứ nhất lớn nhất, thứ ba nhỏ nhất. // Nheo mắt nhìn xem thứ tự có đúng không.
+P: Phân tích ảnh quảng cáo đính kèm. Cho biết mắt người xem sẽ đi theo thứ tự nào và vì sao, dựa trên kích thước, độ tương phản, vị trí. So với thứ tự tôi muốn: 1) {san_pham}, 2) câu “[TIÊU ĐỀ]”, 3) giá {gia}. Đề xuất tối đa 3 chỉnh sửa để đúng thứ tự. Không thêm thông tin mới.
+H: Mọi thứ trong ảnh đều to và đậm. Kết quả?
++ Không có gì nổi bật => Mắt không biết bắt đầu từ đâu.
+- Khách nhớ hết => Thường là không nhớ gì.
+- Ảnh trông mạnh mẽ => Trông ồn hơn là mạnh.
+T: Sửa thứ tự ba tầng cho một ảnh cũ và thử nheo mắt.
+C: Có một thứ nổi nhất // Thứ tự đúng ý // Không quá ba tầng
+
+# Tạo nhiều phiên bản ảnh để thử nghiệm
+M: So ảnh bằng số liệu thay vì sở thích
+V: Hai ảnh {san_pham} chỉ khác nền. Shop chạy cùng nội dung và so số tin nhắn.
+B: Chỉ đổi một yếu tố giữa hai ảnh. // Dùng cùng chữ, cùng thời gian. // Định trước bao lâu thì kết luận.
+P: Lập kế hoạch thử 2 ảnh cho {san_pham} trên {kenh}. Yếu tố thay đổi: [NỀN, GÓC, CÓ NGƯỜI HAY KHÔNG]. Giữ nguyên: chữ, giá, giờ đăng, ngân sách [SỐ]. Ghi số cần theo dõi, thời gian thử, điều kiện để kết luận, cách ghi bảng. Nêu 3 lý do khiến kết quả có thể sai dù chênh lệch lớn.
+H: Ảnh A đăng tối thứ Bảy, ảnh B đăng sáng thứ Hai. So được không?
++ Không công bằng vì thời điểm khác nhau => Khác biệt có thể do giờ đăng.
+- Được, cứ nhìn số => Số không cho biết nguyên nhân.
+- Được, nếu cùng số chữ => Vẫn khác thời điểm.
+T: Thử hai ảnh khác một yếu tố trong 7 ngày.
+C: Chỉ khác một yếu tố // Cùng điều kiện đăng // Ghi kết quả vào bảng
+
+# Kiểm tra ảnh AI trước khi đăng
+M: Có danh sách soát lỗi hay gặp ở ảnh do AI tạo
+V: Ảnh {san_pham} rất đẹp, nhưng AI đổi mất một chi tiết trong: {giu_nguyen}. Nhờ soát danh sách nên shop phát hiện kịp.
+B: Đặt ảnh AI cạnh hàng thật. // Soát chi tiết, chữ, logo, bóng, tỷ lệ. // Nhờ người thứ hai xem lại.
+P: So hai ảnh đính kèm: ảnh 1 là hàng thật, ảnh 2 do AI chỉnh. Lập bảng khác biệt theo: hình dáng, màu, số chi tiết, chữ và logo, chất liệu, tỷ lệ, bóng đổ, vật thêm vào. Mỗi mục ghi giống, khác hoặc không chắc. Kết luận có mục nào khiến người mua hiểu sai về {san_pham} không. Đừng nhận xét đẹp xấu.
+H: AI kết luận hai ảnh giống nhau. Bạn đăng luôn?
++ Tự nhìn lại chi tiết quan trọng rồi mới đăng => AI có thể bỏ sót khác biệt nhỏ.
+- Đăng luôn => Người chịu trách nhiệm là bạn.
+- Tạo thêm ảnh nữa => Thêm ảnh thì thêm việc soát.
+T: Soát năm ảnh AI đang dùng và gỡ ảnh sai chi tiết.
+C: Đã so với hàng thật // Chữ và logo đúng // Có người thứ hai xem
+
+# Tạo khung hình dùng lại hằng tuần
+M: Có mẫu thiết kế chỉ cần thay ảnh và chữ
+V: Mỗi tuần shop chỉ thay ảnh {san_pham} và câu hỏi trong khung “Hỏi nhanh đáp gọn”.
+B: Chọn ba loại bài đăng thường xuyên. // Mỗi loại một khung có vị trí cố định. // Lưu mẫu, đặt tên theo loại bài.
+K: canva
+P: Thiết kế hệ thống 3 khung hình cho shop bán {san_pham}: hỏi đáp, mẹo dùng, giới thiệu hàng. Với mỗi khung, tả: bố cục, vị trí ảnh, vị trí chữ, số chữ tối đa, phần cố định, phần thay đổi. Dùng chung 2 màu [MÀU] và 1 kiểu chữ có hỗ trợ dấu tiếng Việt. Đảm bảo nhìn ra cùng một shop.
+H: Vì sao phải ghi số chữ tối đa?
++ Người thay chữ sẽ không làm vỡ bố cục => Khung chỉ đẹp trong giới hạn của nó.
+- Để tiết kiệm mực => Đây là ảnh số.
+- Để AI dễ đọc => Mục đích là giữ thiết kế ổn định.
+T: Tạo một khung và dùng cho ba bài khác nhau.
+C: Phần cố định rõ ràng // Có giới hạn chữ // Ba bài nhìn cùng một bộ
+
+# Chụp sản phẩm trong suốt hoặc bóng
+M: Xử lý phản chiếu và viền mờ
+V: Chai của {san_pham} biến mất trên nền trắng. Shop đặt giấy đen hai bên nên viền chai hiện rõ.
+B: Che đèn trần, dùng ánh sáng cửa sổ qua rèm. // Đặt giấy đen hoặc trắng hai bên để tạo viền. // Kiểm tra bóng của mình trên bề mặt.
+P: Hướng dẫn chụp {san_pham} có bề mặt [TRONG SUỐT / BÓNG] tại nhà. Vật liệu có sẵn: giấy trắng, giấy đen, rèm, điện thoại. Tả vị trí từng thứ, cách tạo viền tối hoặc viền sáng, cách tránh soi bóng người chụp. Nêu 3 lỗi và cách nhận ra trên màn hình. Nói rõ phần nào không nên nhờ AI sửa vì sẽ làm sai độ trong hoặc chữ trên nhãn.
+H: Thấy điện thoại của mình trong nắp kim loại. Sửa sao?
++ Đổi góc và che máy bằng giấy có khoét lỗ => Bề mặt sẽ phản chiếu tờ giấy trơn.
+- Phủ chữ lên => Che mất chi tiết sản phẩm.
+- Bật flash => Thêm một đốm chói.
+T: Chụp một món bóng hoặc trong suốt với giấy tạo viền.
+C: Thấy rõ viền // Không soi bóng người // Nhãn đọc được
+
+# Tạo ảnh đại diện nhận ra ngay
+M: Có ảnh nhỏ rõ ràng cho shop
+V: Ảnh đại diện chỉ có hình {san_pham} trên nền một màu, bỏ hết chữ nhỏ.
+B: Chọn một hình hoặc một chữ cái. // Thu nhỏ còn bằng móng tay để thử. // Dùng thống nhất trên mọi kênh.
+P: Đề xuất 5 ý ảnh đại diện cho shop bán {san_pham}, mỗi ý chỉ gồm một hình chính và nền một màu. Ảnh hiển thị hình tròn, rất nhỏ. Tả hình, màu, tỷ lệ lấp đầy khung. Không dùng tên hoặc biểu tượng của thương hiệu khác, không bắt chước logo có sẵn. Chỉ ra ý nào vẫn rõ khi chỉ còn 40 điểm ảnh.
+H: Logo có dòng khẩu hiệu 8 chữ. Dùng làm ảnh đại diện được không?
++ Bỏ khẩu hiệu, chỉ giữ biểu tượng => Chữ nhỏ thành vệt mờ khi thu nhỏ.
+- Giữ nguyên cho đủ => Không ai đọc được.
+- Phóng to khẩu hiệu => Biểu tượng bị mất chỗ.
+T: Làm ảnh đại diện mới và xem thử trong danh sách tin nhắn.
+C: Rõ khi rất nhỏ // Không giống logo khác // Dùng thống nhất
+
+# Ảnh nhiều khung cho bài lướt ngang
+M: Kể một ý qua nhiều ảnh theo thứ tự
+V: Bộ 5 ảnh về {san_pham}: câu hỏi, ba điều cần xem, lời mời. Ảnh đầu khiến khách muốn lướt tiếp.
+B: Ảnh một nêu câu hỏi hoặc vấn đề. // Mỗi ảnh sau một ý. // Ảnh cuối có một hành động.
+K: canva
+P: Lên nội dung bộ 5 đến 6 ảnh lướt ngang giúp {khach} [MỤC TIÊU] về {san_pham}. Mỗi ảnh gồm: chữ chính dưới 10 chữ, chữ phụ dưới 18 chữ, hình cần dùng. Ảnh 1 tạo lý do lướt tiếp mà không giật tít. Mỗi ảnh hiểu được khi đứng riêng. Ảnh cuối: {loi_moi}. Kiểm tra xem có ảnh nào thừa.
+H: Ảnh thứ ba lặp ý ảnh thứ hai. Nên làm gì?
++ Bỏ hoặc gộp lại => Bộ ngắn mà đủ ý giữ người xem tốt hơn.
+- Giữ cho đủ số ảnh => Không ai đếm số ảnh.
+- Đổi màu cho khác => Nội dung vẫn lặp.
+T: Làm một bộ ảnh lướt và xem khách dừng ở ảnh nào nếu có số liệu.
+C: Mỗi ảnh một ý // Ảnh đầu nêu vấn đề // Ảnh cuối một hành động
+
+# Phục hồi ảnh cũ của shop
+M: Làm rõ ảnh cũ và ghi nhận phần đã chỉnh
+V: Ảnh chụp {san_pham} năm trước bị tối. Shop chỉ tăng sáng, không để AI vẽ lại nhãn đã mờ.
+B: Tìm ảnh gốc dung lượng lớn nhất. // Chỉnh sáng, cắt khung trước khi dùng AI. // Không dùng nếu sản phẩm hiện nay đã khác.
+P: Đánh giá ảnh cũ đính kèm của {san_pham}: vấn đề về sáng, nhiễu, nét, màu, khung hình. Phân loại phần chỉnh được an toàn và phần cần đoán. Chỉ thực hiện phần an toàn: tăng sáng nhẹ, giảm nhiễu, cắt khung [TỶ LỆ]. Không vẽ lại chữ, nhãn hoặc chi tiết đã mất. Liệt kê những gì đã thay đổi.
+H: Bao bì đã đổi mẫu, ảnh cũ rất đẹp. Dùng không?
++ Không, chụp mẫu hiện tại => Khách nhận hàng sẽ thấy khác ảnh.
+- Dùng tạm vài tháng => Mỗi ngày thêm một khách hiểu nhầm.
+- Nhờ AI đổi bao bì trong ảnh => Dễ sai chi tiết nhãn mới.
+T: Rà mười ảnh cũ, chỉnh ba ảnh còn dùng được và gỡ ảnh sai mẫu.
+C: Chỉ chỉnh phần an toàn // Sản phẩm trong ảnh vẫn đang bán // Không vẽ lại chữ
+
+# Tạo ảnh cho sản phẩm số hoặc dịch vụ
+M: Minh họa thứ không cầm nắm được
+V: Shop dịch vụ chụp cảnh làm việc thật và kết quả bàn giao, thay cho ảnh bắt tay chung chung.
+B: Tìm vật thể hiện kết quả: bản in, phòng đã dọn, lịch hẹn. // Chụp quá trình thật. // Che thông tin khách trong ảnh.
+P: Tôi bán dịch vụ [TẢ DỊCH VỤ], giá {gia}. Đề xuất 6 ảnh có thể tự chụp để khách hình dung: 2 ảnh kết quả, 2 ảnh quá trình, 1 ảnh dụng cụ, 1 ảnh so sánh công bằng. Mỗi ảnh ghi cảnh, góc, thông tin cần che, chú thích dưới 15 chữ. Tránh ảnh bắt tay, bóng đèn, biểu đồ đi lên.
+H: Ảnh màn hình làm việc có tên khách khác. Làm gì?
++ Che kín hoặc dùng dữ liệu mẫu => Thông tin khách không được lộ.
+- Đăng vì chữ nhỏ => Phóng to vẫn đọc được.
+- Hỏi khách sau khi đăng => Phải xin phép trước.
+T: Chụp ba ảnh cho dịch vụ hoặc phần tư vấn của shop.
+C: Cảnh thật // Đã che thông tin // Khách hiểu mình nhận được gì
+
+# Viết mô tả ảnh cho người khó nhìn
+M: Thêm mô tả thay thế để nhiều người hiểu ảnh
+V: Mô tả “{san_pham} đặt giữa {boi_canh}” giúp người dùng trình đọc màn hình biết ảnh có gì.
+B: Nói vật chính trước. // Thêm chi tiết giúp quyết định mua. // Chép chữ quan trọng có trong ảnh.
+P: Viết mô tả thay thế cho ảnh đính kèm của {san_pham}, dưới 125 ký tự. Nói vật chính, đặc điểm nhìn thấy, bối cảnh. Không bắt đầu bằng “hình ảnh của”, không khen, không đoán chất liệu. Nếu ảnh có chữ về giá hoặc điều kiện thì chép đủ. Sau đó viết một bản dài 40 chữ cho phần mô tả sản phẩm.
+H: Mô tả nào tốt hơn?
++ “Túi vải nâu, quai dài, đặt cạnh sổ A5” => Cho biết hình dáng và độ lớn.
+- “Ảnh túi rất đẹp” => Không giúp hình dung.
+- “túi túi vải túi đẹp giá rẻ” => Nhồi từ khóa làm người nghe khó chịu.
+T: Viết mô tả cho năm ảnh và thử bật trình đọc màn hình nghe lại.
+C: Dưới 125 ký tự // Vật chính nói trước // Chữ trong ảnh được chép lại
+
+# Tạo bộ ảnh theo quy định của sàn
+M: Chuẩn bị ảnh bìa, chi tiết, kích thước, cách dùng đúng yêu cầu
+V: Trước khi đăng {san_pham}, shop mở trang hướng dẫn của sàn để xem kích thước và nội dung bị cấm.
+B: Tìm trang quy định ảnh hiện hành và ghi ngày. // Lập danh sách ảnh cần có. // Kiểm tra chữ, khung, thông tin liên hệ trên ảnh.
+P: Quy định ảnh hiện hành của sàn [TÊN SÀN] mà tôi vừa chép ngày [NGÀY]: [DÁN]. Lập danh sách 7 ảnh cho {san_pham}: ảnh bìa, góc khác, chi tiết, kích thước, cách dùng, trong hộp có gì, câu hỏi thường gặp. Mỗi ảnh ghi yêu cầu phải đạt theo quy định trên và nội dung cần chụp. Chỉ dựa vào phần tôi dán.
+H: Vì sao phải ghi ngày xem quy định?
++ Quy định có thể thay đổi => Biết khi nào cần kiểm tra lại.
+- Để nộp cho sàn => Không cần nộp.
+- Vì AI yêu cầu => Đây là thói quen có lợi cho bạn.
+T: Hoàn thành bộ ảnh cho một sản phẩm và soát theo quy định vừa đọc.
+C: Đúng quy định hiện hành // Đủ loại ảnh khách cần // Không có thông tin bị cấm
+
+# Dựng ảnh giải thích chính sách
+M: Biến điều khoản dài thành hình dễ hiểu
+V: Chính sách đổi {san_pham} thành ba ô: bao nhiêu ngày, cần giữ gì, ai trả phí gửi.
+B: Rút chính sách thành ba câu hỏi. // Mỗi ô một câu trả lời. // Giữ đủ mọi điều kiện quan trọng.
+K: canva
+P: Chuyển chính sách sau thành ảnh 3 đến 4 ô: [DÁN CHÍNH SÁCH]. Mỗi ô có câu hỏi của khách và câu trả lời dưới 14 chữ. Không bỏ điều kiện làm khách hiểu nhầm; điều kiện nào không vừa ô thì đưa vào phần chú thích bài viết. Đối chiếu từng ý với bản gốc và liệt kê ý nào chưa có trong ảnh.
+H: Rút “đổi trong 3 ngày nếu còn tem” thành “đổi trong 3 ngày”. Ổn không?
++ Không, đã bỏ mất điều kiện còn tem => Khách sẽ tranh cãi khi bị từ chối.
+- Ổn, vì gọn hơn => Gọn nhưng sai.
+- Ổn, nói sau cũng được => Nói sau là quá muộn.
+T: Làm ảnh chính sách và nhờ người khác giải thích lại.
+C: Đủ điều kiện quan trọng // Người đọc hiểu đúng // Khớp bản gốc
+
+# Lưu và đặt tên ảnh khoa học
+M: Tìm lại ảnh đúng trong nửa phút
+V: Ảnh tên “linen-kem_nen-xanh_2026-12” dễ tìm hơn “IMG_4821”.
+B: Tách ba thư mục: gốc, đã chỉnh, đã đăng. // Tên gồm món, loại ảnh, tháng. // Giữ ảnh gốc, không ghi đè.
+P: Thiết kế cách đặt tên và thư mục ảnh cho shop bán {san_pham} và [SỐ] món khác, một đến hai người dùng. Quy tắc tên: ngắn, không dấu, có món, loại ảnh, tháng. Đưa 6 ví dụ, sơ đồ thư mục 3 cấp, cách ghi ảnh nào do AI chỉnh, lịch dọn mỗi tháng. Kèm cách đổi tên dần, không phải làm lại hết một lúc.
+H: Vì sao cần giữ ảnh gốc?
++ Để làm lại khi bản chỉnh sai hoặc cần khung khác => Bản đã chỉnh thường mất chi tiết.
+- Để đầy bộ nhớ => Có thể lưu ở nơi khác.
+- Không cần giữ => Bạn sẽ phải chụp lại.
+T: Sắp xếp ảnh của ba món theo quy tắc mới.
+C: Tìm được trong 30 giây // Có ảnh gốc // Ghi rõ ảnh AI chỉnh
+
+# Tạo ảnh cùng phong cách bằng ảnh tham chiếu
+M: Dùng ảnh của chính bạn làm mẫu phong cách
+V: Shop đưa ảnh cũ tự chụp làm mẫu ánh sáng, đưa ảnh {san_pham} mới làm sản phẩm. AI hiểu mỗi ảnh dùng vào việc gì.
+B: Đánh số ảnh và nói rõ vai trò từng ảnh. // Chỉ lấy ánh sáng và màu, không lấy vật thể. // So kết quả với cả hai ảnh.
+P: Ảnh 1 là {san_pham}, phải giữ nguyên: {giu_nguyen}. Ảnh 2 do tôi chụp, chỉ dùng để tham khảo ánh sáng, tông màu nền và khoảng trống. Tạo ảnh mới có sản phẩm từ ảnh 1 trong không khí của ảnh 2. Không mang đồ vật, chữ hay người từ ảnh 2 sang. Tỷ lệ [GHI]. Liệt kê yếu tố đã lấy từ mỗi ảnh.
+H: Dùng ảnh của nhiếp ảnh gia trên mạng làm tham chiếu được không?
++ Nên dùng ảnh của mình hoặc ảnh có quyền sử dụng => Tránh sao chép tác phẩm của người khác.
+- Được, vì chỉ là tham khảo => Kết quả có thể quá giống ảnh gốc.
+- Được, nếu xóa tên họ => Xóa tên không cho bạn quyền dùng.
+T: Tạo một ảnh từ hai ảnh của chính bạn.
+C: Mỗi ảnh có vai trò rõ // Sản phẩm không đổi // Ảnh tham chiếu có quyền dùng
+
+# Xử lý khi AI cứ vẽ sai một chi tiết
+M: Khoanh vùng lỗi rồi chọn cách sửa phù hợp
+V: AI ba lần vẽ sai chi tiết của {san_pham}. Shop dừng lại, ghép ảnh thật lên nền AI bằng công cụ thiết kế.
+B: Tả đúng chi tiết sai và chi tiết đúng. // Thử lại tối đa hai lần. // Vẫn sai thì tách nền và ghép ảnh thật.
+P: Ảnh vừa tạo sai ở: [CHI TIẾT SAI]. Đúng phải là: [CHI TIẾT ĐÚNG], xem lại ảnh gốc. Chỉ sửa vùng đó, giữ nguyên mọi phần khác. Nếu bạn không chắc giữ được chi tiết, hãy nói và tạo riêng phần nền trống theo khung [TỶ LỆ], ánh sáng [HƯỚNG], để tôi tự ghép ảnh {san_pham} thật vào.
+H: Vì sao nên giới hạn số lần thử?
++ Sau vài lần, cách ghép ảnh thật thường nhanh và đúng hơn => Đừng tốn lượt cho việc AI chưa làm được.
+- AI sẽ mệt => AI không mệt.
+- Ảnh sẽ tự đúng ở lần thứ mười => Không có gì bảo đảm.
+T: Làm một ảnh bằng cách ghép sản phẩm thật lên nền AI.
+C: Chi tiết sản phẩm đúng // Bóng đổ hợp lý // Biết khi nào nên dừng thử
+
+# Chuẩn bị ảnh in tờ rơi hoặc bảng hiệu
+M: Tránh ảnh vỡ và sai màu khi in
+V: Ảnh {san_pham} đẹp trên điện thoại nhưng in khổ lớn bị vỡ. Shop hỏi nhà in trước về kích thước và định dạng.
+B: Hỏi nhà in khổ, độ phân giải, định dạng, phần chừa lề. // Dùng ảnh gốc lớn nhất. // In thử một bản nhỏ.
+P: Tôi cần in [TỜ RƠI/BẢNG HIỆU] khổ [KÍCH THƯỚC] có ảnh {san_pham}. Ảnh hiện có [RỘNG x CAO] điểm ảnh. Tính độ phân giải khi in khổ đó và cho biết đủ nét ở khoảng cách nhìn [GHI] không, trình bày phép tính. Soạn 6 câu hỏi cho nhà in. Đề xuất nội dung chữ: tiêu đề, giá, địa chỉ, cách liên hệ; mỗi phần tối đa bao nhiêu chữ.
+H: Vì sao nên in thử?
++ Màu trên giấy khác màu màn hình => Một bản thử rẻ hơn in lại cả lô.
+- Để có quà cho nhà in => Không phải lý do.
+- Nhà in bắt buộc => Có nơi không bắt buộc nhưng bạn vẫn nên làm.
+T: Hỏi nhà in và chuẩn bị một tệp đúng yêu cầu.
+C: Đủ độ phân giải // Có chừa lề // Đã xem bản in thử
+
+# Tách nền sản phẩm sạch viền
+M: Có ảnh sản phẩm nền trong suốt để ghép vào nhiều mẫu
+V: Shop tách nền {san_pham} rồi đặt lên nền tối để soi. Viền trắng còn sót lộ ra ngay.
+B: Chụp trên nền khác hẳn màu sản phẩm. // Tách nền bằng công cụ bạn quen. // Đặt thử lên nền trắng và nền đen để soi viền.
+P: Tách {san_pham} trong ảnh đính kèm khỏi nền, xuất ảnh nền trong suốt nếu bạn hỗ trợ, nếu không thì dùng nền trắng tinh. Giữ đủ mọi phần của sản phẩm: {giu_nguyen}. Không làm mượt mất tua, lông, quai hoặc phần mảnh. Báo những vùng viền khó và hướng dẫn tôi cách kiểm tra bằng nền sáng, nền tối.
+H: Phần quai mảnh bị cắt mất sau khi tách. Làm gì?
++ Chụp lại trên nền tương phản hơn hoặc sửa tay vùng đó => Công cụ cần thấy rõ ranh giới mới tách đúng.
+- Để vậy vì nhỏ => Khách sẽ thắc mắc về sản phẩm.
+- Vẽ quai mới bằng AI => Dễ sai hình dáng thật.
+T: Tách nền ba sản phẩm và soi viền trên hai nền.
+C: Không mất phần mảnh // Không còn viền trắng // Ghép lên nền tối vẫn sạch
+
+# Tạo ảnh cho khách theo từng nhu cầu
+M: Cùng món hàng nhưng mỗi nhóm khách thấy đúng chuyện của mình
+V: Shop làm hai ảnh {san_pham}: một cảnh dùng hằng ngày, một cảnh làm quà. Tin nhắn hỏi quà tăng ở ảnh thứ hai.
+B: Chọn hai nhóm khách có lý do mua khác nhau. // Đổi bối cảnh và câu chữ, giữ nguyên sản phẩm. // Theo dõi riêng từng ảnh.
+P: Hai nhóm khách của {san_pham}: nhóm 1 [LÝ DO MUA], nhóm 2 [LÝ DO MUA]. Với mỗi nhóm, đề xuất một ảnh gồm: bối cảnh, vật phụ, thời điểm trong ngày, tiêu đề dưới 7 chữ, điều cần tránh. Sản phẩm giữ nguyên {giu_nguyen}. Không dùng khuôn mẫu về giới tính, vùng miền hay nghề nghiệp.
+H: Muốn biết ảnh nào hợp nhóm nào, cần theo dõi gì?
++ Nội dung tin nhắn từ từng ảnh => Khách nói họ cần gì khi nhắn.
+- Tổng lượt thích của trang => Không biết đến từ ảnh nào.
+- Cảm nhận của bạn => Dễ thiên vị ảnh mình thích.
+T: Làm hai ảnh cho hai nhóm và ghi lý do mua trong tin nhắn.
+C: Bối cảnh khác nhau rõ // Sản phẩm giống nhau // Không dùng khuôn mẫu
+
+# Nhờ AI góp ý ảnh như người mua khó tính
+M: Tìm điều khiến khách nghi ngờ khi nhìn ảnh
+V: AI hỏi: “Mặt sau {san_pham} đâu?”. Shop nhận ra cả sáu ảnh đều chụp mặt trước.
+B: Gửi cả bộ ảnh theo đúng thứ tự khách xem. // Hỏi về điều còn thiếu, không hỏi đẹp hay xấu. // Chụp bổ sung hai điều quan trọng nhất.
+P: Bạn là người định mua {san_pham} giá {gia} và chỉ có bộ ảnh đính kèm để quyết định. Đi lần lượt từng ảnh: bạn biết thêm điều gì, còn nghi ngờ gì. Cuối cùng liệt kê 5 điều chưa thấy, xếp theo mức ảnh hưởng tới quyết định, và ảnh cần chụp để trả lời. Không chấm điểm thẩm mỹ.
+H: AI nói thiếu ảnh mặt sau có tem xuất xứ. Nên làm gì?
++ Chụp thật mặt đó => Đây là thông tin khách có quyền xem.
+- Nhờ AI vẽ mặt sau => Tem giả là sai nghiêm trọng.
+- Bỏ qua vì đã có sáu ảnh => Số lượng không thay được thông tin.
+T: Xin góp ý một bộ ảnh và chụp thêm hai ảnh còn thiếu.
+C: Gửi đủ bộ theo thứ tự // Có danh sách điều thiếu // Đã chụp bổ sung ảnh thật
+
+# Tổng kết: bộ ảnh hoàn chỉnh cho một sản phẩm
+M: Hoàn thành 7 ảnh dùng được cho mọi kênh
+V: Bộ ảnh {san_pham}: ảnh chính, bối cảnh, cận cảnh, kích thước, các phiên bản, hướng dẫn, ảnh có chữ.
+B: Lập danh sách và chụp trong một buổi. // Chỉnh theo một công thức. // Soát từng ảnh với hàng thật.
+P: Lập kế hoạch hoàn thành bộ 7 ảnh cho {san_pham} trong 90 phút bằng điện thoại. Bảng gồm: ảnh, mục đích, góc máy, sáng, vật phụ, có dùng AI hay không và dùng vào việc gì, chữ cần thêm. Sắp thứ tự chụp để ít phải đổi chỗ. Kèm danh sách soát cuối: {giu_nguyen}, tỷ lệ, chữ, bản quyền.
+H: Ảnh nào tuyệt đối nên là ảnh chụp thật?
++ Cận cảnh chi tiết và kích thước => Khách dựa vào đó để biết mình nhận gì.
+- Nền trang trí => Có thể nhờ AI.
+- Khung có chữ => Làm bằng công cụ thiết kế.
+T: Hoàn thành bộ 7 ảnh và thay toàn bộ ảnh cũ của một món.
+C: Đủ bảy loại ảnh // Cùng một công thức // Đã soát với hàng thật

@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+"""Dựng nội dung từ noi-dung/ thành pro-content/ (cho máy chủ) và catalog.json (cho app). Dừng nếu bài thiếu phần hoặc trùng.
+
+Mỗi bài trong noi-dung/bai/<khóa>.txt:
+# Tiêu đề          M: mục tiêu        V: ví dụ thực tế      B: bước 1 // bước 2 // bước 3
+P: prompt          H: câu hỏi         + đáp án đúng => vì sao   - đáp án sai => vì sao (2 dòng)
+T: bài tập         C: tiêu chí 1 // 2 // 3                   K: công cụ (bỏ trống là chatgpt)
+@SP trong prompt là dòng thông tin sản phẩm của người học."""
+import difflib, hashlib, json, os, re, sys
+G = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); N = G + '/noi-dung/'; A = G + '/app/src/main/assets/content/'; R = G + '/pro-content/'
+KHOA = [('nhap_mon', 'nm', 'Nhập môn sử dụng AI', 20), ('viet_prompt', 'vp', 'Kỹ thuật viết prompt', 30), ('thi_truong', 'tt', 'Nghiên cứu thị trường', 25), ('san_pham', 'sp', 'Tìm kiếm và phát triển sản phẩm', 25), ('noi_dung', 'nd', 'Viết nội dung bán hàng', 40), ('hinh_anh', 'ha', 'Tạo hình ảnh quảng cáo', 40), ('video', 'vd', 'Tạo video quảng cáo', 40), ('facebook_zalo', 'fz', 'Facebook và Zalo', 35), ('tiktok', 'tk', 'TikTok Shop và Affiliate', 40), ('shopee', 'sh', 'Shopee và thương mại điện tử', 35), ('chot_don', 'cd', 'Chăm sóc khách hàng và chốt đơn', 30), ('tu_dong_hoa', 'td', 'Quản trị và tự động hóa', 40)]
+SP = 'Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}.'
+CUOI = '\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.'
+ngành = json.load(open(A + 'industries.json')); BIEN = set(ngành[0]['vars']) | {'san_pham', 'gia', 'khach', 'uu_diem', 'kenh'}
+TOOL = {'chatgpt', 'claude', 'gemini', 'canva', 'capcut'}
+loi = []
+
+def doc(path, course, dau, tu):
+    if not os.path.exists(path): return []
+    out = []
+    for khoi in re.split(r'(?m)^# ', open(path).read())[1:]:
+        dong = [d for d in khoi.split('\n') if d.strip()]; b = {'t': dong[0].strip(), 'opt': []}; cur = None
+        for d in dong[1:]:
+            m = re.match(r'([MVBPHTCK]): (.*)', d)
+            if m: cur = m[1]; b[cur] = m[2].strip().replace('\\n', '\n')
+            elif re.match(r'[+-] ', d) and '=>' in d: x, w = d[2:].split('=>', 1); b['opt'].append(dict(text=x.strip(), ok=d[0] == '+', why=w.strip())); cur = None
+            elif cur: b[cur] += '\n' + d.strip()
+            else: loi.append(f'{b["t"]}: dòng lạ {d[:40]}')
+        n = tu + len(out); id = f'{dau}{n:02d}'
+        thieu = [k for k in 'MVBPHTC' if len(b.get(k, '')) < 12]
+        if thieu or len(b['opt']) != 3 or sum(o['ok'] for o in b['opt']) != 1: loi.append(f'{id} {b["t"]}: thiếu {thieu}, {len(b["opt"])} đáp án'); continue
+        # Đảo chỗ đáp án theo số bài để đáp án đúng không luôn đứng đầu.
+        o = b['opt']; o = o[n % 3:] + o[:n % 3]
+        buoc, tc = [[y.strip() for y in b[k].split('//')] for k in 'BC']
+        if len(buoc) < 3 or len(tc) < 3: loi.append(f'{id}: cần ít nhất 3 bước và 3 tiêu chí')
+        tool = b.get('K', 'chatgpt').strip()
+        if tool not in TOOL: loi.append(f'{id}: công cụ lạ {tool}')
+        p = b['P'].replace('@SP', SP) + CUOI
+        out.append(dict(id=id, version=1, courseId=course, order=n, title=b['t'], goal=b['M'], outcome=b['T'].split('.')[0], minutes=10, tool=tool, free=False, steps=[
+            dict(type='intro', title=b['t'], body='Ví dụ thực tế trước khi bắt đầu:', example=b['V']), dict(type='guide', title='Làm từng bước', body=b['M'], bullets=buoc),
+            dict(type='prompt', title='Prompt cho bài này', body='Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.', template=p, tool=tool),
+            dict(type='choice', title=b['H'], options=o), dict(type='result', title='Làm bài tập và lưu lại', body=b['T'], saveTitle=b['t']),
+            dict(type='checklist', title='Tự chấm trước khi dùng', body='Thiếu điểm nào, nhờ AI sửa đúng điểm đó.', bullets=tc)]))
+    return out
+
+def ghi(p, d): os.makedirs(os.path.dirname(p), exist_ok=True); s = json.dumps(d, ensure_ascii=False, indent=1); open(p, 'w').write(s); return hashlib.sha256(s.encode()).hexdigest()
+def trung(ten, ds, nguong):
+    """So từng cặp có nhiều từ chung; báo khi giống nhau quá ngưỡng."""
+    bo = [(i, set(re.findall(r'\w+', s.lower()))) for i, s in ds]
+    for a in range(len(bo)):
+        for b in range(a):
+            x, y = bo[a][1], bo[b][1]
+            if len(x & y) / max(1, len(x | y)) > nguong and difflib.SequenceMatcher(None, ds[a][1], ds[b][1]).ratio() > nguong: loi.append(f'{ten} giống nhau: {ds[b][0]} / {ds[a][0]}: {ds[a][1][:70]}')
+
+cat = json.load(open(A + 'catalog.json')); free = [l for l in cat['lessons'] if l['free']]; bai = []
+for c, d, ten, so in KHOA:
+    b = doc(N + f'bai/{c}.txt', c, d, 6 if c == 'nhap_mon' else 1); co = len(b) + (5 if c == 'nhap_mon' else 0)
+    if b and co != so: loi.append(f'{ten}: có {co}/{so} bài')
+    bai += b
+trung('Tiêu đề', [(l['id'], l['title']) for l in bai], .8); trung('Prompt', [(l['id'], l['steps'][2]['template'][:-len(CUOI)].replace(SP, '')) for l in bai], .7); trung('Câu hỏi', [(l['id'], l['steps'][3]['title']) for l in bai], .8); trung('Ví dụ', [(l['id'], l['steps'][0]['example']) for l in bai], .75)
+
+mau = []; ids = set()
+def them(id, title, channel, group, template, tool, industry=''):
+    if id in ids: loi.append('trùng mã ' + id)
+    ids.add(id); mau.append(dict(id=id, title=title, channel=channel, group=group, template=template, tool=tool, industry=industry))
+NHOM = dict(nm='Cơ bản', vp='Viết prompt', tt='Nghiên cứu', sp='Sản phẩm', nd='Viết quảng cáo', ha='Ảnh', vd='Video', fz='Facebook, Zalo', tk='TikTok', sh='Sàn bán hàng', cd='Chăm sóc khách', td='Quản trị')
+for l in bai: them('b_' + l['id'], l['title'], 'Bài học', NHOM[l['id'][:2]], l['steps'][2]['template'], l['tool'])
+# noi-dung/mau/<ngành hoặc chung>_*.txt: dòng "## Nhóm | Kênh | công cụ", rồi mỗi dòng "Tên mẫu :: nội dung"
+import glob
+for f in sorted(glob.glob(N + 'mau/*.txt')):
+    ng = next((i['id'] for i in ngành if os.path.basename(f).startswith(i['id'])), ''); dau = os.path.basename(f)[:-4]; nh = None; k = 0
+    for d in open(f):
+        d = d.strip()
+        if not d: continue
+        if d.startswith('## '): nh = [x.strip() for x in d[3:].split('|')]; continue
+        if '::' not in d: loi.append(f'{dau}: dòng lạ {d[:50]}'); continue
+        t, p = [x.strip() for x in d.split('::', 1)]; k += 1
+        if len(p) < 60: loi.append(f'{dau} {t}: quá ngắn')
+        them(f'{dau}_{k:03d}', t, nh[1], nh[0], p.replace('@SP', SP) + CUOI, nh[2] if len(nh) > 2 else 'chatgpt', ng)
+trung('Mẫu', [(m['id'], m['template'][:-len(CUOI)].replace(SP, '')) for m in mau], .8)
+for x in bai + mau:
+    la = set(re.findall(r'\{(\w+)\}', json.dumps(x, ensure_ascii=False))) - BIEN
+    if la: loi.append(f'{x["id"]}: chỗ điền lạ {la}')
+
+if loi: print('\n'.join(loi)); sys.exit(f'{len(loi)} lỗi')
+ls = free + [dict(id=l['id'], courseId=l['courseId'], order=l['order'], title=l['title'], minutes=l['minutes'], free=False, version=1, sha256=ghi(R + f'lessons/{l["id"]}.json', l)) for l in bai]
+ghi(R + 'prompts.json', dict(prompts=mau))
+moi = dict(contentVersion=cat['contentVersion'], totalLessons=400, totalPrompts=2000, courses=[dict(id=c, name=t, count=s) for c, _, t, s in KHOA], lessons=ls)
+if moi['lessons'] != cat['lessons']: moi['contentVersion'] += 1
+ghi(A + 'catalog.json', moi); ghi(R + 'catalog.json', moi)
+print(f'{len(free) + len(bai)} bài, {len(mau)} mẫu prompt, không trùng')

@@ -1,0 +1,139 @@
+{
+ "prompts": [
+  {
+   "id": "b_nm06",
+   "title": "Hỏi lại khi AI trả lời chưa đúng ý",
+   "channel": "Bài học",
+   "group": "Cơ bản",
+   "template": "Đây là bản nháp bạn viết cho tôi: [DÁN BẢN NHÁP]\nGiữ nguyên: [PHẦN GIỮ LẠI]\nSửa: [PHẦN CẦN SỬA VÀ LÝ DO]\nGiọng tôi muốn giống câu này: [MỘT CÂU BẠN THÍCH]\nChỉ viết lại phần cần sửa, sau đó cho xem bản đầy đủ và liệt kê những chỗ đã đổi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": ""
+  },
+  {
+   "id": "b_nm07",
+   "title": "Nhận ra khi AI bịa thông tin",
+   "channel": "Bài học",
+   "group": "Cơ bản",
+   "template": "Đọc đoạn sau: [DÁN ĐOẠN VĂN]\nLập danh sách từng thông tin cần kiểm chứng gồm: câu gốc, loại (số liệu, tên, chứng nhận, công dụng), mức rủi ro nếu sai, nơi tôi có thể tự kiểm tra. Đánh dấu rõ câu nào là suy đoán. Sau cùng viết lại đoạn văn, bỏ mọi câu chưa có nguồn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": ""
+  },
+  {
+   "id": "b_nm08",
+   "title": "Chọn ChatGPT, Claude hay Gemini cho từng việc",
+   "channel": "Bài học",
+   "group": "Cơ bản",
+   "template": "Tôi muốn thử bạn với ba việc của shop. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}.\nViệc 1: viết 3 câu mở đầu bài bán hàng, mỗi câu dưới 15 chữ.\nViệc 2: trả lời khách hỏi “{hoi_tu_van}” trong 3 dòng.\nViệc 3: nêu 5 thông tin bạn còn thiếu để tư vấn tốt hơn.\nTrả lời ngắn, đánh số từng việc để tôi so với công cụ khác.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": ""
+  },
+  {
+   "id": "b_nm09",
+   "title": "Đưa bảng giá và mô tả hàng cho AI đọc",
+   "channel": "Bài học",
+   "group": "Cơ bản",
+   "template": "Đây là bảng hàng của shop, cập nhật ngày [NGÀY]:\nTên | Giá | Còn hàng | Ghi chú\n[DÁN TỪNG DÒNG]\nNhiệm vụ: 1) Nhắc lại có bao nhiêu món và món nào thiếu thông tin. 2) Trả lời câu hỏi của khách chỉ dựa vào bảng. 3) Không có trong bảng thì nói “cần hỏi lại shop”. Câu hỏi đầu tiên: [CÂU HỎI]\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": ""
+  },
+  {
+   "id": "b_nm10",
+   "title": "Những thông tin khách hàng không nên dán vào AI",
+   "channel": "Bài học",
+   "group": "Cơ bản",
+   "template": "Tôi sẽ dán một đoạn chat đã che thông tin riêng. Trước khi làm việc khác, hãy kiểm tra xem còn sót tên đầy đủ, số điện thoại, địa chỉ, số tài khoản hay mã đơn không và báo tôi vị trí cần che, không nhắc lại nội dung đó. Nếu đã sạch, tóm tắt nhu cầu của Khách A trong 3 dòng và đề xuất câu trả lời tiếp theo.\nĐoạn chat: [DÁN ĐOẠN ĐÃ CHE]\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": ""
+  },
+  {
+   "id": "b_nm11",
+   "title": "Lưu thông tin shop để khỏi nhập lại mỗi lần",
+   "channel": "Bài học",
+   "group": "Cơ bản",
+   "template": "Giúp tôi viết tờ “Thông tin shop” tối đa 200 chữ để dán vào đầu mỗi cuộc trò chuyện với AI. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Kênh bán: {kenh}.\nHỏi tôi lần lượt từng câu về: khu vực giao, chính sách đổi trả, giọng văn, từ hay dùng, từ cần tránh, điều không được hứa. Khi đủ thông tin, trình bày thành các dòng ngắn có tiêu đề.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": ""
+  },
+  {
+   "id": "b_nm12",
+   "title": "Nhờ AI tóm tắt cuộc trò chuyện dài với khách",
+   "channel": "Bài học",
+   "group": "Cơ bản",
+   "template": "Tóm tắt đoạn chat giữa shop (S) và khách (K) dưới đây thành bảng: nhu cầu, mức giá khách nhắc tới, điều khách lo, điều shop đã hứa, việc cần làm và hạn. Cột cuối ghi câu gốc làm bằng chứng. Mục nào không thấy trong chat thì để “chưa rõ”, không đoán. Sau bảng, đề xuất một tin nhắn tiếp theo dưới 40 chữ.\n[DÁN CHAT ĐÃ CHE THÔNG TIN]\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": ""
+  },
+  {
+   "id": "b_nm13",
+   "title": "Đọc ảnh chụp hóa đơn và phiếu nhập hàng",
+   "channel": "Bài học",
+   "group": "Cơ bản",
+   "template": "Đọc ảnh phiếu nhập hàng tôi đính kèm. Xuất bảng: tên hàng, đơn vị, số lượng, đơn giá, thành tiền. Ô nào mờ thì ghi “không chắc” và nêu các khả năng. Tính lại số lượng × đơn giá cho từng dòng, cộng tổng, so với tổng ghi trên phiếu và chỉ ra dòng bị lệch. Không tự sửa số cho khớp.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": ""
+  },
+  {
+   "id": "b_nm14",
+   "title": "Viết lại một nội dung theo ba giọng khác nhau",
+   "channel": "Bài học",
+   "group": "Cơ bản",
+   "template": "Viết lại đoạn sau thành 3 bản: A) như bạn thân nhắn tin, B) như người có nghề giải thích, C) ngắn gọn, dí dỏm nhẹ. Giữ nguyên mọi dữ kiện và giá.\nĐoạn gốc: [DÁN ĐOẠN]\nSau mỗi bản, nêu 3 đặc điểm của giọng: độ dài câu, cách xưng hô, loại từ dùng. Cuối cùng viết một mô tả giọng dưới 40 chữ để tôi dùng lại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": ""
+  },
+  {
+   "id": "b_nm15",
+   "title": "Dịch mô tả hàng nhập sang tiếng Việt tự nhiên",
+   "channel": "Bài học",
+   "group": "Cơ bản",
+   "template": "Dịch mô tả sản phẩm sau sang tiếng Việt cho người mua phổ thông: [DÁN MÔ TẢ GỐC]\nYêu cầu: 1) Bảng thông số giữ nguyên số, đổi đơn vị sang cm, kg và ghi cả đơn vị gốc. 2) Đoạn mô tả 60 chữ, câu ngắn. 3) Liệt kê từ có nhiều cách dịch và lý do bạn chọn. 4) Đánh dấu công dụng cần giấy tờ chứng minh khi quảng cáo.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": ""
+  },
+  {
+   "id": "b_nm16",
+   "title": "Dùng giọng nói để ra việc cho AI",
+   "channel": "Bài học",
+   "group": "Cơ bản",
+   "template": "Tôi vừa đọc yêu cầu bằng giọng nói nên có thể lộn xộn hoặc sai chữ: [DÁN HOẶC ĐỌC NỘI DUNG]\nBước 1: viết lại yêu cầu thành: mục tiêu, người nhận, ý bắt buộc, độ dài. Bước 2: liệt kê từ nghi nghe nhầm, nhất là giá, tên và số. Bước 3: đợi tôi trả lời “đúng” rồi mới viết. Bỏ các từ đệm và phần tôi tự sửa lại giữa chừng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": ""
+  },
+  {
+   "id": "b_nm17",
+   "title": "Biến ý tưởng lộn xộn thành danh sách việc",
+   "channel": "Bài học",
+   "group": "Cơ bản",
+   "template": "Đây là ghi chú lộn xộn của tôi: [DÁN GHI CHÚ]\nMỗi ngày tôi có [SỐ PHÚT] phút cho việc này, làm một mình. Hãy: 1) tách mỗi ý thành việc bắt đầu bằng động từ, 2) ước lượng phút và ghi rõ đó là ước lượng, 3) chia ba nhóm: ngày mai (tối đa 3 việc), trong tuần, ý tưởng để sau, 4) chỉ ra việc nào phải xong trước việc nào. Không thêm việc tôi chưa nhắc.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": ""
+  },
+  {
+   "id": "b_nm18",
+   "title": "Dùng gói miễn phí sao cho đủ",
+   "channel": "Bài học",
+   "group": "Cơ bản",
+   "template": "Làm một lượt các việc sau cho cùng một sản phẩm, đánh số rõ để tôi chép từng phần. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}.\n1) 5 tiêu đề dưới 12 chữ. 2) Bài đăng 90 chữ. 3) Bản rút gọn 30 chữ cho tin nhắn. 4) Ba câu trả lời cho câu hỏi “{hoi_tu_van}”. 5) Hai ý ảnh chụp bằng điện thoại. Trước khi viết, hỏi tôi tối đa 3 câu nếu thiếu thông tin quan trọng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": ""
+  },
+  {
+   "id": "b_nm19",
+   "title": "Kiểm tra bản quyền ảnh và chữ trước khi đăng",
+   "channel": "Bài học",
+   "group": "Cơ bản",
+   "template": "Giúp tôi lập bảng kiểm tra trước khi đăng. Nội dung gồm: [LIỆT KÊ ẢNH, NHẠC, CHỮ VÀ NGUỒN]. Bảng gồm: tài liệu, nguồn, ai tạo ra, tôi có bằng chứng được dùng để bán hàng chưa, rủi ro, cách thay thế. Đánh dấu logo thương hiệu, gương mặt người thật, nhân vật nổi tiếng và nhạc phổ biến. Đây là danh sách để tôi tự kiểm tra, không phải tư vấn pháp lý.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": ""
+  },
+  {
+   "id": "b_nm20",
+   "title": "Tổng kết: bộ công cụ AI riêng cho shop của bạn",
+   "channel": "Bài học",
+   "group": "Cơ bản",
+   "template": "Giúp tôi sắp xếp bộ công cụ AI cho shop. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}.\nCác prompt đang có: [DÁN TÊN VÀ NỘI DUNG]\nHãy: 1) nhóm theo việc: viết bài, ảnh, video, trả lời khách, quản lý; 2) chỉ ra prompt trùng nhau và đề xuất giữ bản nào; 3) ghi cho mỗi prompt: khi nào dùng, cần điền gì, phải kiểm tra gì; 4) nêu hai việc hằng tuần của tôi chưa có prompt. Trình bày một trang dễ in.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt",
+   "industry": ""
+  }
+ ]
+}

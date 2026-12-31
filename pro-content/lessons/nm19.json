@@ -1,0 +1,74 @@
+{
+ "id": "nm19",
+ "version": 1,
+ "courseId": "nhap_mon",
+ "order": 19,
+ "title": "Kiểm tra bản quyền ảnh và chữ trước khi đăng",
+ "goal": "Có danh sách kiểm tra trước khi dùng ảnh, nhạc và chữ",
+ "outcome": "Kiểm tra năm bài đăng gần nhất, ghi nguồn từng ảnh",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Kiểm tra bản quyền ảnh và chữ trước khi đăng",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop thấy ảnh {san_pham} đẹp trên mạng nhưng không đăng. Họ tự chụp ba tấm cạnh cửa sổ rồi nhờ AI đổi phông nền."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Có danh sách kiểm tra trước khi dùng ảnh, nhạc và chữ",
+   "bullets": [
+    "Ghi nguồn của từng ảnh, nhạc và đoạn chữ.",
+    "Đọc điều khoản nơi bạn lấy, chú ý mục dùng để bán hàng.",
+    "Không rõ nguồn thì thay bằng đồ tự làm."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Giúp tôi lập bảng kiểm tra trước khi đăng. Nội dung gồm: [LIỆT KÊ ẢNH, NHẠC, CHỮ VÀ NGUỒN]. Bảng gồm: tài liệu, nguồn, ai tạo ra, tôi có bằng chứng được dùng để bán hàng chưa, rủi ro, cách thay thế. Đánh dấu logo thương hiệu, gương mặt người thật, nhân vật nổi tiếng và nhạc phổ biến. Đây là danh sách để tôi tự kiểm tra, không phải tư vấn pháp lý.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Nhờ AI vẽ lại ảnh của shop khác cho hơi khác đi thì sao?",
+   "options": [
+    {
+     "text": "Được, vì AI đã vẽ mới",
+     "ok": false,
+     "why": "Đổi vài chi tiết không tự biến nó thành của bạn."
+    },
+    {
+     "text": "Được, nếu ghi nguồn",
+     "ok": false,
+     "why": "Ghi nguồn không thay cho sự cho phép."
+    },
+    {
+     "text": "Không nên, hãy bắt đầu từ ảnh của chính bạn",
+     "ok": true,
+     "why": "Bản vẽ lại vẫn dựa trên tác phẩm của người khác và sai hàng của bạn."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Kiểm tra năm bài đăng gần nhất, ghi nguồn từng ảnh. Thay ít nhất một ảnh chưa rõ nguồn.",
+   "saveTitle": "Kiểm tra bản quyền ảnh và chữ trước khi đăng"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Mỗi ảnh có nguồn ghi lại",
+    "Không dùng ảnh của shop khác",
+    "Người thật trong ảnh đã đồng ý"
+   ]
+  }
+ ]
+}

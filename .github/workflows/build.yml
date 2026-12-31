@@ -23,9 +23,9 @@ jobs:
       - name: Kiểm thử, lint và build APK
         run: ./gradlew --no-daemon testDebugUnitTest lintDebug assembleDebug
       - name: Đặt tên APK theo app
-        run: mkdir -p dist && cp app/build/outputs/apk/debug/app-debug.apk dist/hoc-vien-ai.apk
+        run: mkdir -p dist && cp app/build/outputs/apk/debug/app-debug.apk dist/ai-kinh-doanh-ban-hang.apk
       - uses: actions/upload-artifact@v4
-        with: { name: hoc-vien-ai-apk, path: dist/hoc-vien-ai.apk }
+        with: { name: ai-kinh-doanh-ban-hang-apk, path: dist/ai-kinh-doanh-ban-hang.apk }
       - name: Build AAB đã ký
         if: github.event_name != 'pull_request'
         env:
@@ -38,7 +38,7 @@ jobs:
           echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks"
           export KEYSTORE_FILE="$RUNNER_TEMP/release.jks"
           ./gradlew --no-daemon bundleRelease
-          mkdir -p dist-aab && cp app/build/outputs/bundle/release/app-release.aab dist-aab/hoc-vien-ai.aab
+          mkdir -p dist-aab && cp app/build/outputs/bundle/release/app-release.aab dist-aab/ai-kinh-doanh-ban-hang.aab
       - uses: actions/upload-artifact@v4
         if: github.event_name != 'pull_request' && hashFiles('dist-aab/*.aab') != ''
-        with: { name: hoc-vien-ai-aab, path: dist-aab/hoc-vien-ai.aab }
+        with: { name: ai-kinh-doanh-ban-hang-aab, path: dist-aab/ai-kinh-doanh-ban-hang.aab }

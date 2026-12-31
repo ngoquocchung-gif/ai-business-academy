@@ -1,0 +1,74 @@
+{
+ "id": "nm13",
+ "version": 1,
+ "courseId": "nhap_mon",
+ "order": 13,
+ "title": "Đọc ảnh chụp hóa đơn và phiếu nhập hàng",
+ "goal": "Chuyển ảnh hóa đơn thành bảng và bắt được chỗ AI đọc sai",
+ "outcome": "Chụp một phiếu nhập thật, chuyển thành bảng, kiểm tra tổng",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Đọc ảnh chụp hóa đơn và phiếu nhập hàng",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Ảnh phiếu nhập có 12 dòng. AI đọc nhầm số 7 thành số 1 ở một dòng, tổng lệch nên người bán phát hiện ngay."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Chuyển ảnh hóa đơn thành bảng và bắt được chỗ AI đọc sai",
+   "bullets": [
+    "Chụp thẳng, đủ sáng, thấy cả tổng tiền; che tài khoản và số điện thoại.",
+    "Yêu cầu AI đánh dấu ô không chắc.",
+    "Cộng lại từng dòng rồi so với tổng trên phiếu."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Đọc ảnh phiếu nhập hàng tôi đính kèm. Xuất bảng: tên hàng, đơn vị, số lượng, đơn giá, thành tiền. Ô nào mờ thì ghi “không chắc” và nêu các khả năng. Tính lại số lượng × đơn giá cho từng dòng, cộng tổng, so với tổng ghi trên phiếu và chỉ ra dòng bị lệch. Không tự sửa số cho khớp.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Tổng AI tính khác tổng trên phiếu. Làm gì trước?",
+   "options": [
+    {
+     "text": "Lấy tổng trên phiếu cho nhanh",
+     "ok": false,
+     "why": "Bạn vẫn giữ số lượng hoặc đơn giá sai trong bảng."
+    },
+    {
+     "text": "Nhờ AI chỉnh cho khớp",
+     "ok": false,
+     "why": "Số khớp nhưng có thể sai cả hai chỗ."
+    },
+    {
+     "text": "Dò từng dòng bị đánh dấu với ảnh gốc",
+     "ok": true,
+     "why": "Phần lớn lỗi nằm ở chữ số bị đọc nhầm."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Chụp một phiếu nhập thật, chuyển thành bảng, kiểm tra tổng. Ghi lại số ô AI đọc sai.",
+   "saveTitle": "Đọc ảnh chụp hóa đơn và phiếu nhập hàng"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Tổng từng dòng và tổng phiếu khớp",
+    "Ô không chắc đã xem lại ảnh",
+    "Thông tin tài khoản đã che"
+   ]
+  }
+ ]
+}

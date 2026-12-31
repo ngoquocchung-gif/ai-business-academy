@@ -1,0 +1,371 @@
+# Hoàn thiện trang Facebook bán hàng
+M: Khách vào trang biết ngay shop bán gì và liên hệ ra sao
+V: Trang của shop ghi rõ bán {san_pham} cho {khach}, khu vực giao và giờ trả lời.
+B: Mở trang bằng tài khoản lạ và xem trong 10 giây. // Bổ sung giới thiệu, giờ, địa chỉ, nút nhắn tin. // Ghim bài trả lời câu hỏi hay gặp nhất.
+P: Soát trang Facebook của shop từ thông tin tôi dán: [TÊN, GIỚI THIỆU, GIỜ, ĐỊA CHỈ, BÀI GHIM]. Đóng vai khách lần đầu ghé, trả lời: shop bán gì, cho ai, giá khoảng bao nhiêu, làm sao mua, có đáng tin không. Chỉ ra 5 chỗ thiếu theo thứ tự ưu tiên. Viết phần giới thiệu dưới 100 ký tự. @SP
+H: Bài ghim tốt nhất nên là gì?
++ Bài giúp khách mới hiểu và bắt đầu mua => Người mới xem bài đầu trang trước.
+- Bài nhiều lượt thích nhất => Có thể không nói về việc mua hàng.
+- Bài mới nhất => Bài mới tự ở trên rồi.
+T: Sửa trang và nhờ người lạ trả lời năm câu hỏi trên.
+C: Hiểu shop trong 10 giây // Có giờ trả lời thật // Bài ghim có ích
+
+# Phân biệt trang cá nhân, trang bán và nhóm
+M: Dùng mỗi nơi đúng việc
+V: Trang cá nhân kể chuyện chọn {san_pham}, trang bán ghi thông tin đầy đủ, nhóm dành cho hỏi đáp.
+B: Viết mục đích từng nơi trong một câu. // Chọn loại bài phù hợp. // Không dán cùng một bài khắp nơi.
+P: Tôi có [TRANG CÁ NHÂN, TRANG BÁN, NHÓM] và [SỐ PHÚT] phút mỗi ngày cho {san_pham}. Đề xuất vai trò từng nơi, 3 loại nội dung hợp, 2 điều không nên làm, cách dẫn khách từ nơi này sang nơi kia mà không làm phiền. Nếu thời gian không đủ, chỉ ra nơi nên tạm dừng và giải thích.
+H: Bạn bè trên trang cá nhân than thấy quảng cáo suốt. Sửa sao?
++ Kể chuyện và chia sẻ kinh nghiệm, giảm bài bán => Trang cá nhân là nơi người ta theo dõi bạn.
+- Đăng nhiều hơn cho quen => Họ sẽ bỏ theo dõi.
+- Chặn người than phiền => Mất người góp ý thật.
+T: Viết vai trò cho từng nơi và đăng một bài đúng vai trò.
+C: Mỗi nơi có mục đích // Không đăng trùng // Vừa sức thời gian
+
+# Lập lịch đăng Facebook hai tuần
+M: Có nhịp đăng đều với nội dung cân bằng
+V: Hai tuần của {san_pham}: 3 hỏi đáp, 2 hậu trường, 2 hướng dẫn, 1 bài bán, còn lại để trả lời khách.
+B: Chọn số bài làm được khi bận nhất. // Gán loại bài cho từng ngày. // Để trống hai ngày cho việc phát sinh.
+P: Lập lịch 14 ngày trên Facebook cho {san_pham}, tối đa [SỐ] bài mỗi tuần. Ý và chất liệu có sẵn: [DÁN]. Bảng gồm ngày, loại bài, câu mở, hình, lời mời, thời gian làm. Không quá 25% là bài bán. Giờ đăng dựa trên số liệu của tôi: [GIỜ KHÁCH HAY NHẮN]; nếu trống thì đề xuất cách thử, không khẳng định giờ vàng.
+H: “Giờ vàng” lấy trên mạng có đáng tin?
++ Nên thử với khách của mình => Mỗi nhóm khách có thói quen khác nhau.
+- Có, áp dụng luôn => Có thể không hợp với khách của bạn.
+- Đăng giờ nào cũng thế => Giờ đăng vẫn có ảnh hưởng.
+T: Lập lịch và làm sẵn bốn bài đầu.
+C: Bài bán không quá một phần tư // Có ngày trống // Giờ đăng dựa trên số liệu
+
+# Trả lời bình luận để thành cuộc trò chuyện
+M: Trả lời công khai có ích cho cả người đọc sau
+V: Khách bình luận “giá?”. Shop ghi {gia} ngay tại chỗ và hỏi thêm một câu về nhu cầu.
+B: Trả lời thông tin chung ngay dưới bình luận. // Chuyển thông tin riêng sang tin nhắn. // Hỏi lại một câu dễ.
+P: Viết câu trả lời cho các bình luận sau về {san_pham}: [DÁN 8 BÌNH LUẬN ĐÃ CHE TÊN]. Mỗi câu dưới 25 chữ, trả lời thông tin công khai trước, kết bằng một câu hỏi khi hợp lý. Đánh dấu bình luận cần chuyển sang tin nhắn vì có thông tin riêng. Không dán cùng một câu cho nhiều người. Dữ kiện: giá {gia}, {uu_diem}.
+H: Khách hỏi giá công khai, shop chỉ ghi “check ib”. Mất gì?
++ Người khác cũng muốn biết giá phải hỏi lại => Trả lời công khai một lần giúp nhiều người.
+- Không mất gì => Nhiều khách bỏ đi vì ngại.
+- Giữ được bí mật giá => Giá không phải bí mật.
+T: Trả lời mười bình luận theo cách mới.
+C: Có thông tin thật // Không lặp câu mẫu // Thông tin riêng đưa vào tin nhắn
+
+# Viết bài kéo người xem vào tin nhắn
+M: Cho khách lý do nhắn tin rõ ràng
+V: “{loi_moi}” đi kèm lời hứa: shop trả lời bằng ảnh thật của {san_pham}.
+B: Nghĩ xem khách nhận gì khi nhắn. // Nói cần gửi thông tin nào. // Chuẩn bị câu trả lời trước khi đăng.
+P: Viết 4 bài Facebook dưới 90 chữ mời {khach} nhắn tin về {san_pham}. Mỗi bài đổi một giá trị khác nhau: tư vấn chọn, bảng hướng dẫn, ảnh chụp cận theo yêu cầu, kiểm tra còn hàng. Ghi khách cần gửi gì và shop trả lời trong bao lâu: [GHI THỜI GIAN THẬT]. Soạn luôn tin trả lời đầu tiên cho từng bài.
+H: Hứa trả lời trong 5 phút nhưng hay trễ. Nên sửa?
++ Ghi thời gian thật bạn làm được => Giữ lời nhỏ tạo niềm tin.
+- Giữ lời hứa cho hấp dẫn => Khách chờ rồi bực.
+- Không nhắc thời gian, im lặng khi trễ => Khách không biết có ai trả lời không.
+T: Đăng một bài và đo số tin nhắn cùng thời gian trả lời.
+C: Lý do nhắn tin rõ // Thời gian trả lời thật // Có tin trả lời sẵn
+
+# Dùng nhóm Facebook có ích, không spam
+M: Trở thành người hữu ích trong nhóm có khách của bạn
+V: Shop trả lời câu hỏi về cách chọn {san_pham} trong hai tuần trước khi đăng bài bán đầu tiên.
+B: Chọn ba nhóm có câu hỏi thật. // Đọc nội quy, trả lời năm câu trước. // Chỉ giới thiệu khi được phép.
+P: Đây là 5 câu hỏi trong nhóm mà tôi có thể trả lời: [DÁN]. Kinh nghiệm thật của tôi: [GHI]. Viết câu trả lời dưới 70 chữ, giúp được dù người hỏi không mua. Câu nào cần nhắc tôi có bán {san_pham} thì ghi rõ để minh bạch. Đánh dấu câu tôi không đủ chuyên môn trả lời.
+H: Trả lời trong nhóm rồi lén nhắn mời mua từng người?
++ Không nên nếu họ chưa hỏi => Đây là làm phiền và dễ bị rời nhóm.
+- Nên, vì đó là khách tiềm năng => Họ chưa đồng ý nhận tin.
+- Nên, nếu tin nhắn ngắn => Ngắn vẫn là làm phiền.
+T: Trả lời năm câu hỏi thật và ghi phản hồi.
+C: Đúng nội quy // Có ích dù không mua // Minh bạch mình là người bán
+
+# Tạo nhóm khách hàng thân thiết
+M: Có nơi khách cũ nhận hỗ trợ và gặp nhau
+V: Nhóm của shop dành cho người đã mua {san_pham}: hỏi cách dùng, xem hàng sớm, góp ý.
+B: Viết mục đích và năm nội quy. // Mời người muốn tham gia, không tự thêm. // Chuẩn bị nội dung bốn tuần đầu.
+P: Lên kế hoạch mở nhóm khách thân thiết cho người đã mua {san_pham}. Gồm mô tả nhóm dưới 60 chữ, 5 nội quy, lời mời có quyền từ chối, 8 hoạt động trong 4 tuần, cách xử lý khiếu nại trong nhóm, thời gian quản lý mỗi ngày. Nêu dấu hiệu cho thấy nên đóng nhóm thay vì để hoang.
+H: Tự thêm 500 khách vào nhóm có tốt không?
++ Không, hãy mời để họ tự vào => Người bị thêm sẽ rời đi hoặc báo cáo.
+- Tốt, nhóm đông ngay => Đông nhưng không ai nói chuyện.
+- Tốt, nếu có quà => Vẫn cần sự đồng ý.
+T: Viết nội quy và mời 15 khách đầu tiên.
+C: Khách tự đồng ý vào // Có nội quy // Có người trả lời mỗi ngày
+
+# Livestream Facebook lần đầu
+M: Có kịch bản 20 phút cho người chưa từng phát trực tiếp
+V: Phút đầu shop nói sẽ cho xem {san_pham} và trả lời “{hoi_tu_van}”, sau đó làm đúng như vậy.
+B: Chia 20 phút thành bốn phần. // Thử mạng, tiếng, ánh sáng trước. // Nhắc lại cho người vào sau mỗi 5 phút.
+P: Viết kịch bản livestream 20 phút cho {san_pham}, người mới, một mình. Chia từng 5 phút gồm mục tiêu, việc làm trên hình, lời gợi ý, câu hỏi cho người xem. Có đoạn nói khi chưa ai bình luận, khi mất mạng, khi có câu hỏi khó. Giá {gia} và cách đặt mua nhắc lại hợp lý. Không tạo đơn ảo hay số lượng ảo.
+H: Phát 5 phút mà chưa có bình luận. Làm gì?
++ Tiếp tục làm phần hướng dẫn như có người xem => Nhiều người xem lại sau.
+- Tắt đi => Người vừa vào sẽ không thấy gì.
+- Nhờ người giả đặt hàng => Đơn ảo là lừa người xem.
+T: Phát thử 10 phút ở chế độ riêng tư rồi phát thật.
+C: Đã thử tiếng và mạng // Nhắc lại cho người vào sau // Không có đơn ảo
+
+# Chạy quảng cáo Facebook với ngân sách nhỏ
+M: Thử quảng cáo mà không đốt tiền
+V: Shop đặt giới hạn tổng, chạy hai mẫu cho {san_pham} và tính tiền cho mỗi đơn, không phải mỗi tin nhắn.
+B: Tính số tiền tối đa chịu được cho một đơn. // Đặt giới hạn tổng và ngày dừng. // Ghi đơn thật từ từng mẫu.
+P: Giúp tôi lên kế hoạch thử quảng cáo cho {san_pham}. Giá bán {gia}, lãi trước quảng cáo mỗi đơn [SỐ], ngân sách tối đa [SỐ], khu vực [GHI]. Tính mức chi tối đa cho một đơn mà không lỗ. Đề xuất 2 mẫu khác một yếu tố, số liệu cần ghi, điều kiện dừng. Không hứa kết quả; nhắc tôi xem chính sách quảng cáo hiện hành.
+H: Có nhiều tin nhắn rẻ nhưng không ra đơn. Nên?
++ Xem lại người nhắn và lời quảng cáo trước khi tăng tiền => Tin nhắn rẻ chưa chắc đúng khách.
+- Tăng gấp đôi ngân sách => Tốn gấp đôi cho vấn đề cũ.
+- Khóa nút nhắn tin => Mất luôn khách thật.
+T: Tính mức chi tối đa cho một đơn và viết điều kiện dừng.
+C: Biết mức hòa vốn // Có giới hạn tổng // Đo tới đơn hàng
+
+# Viết mẫu tin nhắn chào của trang
+M: Trả lời ngay khi bạn chưa kịp cầm máy
+V: Tin chào hỏi khách cần gì về {san_pham}, đưa ba lựa chọn và nói khi nào có người trả lời.
+B: Viết dưới 50 chữ, nói rõ đây là tin tự động. // Cho ba lựa chọn hay gặp. // Cập nhật giờ khi nghỉ lễ.
+P: Viết 3 tin chào tự động cho trang bán {san_pham}: trong giờ, ngoài giờ, ngày nghỉ. Mỗi tin dưới 50 chữ, cho biết là tự động, thời gian người thật trả lời [GHI], 3 lựa chọn gồm hỏi giá, tư vấn chọn, đơn đã đặt. Soạn câu trả lời ngắn cho từng lựa chọn. Có lối gặp người thật ngay.
+H: Tin tự động nên giả làm người thật?
++ Không, nói rõ là tin tự động => Khách biết khi nào sẽ có người trả lời.
+- Nên cho thân thiện => Khách sẽ thấy bị lừa khi hỏi tiếp.
+- Nên đặt tên giả => Càng gây hiểu nhầm.
+T: Cài tin chào và thử bằng tài khoản khác.
+C: Nói rõ là tự động // Có ba lựa chọn // Có lối gặp người thật
+
+# Đọc số liệu trang Facebook
+M: Chọn ba con số để theo dõi, bỏ số gây nhiễu
+V: Shop chỉ nhìn tiếp cận, tin nhắn, đơn của {san_pham}. Lượt thích trang không còn làm họ lo.
+B: Chọn ba số gắn với mục tiêu. // Ghi mỗi tuần cùng một ngày. // So với bốn tuần trước, không so từng ngày.
+P: Số liệu trang 4 tuần: [DÁN BẢNG]. Mục tiêu tháng: [GHI]. Chọn 3 số nên theo dõi và giải thích. Tính thay đổi giữa các tuần, chỉ ra tuần khác thường và câu hỏi cần kiểm tra. Đề xuất một việc cho tuần tới. Không kết luận nguyên nhân chỉ từ số liệu này, hãy nêu thêm dữ liệu cần xem.
+H: Tiếp cận giảm nhưng tin nhắn tăng. Có đáng lo?
++ Chưa hẳn, có thể bài đang tới đúng người hơn => Nhìn số gần đơn hàng hơn.
+- Rất đáng lo => Tiếp cận không phải mục tiêu cuối.
+- Không cần xem nữa => Vẫn nên theo dõi xu hướng.
+T: Lập bảng ba số cho bốn tuần gần nhất.
+C: Ba số gắn với mục tiêu // So theo tuần // Có một việc cho tuần tới
+
+# Xử lý bình luận tiêu cực
+M: Phản hồi bình tĩnh và giải quyết được việc
+V: Khách viết “{san_pham} không như ảnh”. Shop công nhận, hỏi mã đơn qua tin nhắn, rồi quay lại báo kết quả.
+B: Đọc lại sau 5 phút nếu đang bực. // Xác định đúng sai bằng đơn hàng. // Trả lời công khai ngắn, xử lý riêng.
+P: Bình luận chê: “[DÁN, CHE TÊN]”. Sự thật tôi đã kiểm tra: [GHI]. Viết 3 câu trả lời công khai dưới 40 chữ cho 3 trường hợp: shop sai, khách hiểu nhầm, chưa rõ. Kèm tin nhắn riêng tiếp theo. Không đổ lỗi, không đòi xóa bình luận, không tiết lộ thông tin đơn hàng.
+H: Khách đã hài lòng sau khi được đổi. Có nên yêu cầu họ xóa bình luận?
++ Có thể mời cập nhật, không ép => Phần xử lý công khai cũng có giá trị.
+- Bắt xóa mới hoàn tiền => Đây là ép buộc.
+- Tự báo cáo bình luận => Bình luận thật không vi phạm.
+T: Soạn sẵn ba câu trả lời và luyện với một bình luận cũ.
+C: Bình tĩnh, dưới 40 chữ // Không lộ thông tin đơn // Có bước xử lý riêng
+
+# Viết bài cho người mới biết shop
+M: Giới thiệu đủ để người lạ an tâm theo dõi
+V: Bài kể vì sao shop chọn bán {san_pham}, điều shop không làm, và ba bài nên đọc trước.
+B: Nói lý do bắt đầu bằng một chuyện thật. // Nêu điều shop làm và không làm. // Dẫn tới nội dung có ích.
+P: Viết bài chào người mới theo dõi trang, dưới 150 chữ. Chuyện thật về lý do bán {san_pham}: [GHI]. Shop cam kết làm: [GHI], không làm: [GHI]. Gợi ý 3 nội dung nên xem trước. Giọng gần gũi, không kể khổ, không tự nhận tốt nhất. Kết bằng câu hỏi để biết họ đang cần gì.
+H: Phần “shop không làm” có tác dụng gì?
++ Giúp khách biết ranh giới, ví dụ không ép mua => Tạo sự tin cậy bằng điều cụ thể.
+- Làm bài tiêu cực => Nếu viết vừa phải thì không.
+- Để chê nơi khác => Không phải mục đích.
+T: Viết bài và dùng làm bài ghim trong hai tuần.
+C: Có chuyện thật // Có điều không làm // Có câu hỏi mở
+
+# Chụp và đăng tin Facebook trong ngày
+M: Dùng tin 24 giờ để cập nhật nhanh
+V: Tin sáng cho thấy {san_pham} vừa về, tin chiều trả lời một câu hỏi, tin tối nhắc giờ nhận đơn.
+B: Chọn ba thời điểm trong ngày. // Mỗi tin một thông tin. // Trả lời người nhắn từ tin trước.
+P: Lên kế hoạch tin trong ngày cho 5 ngày, mỗi ngày 3 tin, về {san_pham}. Mỗi tin gồm hình chụp nhanh, chữ dưới 10 chữ, câu hỏi hoặc lựa chọn. Phân bố: hậu trường, hỏi đáp, cập nhật thật như giờ giao, hàng còn. Không nói “còn 1 cái” nếu không đúng. Ghi thời gian làm mỗi tin dưới 3 phút.
+H: Tin nào hợp với dạng biến mất sau 24 giờ?
++ Giờ mở cửa hôm nay, hàng vừa về => Thông tin chỉ có giá trị trong ngày.
+- Chính sách đổi trả => Khách cần xem lại lâu dài.
+- Hướng dẫn sử dụng đầy đủ => Nên đăng thành bài.
+T: Đăng tin trong ba ngày và ghi tin nào được trả lời.
+C: Mỗi tin một ý // Đúng tình trạng hàng // Làm dưới 3 phút
+
+# Thiết lập Zalo cho việc bán hàng
+M: Có tài khoản và thông tin rõ để khách yên tâm nhắn
+V: Zalo của shop có ảnh đại diện nhận ra được, giới thiệu {san_pham}, giờ trả lời, tin nhắn nhanh.
+B: Tách việc riêng và việc bán nếu có thể. // Điền thông tin, giờ làm việc. // Xem tính năng hiện có trong ứng dụng, vì hay thay đổi.
+P: Lập danh sách kiểm tra khi dùng Zalo để bán {san_pham}: ảnh đại diện, tên hiển thị, giới thiệu, danh mục hàng, tin nhắn nhanh, giờ trả lời, quyền riêng tư, sao lưu. Mỗi mục viết nội dung mẫu cho shop tôi. Không khẳng định vị trí nút hoặc gói phí; hãy ghi điều tôi cần tự xem trong ứng dụng hoặc trang chính thức.
+H: Dùng chung Zalo cá nhân và bán hàng có rủi ro gì?
++ Dễ lẫn tin và khách thấy bài riêng tư => Nên tách hoặc chỉnh quyền xem.
+- Không rủi ro => Nhiều người từng gửi nhầm tin.
+- Khách không mua => Không phải vấn đề chính.
+T: Hoàn thành danh sách và nhờ bạn xem thử trang của bạn.
+C: Biết ngay shop bán gì // Quyền riêng tư đã xem // Có tin nhắn nhanh
+
+# Phân nhóm khách trên Zalo bằng nhãn
+M: Biết ai cần gì để nhắn đúng người
+V: Khách hỏi {san_pham} được gắn: đang tư vấn, đã mua, cần gọi lại. Không còn bỏ sót ai.
+B: Dùng tối đa sáu nhãn. // Gắn ngay sau mỗi cuộc trò chuyện. // Mỗi tuần dọn nhãn “cần gọi lại”.
+P: Thiết kế hệ thống tối đa 6 nhãn khách cho shop bán {san_pham} trên Zalo. Mỗi nhãn ghi: khi nào gắn, khi nào gỡ, việc tiếp theo, hạn. Áp dụng thử cho các tình huống: [DÁN 6 TÌNH HUỐNG ĐÃ CHE TÊN]. Không đặt nhãn chê khách hoặc ghi thông tin nhạy cảm. Viết lịch dọn nhãn 10 phút mỗi tuần.
+H: Nhãn nào không nên dùng?
++ “Khách keo kiệt” => Vừa thiếu tôn trọng, vừa không chỉ ra việc cần làm.
+- “Hẹn thứ Sáu” => Có việc và thời hạn.
+- “Đã giao, chờ hỏi thăm” => Biết bước tiếp theo.
+T: Gắn nhãn cho 20 cuộc trò chuyện gần nhất.
+C: Tối đa sáu nhãn // Mỗi nhãn có việc tiếp theo // Không ghi điều nhạy cảm
+
+# Viết tin nhắn Zalo ngắn mà đủ
+M: Gửi tin khách đọc trong một lần nhìn
+V: “Chào anh chị, {san_pham} còn hàng, giá {gia}. Mình cần em tư vấn cách chọn không ạ?”
+B: Một tin một mục đích. // Thông tin chính ở câu đầu. // Hỏi một câu.
+P: Rút các tin nhắn sau cho Zalo: [DÁN 5 TIN DÀI]. Mỗi tin dưới 35 chữ, thông tin quan trọng ở câu đầu, một câu hỏi hoặc hành động. Giữ lịch sự, không viết tắt khó hiểu, không quá một biểu tượng. Tin nào cần chia làm hai thì giải thích vì sao. Áp dụng cho {san_pham}.
+H: Gửi 7 tin rời liên tiếp, khách thấy sao?
++ Máy kêu liên tục, dễ khó chịu => Gom lại thành một hoặc hai tin.
+- Thấy shop nhiệt tình => Thường ngược lại.
+- Đọc kỹ hơn => Dễ sót ý.
+T: Rút gọn mười mẫu tin shop hay dùng.
+C: Dưới 35 chữ // Một mục đích // Câu đầu có thông tin chính
+
+# Gửi tin cho nhiều khách mà không làm phiền
+M: Gửi đúng nhóm, đúng lý do, có cách từ chối
+V: Shop chỉ báo {san_pham} về lại cho 18 người đã nhờ báo, không gửi cả danh bạ.
+B: Lọc người đã đồng ý hoặc đã hỏi. // Viết lý do họ nhận tin. // Ghi người từ chối và ngừng gửi.
+P: Viết tin báo [NỘI DUNG] về {san_pham} cho nhóm khách: [LÝ DO HỌ Ở TRONG NHÓM]. Câu đầu nói vì sao họ nhận tin. Dưới 45 chữ, có câu từ chối dễ trả lời. Viết 2 phiên bản. Kèm quy tắc tần suất, cách ghi người từ chối, câu hỏi cần kiểm tra về quy định tin nhắn quảng cáo hiện hành.
+H: Khách trả lời “đừng gửi nữa”. Làm gì?
++ Xin lỗi, ghi lại và ngừng gửi => Tôn trọng là cách giữ thiện cảm.
+- Gửi thêm một ưu đãi cuối => Đã bị yêu cầu dừng.
+- Hỏi vì sao nhiều lần => Càng làm phiền.
+T: Gửi một tin cho nhóm nhỏ đã đồng ý và ghi phản hồi.
+C: Người nhận có lý do // Có cách từ chối // Đã lưu người từ chối
+
+# Dùng nhật ký Zalo như một cửa hàng nhỏ
+M: Đăng để khách quen thấy bạn đều đặn
+V: Nhật ký có ảnh {san_pham} đang dùng, mẹo ngắn, lời cảm ơn, xen với một bài bán mỗi tuần.
+B: Đăng tối đa một bài mỗi ngày. // Viết như nói với người quen. // Trả lời mọi bình luận.
+P: Viết 7 bài nhật ký Zalo cho người bán {san_pham}, khách phần lớn là người quen. Mỗi bài dưới 60 chữ, giọng đời thường, chỉ 2 bài nhắc sản phẩm. Chất liệu thật: [GHI CHUYỆN TRONG TUẦN]. Ghi ảnh nên chụp. Không dùng ngôn ngữ quảng cáo, không đăng ảnh chuyển khoản hay đơn hàng của khách.
+H: Đăng ảnh chụp chuyển khoản để chứng minh đông khách?
++ Không nên => Lộ thông tin khách và dễ bị nghi là giả.
+- Nên, rất thuyết phục => Rủi ro lớn hơn lợi ích.
+- Nên, nếu che tên => Vẫn không cần thiết và khó tin.
+T: Đăng trong bảy ngày và ghi bài nào có người nhắn.
+C: Phần lớn không bán hàng // Giọng đời thường // Không lộ thông tin khách
+
+# Tạo và quản lý nhóm Zalo khách hàng
+M: Giữ nhóm gọn, có ích, không loạn tin
+V: Nhóm khách {san_pham} chỉ nhận tin hai lần mỗi tuần, vào giờ cố định, có hỏi đáp tối thứ Năm.
+B: Hỏi từng người trước khi mời. // Đặt lịch gửi tin và nội quy. // Đưa chuyện riêng sang tin nhắn riêng.
+P: Lập nội quy và lịch 4 tuần cho nhóm Zalo khách mua {san_pham}. Nội quy dưới 80 chữ gồm lịch gửi tin, việc được và không được làm, cách rời nhóm. Lịch mỗi tuần 2 nội dung có ích. Soạn câu nhắc nhẹ khi có người quảng cáo, khi tranh cãi, khi hỏi chuyện đơn hàng riêng.
+H: Khách hỏi địa chỉ giao hàng ngay trong nhóm. Nên?
++ Mời nhắn riêng và nhắc không gửi địa chỉ vào nhóm => Bảo vệ thông tin của họ.
+- Trả lời luôn cho nhanh => Người khác thấy hết.
+- Lờ đi => Khách không được giúp.
+T: Viết nội quy và áp dụng cho nhóm hiện có.
+C: Có lịch gửi tin // Có cách rời nhóm // Chuyện riêng tách khỏi nhóm
+
+# Nhắc hẹn và xác nhận qua Zalo
+M: Giảm quên hẹn và nhầm thông tin
+V: Shop xác nhận món {san_pham}, giờ nhận, tổng tiền trong một tin, nhắc lại một lần trước hẹn.
+B: Gom thông tin vào một tin dễ đọc. // Nhờ khách trả lời “đúng”. // Nhắc một lần trước giờ hẹn.
+P: Soạn bộ tin cho đơn hoặc lịch hẹn {san_pham}: xác nhận, nhắc trước [SỐ] giờ, đổi giờ, trễ, cảm ơn. Mỗi tin dưới 45 chữ. Tin xác nhận gồm món, số lượng, giờ, nơi nhận, tổng tiền, cách báo sửa. Dùng chỗ điền viết hoa. Không gửi số tài khoản lẫn trong tin nhắc hẹn để tránh nhầm.
+H: Tin xác nhận nên kết thúc thế nào?
++ “Anh chị xem đúng chưa, trả lời Đúng giúp em” => Khách chủ động kiểm tra.
+- “Cảm ơn quý khách” => Không biết khách đã đọc chưa.
+- “Có gì sai tự chịu” => Thiếu lịch sự.
+T: Dùng bộ tin cho mười đơn và đếm số lần nhầm.
+C: Đủ món, giờ, nơi, tiền // Khách xác nhận lại // Chỉ nhắc một lần
+
+# Chuyển khách từ Facebook sang Zalo hợp lý
+M: Đổi kênh khi có lợi cho khách, không bắt buộc
+V: Shop hỏi: “Em gửi ảnh nét qua Zalo nhé, hay mình trao đổi tiếp ở đây?”
+B: Chỉ mời khi Zalo giúp khách tiện hơn. // Cho họ quyền ở lại. // Mang theo thông tin đã trao đổi.
+P: Viết 5 câu mời khách hỏi {san_pham} chuyển từ Facebook sang Zalo, mỗi câu nêu một lợi ích thật: gửi ảnh nét, nhận báo hàng, gọi tư vấn, lưu bảo hành, gửi vị trí. Luôn cho lựa chọn ở lại. Kèm tin đầu tiên trên Zalo tóm tắt điều đã trao đổi để khách không phải kể lại.
+H: Vì sao phải tóm tắt khi đổi kênh?
++ Khách không muốn kể lại từ đầu => Giữ mạch cuộc trò chuyện.
+- Để tin dài hơn => Tóm tắt nên ngắn.
+- Vì Zalo bắt buộc => Không có quy định đó.
+T: Mời năm khách và ghi bao nhiêu người chọn đổi kênh.
+C: Có lợi ích thật // Có quyền ở lại // Không bắt khách kể lại
+
+# Viết bài kể quá trình chọn hàng
+M: Cho người theo dõi thấy cách shop ra quyết định
+V: Shop kể đã so {tieu_chi_so} của ba mẫu trước khi nhập {san_pham}.
+B: Ghi ba lựa chọn đã xem. // Nói tiêu chí theo thứ tự. // Mời khách góp ý lần chọn sau.
+P: Viết bài Facebook 140 chữ kể cách shop chọn nhập {san_pham}. Dữ liệu thật: 3 lựa chọn [GHI], tiêu chí {tieu_chi_so}, lý do loại [GHI], điều còn chưa hài lòng [GHI]. Kể theo thời gian, giọng thành thật. Không nêu tên nhà cung cấp hay thương hiệu bị loại. Kết bằng câu hỏi về tiêu chí của khách.
+H: Có nên nói điều mình chưa hài lòng về hàng đang bán?
++ Có, nếu khách cần biết để quyết định => Thẳng thắn giúp giảm đổi trả.
+- Không bao giờ => Khách sẽ tự phát hiện.
+- Chỉ nói khi bị hỏi => Người không hỏi sẽ bất ngờ.
+T: Viết bài và ghi tiêu chí khách nói tới.
+C: Có tiêu chí rõ // Có điều chưa hoàn hảo // Không nêu tên bên bị loại
+
+# Tạo mẫu trả lời nhanh cho câu hỏi lặp lại
+M: Tiết kiệm thời gian mà không giống máy
+V: Câu trả lời về phí gửi {san_pham} được lưu sẵn, chừa chỗ điền khu vực và thời gian.
+B: Đếm mười câu hỏi lặp nhiều nhất. // Viết mẫu có một chỗ điền riêng. // Đổi mẫu khi giá, chính sách thay đổi.
+P: Từ 10 câu hỏi hay gặp về {san_pham}: [DÁN], viết mẫu trả lời dưới 40 chữ. Mỗi mẫu có ít nhất một chỗ điền viết hoa để cá nhân hóa, một câu hỏi tiếp. Đặt phím tắt 3 đến 5 chữ dễ nhớ. Đánh dấu mẫu có giá, thời gian, chính sách để tôi soát mỗi tháng. Dữ kiện: [CHÍNH SÁCH].
+H: Rủi ro lớn nhất của câu trả lời lưu sẵn?
++ Thông tin cũ vẫn được gửi đi => Cần lịch soát giá và chính sách.
+- Khách biết là mẫu => Có thể nhưng ít hại hơn sai giá.
+- Gõ nhanh quá => Không phải rủi ro.
+T: Lưu mười mẫu và dùng trong một tuần.
+C: Có chỗ cá nhân hóa // Dễ nhớ phím tắt // Có lịch soát
+
+# Đăng bán trên chợ của mạng xã hội
+M: Viết tin rao dễ tìm và ít bị hỏi lại
+V: Tin rao {san_pham} có giá {gia}, tình trạng, số đo, khu vực. Tin hỏi “còn không” có ngay câu trả lời tiếp theo.
+B: Tên tin gồm món và đặc điểm chính. // Chụp đủ góc, có cả lỗi. // Cập nhật hoặc gỡ khi hết hàng.
+P: Viết tin rao cho {san_pham}: tiêu đề dưới 60 ký tự, mô tả 80 chữ gồm giá {gia}, tình trạng [GHI], số đo [GHI], khu vực [GHI], cách nhận. Soạn câu trả lời cho “còn không?”, “bớt không?”, “xem hàng ở đâu?”. Kèm nguyên tắc an toàn khi hẹn gặp và khi nhận chuyển khoản.
+H: Người mua gửi đường dẫn “xác nhận nhận tiền”. Làm gì?
++ Không bấm, chỉ kiểm tra trong ứng dụng ngân hàng => Đây là kiểu lừa đảo phổ biến.
+- Bấm xem thử => Có thể mất tài khoản.
+- Gửi mã xác nhận cho họ => Không bao giờ đưa mã cho người khác.
+T: Đăng một tin và lưu ba câu trả lời.
+C: Có giá và tình trạng // Có khu vực // Biết nguyên tắc an toàn
+
+# Hợp tác với người có ảnh hưởng nhỏ
+M: Chọn người hợp khách của bạn và thỏa thuận rõ
+V: Shop chọn một người 3.000 theo dõi nhưng bình luận toàn là {khach}, gửi {san_pham} dùng thử và cho phép nói thật.
+B: Đọc bình luận, đừng chỉ nhìn số theo dõi. // Viết thỏa thuận: việc, tiền, hạn, quyền dùng hình. // Yêu cầu công khai hợp tác.
+P: Soạn tin mời hợp tác gửi [NGƯỜI SÁNG TẠO] về {san_pham}, dưới 90 chữ, nêu vì sao hợp với người theo dõi của họ, việc đề nghị, quyền lợi [GHI], cho phép nêu cả điểm chưa thích. Kèm bảng thỏa thuận: nội dung, hạn, số lần sửa, quyền sử dụng, cách ghi hợp tác, cách trả tiền.
+H: Có nên yêu cầu họ chỉ khen?
++ Không, để họ nói trải nghiệm thật => Lời khen theo yêu cầu gây hiểu nhầm.
+- Có, vì mình trả tiền => Bạn trả cho công việc, không trả cho lời nói dối.
+- Có, nhưng đừng để lộ => Thiếu minh bạch.
+T: Lập danh sách 5 người và gửi một lời mời.
+C: Khách của họ khớp với bạn // Thỏa thuận bằng chữ // Công khai hợp tác
+
+# Kể câu chuyện khách bằng album ảnh
+M: Dùng nhiều ảnh thật để cho thấy quá trình
+V: Album {san_pham}: trước khi mua, lúc chọn, ngày nhận, sau một tuần. Khách đã đồng ý.
+B: Xin ảnh và sự đồng ý. // Mỗi ảnh một chú thích thật. // Sắp theo thời gian.
+P: Tôi có [SỐ] ảnh khách đã cho phép dùng: [TẢ TỪNG ẢNH]. Sắp thành album kể quá trình với {san_pham}. Viết tên album, lời mở đầu 40 chữ, chú thích mỗi ảnh dưới 20 chữ. Không thêm cảm xúc khách không nói. Chỉ ra ảnh có thông tin riêng cần che. Soạn tin gửi khách duyệt toàn bộ.
+H: Khách đổi ý, muốn gỡ album. Bạn nên?
++ Gỡ và cảm ơn họ => Hình ảnh thuộc về họ.
+- Giữ vì đã đồng ý => Mất lòng tin và có thể vi phạm quyền.
+- Chỉ gỡ một nửa => Chưa tôn trọng yêu cầu.
+T: Làm một album từ khách đã đồng ý.
+C: Có đồng ý // Đúng thứ tự thời gian // Khách đã duyệt
+
+# Lên chương trình ưu đãi trung thực
+M: Có ưu đãi rõ điều kiện và vẫn có lãi
+V: Ưu đãi {san_pham} ghi rõ giá thường, giá ưu đãi, ngày bắt đầu và kết thúc, số lượng thật.
+B: Tính lãi sau ưu đãi. // Viết điều kiện trong ba dòng. // Kết thúc đúng ngày đã hứa.
+P: Thiết kế ưu đãi cho {san_pham}, giá thường {gia}, giá vốn và phí mỗi đơn [SỐ], mục tiêu [GHI]. So 3 hình thức: giảm tiền, tặng kèm, miễn phí gửi; tính lãi còn lại của mỗi loại. Viết bài thông báo gồm thời gian, điều kiện, cách nhận. Nhắc tôi kiểm tra quy định khuyến mại hiện hành. Không dùng khan hiếm giả.
+H: Ưu đãi “chỉ hôm nay” nhưng ngày nào cũng có. Hậu quả?
++ Khách không còn tin hạn nào nữa => Ưu đãi mất tác dụng và mất uy tín.
+- Bán được đều hơn => Chỉ trong thời gian ngắn.
+- Không ai để ý => Khách theo dõi sẽ nhận ra.
+T: Tính lãi ba hình thức và chọn một.
+C: Vẫn có lãi // Có ngày kết thúc thật // Điều kiện dưới ba dòng
+
+# Gọi thoại, gọi hình tư vấn qua Zalo
+M: Biết khi nào nên gọi và gọi sao cho gọn
+V: Với {san_pham} khó tả bằng chữ, shop xin gọi hình 5 phút để khách xem tận mắt.
+B: Xin phép và hẹn giờ. // Chuẩn bị ba câu hỏi, đặt hàng sẵn cạnh máy. // Nhắn tóm tắt sau cuộc gọi.
+P: Soạn kịch bản gọi tư vấn 5 phút về {san_pham}. Gồm tin xin phép gọi, câu mở đầu, 3 câu hỏi nhu cầu, cách cho xem hàng khi gọi hình, cách trả lời “{lo_ngai}”, câu kết không ép. Viết tin tóm tắt sau cuộc gọi dưới 50 chữ. Có phương án khi khách không tiện nghe máy.
+H: Gọi ngay khi khách vừa nhắn “xem thêm”?
++ Hỏi trước xem khách tiện không => Cuộc gọi bất ngờ dễ gây khó chịu.
+- Gọi liền cho nóng => Khách có thể đang bận.
+- Gọi đến khi nghe máy => Làm phiền.
+T: Gọi tư vấn hai khách đã đồng ý.
+C: Có xin phép // Dưới 5 phút // Có tin tóm tắt
+
+# Xây thói quen trả lời tin nhắn mỗi ngày
+M: Trả lời đều mà không dính vào điện thoại cả ngày
+V: Shop trả lời tin {san_pham} vào ba khung giờ, ngoài giờ có tin tự động nói rõ.
+B: Xem khách hay nhắn lúc nào. // Đặt ba khung giờ, mỗi khung 20 phút. // Xếp thứ tự: đơn đang giao, khách sẵn sàng mua, hỏi chung.
+P: Tin nhắn trung bình mỗi ngày: [SỐ], giờ đông: [GHI], thời gian tôi có: [GHI]. Lập lịch trả lời gồm khung giờ, thứ tự ưu tiên, việc xử lý trong một lần chạm, tin tự động ngoài giờ. Đưa cách nhận ra tin khẩn. Tính xem thời gian hiện có đủ không và cần cắt gì nếu thiếu.
+H: Tin nào nên trả lời trước?
++ Khách có đơn đang gặp trục trặc => Họ đã trả tiền và đang cần giúp.
+- Người hỏi chung chung => Có thể trả lời sau.
+- Tin mới nhất => Mới nhất chưa chắc quan trọng nhất.
+T: Áp dụng ba khung giờ trong năm ngày và đo thời gian chờ trung bình.
+C: Có khung giờ cố định // Có thứ tự ưu tiên // Khách biết khi nào được trả lời
+
+# Tổng kết: kế hoạch 30 ngày cho Facebook và Zalo
+M: Kết nối hai kênh thành một quy trình bán
+V: Facebook giúp người mới biết {san_pham}, Zalo chăm khách đã hỏi. Mỗi tuần shop xem ba con số.
+B: Ghi vai trò từng kênh. // Lên lịch bài, tin, giờ trả lời. // Chọn một điều thử mỗi tuần.
+P: Lập kế hoạch 30 ngày dùng Facebook và Zalo để bán {san_pham}, thời gian [SỐ] phút mỗi ngày. Tình hình hiện tại: [SỐ LIỆU]. Chia 4 tuần: chỉnh nền tảng, đều nội dung, chăm khách, đo và sửa. Mỗi tuần có việc, thời gian, số cần đạt do tôi điền, một phép thử. Chỉ rõ khách chuyển từ kênh này sang kênh kia ở đâu.
+H: Tuần một chưa có đơn từ kế hoạch. Nên bỏ?
++ Chưa, kiểm tra tin nhắn và làm tiếp phần đang có tín hiệu => Nền tảng cần thời gian mới có kết quả.
+- Bỏ ngay => Chưa đủ dữ liệu.
+- Tăng gấp ba số bài => Dễ kiệt sức.
+T: Viết kế hoạch và hoàn thành việc của tuần đầu.
+C: Hai kênh có vai trò rõ // Vừa thời gian // Mỗi tuần một phép thử

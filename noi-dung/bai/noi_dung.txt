@@ -1,0 +1,479 @@
+# Viết câu mở đầu từ một tình huống thật
+M: Mở bài bằng khoảnh khắc khách từng trải qua
+V: “{cau_mo_dau}” giữ người đọc lâu hơn “Shop xin giới thiệu {san_pham}”.
+B: Nhớ lại lúc khách cần món này nhất. // Viết thành một cảnh có thời gian hoặc nơi chốn. // Cắt còn dưới 15 chữ.
+P: Viết 8 câu mở đầu cho {san_pham}, mỗi câu tả một tình huống cụ thể mà {khach} gặp trong ngày, dưới 15 chữ, chưa nhắc tên hàng. Mỗi câu dùng một thời điểm khác nhau từ sáng tới tối. Đánh dấu 3 câu dễ hình dung nhất và nói vì sao.
+H: Câu nào là tình huống?
++ “Họp xong mới thấy lưng áo ướt” => Người đọc thấy được cảnh đang xảy ra.
+- “Sản phẩm chất lượng cho mọi nhà” => Không có cảnh nào.
+- “Mua ngay kẻo lỡ” => Đây là lời giục.
+T: Viết 8 câu, đọc cho hai khách nghe và giữ câu họ gật đầu.
+C: Có thời gian hoặc nơi chốn // Dưới 15 chữ // Khách thấy đúng chuyện của mình
+
+# Đổi đặc điểm thành lợi ích khách cảm nhận được
+M: Trả lời câu “thì sao?” cho từng đặc điểm
+V: Đặc điểm: {uu_diem}. Hỏi “thì sao?” hai lần, shop tìm ra việc khách bớt phải lo khi dùng {san_pham}.
+B: Ghi 5 đặc điểm có thật. // Hỏi “thì sao?” hai lần cho mỗi điểm. // Bỏ lợi ích không chứng minh được.
+P: Lập bảng cho {san_pham} từ các đặc điểm thật: {uu_diem}, [THÊM ĐẶC ĐIỂM]. Cột: đặc điểm, thì sao lần 1, thì sao lần 2, câu viết cho khách dưới 18 chữ, bằng chứng cần đưa. Nếu lợi ích suy ra quá xa đặc điểm thì ghi “quá đà” thay vì viết tiếp.
+H: “Nặng 200 gram, nhẹ như không” nên viết tiếp thế nào?
++ “Bỏ túi đi cả ngày không trĩu vai” => Khách hình dung được khi dùng.
+- “Nhẹ nhất thế giới” => Không chứng minh được.
+- “Trọng lượng tối ưu” => Vẫn là đặc điểm.
+T: Làm bảng 5 đặc điểm và thay 3 câu trong bài đang có.
+C: Lợi ích bắt nguồn từ đặc điểm thật // Có bằng chứng // Câu dưới 18 chữ
+
+# Kể chuyện một khách mà không bịa
+M: Viết câu chuyện ngắn từ trải nghiệm thật đã xin phép
+V: Shop kể một khách từng lo “{lo_ngai}”, cách hai bên chọn {san_pham} và điều xảy ra sau đó. Tên khách được đổi, có ghi chú.
+B: Xin phép khách và hỏi họ muốn giấu gì. // Ghi ba mốc: trước, lúc chọn, sau khi dùng. // Giữ một câu nói nguyên văn.
+P: Viết câu chuyện 130 chữ từ dữ kiện khách đã cho phép dùng: trước khi mua [GHI], lúc phân vân [GHI], sau khi dùng [GHI], câu nguyên văn “[GHI]”. Kể theo thời gian, không phóng đại kết quả, không thêm chi tiết. Cuối bài ghi trải nghiệm mỗi người có thể khác. Chỉ ra chỗ nào cần khách xác nhận lại.
+H: Chưa có khách nào cho phép kể. Làm gì?
++ Kể chuyện của chính bạn khi chọn hàng => Vẫn là chuyện thật và bạn kiểm soát được.
+- Nhờ AI nghĩ ra một khách => Đó là đánh giá giả.
+- Lấy chuyện của shop khác => Không phải trải nghiệm của bạn.
+T: Xin phép một khách, viết câu chuyện và gửi họ duyệt trước khi đăng.
+C: Khách đã đồng ý // Có câu nguyên văn // Không có chi tiết thêm vào
+
+# Viết tiêu đề nói đúng một điều
+M: Tập trung tiêu đề vào một lợi ích hoặc một câu trả lời
+V: “Chọn {san_pham} không lo nhầm: 3 điều cần xem” rõ hơn “Siêu phẩm đa năng giá tốt chất lượng cao”.
+B: Chọn điều quan trọng nhất với khách. // Viết 10 tiêu đề theo nhiều dạng. // Che phần thân bài, xem tiêu đề có tự hiểu được không.
+P: Viết 10 tiêu đề cho bài về {san_pham} với thông điệp duy nhất: [MỘT ĐIỀU]. Dùng các dạng: hướng dẫn, câu hỏi, con số thật, so sánh, sai lầm thường gặp. Mỗi tiêu đề dưới 12 chữ, không câu khách sai nội dung. Bên cạnh ghi bài phải có gì để xứng với tiêu đề đó.
+H: Tiêu đề hứa “3 cách”, bài chỉ có 2. Sửa sao?
++ Sửa tiêu đề hoặc bổ sung cách thứ ba => Tiêu đề và nội dung phải khớp.
+- Để vậy vì ít ai đếm => Người đọc kỹ sẽ mất tin.
+- Đổi thành “10 cách” cho hấp dẫn => Càng sai hơn.
+T: Viết 10 tiêu đề, chọn 2 và đăng ở hai ngày khác nhau.
+C: Một tiêu đề một ý // Bài giữ đúng lời hứa // Đứng riêng vẫn hiểu
+
+# Viết lời mời rõ việc cần làm
+M: Kết bài bằng một hành động nhỏ và dễ
+V: “{loi_moi}” giúp khách biết phải nhắn gì, khác với “Liên hệ ngay”.
+B: Chọn một hành động duy nhất. // Nói khách cần gửi gì, sẽ nhận lại gì. // Thử xem có làm được trong 10 giây không.
+P: Viết 9 lời mời cho {san_pham}, chia 3 mức: khách mới biết, khách đang so sánh, khách sẵn sàng mua. Mỗi câu dưới 20 chữ, gồm việc cần làm và điều nhận lại. Không dùng “inbox ngay”, không tạo khan hiếm. Chỉ ra câu nào shop phải trả lời nhanh mới giữ được lời.
+H: Một bài mời theo dõi, nhắn tin và chia sẻ cùng lúc. Vấn đề?
++ Khách không biết làm việc nào trước => Mỗi bài nên có một hành động chính.
+- Thiếu biểu tượng => Biểu tượng không giải quyết được.
+- Bài quá ngắn => Độ dài không phải nguyên nhân.
+T: Sửa lời mời của ba bài cũ, đếm số tin nhắn trước và sau.
+C: Chỉ một hành động // Nói rõ khách nhận gì // Làm được trong 10 giây
+
+# Viết bài trả lời một câu hỏi của khách
+M: Biến câu hỏi hay gặp thành bài đăng hữu ích
+V: Câu “{hoi_tu_van}” được hỏi nhiều, shop viết hẳn một bài trả lời rồi gửi lại mỗi khi có người hỏi.
+B: Lấy nguyên câu khách hỏi làm tiêu đề. // Trả lời ngay câu đầu, giải thích sau. // Nêu trường hợp ngoại lệ.
+P: Viết bài 150 chữ trả lời câu hỏi của khách: “{hoi_tu_van}”. Gợi ý trả lời của shop: “{tu_van_tot}”. Bố cục: trả lời ngắn ngay dòng đầu, giải thích dễ hiểu, trường hợp cần hỏi thêm, lời mời gửi thông tin. Không chuyển thành bài quảng cáo, {san_pham} chỉ nhắc một lần.
+H: Vì sao trả lời ngay câu đầu?
++ Người đọc cần câu trả lời trước, sau đó mới muốn hiểu lý do => Giữ họ chờ dễ làm họ lướt đi.
+- Để bài ngắn hơn => Phần giải thích vẫn có.
+- Vì AI thích vậy => Bài viết cho khách.
+T: Viết một bài hỏi đáp và dùng nó trả lời ít nhất hai khách.
+C: Câu đầu là câu trả lời // Có trường hợp ngoại lệ // Dùng lại được trong tin nhắn
+
+# So sánh hai lựa chọn một cách công bằng
+M: Giúp khách tự chọn thay vì chê lựa chọn kia
+V: Shop so {san_pham} với món phổ thông theo {tieu_chi_so}, nói rõ lúc nào nên chọn loại rẻ hơn.
+B: Chọn hai lựa chọn khách hay phân vân. // Dùng cùng tiêu chí cho cả hai. // Kết luận theo nhu cầu, không theo tốt hay xấu.
+P: Viết bài so sánh hai lựa chọn: [A] và [B] cho {khach}. Dữ kiện: [DÁN]. Tiêu chí: {tieu_chi_so}, giá, công bảo quản. Trình bày bảng ngắn, sau đó “Chọn A nếu…”, “Chọn B nếu…”, “Chưa cần mua nếu…”. Không nêu tên thương hiệu khác, ô không có dữ liệu ghi “chưa rõ”.
+H: Bài so sánh đáng tin nhất khi nào?
++ Khi có cả trường hợp nên chọn món còn lại => Khách thấy bạn không thiên vị.
+- Khi món của mình thắng mọi mặt => Nghe giống quảng cáo.
+- Khi không nói giá => Thiếu điều khách muốn biết nhất.
+T: Viết bài so sánh và hỏi một khách xem họ có chọn được không.
+C: Cùng tiêu chí // Có “chưa cần mua nếu” // Không chê thương hiệu khác
+
+# Viết bài hậu trường tạo niềm tin
+M: Cho khách thấy việc bạn làm trước khi hàng tới tay họ
+V: Shop kể 20 phút kiểm {san_pham} buổi sáng, có cả một món bị loại và lý do.
+B: Chọn một việc bạn làm mỗi ngày mà khách không thấy. // Ghi chi tiết: giờ, dụng cụ, lỗi từng gặp. // Chụp một ảnh thật.
+P: Viết bài hậu trường 120 chữ từ ghi chép: việc làm [GHI], lúc nào [GHI], chi tiết nhìn thấy [GHI], một lỗi đã phát hiện [GHI]. Giọng kể ngôi thứ nhất, khiêm tốn, không tự khen “tận tâm”. Kết bằng câu hỏi mời khách nói họ muốn xem khâu nào tiếp theo. Gợi ý một ảnh cần chụp.
+H: Chi tiết nào chứng minh shop kỹ tính tốt nhất?
++ “Sáng nay loại 3 món vì xước cạnh” => Có số và lý do nên hình dung được.
+- “Chúng tôi luôn tận tâm” => Ai cũng nói được.
+- “Quy trình chuẩn quốc tế” => Cần chứng nhận để nói câu này.
+T: Viết một bài hậu trường kèm ảnh thật trong tuần này.
+C: Có ít nhất ba chi tiết thật // Không tự khen // Ảnh chụp tại chỗ
+
+# Viết bài danh sách khách muốn lưu lại
+M: Tạo nội dung có ích kể cả khi khách chưa mua
+V: “5 điều cần xem trước khi mua {san_pham}” được khách gửi cho nhau, dù shop chỉ nhắc hàng của mình một lần.
+B: Chọn một việc khách phải tự làm hoặc tự chọn. // Viết 5 mục, mỗi mục một hành động. // Kiểm tra từng mục bằng kinh nghiệm thật.
+P: Viết bài danh sách 5 mục giúp {khach} [VIỆC CẦN LÀM] liên quan {san_pham}. Mỗi mục gồm: hành động, cách kiểm tra bằng mắt hoặc tay, dấu hiệu nên tránh. Mỗi mục dưới 35 chữ. Có một mục giúp khách tiết kiệm tiền. Không biến danh sách thành lời khen sản phẩm của tôi.
+H: Khách lưu bài khi nào?
++ Khi biết sẽ cần dùng lại => Nội dung giúp làm một việc cụ thể.
+- Khi bài có nhiều biểu tượng => Trang trí không tạo ra giá trị.
+- Khi bài toàn khen sản phẩm => Không có gì để dùng lại.
+T: Viết một danh sách 5 mục, đếm số lượt lưu hoặc chia sẻ sau 3 ngày.
+C: Mỗi mục là hành động // Có ích dù không mua // Đã kiểm tra bằng thực tế
+
+# Sửa bài bị ít người đọc
+M: Tìm đúng chỗ người đọc bỏ đi rồi sửa một phần
+V: Bài về {san_pham} mở đầu bằng 40 chữ giới thiệu shop. Đưa câu “{cau_mo_dau}” lên đầu, số người bấm xem thêm tăng.
+B: Xem hai dòng đầu trên điện thoại. // Sửa phần mở trước, giữ thân bài. // Đăng lại vào khung giờ tương tự để so.
+P: Chẩn đoán bài ít người đọc: [DÁN BÀI]. Số liệu: tiếp cận [SỐ], bấm xem thêm [SỐ], bình luận [SỐ], tin nhắn [SỐ]. Phần nào có thể là nguyên nhân: hai dòng đầu, ảnh, độ dài, lời mời, thời điểm. Mỗi nguyên nhân ghi căn cứ. Đề xuất sửa đúng một phần có khả năng nhất và viết 3 phiên bản cho phần đó.
+H: Nhiều người đọc nhưng không ai nhắn tin. Sửa phần nào?
++ Lời mời hoặc thông tin còn thiếu => Phần đầu đã giữ được người đọc.
+- Câu mở đầu => Phần này đang làm tốt.
+- Đổi hết bài => Bạn sẽ mất phần đang hiệu quả.
+T: Chọn một bài yếu, sửa một phần, đăng lại và so số liệu.
+C: Chỉ sửa một phần // Có số trước và sau // Điều kiện đăng tương tự
+
+# Viết cho người đọc lướt trên điện thoại
+M: Trình bày bài dễ đọc trên màn hình nhỏ
+V: Bài {san_pham} tách thành đoạn hai dòng. Giá và cách liên hệ đứng riêng nên lướt cũng thấy.
+B: Gửi bài cho chính mình và đọc trên điện thoại. // Tách đoạn quá ba dòng. // Đưa ý quan trọng lên đầu dòng.
+P: Định dạng lại bài sau để đọc trên điện thoại: [DÁN BÀI]. Đoạn tối đa 2 câu, câu dưới 18 chữ, thông tin giá và liên hệ đứng riêng. Không thêm ý. Tối đa 2 biểu tượng, chỉ dùng khi giúp tìm thông tin. Sau đó viết lại riêng hai dòng đầu theo 3 cách để người lướt hiểu ngay bài nói gì.
+H: Khi nào biểu tượng có ích?
++ Khi giúp tìm nhanh giá, địa chỉ hay giờ mở cửa => Nó làm dấu cho thông tin.
+- Khi đặt ở mọi dòng => Mọi thứ nổi bật nghĩa là không gì nổi bật.
+- Khi thay cho chữ => Người đọc có thể hiểu sai.
+T: Định dạng lại hai bài và nhờ người khác tìm giá trong 5 giây.
+C: Đoạn không quá ba dòng // Tìm thấy giá trong 5 giây // Tối đa hai biểu tượng
+
+# Dùng con số thật để thuyết phục
+M: Thay tính từ bằng số liệu bạn đo được
+V: Thay “giao nhanh”, shop ghi khoảng thời gian giao thực tế của {san_pham} trong 30 đơn gần nhất.
+B: Tìm tính từ trong bài: nhanh, bền, nhiều. // Đo hoặc đếm được gì thay cho nó. // Ghi điều kiện của con số.
+P: Tìm mọi tính từ mơ hồ trong bài: [DÁN BÀI]. Với mỗi từ, đề xuất một con số tôi có thể tự đo tại shop, cách đo trong một tuần, câu viết mới có chỗ trống cho số. Không tự điền số. Đánh dấu con số nào cần ghi thêm điều kiện để khách không hiểu nhầm.
+H: “Pin dùng 10 giờ” cần thêm gì?
++ Điều kiện đo, ví dụ mức sáng và cách dùng => Con số chỉ đúng trong điều kiện đó.
+- Chữ “lên đến” cho an toàn => Vẫn không rõ khi nào được 10 giờ.
+- Không cần gì => Khách dùng khác sẽ thấy sai.
+T: Đo hai con số thật ở shop và thay vào một bài đang đăng.
+C: Số do bạn tự đo // Có điều kiện đi kèm // Tính từ mơ hồ giảm hẳn
+
+# Trả lời nỗi lo ngay trong bài
+M: Xử lý lý do khách ngần ngại trước khi họ phải hỏi
+V: Bài {san_pham} dành hẳn một đoạn cho câu “{lo_ngai}” và cách shop xử lý.
+B: Chọn một nỗi lo hay gặp nhất. // Thừa nhận nó, không gạt đi. // Đưa cách xử lý hoặc chính sách thật.
+P: Viết bài 110 chữ cho {san_pham}, trọng tâm là nỗi lo của khách: “{lo_ngai}”. Bố cục: nhắc lại nỗi lo bằng lời khách, thừa nhận nó hợp lý, cho biết cách shop xử lý: “{giai_lo_ngai}”, nêu trường hợp shop khuyên chưa nên mua. Giọng bình tĩnh, không dùng “đừng lo”, “yên tâm tuyệt đối”.
+H: Câu nào trả lời nỗi lo tốt hơn?
++ “Lo vậy là đúng, nên bên em cho xem hàng trước khi trả tiền” => Thừa nhận rồi đưa cách làm cụ thể.
+- “Cứ yên tâm tuyệt đối ạ” => Chỉ là lời trấn an.
+- “Chưa ai phàn nàn cả” => Khó tin và không giải quyết gì.
+T: Viết bài cho nỗi lo số một, theo dõi xem câu hỏi đó có giảm không.
+C: Dùng lời khách // Có cách xử lý thật // Có trường hợp chưa nên mua
+
+# Viết bài giá minh bạch
+M: Nói về giá mà không né tránh hay phân bua
+V: Shop giải thích {gia} của {san_pham} gồm hàng, tư vấn và đổi trả. Khách hiểu mình trả cho cái gì.
+B: Ghi giá rõ ràng ngay trong bài. // Chọn ba phần tạo nên giá trị. // Nói luôn có lựa chọn rẻ hơn nếu có.
+P: Viết bài nói về giá {gia} của {san_pham} cho {khach}. Nêu giá trong hai câu đầu, giải thích 3 thứ khách nhận được dựa trên {uu_diem} và chính sách [GHI], nói ai có thể chọn loại rẻ hơn. Dưới 120 chữ, không xin lỗi vì giá, không chê hàng rẻ, không so với ly cà phê.
+H: Có nên viết “giá inbox”?
++ Không nên nếu giá cố định, hãy ghi rõ => Nhiều khách bỏ đi vì ngại hỏi.
+- Nên, để có nhiều tin nhắn => Tin hỏi giá tốn công cho cả hai.
+- Nên, để đối thủ không biết => Họ chỉ cần nhắn hỏi là biết.
+T: Viết một bài ghi giá rõ ràng, so số tin nhắn đúng nhu cầu với bài giấu giá.
+C: Giá nằm trong hai câu đầu // Có ba thứ khách nhận // Không chê hàng khác
+
+# Viết bài cho khách lần đầu mua
+M: Hướng dẫn người mới từng bước để họ bớt ngại
+V: Bài “Lần đầu mua {san_pham}, bắt đầu từ đâu?” nói ba thông tin cần gửi cho shop và điều gì xảy ra sau đó.
+B: Nhớ lại câu hỏi của người mới. // Bỏ từ trong nghề hoặc giải thích ngay. // Nói trước các bước sau khi nhắn tin.
+P: Viết bài 140 chữ cho người lần đầu mua {san_pham}. Gồm: 3 điều cần biết trước, một điều chưa cần quan tâm, các bước từ lúc nhắn tin tới lúc nhận hàng theo quy trình: [GHI]. Giải thích mọi từ trong nghề bằng lời thường. Kết bằng câu hỏi dễ trả lời nhất để khách bắt đầu.
+H: Từ trong nghề nên xử lý thế nào?
++ Giải thích ngay bằng một ví dụ quen thuộc => Khách vừa hiểu vừa không thấy ngại.
+- Cứ dùng để thấy chuyên nghiệp => Người mới sẽ bỏ đi.
+- Đặt chú thích cuối bài => Ít ai kéo xuống xem.
+T: Đưa bài cho một người chưa từng mua món này đọc và ghi chỗ họ không hiểu.
+C: Không còn từ khó // Có các bước sau khi nhắn tin // Người mới hiểu hết
+
+# Viết bài nhắc khách cũ quay lại
+M: Tạo lý do quay lại có ích, không chỉ là mời mua
+V: Shop gửi cách bảo quản {san_pham} đúng lúc khách thường cần, kèm lời nhắc nhỏ về lần mua kế tiếp.
+B: Tính khoảng thời gian khách hay mua lại. // Tặng một mẹo dùng trước. // Cho khách lựa chọn không nhận tin.
+P: Viết 3 bài hoặc tin cho khách từng mua {san_pham} sau 7, 30 và [SỐ] ngày. Bài 7 ngày hỏi thăm và nhắc cách dùng. Bài 30 ngày đưa một mẹo. Bài cuối gợi ý mua lại chỉ khi có thể đã hết hoặc cần thay. Mỗi bài dưới 60 chữ, giọng thân thiện, có câu cho khách từ chối nhận tin.
+H: Khi nào nhắc mua lại là hợp lý?
++ Gần lúc khách thật sự cần => Tin nhắn trở thành lời nhắc có ích.
+- Mỗi ngày => Khách sẽ chặn.
+- Ngay sau khi nhận hàng => Họ chưa kịp dùng.
+T: Chọn 10 khách cũ, gửi tin đúng mốc và ghi phản hồi.
+C: Có mẹo hữu ích // Đúng thời điểm // Có cách từ chối
+
+# Viết bài xin lỗi khi có sự cố
+M: Nhận lỗi rõ ràng và nói cách khắc phục
+V: Lô {san_pham} giao trễ hai ngày. Shop đăng: chuyện gì xảy ra, ai bị ảnh hưởng, shop làm gì, hạn hoàn thành.
+B: Ghi sự thật đã xác minh. // Nói việc đã làm và việc sẽ làm kèm hạn. // Liên hệ riêng người bị ảnh hưởng.
+P: Viết thông báo sự cố 120 chữ. Sự việc đã xác minh: [GHI]. Khách bị ảnh hưởng: [AI]. Cách khắc phục: [GHI], hạn [NGÀY]. Liên hệ: [CÁCH]. Mở đầu bằng lời xin lỗi và sự việc, không đổ lỗi, không dùng “nếu có gây bất tiện”, không hứa điều chưa chắc. Soạn thêm tin riêng cho khách bị ảnh hưởng.
+H: Câu xin lỗi nào chân thành hơn?
++ “Shop giao trễ hai ngày, đây là lỗi của shop” => Nói thẳng việc xảy ra và nhận trách nhiệm.
+- “Xin lỗi nếu ai cảm thấy bất tiện” => Đẩy vấn đề về cảm giác của khách.
+- “Do bên vận chuyển nên shop cũng rất tiếc” => Khách mua của bạn, không mua của họ.
+T: Soạn sẵn mẫu cho hai sự cố hay gặp nhất của shop.
+C: Nêu đúng sự việc // Có hạn khắc phục // Không đổ lỗi
+
+# Viết nội dung theo mùa mà không sáo
+M: Gắn sản phẩm với việc khách làm trong dịp đó
+V: Thay lời chúc chung, shop viết về việc {khach} tất bật dịp lễ và {san_pham} giúp được chỗ nào.
+B: Liệt kê việc khách phải làm trong dịp đó. // Chọn việc liên quan thật tới sản phẩm. // Nếu không liên quan thì chỉ chúc, không bán.
+P: Dịp [TÊN DỊP] sắp tới. Liệt kê 8 việc {khach} thường làm trong dịp này. Chọn 3 việc liên quan tự nhiên tới {san_pham}, viết mỗi việc một bài 80 chữ mở bằng cảnh cụ thể. Nếu gượng ép, hãy nói thẳng và viết một lời chúc không bán hàng. Tránh “tưng bừng”, “đón chào”, “ngập tràn”.
+H: Dịp lễ không liên quan sản phẩm. Nên làm gì?
++ Đăng lời chúc ngắn, không bán hàng => Đỡ gượng và vẫn giữ quan hệ.
+- Gắn đại vào cho có => Khách thấy vô duyên.
+- Giảm giá cho hợp dịp => Giảm giá cần lý do kinh doanh, không cần dịp.
+T: Viết ba bài cho dịp gần nhất và chọn một bài tự nhiên nhất.
+C: Mở bằng cảnh cụ thể // Liên quan thật // Không có từ sáo mùa lễ
+
+# Viết lời giới thiệu shop trong ba câu
+M: Có đoạn giới thiệu dùng được cho mọi kênh
+V: “Bên em bán {san_pham} cho {khach}. Điểm khác là {uu_diem}. {loi_moi}”
+B: Câu một: bán gì cho ai. // Câu hai: khác ở điểm kiểm tra được. // Câu ba: bắt đầu bằng cách nào.
+P: Viết 5 phiên bản giới thiệu shop, mỗi bản đúng 3 câu, dưới 45 chữ. @SP Câu 1 nói bán gì cho ai, câu 2 nói điểm khác có thể kiểm tra, câu 3 nói cách bắt đầu. Bản 1 cho trang cá nhân, bản 2 cho sàn, bản 3 để nói khi gặp mặt, bản 4 ngắn nhất, bản 5 có chút vui.
+H: Câu “uy tín chất lượng” nên thay bằng gì?
++ Một điều khách kiểm tra được, như cho xem hàng trước => Uy tín do khách kết luận.
+- “Uy tín số một” => Càng khó chứng minh.
+- Bỏ trống => Mất cơ hội nói điểm khác.
+T: Chọn một phiên bản, đặt lên mọi kênh và hỏi người lạ xem shop bán gì.
+C: Đúng ba câu // Có điểm khác kiểm tra được // Người lạ hiểu ngay
+
+# Viết bài đính chính hiểu lầm phổ biến
+M: Giải thích điều nhiều người hiểu sai về món hàng
+V: Nhiều người nghĩ {san_pham} nào cũng như nhau. Shop chỉ ra một điểm khác, kèm cách tự kiểm tra tại nhà.
+B: Chọn hiểu lầm bạn nghe từ khách. // Kiểm chứng câu trả lời từ nguồn đáng tin. // Giải thích mà không chê người hiểu lầm.
+P: Viết bài 130 chữ về hiểu lầm: “[ĐIỀU KHÁCH HAY NGHĨ]” liên quan {san_pham}. Thông tin đúng và nguồn: [GHI]. Bố cục: vì sao nhiều người nghĩ vậy, điều thực tế, cách tự kiểm tra an toàn tại nhà, khi nào điều kia vẫn đúng. Giọng nhẹ nhàng, không dùng “sai lầm nghiêm trọng” hay “sự thật gây sốc”.
+H: Phần nào phải làm trước khi viết?
++ Kiểm tra lại thông tin từ nguồn đáng tin => Đính chính mà sai thì mất uy tín gấp đôi.
+- Nghĩ tiêu đề gây sốc => Dễ khiến bài mất tin cậy.
+- Tìm người từng nói sai để nhắc tên => Không cần và gây khó chịu.
+T: Viết một bài đính chính có nguồn và một cách tự kiểm tra.
+C: Có nguồn đã mở xem // Không chê khách // Có cách tự kiểm tra an toàn
+
+# Viết chuỗi 5 bài về một sản phẩm
+M: Khai thác một món từ nhiều góc mà không lặp
+V: {san_pham} được kể qua năm bài: tình huống, cách chọn, hậu trường, nỗi lo, {goc_hai}.
+B: Viết 5 câu hỏi khác nhau về cùng món hàng. // Mỗi bài trả lời một câu. // Kiểm tra không dùng lại câu mở đầu.
+P: Lập chuỗi 5 bài cho {san_pham}, đăng trong 10 ngày. @SP Mỗi bài có: câu hỏi nó trả lời, góc nhìn, câu mở đầu, dạng ảnh, lời mời khác nhau. Góc bắt buộc có “{goc_hai}”. Bài sau không phụ thuộc bài trước để người mới vẫn hiểu. Sau bảng, viết đầy đủ bài số 1 dưới 120 chữ.
+H: Vì sao mỗi bài phải tự đứng được?
++ Nhiều người chỉ thấy một bài trong chuỗi => Không ai chắc đã đọc bài trước.
+- Để bài dài hơn => Không liên quan.
+- Để đăng lộn xộn cũng được => Vẫn nên có thứ tự hợp lý.
+T: Viết trọn năm bài và lên lịch trong 10 ngày.
+C: Năm góc khác nhau // Bài nào cũng tự hiểu được // Không trùng câu mở đầu
+
+# Viết bài mời góp ý thay vì bán
+M: Khiến khách tham gia bằng câu hỏi dễ trả lời
+V: Shop hỏi khách chọn một trong hai phiên bản {san_pham} và hứa báo lại kết quả. Bình luận nhiều hơn bài bán.
+B: Hỏi điều bạn thật sự cần quyết. // Cho hai đến ba lựa chọn rõ. // Báo lại kết quả và quyết định.
+P: Viết 3 bài xin ý kiến về [ĐIỀU ĐANG CÂN NHẮC] của {san_pham}. Mỗi bài dưới 60 chữ, có 2 đến 3 lựa chọn, nói rõ shop sẽ làm gì với kết quả và khi nào báo lại. Không dùng câu hỏi giả vờ đã có sẵn câu trả lời. Soạn mẫu bài báo kết quả gồm số người chọn và quyết định.
+H: Shop hỏi ý kiến rồi không nhắc lại. Hậu quả?
++ Lần sau ít người trả lời => Người góp ý muốn thấy ý mình được nghe.
+- Không sao cả => Khách sẽ nhớ là bạn hỏi cho có.
+- Bài sau tự nhiều bình luận hơn => Thường là ngược lại.
+T: Đăng một bài xin ý kiến và báo lại kết quả trong 5 ngày.
+C: Câu hỏi có thật // Trả lời được bằng một chữ // Đã báo kết quả
+
+# Tái sử dụng một bài thành năm định dạng
+M: Dùng lại nội dung tốt mà không đăng trùng
+V: Bài “{cau_mo_dau}” thành tin nhắn ngắn, ảnh có chữ, kịch bản 20 giây, câu hỏi thăm dò và mục hỏi đáp.
+B: Chọn bài có nhiều phản hồi nhất. // Tách ý lõi khỏi câu chữ. // Viết lại theo cách đọc của từng nơi.
+P: Bài gốc có kết quả tốt: [DÁN]. Rút ý lõi trong một câu. Từ đó tạo 5 định dạng: 1) chữ đặt trên ảnh dưới 10 chữ, 2) kịch bản 20 giây, 3) tin nhắn 35 chữ, 4) câu hỏi thăm dò 2 lựa chọn, 5) câu hỏi và câu trả lời ngắn. Mỗi định dạng mở đầu khác nhau. Ghi nên đăng cách nhau bao lâu và lý do.
+H: Vì sao phải viết lại chứ không cắt ngắn?
++ Mỗi nơi có cách đọc khác nhau => Cắt cơ học thường mất câu dẫn hoặc lời mời.
+- Để tốn thêm công => Mục đích là hiệu quả.
+- Vì AI không cắt được => AI cắt được nhưng kết quả hay cụt.
+T: Chọn bài tốt nhất tháng, làm ra ba định dạng và đăng trong hai tuần.
+C: Cùng một ý lõi // Mở đầu khác nhau // Hợp với nơi đăng
+
+# Viết chú thích ảnh không thừa
+M: Để chữ nói điều ảnh chưa nói
+V: Ảnh đã cho thấy {san_pham}. Chú thích thêm chi tiết không nhìn ra: {uu_diem}.
+B: Nhìn ảnh, viết ra điều ai cũng thấy. // Gạch bỏ những điều đó. // Thêm thông tin về kích thước, cảm giác, cách dùng.
+P: Ảnh cho thấy: [TẢ ẢNH]. Viết 6 chú thích dưới 30 chữ cho {san_pham}, không nhắc lại thứ đã thấy trong ảnh. Mỗi chú thích thêm một loại thông tin: số đo, cảm giác khi dùng, mẹo, lý do chọn góc chụp, câu hỏi, giá. Đánh dấu chú thích nào cần tôi xác nhận số liệu.
+H: Ảnh chụp áo xanh trên móc. Chú thích nào có ích?
++ “Vai rộng 40 cm, người 1m60 mặc dài ngang hông” => Thêm điều ảnh không cho biết.
+- “Áo xanh treo trên móc” => Ảnh đã nói rồi.
+- “Đẹp quá đi thôi” => Không thêm thông tin.
+T: Viết lại chú thích cho năm ảnh đang đăng.
+C: Không lặp điều đã thấy // Thêm thông tin thật // Dưới 30 chữ
+
+# Viết bài dài có sức giữ người đọc
+M: Dẫn người đọc qua 400 chữ mà không lan man
+V: Bài chọn {san_pham} dài 400 chữ có bốn phần. Cuối mỗi phần là một câu gợi mở nên khách đọc tới hết.
+B: Viết dàn ý bằng bốn câu hỏi của khách. // Mỗi phần trả lời một câu. // Đặt câu chuyển ở cuối phần.
+P: Viết bài 400 chữ giúp {khach} chọn {san_pham}. Trước tiên đưa dàn ý gồm 4 câu hỏi, chờ tôi duyệt. Khi viết: mỗi phần mở bằng câu trả lời, có một ví dụ thật từ dữ liệu [GHI], kết bằng câu dẫn sang phần sau. Tiêu đề phụ đọc riêng vẫn hiểu. Chỉ nhắc sản phẩm của tôi ở phần cuối.
+H: Khi nào nên viết dài?
++ Khi quyết định mua cần nhiều thông tin => Khách đang tìm hiểu sẽ đọc hết.
+- Khi muốn trông chuyên nghiệp => Dài không tự làm bài chuyên nghiệp.
+- Mọi lúc => Nhiều trường hợp 80 chữ là đủ.
+T: Viết một bài dài và xem bao nhiêu người đọc hoặc hỏi tiếp.
+C: Bốn phần là bốn câu hỏi // Đọc tiêu đề phụ cũng hiểu // Có ví dụ thật
+
+# Viết bài tuyển cộng tác viên minh bạch
+M: Mời người bán cùng mà nói rõ quyền lợi và việc phải làm
+V: Bài tuyển ghi rõ cách tính hoa hồng cho {san_pham}, ngày trả, điều không được nói với khách.
+B: Viết đủ việc làm, cách tính tiền, ngày trả. // Nói rõ không thu phí tham gia. // Nêu quy tắc quảng cáo trung thực.
+P: Viết bài tuyển cộng tác viên bán {san_pham}. Thông tin: hoa hồng [CÁCH TÍNH], ngày trả [GHI], hỗ trợ [GHI], yêu cầu [GHI]. Gồm ví dụ tính tiền cho một đơn, ghi rõ thu nhập tùy số đơn và không cam kết. Có mục “Không phù hợp nếu”. Nêu 3 quy tắc: không bịa công dụng, không đánh giá giả, không nhắn hàng loạt.
+H: Câu nào không nên có?
++ “Ngồi nhà kiếm 20 triệu mỗi tháng” => Đây là hứa thu nhập không có căn cứ.
+- “Trả hoa hồng ngày 5 hằng tháng” => Thông tin cần có.
+- “Không thu phí tham gia” => Giúp người đọc yên tâm.
+T: Viết bài tuyển và nhờ một người đọc, tự tính thử tiền của một đơn.
+C: Tính được hoa hồng từ ví dụ // Không hứa thu nhập // Có quy tắc trung thực
+
+# Viết quảng cáo trả tiền ngắn gọn
+M: Soạn quảng cáo có một thông điệp và trang đích khớp
+V: Quảng cáo nói “{cau_mo_dau}”, bấm vào thấy ngay {san_pham} và giá {gia}, không phải trang chủ chung.
+B: Chọn một nhóm khách và một lý do. // Viết ba phiên bản khác câu mở. // Kiểm tra nơi khách tới sau khi bấm.
+P: Viết 4 mẫu quảng cáo cho {san_pham}, mỗi mẫu gồm: chữ chính dưới 90 chữ, tiêu đề dưới 7 chữ, lời mời. @SP Mẫu 1 theo tình huống, 2 theo nỗi lo, 3 theo chi tiết sản phẩm, 4 theo câu hỏi. Không nhắm vào đặc điểm cá nhân như “bạn béo”, “bạn nợ”. Nhắc tôi xem chính sách quảng cáo hiện hành của nền tảng.
+H: Quảng cáo bấm nhiều nhưng không ai mua. Kiểm tra gì trước?
++ Trang đích có khớp lời quảng cáo không => Khách bỏ đi khi không thấy điều được hứa.
+- Tăng tiền quảng cáo => Tốn thêm tiền cho chỗ đang hỏng.
+- Đổi màu nút => Có thể thử sau.
+T: Viết bốn mẫu, chạy thử hai mẫu với ngân sách nhỏ có giới hạn.
+C: Mỗi mẫu một thông điệp // Trang đích khớp // Có giới hạn ngân sách
+
+# Soát lỗi pháp lý và lời hứa quá mức
+M: Lọc câu có thể gây rủi ro trước khi đăng
+V: Câu “{san_pham} tốt nhất Việt Nam” bị thay bằng “{uu_diem}”.
+B: Tìm từ tuyệt đối: nhất, duy nhất, 100%, khỏi hẳn. // Tìm công dụng sức khỏe, cam kết lợi nhuận. // Hỏi người có chuyên môn khi chưa chắc.
+P: Kiểm tra bài quảng cáo: [DÁN BÀI]. Lập bảng: câu có rủi ro, loại rủi ro (từ tuyệt đối, công dụng chưa chứng minh, so sánh trực tiếp, giá gây hiểu nhầm, dùng hình ảnh người khác), bằng chứng cần có, câu thay thế. Đánh dấu ngành cần giấy phép quảng cáo để tôi tự hỏi cơ quan phụ trách. Đây không phải tư vấn pháp lý.
+H: Muốn dùng từ “số một”, cần gì?
++ Tài liệu hợp pháp chứng minh và quy định cho phép => Không có thì chọn cách nói khác.
+- Thêm “theo khách hàng của shop” => Vẫn cần bằng chứng.
+- Viết nhỏ hơn => Cỡ chữ không đổi bản chất.
+T: Soát 5 bài đang đăng và sửa mọi câu có rủi ro cao.
+C: Không còn từ tuyệt đối thiếu chứng cứ // Không có công dụng chữa bệnh // Giá rõ ràng
+
+# Viết bài khi bí ý tưởng
+M: Có cách tìm ý trong 5 phút từ việc trong ngày
+V: Hôm nay có khách hỏi “{hoi_tu_van}”, một kiện hàng về trễ, một món bị trả. Ba chuyện thành ba ý bài.
+B: Ghi 5 chuyện xảy ra hôm nay ở shop. // Với mỗi chuyện, hỏi khách học được gì. // Chọn chuyện dễ viết nhất.
+P: Hôm nay ở shop có các chuyện: [GHI 5 CHUYỆN NHỎ]. Với mỗi chuyện, gợi ý một ý bài cho {khach}: điều họ học được, câu mở đầu, có cần ảnh không. Loại chuyện có thể làm lộ khách hoặc gây tranh cãi. Chọn một ý viết xong trong 10 phút và viết nháp 80 chữ.
+H: Ngày “không có gì xảy ra” thì sao?
++ Viết lại một câu khách từng hỏi => Câu hỏi cũ vẫn có người mới cần.
+- Đăng ảnh hàng kèm giá => Khách thấy lặp mỗi ngày.
+- Chép bài đang nổi => Không phải nội dung của bạn.
+T: Ghi 5 chuyện mỗi ngày trong 3 ngày và viết hai bài từ đó.
+C: Ý đến từ chuyện thật // Không lộ khách // Viết xong trong 10 phút
+
+# Biên tập bài cho đúng giọng thương hiệu
+M: Giữ giọng nhất quán khi nhiều người cùng viết
+V: Shop có bảng “nói thế này, không nói thế kia”. Bài {san_pham} do người mới viết vẫn đúng giọng.
+B: Chọn 3 tính từ tả giọng shop. // Mỗi tính từ có câu nên và không nên. // Soát bài mới bằng bảng này.
+P: Từ 5 bài đúng giọng nhất: [DÁN], lập bảng giọng thương hiệu gồm 4 đặc điểm. Mỗi đặc điểm có: giải thích, 2 câu nên viết, 2 câu không nên viết, lỗi người mới hay mắc. Sau đó soát bài này: [DÁN BÀI MỚI], chỉ ra câu lệch giọng và sửa tối thiểu. Giữ nguyên thông tin về {san_pham}.
+H: Mô tả giọng nào dùng được?
++ “Xưng em, câu ngắn, có ví dụ, không dùng siêu” => Người khác làm theo và kiểm tra được.
+- “Trẻ trung, năng động” => Mỗi người hiểu một kiểu.
+- “Chuyên nghiệp” => Không nói phải viết thế nào.
+T: Lập bảng giọng và nhờ người khác dùng để viết một bài.
+C: Mỗi đặc điểm có câu mẫu // Người khác áp dụng được // Bài mới đúng giọng
+
+# Viết kịch bản nói cho người ngại máy quay
+M: Soạn lời nói tự nhiên từ cách bạn vẫn tư vấn
+V: Người bán ghi âm lúc giải thích {san_pham} cho khách, rồi nhờ AI sắp lại thành lời nói 30 giây.
+B: Ghi âm bạn giải thích như với bạn bè. // Chuyển thành chữ, giữ từ quen miệng. // Chia ý thành các câu ngắn có chỗ nghỉ.
+P: Đây là lời tôi nói tự nhiên về {san_pham}: [DÁN BẢN CHÉP LỜI]. Sắp lại thành kịch bản nói 30 giây, giữ từ quen miệng của tôi, câu dưới 12 chữ, dấu gạch chéo ở chỗ nghỉ. Bỏ ý lặp. Đưa thêm bản chỉ có 5 từ khóa để tôi liếc thay vì đọc. Không biến thành văn viết.
+H: Đọc kịch bản thấy gượng. Sửa sao?
++ Thay bằng từ bạn vẫn nói hằng ngày => Gượng thường do chữ không phải của mình.
+- Đọc nhanh hơn => Càng khó nghe.
+- Thêm từ hoa mỹ => Càng xa cách nói thật.
+T: Ghi âm một phút, làm kịch bản và quay thử hai lần.
+C: Giữ từ quen miệng // Câu ngắn có chỗ nghỉ // Nói không cần đọc từng chữ
+
+# Đo bài nào thật sự mang về khách
+M: Nhìn số tin nhắn và đơn thay vì lượt thích
+V: Bài hậu trường về {san_pham} ít lượt thích nhưng có 7 tin nhắn. Bài ảnh đẹp nhiều lượt thích mà không ai hỏi.
+B: Ghi mỗi bài một dòng: góc, lượt xem, tin nhắn, đơn. // Hỏi khách mới thấy shop từ bài nào. // Mỗi tháng tìm hai góc tốt nhất.
+P: Phân tích bảng bài đăng 30 ngày: [NGÀY, GÓC, LƯỢT XEM, TIN NHẮN, ĐƠN]. Tính tin nhắn trên 1.000 lượt xem và đơn trên tin nhắn. Tìm góc có hiệu quả hơn, nói rõ nếu số bài quá ít để kết luận. Đề xuất 3 bài tháng tới: lặp lại một góc tốt, sửa một góc yếu, thử một góc mới.
+H: Chỉ có 2 bài cùng góc và đều tốt. Kết luận gì?
++ Đáng thử thêm, chưa chắc chắn => Hai bài có thể tốt vì lý do khác.
+- Chỉ đăng góc đó từ nay => Quá sớm để dồn hết vào.
+- Không có ý nghĩa => Đây là dấu hiệu đáng theo dõi.
+T: Lập bảng 30 ngày và chọn ba bài cho tháng tới.
+C: Có tin nhắn và đơn // Tính tỷ lệ // Biết điều gì chưa đủ dữ liệu
+
+# Lập ngân hàng ý tưởng cho cả tháng
+M: Có 20 ý tưởng xếp sẵn theo nhóm
+V: Ngân hàng của {san_pham} gồm 5 câu khách hỏi, 5 chuyện hậu trường, 5 cách dùng, 5 so sánh. Hôm bận chỉ cần lấy một ô.
+B: Chia bốn nhóm ý. // Mỗi ý viết một câu mở và ghi ảnh cần chụp. // Gắn dấu ý nào làm được trong 10 phút.
+P: Lập ngân hàng 20 ý cho {san_pham} trên {kenh}, chia 4 nhóm: hỏi đáp, hậu trường, cách dùng, so sánh hoặc chọn mua. Chất liệu thật của tôi: [CÂU KHÁCH HỎI, CHUYỆN Ở SHOP]. Mỗi ý gồm câu mở đầu, chất liệu cần có, thời gian làm. Gạch bỏ ý trùng nhau. Đánh dấu 6 ý làm được dưới 10 phút.
+H: Ngân hàng 20 ý đều là bài bán. Thiếu gì?
++ Nội dung có ích cho người chưa mua => Chỉ bán thì người theo dõi sớm chán.
+- Thêm 20 ý bán nữa => Vấn đề càng nặng.
+- Thêm nhiều mã giảm giá => Vẫn là bán.
+T: Lập 20 ý và dùng 3 ý trong tuần đầu.
+C: Bốn nhóm cân bằng // Có ý làm nhanh // Không có hai ý trùng
+
+# Viết trang câu hỏi thường gặp
+M: Gom câu trả lời chuẩn vào một nơi khách tự xem được
+V: Trang hỏi đáp của {san_pham} bắt đầu bằng câu “{hoi_tu_van}” vì đây là câu được hỏi nhiều nhất.
+B: Đếm câu hỏi trong 50 tin nhắn. // Xếp theo số lần hỏi. // Trả lời dưới 50 chữ, có ngày cập nhật.
+P: Soạn trang câu hỏi thường gặp cho {san_pham} từ các câu: [DÁN KÈM SỐ LẦN]. Xếp theo số lần, gộp câu cùng ý. Mỗi câu trả lời dưới 50 chữ, trả lời ngay câu đầu, dùng chính sách thật: [DÁN]. Câu nào chưa đủ thông tin thì ghi “cần shop bổ sung”. Cuối trang có cách liên hệ khi chưa thấy câu trả lời.
+H: Câu hỏi đầu tiên trên trang nên là gì?
++ Câu được hỏi nhiều nhất => Giúp nhiều người nhất ngay từ đầu.
+- “Shop thành lập năm nào?” => Ít khi khách cần.
+- Câu bạn thích trả lời => Trang dành cho khách.
+T: Viết 8 câu hỏi đáp và gửi cho 5 khách đang hỏi.
+C: Xếp theo số lần hỏi // Trả lời dưới 50 chữ // Có ngày cập nhật
+
+# Viết bài giới thiệu hàng mới có lý do
+M: Nói vì sao shop chọn món này cho khách
+V: Shop kể đã xem ba mẫu trước khi chọn {san_pham} và vì sao loại hai mẫu kia.
+B: Ghi tiêu chí bạn dùng để chọn. // Kể món bị loại và lý do. // Nói ai nên đợi thêm.
+P: Viết bài 120 chữ giới thiệu hàng mới {san_pham}. Quá trình chọn: đã xem [SỐ] mẫu, loại vì [LÝ DO], chọn vì {uu_diem}. Kể như đang nói với khách quen. Có một câu nói ai chưa cần mua. Không dùng “hot trend”, “về hàng rồi cả nhà ơi”. Kết bằng lời mời: “{loi_moi}”.
+H: Lý do nào thuyết phục khách hơn?
++ “Bên em loại hai mẫu vì đường may lệch” => Cho thấy bạn đã chọn kỹ.
+- “Hàng mới về siêu xinh” => Không nói vì sao đáng mua.
+- “Ai cũng khen” => Không kiểm tra được.
+T: Viết bài cho món mới nhất, nêu ít nhất một lý do loại món khác.
+C: Có tiêu chí chọn // Có người chưa cần mua // Không dùng câu quen tai
+
+# Viết tin đăng ngắn cho nhóm mua bán
+M: Đăng trong nhóm đúng quy định và đủ thông tin
+V: Tin {san_pham} trong nhóm có giá {gia}, tình trạng, khu vực giao. Quản trị không xóa và khách không phải hỏi lại.
+B: Đọc nội quy của từng nhóm. // Viết đủ món, giá, tình trạng, khu vực. // Sửa câu mở theo từng nhóm, không dán hàng loạt.
+P: Viết tin đăng nhóm cho {san_pham}, giá {gia}, tình trạng [MỚI/ĐÃ DÙNG], khu vực [GHI]. Nội quy nhóm: [DÁN]. Tin dưới 60 chữ, dòng đầu ghi món và giá, sau đó là 2 chi tiết thật, cách nhận hàng. Kiểm tra từng nội quy và cho biết điều nào có thể vi phạm. Viết thêm phiên bản khác cho nhóm thứ hai.
+H: Dán một tin vào 30 nhóm cùng lúc thì sao?
++ Dễ bị xem là spam và bị chặn => Chọn vài nhóm đúng khách sẽ tốt hơn.
+- Càng nhiều người thấy càng tốt => Phần lớn không phải khách của bạn.
+- Không sao nếu đổi ảnh => Hành vi vẫn là đăng hàng loạt.
+T: Đăng một tin ở hai nhóm phù hợp và ghi số người hỏi.
+C: Đúng nội quy // Có giá ngay dòng đầu // Mỗi nhóm một phiên bản
+
+# Viết bài phản hồi trung thực từ khách
+M: Trình bày lời khách đúng ngữ cảnh và có phép
+V: Khách khen {san_pham} nhưng góp ý hộp khó mở. Shop đăng cả hai phần và nói đã đổi hộp.
+B: Xin phép đăng, hỏi có hiện tên không. // Giữ nguyên câu, không sửa cho hay hơn. // Thêm hoàn cảnh sử dụng.
+P: Trình bày phản hồi thật đã được phép đăng: “[NGUYÊN VĂN]”. Hoàn cảnh: [KHÁCH DÙNG THẾ NÀO, BAO LÂU]. Viết phần dẫn dưới 40 chữ và phần phản hồi của shop dưới 40 chữ, gồm việc đã sửa nếu khách góp ý. Không đổi chữ trong ngoặc kép, không suy rộng thành “khách nào cũng”. Soạn tin xin phép khách.
+H: Khách khen nhưng viết sai chính tả. Bạn làm gì?
++ Giữ nguyên hoặc hỏi khách trước khi sửa => Lời trong ngoặc kép là của họ.
+- Sửa cho đẹp và thêm vài lời khen => Đã thành lời không phải của khách.
+- Viết lại hoàn toàn => Đó là phản hồi giả.
+T: Xin phép hai khách và đăng một phản hồi có cả khen lẫn góp ý.
+C: Có sự đồng ý // Nguyên văn không đổi // Có hoàn cảnh sử dụng
+
+# Dùng phép so sánh đời thường để giải thích
+M: Làm điều khó hiểu trở nên dễ hình dung
+V: Shop giải thích thông số của {san_pham} bằng thứ khách cầm hằng ngày, thay vì chỉ ghi con số.
+B: Chọn một thông số khách hay hỏi lại. // Tìm vật quen có kích thước hoặc cảm giác gần giống. // Kiểm tra bằng cách đặt hai thứ cạnh nhau.
+P: Khách khó hiểu các thông số sau của {san_pham}: [LIỆT KÊ]. Với mỗi thông số, đưa 3 cách so sánh bằng vật hoặc việc quen thuộc ở Việt Nam, dưới 15 chữ. Ghi độ chính xác: gần đúng, chỉ gợi cảm giác, hoặc dễ gây hiểu nhầm. Luôn giữ con số gốc bên cạnh.
+H: So sánh nào nên tránh?
++ So sánh làm khách tưởng món hàng có tính năng không có => Dễ hiểu không được đánh đổi bằng sai.
+- “Dày như ba tờ giấy” khi đã đo => Cụ thể và kiểm tra được.
+- “Nặng bằng một quả táo” khi đã cân => Khách hình dung được ngay.
+T: Thay ba thông số bằng so sánh và hỏi khách xem họ hiểu thế nào.
+C: Vẫn giữ con số gốc // Đã đối chiếu thật // Khách hiểu đúng
+
+# Viết phần mở rộng cho bài quá ngắn
+M: Thêm thông tin có ích thay vì kéo dài câu chữ
+V: Bài {san_pham} chỉ có hai câu. Shop thêm cách chọn và chính sách đổi, không thêm lời khen.
+B: Đọc bài và viết ra ba câu khách sẽ hỏi. // Trả lời ngắn từng câu bằng dữ kiện. // Dừng khi không còn câu hỏi quan trọng.
+P: Bài hiện tại: [DÁN BÀI NGẮN]. Đóng vai {khach}, viết 5 câu bạn còn muốn hỏi trước khi mua {san_pham}. Xếp theo mức quan trọng. Dùng dữ kiện: [DÁN] để trả lời 3 câu đầu, mỗi câu dưới 20 chữ, rồi ghép tự nhiên vào bài. Câu nào thiếu dữ kiện thì để lại cho tôi điền.
+H: Bài đã trả lời hết câu hỏi quan trọng nhưng vẫn ngắn?
++ Để nguyên, vậy là đủ => Độ dài đúng là vừa đủ cho khách quyết định.
+- Thêm lời khen cho dài => Khách phải đọc thêm mà không được gì.
+- Lặp lại ý đầu bài => Lặp không làm bài thuyết phục hơn.
+T: Mở rộng một bài quá ngắn bằng ba câu trả lời thật.
+C: Mỗi câu thêm vào trả lời một câu hỏi // Không thêm lời khen // Bài vẫn dễ đọc
+
+# Tổng kết: bộ bài một tháng cho shop
+M: Ghép kỹ năng viết thành lịch 12 bài cân bằng
+V: Tháng của {san_pham} gồm 3 bài hỏi đáp, 3 hậu trường, 3 hướng dẫn, 3 bài bán. Mỗi bài có người viết và ngày soát.
+B: Chọn 12 ý từ ngân hàng ý tưởng. // Viết trước bốn bài. // Đặt ngày xem số liệu.
+P: Lập lịch 12 bài trong 4 tuần cho {san_pham} trên {kenh}. Ý đã có: [DÁN]. Tỷ lệ: 9 bài có ích, 3 bài bán. Bảng gồm ngày, góc, câu mở, chất liệu cần chuẩn bị, lời mời, số cần theo dõi. Không xếp hai bài cùng góc liền nhau. Viết hoàn chỉnh bài đầu tiên và danh sách soát lỗi 6 điểm cho mọi bài.
+H: Tuần hai bạn bận, lỡ hai bài. Nên làm gì?
++ Đăng tiếp từ bài sau, không dồn => Giữ nhịp đều quan trọng hơn đủ số.
+- Đăng bốn bài trong một ngày => Khách thấy dồn dập.
+- Bỏ cả tháng => Mất luôn phần còn lại.
+T: Hoàn thành lịch và viết xong bốn bài đầu.
+C: Bài có ích nhiều hơn bài bán // Có chất liệu chuẩn bị sẵn // Có ngày xem số liệu

@@ -1,0 +1,74 @@
+{
+ "id": "nm09",
+ "version": 1,
+ "courseId": "nhap_mon",
+ "order": 9,
+ "title": "Đưa bảng giá và mô tả hàng cho AI đọc",
+ "goal": "Trình bày dữ liệu hàng hóa gọn để AI đọc đúng và trả lời đúng",
+ "outcome": "Lập bảng cho 10 món bán chạy và hỏi thử ba câu",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Đưa bảng giá và mô tả hàng cho AI đọc",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop dán bảng giá ba cột: tên, giá, còn hay hết. Khi hỏi món nào dưới một mức giá, AI lọc đúng vì mỗi dòng chỉ có một món."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Trình bày dữ liệu hàng hóa gọn để AI đọc đúng và trả lời đúng",
+   "bullets": [
+    "Mỗi món một dòng, cột cách nhau bằng dấu gạch đứng.",
+    "Ghi đơn vị tính, ngày cập nhật và tình trạng còn hàng.",
+    "Hỏi thử ba câu đã biết đáp án để xem AI đọc đúng chưa."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Đây là bảng hàng của shop, cập nhật ngày [NGÀY]:\nTên | Giá | Còn hàng | Ghi chú\n[DÁN TỪNG DÒNG]\nNhiệm vụ: 1) Nhắc lại có bao nhiêu món và món nào thiếu thông tin. 2) Trả lời câu hỏi của khách chỉ dựa vào bảng. 3) Không có trong bảng thì nói “cần hỏi lại shop”. Câu hỏi đầu tiên: [CÂU HỎI]\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách hỏi món không có trong bảng, AI nên làm gì?",
+   "options": [
+    {
+     "text": "Nói cần hỏi lại shop",
+     "ok": true,
+     "why": "Thà chậm một chút còn hơn báo sai giá."
+    },
+    {
+     "text": "Đoán giá theo món tương tự",
+     "ok": false,
+     "why": "Khách sẽ bắt bẻ khi shop báo giá khác."
+    },
+    {
+     "text": "Bảo là hết hàng",
+     "ok": false,
+     "why": "Có thể mất khách vì một thông tin không đúng."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Lập bảng cho 10 món bán chạy và hỏi thử ba câu. Lưu bảng để dùng lại.",
+   "saveTitle": "Đưa bảng giá và mô tả hàng cho AI đọc"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Mỗi món nằm trên một dòng",
+    "Có ngày cập nhật giá",
+    "AI trả lời đúng cả ba câu thử"
+   ]
+  }
+ ]
+}

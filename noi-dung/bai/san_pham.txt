@@ -1,0 +1,299 @@
+# Tìm ý tưởng sản phẩm từ chuyện khách than phiền
+M: Biến lời phàn nàn thành danh sách ý tưởng có căn cứ
+V: Khách của {san_pham} hay nói “{lo_ngai}”. Shop nghĩ ngay tới món phụ hoặc dịch vụ đi kèm giải quyết nỗi lo này.
+B: Gom 20 lời than phiền từ tin nhắn và đánh giá. // Đếm chuyện nào lặp lại. // Với chuyện đứng đầu, nghĩ ba cách giải quyết từ rẻ tới đắt.
+P: Từ các lời than phiền thật: [DÁN], hãy nhóm theo việc khách đang vướng, đếm số lần. Với 3 nhóm nhiều nhất, đề xuất mỗi nhóm 3 cách giải quyết: đổi cách dùng, thêm dịch vụ, thêm sản phẩm. Ghi chi phí thử thấp, vừa hoặc cao và điều cần kiểm tra trước. Không đề xuất ngoài khả năng của shop nhỏ bán {san_pham}.
+H: Ý tưởng nào nên thử trước?
++ Ý giải quyết chuyện lặp nhiều và tốn ít tiền => Bằng chứng nhiều mà rủi ro thấp.
+- Ý mới lạ nhất => Lạ chưa chắc có người cần.
+- Ý tốn nhiều tiền nhất => Chi nhiều không làm ý tưởng đúng hơn.
+T: Gom 20 lời than phiền, chọn một ý và thử với 5 khách.
+C: Có số lần lặp lại // Có cách giải quyết không cần nhập hàng // Đã hỏi khách thật
+
+# Chấm điểm sản phẩm trước khi nhập
+M: Có bảng điểm chung để so các món muốn bán
+V: Hai món cùng rẻ, nhưng món thứ hai hay vỡ khi giao nên mất điểm. Shop chọn món nhẹ và ít lỗi hơn.
+B: Chọn 6 tiêu chí như lãi, dễ giao, dễ hiểu, khách có sẵn. // Đặt điều loại ngay, ví dụ thiếu giấy tờ. // Chấm bằng số liệu, ô thiếu thì đi tìm.
+P: Tạo bảng chấm điểm cho các sản phẩm tôi đang cân nhắc: [TÊN, GIÁ NHẬP, GIÁ BÁN DỰ KIẾN, KÍCH THƯỚC, GHI CHÚ]. Tiêu chí 1 đến 5: lãi sau phí, dễ đóng gói, dễ giải thích, ít đổi trả, hợp với {khach}, nguồn hàng ổn định. Trước khi chấm, kiểm tra điều loại ngay: thiếu giấy tờ, hàng nhái, hàng cấm. Ghi căn cứ cho từng điểm.
+H: Món có lãi cao nhưng không có nguồn gốc rõ ràng?
++ Loại ngay, không cần chấm => Rủi ro pháp lý không bù được bằng lãi.
+- Bán thử vài cái => Bán ít vẫn chịu trách nhiệm.
+- Ghi “hàng xách tay” cho an toàn => Cách gọi không thay được hóa đơn, giấy tờ.
+T: Chấm ít nhất ba sản phẩm, loại một món và ghi lý do.
+C: Có điều kiện loại ngay // Điểm có căn cứ // Đã tính cả chi phí đổi trả
+
+# Tính đủ giá vốn trước khi đặt giá
+M: Không bỏ sót chi phí nhỏ khi tính giá vốn
+V: Giá nhập của {san_pham} chỉ là một dòng. Thêm phí chở, hao hụt, bao bì và mẫu thử, giá vốn thật cao hơn hẳn.
+B: Ghi mọi khoản từ lúc đặt hàng tới lúc sẵn sàng bán. // Chia khoản chung cho số món bán được, không chia cho số nhập. // Thêm tỷ lệ hỏng dự kiến.
+P: Tính giá vốn thật cho một lô {san_pham}. Số lượng nhập [SỐ], đơn giá [SỐ], phí chở [SỐ], thuế hoặc phí khác [SỐ], bao bì mỗi món [SỐ], số món lỗi dự kiến [SỐ], chi phí ảnh và mẫu [SỐ]. Trình bày từng bước, chia cho số món bán được. Hỏi tôi nếu thiếu khoản thường gặp. Kết quả gồm giá vốn mỗi món và khoản lớn nhất ngoài giá nhập.
+H: Nhập 100 món, 5 món hỏng. Chia chi phí cho bao nhiêu?
++ 95 món bán được => 95 món phải gánh chi phí của cả lô.
+- 100 món => Kết quả thấp hơn thực tế.
+- 5 món => Không có ý nghĩa.
+T: Tính lại giá vốn một món đang bán và so với con số bạn vẫn dùng.
+C: Có phí chở và bao bì // Đã tính hàng hỏng // Chia cho số bán được
+
+# Đặt giá bán theo giá trị và chi phí
+M: Tìm khoảng giá hợp lý thay vì chỉ nhân đôi giá nhập
+V: Shop đặt {san_pham} ở mức {gia} sau khi xem giá sàn, giá khách đang trả nơi khác và phần tư vấn đi kèm.
+B: Tính giá sàn từ chi phí. // Ghi giá món thay thế khách đang dùng. // Chọn mức giữa và chuẩn bị lời giải thích.
+P: Giúp tôi tìm khoảng giá cho {san_pham}. Giá vốn thật [SỐ], phí bán mỗi đơn [SỐ hoặc %], lãi tối thiểu tôi cần [SỐ]. Giá món thay thế tôi tra ngày [NGÀY]: [SỐ]. Giá trị thêm của shop: {uu_diem}. Tính giá sàn, đề xuất 3 mức giá kèm lý do, và câu giải thích dưới 30 chữ cho mỗi mức. Không dùng giá gạch ngang chưa từng bán.
+H: Có nên ghi giá gốc cao rồi gạch đi nếu chưa từng bán giá đó?
++ Không, đó là giảm giá giả => Khách phát hiện sẽ mất tin và có thể vi phạm quy định.
+- Có, ai cũng làm => Người khác làm không khiến nó đúng.
+- Có, nếu giảm ít => Vẫn là thông tin sai.
+T: Tính giá sàn, chọn một mức và viết câu giải thích giá.
+C: Giá trên mức sàn // Có so với món thay thế // Không có giá gốc giả
+
+# Đặt tên sản phẩm dễ nhớ và dễ tìm
+M: Có tên vừa nói rõ món gì vừa riêng của shop
+V: Tên “{san_pham} dáng rộng đi làm” giúp khách hiểu ngay. Tên “Mã SP0123” thì không ai nhớ.
+B: Viết loại hàng và đặc điểm chính trước. // Thêm một từ riêng của shop nếu cần. // Đọc qua điện thoại xem người nghe viết lại đúng không.
+P: Đề xuất 12 tên cho {san_pham}, chia 3 nhóm: mô tả rõ, gợi tình huống dùng, có từ riêng của shop. Mỗi tên dưới 6 từ, dễ đọc, không dùng tên thương hiệu khác, không ngụ ý công dụng chưa chứng minh. Với mỗi tên ghi điểm dễ nhầm khi nghe. Nhắc tôi tự tra xem tên đã có người dùng hay đăng ký chưa.
+H: Tên hay nhưng một thương hiệu khác đang dùng?
++ Bỏ và chọn tên khác => Tránh tranh chấp và khách nhầm lẫn.
+- Thêm một chữ rồi dùng => Vẫn có thể gây nhầm.
+- Dùng vì shop mình nhỏ => Quy mô nhỏ không miễn trách nhiệm.
+T: Chọn hai tên, đọc cho ba người nghe rồi nhờ họ viết lại.
+C: Nghe là hiểu món gì // Đã tra tên trùng // Người nghe viết lại đúng
+
+# Viết phiếu thông tin chuẩn cho mỗi món
+M: Có một nguồn đúng duy nhất cho mọi bài đăng
+V: Phiếu của {san_pham} ghi số đo, chất liệu, cách dùng, điều không nên làm. Bài đăng nào cũng lấy số từ đây.
+B: Đo và cân lại món thật. // Ghi điều khách hay hỏi kèm câu trả lời. // Ghi rõ điều chưa biết để hỏi nhà cung cấp.
+P: Lập phiếu thông tin cho {san_pham}. Tôi sẽ cung cấp: [SỐ ĐO, CHẤT LIỆU, XUẤT XỨ, CÁCH DÙNG]. Bố cục: thông số, trong hộp có gì, hợp với ai, không hợp với ai, bảo quản, câu hỏi thường gặp, giấy tờ. Ô trống ghi “hỏi nhà cung cấp” và soạn sẵn câu hỏi gửi họ. Không viết lời quảng cáo trong phiếu.
+H: Mục “không hợp với ai” có làm mất khách?
++ Giúp giảm đổi trả và tăng tin tưởng => Người không hợp mà mua thì dễ thất vọng.
+- Có, nên bỏ => Khách sẽ tự phát hiện sau khi mua.
+- Chỉ ghi khi bị hỏi => Lúc đó có thể đã muộn.
+T: Hoàn thành phiếu cho một món bán chạy sau khi đo lại hàng thật.
+C: Số đo từ hàng thật // Có mục không hợp với ai // Ô trống có câu hỏi gửi nhà cung cấp
+
+# So sánh nhà cung cấp bằng bảng câu hỏi
+M: Chọn nơi nhập hàng theo tổng thể, không chỉ giá
+V: Nơi thứ hai đắt hơn chút nhưng cho đổi hàng lỗi. Tính cả hàng hỏng, {san_pham} nhập từ đây rẻ hơn.
+B: Gửi cùng một bộ câu hỏi cho ba nơi. // Xin mẫu và giấy tờ. // Tính tổng chi phí gồm hàng lỗi và thời gian chờ.
+P: Soạn bộ 12 câu hỏi gửi nhà cung cấp {san_pham} về: giá theo số lượng, số đặt tối thiểu, thời gian giao, đổi hàng lỗi, giấy tờ nguồn gốc, hình ảnh được dùng, độ ổn định. Sau khi tôi dán câu trả lời của 3 nơi, lập bảng so sánh, chỉ ra câu trả lời mơ hồ và câu cần hỏi lại.
+H: Một nơi giá rất thấp nhưng né câu hỏi về giấy tờ?
++ Xem là dấu hiệu dừng lại => Thiếu giấy tờ là rủi ro bạn sẽ gánh.
+- Nhập ngay kẻo hết => Vội là lúc dễ mua nhầm.
+- Nhập ít thì không sao => Số lượng không giải quyết chuyện nguồn gốc.
+T: Gửi bộ câu hỏi cho ít nhất hai nơi và điền bảng so sánh.
+C: Các nơi nhận cùng câu hỏi // Đã hỏi giấy tờ // Tính cả hàng lỗi
+
+# Thử mẫu trước khi nhập nhiều
+M: Kiểm tra mẫu theo cách khách sẽ dùng thật
+V: Shop dùng thử {san_pham} trong 7 ngày và ghi từng lỗi nhỏ. Một lỗi xuất hiện từ ngày thứ ba, may là chưa nhập lô lớn.
+B: Viết 5 việc khách sẽ làm với món hàng. // Làm thử và ghi lại kèm ảnh. // Đưa mẫu cho hai người ngoài shop dùng.
+P: Lập kế hoạch thử mẫu {san_pham} trong 7 ngày cho shop nhỏ. Gồm việc kiểm tra mỗi ngày, cách ghi kết quả, mức đạt hoặc không đạt, ảnh cần chụp. Bao gồm: nhận hàng, dùng bình thường, dùng sai phổ biến, bảo quản, đóng gói gửi đi. Không gồm phép thử an toàn cần phòng thí nghiệm, hãy ghi riêng mục nào phải nhờ đơn vị chuyên môn.
+H: Mẫu đẹp, lô hàng có chắc giống mẫu?
++ Không chắc, cần thống nhất tiêu chuẩn và kiểm lô đầu => Mẫu thường được chọn kỹ hơn hàng loạt.
+- Chắc chắn giống => Nhiều shop gặp hàng khác mẫu.
+- Không quan trọng => Khách mua theo ảnh của mẫu.
+T: Thử một mẫu trong 7 ngày hoặc thử lại một món đang bán. Lưu danh sách lỗi.
+C: Có 5 tình huống dùng thật // Người ngoài shop đã thử // Có mức đạt rõ ràng
+
+# Đọc yêu cầu giấy tờ của ngành hàng
+M: Biết phải hỏi ai và chuẩn bị gì trước khi bán
+V: Trước khi bán {san_pham}, shop lập danh sách giấy tờ và gọi hỏi cơ quan phụ trách, không dựa vào câu trả lời của AI.
+B: Xác định món hàng thuộc nhóm nào. // Tìm văn bản trên trang chính thức. // Ghi ngày tra và người trả lời.
+P: Tôi muốn bán {san_pham} ở Việt Nam. Hãy lập danh sách câu hỏi cần làm rõ về: đăng ký kinh doanh, nguồn gốc hàng, nhãn hàng, điều kiện riêng của ngành, nội dung quảng cáo. Với mỗi câu ghi loại cơ quan có thể hỏi và từ khóa để tìm văn bản chính thức. Không khẳng định quy định hiện hành, vì tôi sẽ tự kiểm tra bản mới nhất.
+H: AI trả lời rất chắc về một quy định. Bạn dùng luôn?
++ Tìm văn bản chính thức còn hiệu lực => Quy định thay đổi và AI có thể nhớ bản cũ.
+- Dùng, vì AI đọc nhiều => Đọc nhiều không có nghĩa là cập nhật.
+- Hỏi AI khác cho chắc => Hai AI có thể cùng sai.
+T: Lập danh sách câu hỏi, tra ít nhất ba câu trên nguồn chính thức.
+C: Có ngày tra cứu // Nguồn là trang chính thức // Câu chưa rõ đã có nơi để hỏi
+
+# Thiết kế gói sản phẩm hợp lý
+M: Ghép các món giúp khách dễ mua mà không ép
+V: Shop ghép {san_pham} với món phụ khách hay mua cùng. Giá gói ghi rõ từng món để khách tự so.
+B: Xem 30 đơn để tìm món hay đi cùng nhau. // Tạo tối đa hai gói. // Vẫn bán lẻ từng món.
+P: Từ dữ liệu đơn hàng: [DÁN CÁC MÓN TRONG TỪNG ĐƠN], tìm các món hay mua cùng {san_pham}. Đề xuất 2 gói: gói bắt đầu và gói đủ dùng. Mỗi gói ghi: món gồm có, lý do ghép, giá từng món, giá gói, lãi còn lại theo số liệu [CHI PHÍ]. Viết câu giới thiệu nói rõ khách có thể mua lẻ.
+H: Có nên nhét hàng tồn khó bán vào gói?
++ Chỉ khi món đó thật sự hữu ích cho người mua gói => Gói phải giúp khách, không phải dọn kho.
+- Có, để nhanh hết hàng => Khách nhận ra món thừa và ngại mua gói.
+- Có, nhưng không nói => Thiếu minh bạch làm mất niềm tin.
+T: Tạo một gói từ dữ liệu thật và bán thử trong hai tuần.
+C: Các món thật sự đi cùng nhau // Ghi giá từng món // Vẫn mua lẻ được
+
+# Chọn phiên bản để không bị loạn hàng
+M: Giảm số phiên bản mà vẫn đủ cho khách chọn
+V: {san_pham} từng có 12 phiên bản. Số liệu cho thấy 4 phiên bản mang về phần lớn đơn, nên shop dừng nhập phần còn lại.
+B: Xếp phiên bản theo số bán và lãi. // Hỏi lý do trước khi bỏ một phiên bản. // Giữ một phiên bản dễ chọn cho người mới.
+P: Phân tích các phiên bản của {san_pham}: [TÊN, SỐ BÁN 90 NGÀY, LÃI, TỒN KHO]. Xếp vào 4 nhóm: giữ, theo dõi, bán hết rồi dừng, cần thêm dữ liệu. Chỉ ra phiên bản bán ít nhưng khách quan trọng hay mua. Viết hướng dẫn chọn dưới 50 chữ giúp khách phân biệt các phiên bản còn lại.
+H: Khách nói “nhiều quá không biết chọn cái nào”. Nghĩa là gì?
++ Cần bớt lựa chọn hoặc hướng dẫn rõ hơn => Quá nhiều lựa chọn khiến khách hoãn mua.
+- Cần thêm phiên bản => Sẽ rối hơn.
+- Khách khó tính => Đây là lỗi trình bày của shop.
+T: Phân nhóm phiên bản của một món và viết hướng dẫn chọn.
+C: Dựa trên số bán và lãi // Có lý do trước khi bỏ // Hướng dẫn chọn ngắn gọn
+
+# Soạn tin đàm phán với nhà cung cấp
+M: Thương lượng bằng dữ liệu và đề nghị đôi bên cùng có lợi
+V: Shop xin chia lô {san_pham} thành hai lần giao thay vì đòi giảm giá. Nhà cung cấp đồng ý ngay.
+B: Ghi điều bạn cần nhất và điều nhường được. // Chuẩn bị số liệu đặt hàng. // Đưa một đề nghị chính, một phương án dự phòng.
+P: Soạn tin nhắn thương lượng với nhà cung cấp {san_pham}. Quan hệ: [MỚI / ĐÃ MUA BAO LÂU]. Tôi cần: [MỤC TIÊU]. Tôi có thể đổi lại: [CAM KẾT CHẮC CHẮN LÀM ĐƯỢC]. Viết 2 bản dưới 100 chữ, lịch sự và rõ con số. Kèm 3 câu trả lời nếu họ từ chối. Không dọa bỏ đi, không bịa có nơi khác giá thấp hơn.
+H: Họ không giảm giá. Đề nghị nào vẫn có lợi cho bạn?
++ Đổi hàng lỗi, chia đợt giao hoặc thêm mẫu => Lợi ích không chỉ nằm ở giá.
+- Nói dối có nơi rẻ hơn => Bị hỏi lại sẽ mất uy tín.
+- Im lặng cho họ sốt ruột => Dễ làm hỏng quan hệ lâu dài.
+T: Soạn và gửi một đề nghị, ghi lại kết quả cùng điều sẽ làm khác.
+C: Chỉ hứa điều làm được // Có phương án dự phòng // Mọi thỏa thuận ghi thành chữ
+
+# Kiểm hàng khi nhận và ghi nhận lỗi
+M: Có quy trình 10 phút để không lọt hàng lỗi tới khách
+V: Shop kiểm {san_pham} theo 6 điểm rồi chụp ảnh lỗi ngay lúc mở kiện. Nhà cung cấp đổi vì có bằng chứng.
+B: Quay lúc mở kiện hàng. // Đếm số lượng, kiểm mẫu theo tỷ lệ đã định. // Báo lỗi trong thời hạn đã thỏa thuận.
+P: Lập phiếu kiểm hàng một trang cho {san_pham}. Gồm: thông tin lô, đếm số lượng, 6 điểm kiểm tra nhìn được bằng mắt, mức lỗi nhẹ và nặng, chỗ dán ảnh, kết luận nhận hay trả. Nếu nhập [SỐ] món thì gợi ý cách chọn ngẫu nhiên để kiểm và nói rõ kiểm mẫu có thể bỏ sót. Soạn tin báo lỗi gửi nhà cung cấp kèm số liệu.
+H: Phát hiện lỗi sau khi đã gửi cho khách. Làm gì trước?
++ Chủ động báo khách và đổi hàng => Khách nghe từ bạn trước sẽ dễ thông cảm hơn.
+- Chờ khách phàn nàn => Lúc đó họ đã bực.
+- Xóa ảnh lỗi => Bạn cần ảnh để làm việc với nhà cung cấp.
+T: Dùng phiếu kiểm cho lô hàng gần nhất và sửa điểm nào khó kiểm.
+C: Kiểm xong trong 10 phút // Có ảnh lỗi // Phân biệt lỗi nặng nhẹ
+
+# Cải tiến sản phẩm bằng phản hồi sau mua
+M: Hỏi đúng lúc và sửa đúng điều khách gặp
+V: Sau 7 ngày dùng {san_pham}, khách góp ý hướng dẫn khó hiểu. Shop in lại tờ hướng dẫn, chưa cần đổi sản phẩm.
+B: Hỏi sau khi khách đã dùng đủ lâu. // Phân loại: sản phẩm, đóng gói, hướng dẫn, kỳ vọng. // Sửa thứ rẻ mà nhiều người gặp trước.
+P: Phân loại phản hồi sau mua của {san_pham}: [DÁN, ĐÃ CHE TÊN]. Bảng gồm: vấn đề, nhóm nguyên nhân, số lần, mức ảnh hưởng, cách sửa rẻ nhất, thời gian. Xếp thứ tự ưu tiên và giải thích. Soạn câu báo cho khách đã góp ý biết shop đã sửa gì. Không gộp lỗi an toàn vào nhóm thường, hãy tách lên đầu.
+H: Phản hồi nào phải xử lý trước mọi thứ khác?
++ Phản hồi liên quan an toàn => Một ca cũng cần dừng lại để xem ngay.
+- Góp ý về màu hộp => Có thể xếp sau.
+- Phản hồi của khách mua nhiều nhất => An toàn không phụ thuộc giá trị đơn hàng.
+T: Phân loại phản hồi 30 ngày, sửa một điều và báo lại cho khách.
+C: Lỗi an toàn được tách riêng // Có số lần // Khách góp ý được báo lại
+
+# Viết hướng dẫn sử dụng ai cũng làm theo được
+M: Giảm câu hỏi và đổi trả bằng một tờ hướng dẫn ngắn
+V: Tờ hướng dẫn {san_pham} có 5 bước, mỗi bước một hình chụp và một lỗi hay gặp.
+B: Nhờ người chưa biết dùng làm thử trước mặt bạn. // Viết bước tại chỗ họ khựng lại. // Thử lại với người thứ hai.
+P: Viết hướng dẫn sử dụng {san_pham} cho người lần đầu dùng, từ ghi chú của tôi: [DÁN]. Tối đa 6 bước, mỗi bước một hành động dưới 15 chữ và một gợi ý hình minh họa. Thêm mục “Hay làm sai” 3 dòng, mục “Dừng lại và liên hệ khi”. Phần cảnh báo an toàn phải theo đúng nhà sản xuất: [DÁN CẢNH BÁO GỐC], không rút gọn.
+H: Cảnh báo gốc của nhà sản xuất dài quá thì sao?
++ Giữ nguyên ý và đầy đủ => Bỏ một điều kiện có thể gây hại cho khách.
+- Bỏ bớt cho gọn => Phần an toàn không được rút.
+- Thay bằng “dùng cẩn thận” => Khách không biết phải tránh gì.
+T: Viết hướng dẫn và cho hai người chưa biết dùng làm theo.
+C: Mỗi bước một hành động // Cảnh báo đầy đủ // Hai người thử đều làm được
+
+# Chuẩn bị ra mắt món mới trong 10 ngày
+M: Có lịch ra mắt vừa sức với shop nhỏ
+V: Shop ra mắt {san_pham}: 3 ngày chuẩn bị, 3 ngày kể chuyện hậu trường, 1 ngày mở bán, 3 ngày trả lời và ghi nhận.
+B: Kiểm tra hàng, giá, ảnh, chính sách trước. // Kể chuyện thật về việc chọn hàng. // Sau mở bán, dành giờ trả lời khách.
+P: Lập lịch 10 ngày ra mắt {san_pham} cho một người làm, mỗi ngày [SỐ PHÚT] phút, kênh {kenh}. Mỗi ngày ghi: việc chính, nội dung đăng, việc phải xong trước. Có danh sách kiểm tra trước ngày mở bán gồm hàng, giá, ảnh, chính sách, cách trả lời khi hết hàng. Không dùng khan hiếm hay đồng hồ đếm ngược giả.
+H: Trước ngày mở bán mà hàng chưa về, nên làm gì?
++ Dời ngày và báo thật => Giữ lời với khách quan trọng hơn giữ lịch.
+- Vẫn mở bán rồi tính => Bạn có thể trễ hẹn với tất cả khách.
+- Im lặng => Người đang chờ sẽ mất kiên nhẫn.
+T: Lập lịch cho món sắp bán hoặc ra mắt lại một món cũ.
+C: Hàng có sẵn trước ngày mở bán // Có giờ trả lời khách // Không tạo khan hiếm giả
+
+# Bán hàng đặt trước một cách minh bạch
+M: Nhận đặt trước mà khách biết rõ mình đang chờ gì
+V: Shop ghi rõ {san_pham} giao sau 14 đến 20 ngày, trễ thì hoàn tiền. Khách yên tâm đặt vì biết trước điều kiện.
+B: Hỏi nhà cung cấp ngày giao xấu nhất. // Viết điều kiện hủy và hoàn tiền. // Hẹn ngày cập nhật dù chưa có tin mới.
+P: Soạn thông báo nhận đặt trước {san_pham}. Thời gian giao [SỚM NHẤT ĐẾN MUỘN NHẤT], tiền cọc [SỐ], điều kiện hủy [GHI], cách hoàn tiền [GHI]. Viết ngắn, đặt điều kiện quan trọng lên đầu. Kèm 3 tin cập nhật: đang đúng tiến độ, bị trễ, không có hàng. Với tin trễ, cho khách chọn chờ tiếp hoặc nhận lại tiền.
+H: Nên hứa ngày giao nào?
++ Khoảng thời gian tính cả trường hợp xấu => Giao sớm thì khách vui, giao trễ thì mất tin.
+- Ngày sớm nhất có thể => Chỉ cần một trục trặc là trễ hẹn.
+- Không ghi ngày => Khách không có căn cứ để quyết định.
+T: Viết điều kiện đặt trước đầy đủ và nhờ một người đọc, chỉ chỗ chưa rõ.
+C: Ghi ngày muộn nhất // Có cách hoàn tiền // Có tin nhắn cho trường hợp trễ
+
+# Quyết định dừng bán một món
+M: Nhận ra lúc nên dừng và dừng gọn gàng
+V: Một phiên bản {san_pham} giữ vốn 4 tháng, lãi ít, hay bị hỏi lỗi. Shop dừng nhập và nói rõ với khách cũ về phụ kiện còn lại.
+B: Xem số bán, lãi, công chăm sóc, vốn đang nằm. // Thử một thay đổi có hạn trước khi bỏ. // Lên kế hoạch cho hàng tồn và khách cũ.
+P: Giúp tôi xét việc dừng bán [TÊN MÓN]. Số liệu 90 ngày: bán [SỐ], lãi mỗi món [SỐ], tồn [SỐ], thời gian trả lời thắc mắc [SỐ], tỷ lệ đổi trả [SỐ]. So với món trung bình của shop. Đưa 3 phương án: sửa rồi thử 30 ngày, bán hết rồi dừng, dừng ngay; ghi được mất của từng phương án. Soạn thông báo cho khách từng mua.
+H: Đã bỏ nhiều tiền vào món đó nên tiếc. Có nên tính vào quyết định?
++ Không, hãy nhìn tiền và công từ nay về sau => Tiền đã chi không lấy lại được dù bán tiếp hay dừng.
+- Có, phải gỡ lại => Dễ khiến bạn bỏ thêm tiền.
+- Có, vì mình thích món đó => Tình cảm không trả chi phí.
+T: Chọn món bán chậm nhất và viết phương án với hạn 30 ngày.
+C: Có số liệu 90 ngày // Có kế hoạch cho hàng tồn // Khách cũ được báo
+
+# Tìm món bán kèm có ích cho khách
+M: Gợi ý thêm đúng lúc mà khách không thấy bị ép
+V: Khi khách mua {san_pham}, shop chỉ gợi ý một món giúp dùng tốt hơn và nói luôn trường hợp không cần mua.
+B: Nghĩ xem sau khi mua, khách sẽ thiếu gì. // Chọn một món, chuẩn bị lý do cụ thể. // Ghi tỷ lệ khách nhận gợi ý.
+P: Khách vừa chọn {san_pham}. Đề xuất 5 loại món hoặc dịch vụ kèm có ích trong 30 ngày đầu sử dụng. Mỗi món ghi: vấn đề nó giải quyết, khi nào khách không cần, câu gợi ý dưới 25 chữ, thời điểm nên nói. Chọn một món tốt nhất cho {khach}. Không gợi ý món chỉ để tăng tiền đơn hàng.
+H: Gợi ý nào dễ chịu nhất?
++ “Nếu anh chị chưa có thì món này giúp…, có rồi thì khỏi ạ” => Khách thấy bạn nghĩ cho họ.
+- “Mua thêm cho đủ bộ đi ạ” => Không nói lợi ích.
+- Tự cộng món vào đơn => Khách sẽ mất tin ngay.
+T: Viết một câu gợi ý, dùng với 10 khách và ghi số người đồng ý.
+C: Chỉ gợi ý một món // Có nói khi nào không cần // Không tự thêm vào đơn
+
+# Quản lý hàng theo mùa và hạn dùng
+M: Tránh ôm hàng quá mùa hoặc sát hạn
+V: Shop gắn ngày nhập và mốc cần bán cho từng lô {san_pham}. Lô cũ luôn được xuất trước.
+B: Ghi ngày nhập, hạn dùng hoặc hết mùa. // Đặt hai mốc nhắc trước. // Chuẩn bị cách xử lý cho mỗi mốc.
+P: Từ bảng tồn kho: [TÊN, SỐ LƯỢNG, NGÀY NHẬP, HẠN DÙNG HOẶC CUỐI MÙA, TỐC ĐỘ BÁN MỖI TUẦN], tính số tuần bán hết từng lô và đánh dấu lô có nguy cơ quá hạn. Đề xuất cách xử lý hợp pháp cho từng mức: còn sớm, cần chú ý, gấp. Với hàng gần hạn, soạn câu ghi rõ hạn dùng cho khách biết. Không đề xuất đổi nhãn hay che hạn.
+H: Bán hàng gần hết hạn thế nào cho đúng?
++ Ghi rõ hạn và chỉ bán khi còn đủ thời gian dùng => Khách có thông tin để quyết định.
+- Không nhắc gì, khách tự xem => Khách sẽ thấy bị giấu.
+- Dán nhãn mới => Đây là hành vi sai và nguy hiểm.
+T: Lập bảng lô hàng và đặt hai mốc nhắc cho lô rủi ro nhất.
+C: Xuất lô cũ trước // Có hai mốc nhắc // Khách biết hạn dùng
+
+# Kiểm tra ý tưởng sản phẩm riêng của shop
+M: Thử nhu cầu trước khi đặt làm hàng mang tên mình
+V: Shop muốn làm {san_pham} mang tên riêng. Họ làm 10 mẫu cho khách cũ dùng thử trước khi đặt số lượng lớn.
+B: Viết một câu: món này khác gì hàng có sẵn. // Hỏi số đặt tối thiểu, phí mẫu, giấy tờ. // Chỉ đặt làm khi có đủ người đăng ký mua.
+P: Tôi muốn làm phiên bản mang tên shop của {san_pham}, khác ở điểm: [ĐIỂM KHÁC]. Giúp tôi lập kế hoạch kiểm tra gồm: giả định cần đúng, cách thử từng giả định với tối đa [SỐ TIỀN], câu hỏi cho xưởng, giấy tờ và nhãn cần hỏi cơ quan phụ trách, số người đăng ký tối thiểu để đi tiếp. Chỉ ra bước nào không quay lại được.
+H: Dấu hiệu nào đủ mạnh để đặt làm số lượng lớn?
++ Có người đặt cọc hoặc mua lại lần hai => Khách bỏ tiền thật là bằng chứng rõ nhất.
+- Bạn bè khen đẹp => Bạn bè hay khen để động viên.
+- Xưởng nói món này đang hot => Xưởng có lợi khi bạn đặt nhiều.
+T: Viết điểm khác biệt trong một câu và hỏi 10 khách cũ.
+C: Điểm khác nói trong một câu // Có số người tối thiểu // Biết bước nào không quay lại được
+
+# Chụp ảnh và mô tả lỗi của hàng giảm giá
+M: Bán hàng lỗi nhẹ mà khách vẫn hài lòng
+V: Shop chụp cận vết xước trên {san_pham}, đặt cạnh đồng xu cho thấy kích thước, ghi rõ giá giảm vì lý do đó.
+B: Chụp toàn cảnh và cận cảnh lỗi dưới ánh sáng thật. // Ghi lỗi có ảnh hưởng khi dùng không. // Ghi chính sách đổi trả riêng.
+P: Viết tin bán [TÊN MÓN] bị lỗi nhẹ. Lỗi: [TẢ VỊ TRÍ, KÍCH THƯỚC]. Ảnh hưởng khi dùng: [CÓ/KHÔNG, THẾ NÀO]. Giá thường [SỐ], giá bán [SỐ]. Đặt thông tin lỗi trong hai câu đầu, giọng thẳng thắn, không nói giảm. Kèm câu khách cần xác nhận trước khi mua và chính sách đổi trả: [GHI]. Nhắc tôi không bán nếu lỗi ảnh hưởng an toàn.
+H: Lỗi nên ghi ở đâu?
++ Ngay đầu tin, kèm ảnh cận => Khách thấy trước khi quyết định.
+- Cuối tin, chữ nhỏ => Khách sẽ cho rằng bạn giấu.
+- Chỉ nói khi khách hỏi => Người không hỏi sẽ thất vọng.
+T: Viết một tin bán hàng lỗi hoặc hàng trưng bày, nhờ người khác tả lại lỗi sau khi đọc.
+C: Lỗi nằm trong hai câu đầu // Có ảnh cận kèm vật so kích thước // Không bán lỗi mất an toàn
+
+# Ghi nhật ký sản phẩm để học từ mỗi lần nhập
+M: Lưu lý do và kết quả để lần sau chọn hàng tốt hơn
+V: Nhật ký ghi “nhập {san_pham} vì khách hỏi nhiều, đoán bán 20, thực bán 34”. Lần sau shop tin hơn vào số câu hỏi.
+B: Trước khi nhập, ghi lý do và số dự đoán. // Sau 60 ngày, ghi số thật. // Tìm kiểu đoán nào hay sai.
+P: Phân tích nhật ký nhập hàng: [MÓN, LÝ DO NHẬP, DỰ ĐOÁN, THỰC BÁN, LÃI, BÀI HỌC]. Tìm: lý do nhập nào thường dẫn tới kết quả tốt, tôi hay đoán cao hay thấp, món nào sai nhiều nhất và có thể vì sao. Tách nhận định đủ dữ liệu với phỏng đoán. Viết 3 quy tắc nhập hàng cho lần tới, mỗi quy tắc một câu.
+H: Vì sao phải ghi dự đoán trước khi nhập?
++ Sau này trí nhớ sẽ sửa lại theo kết quả => Ghi trước mới biết mình đoán đúng hay sai.
+- Để khoe khi đoán đúng => Mục đích là học.
+- Để nhà cung cấp xem => Nhật ký này dùng cho riêng bạn.
+T: Ghi lại ba lần nhập gần nhất và viết một quy tắc cho lần tới.
+C: Có dự đoán ghi trước // Có số thật sau 60 ngày // Có một quy tắc mới
+
+# Đóng gói an toàn mà không tốn quá tay
+M: Chọn cách gói vừa chống hỏng vừa giữ được lãi
+V: Shop thả thử gói {san_pham} từ ngang bàn ba lần. Loại hộp rẻ hơn vẫn đạt, chỉ cần thêm giấy chèn hai góc.
+B: Ghi các kiểu hỏng từng gặp khi giao. // Gói thử hai cách rồi tự thả từ ngang bàn. // Tính tiền và thời gian gói mỗi đơn.
+P: Giúp tôi so hai cách đóng gói {san_pham}. Cách 1: [VẬT LIỆU, GIÁ, PHÚT GÓI]. Cách 2: [VẬT LIỆU, GIÁ, PHÚT GÓI]. Hỏng hóc từng gặp: [GHI]. Lập bảng so sánh, đề xuất phép thử tại nhà và mức đạt. Viết hướng dẫn gói 5 bước cho người mới, kèm danh sách phải có trong hộp. Nhắc tôi xem quy định của đơn vị vận chuyển về hàng dễ vỡ, chất lỏng.
+H: Hộp đẹp hơn nhưng làm lãi mỗi đơn giảm mạnh. Nên chọn sao?
++ Giữ hộp đủ an toàn, thêm một chi tiết nhỏ rẻ tiền => Khách cần hàng nguyên vẹn trước tiên.
+- Chọn hộp đẹp bằng mọi giá => Lãi mỏng khiến shop khó bền.
+- Bỏ lớp chống sốc => Hàng hỏng còn tốn hơn.
+T: Gói thử hai cách, thả thử và chọn một cách kèm chi phí mỗi đơn.
+C: Đã thử va đập // Có chi phí và số phút gói // Người mới gói theo hướng dẫn được
+
+# Tổng kết: hồ sơ quyết định cho một sản phẩm mới
+M: Ghép giá vốn, giá bán, thử mẫu và nhu cầu thành một hồ sơ
+V: Hồ sơ của {san_pham} dài một trang và kết luận: nhập 30 món, xem lại sau 21 ngày, dừng nếu bán dưới 10.
+B: Gom điểm chấm, giá vốn, kết quả thử, phản hồi khách. // Viết lý do nên làm và không nên làm. // Đặt số lượng đầu tiên và ngưỡng dừng.
+P: Lập hồ sơ quyết định một trang cho sản phẩm mới: [TÊN]. Dữ liệu: giá vốn [SỐ], giá bán [SỐ], kết quả thử mẫu [GHI], khách quan tâm [SỐ], nhà cung cấp [GHI]. Trình bày: tóm tắt, bằng chứng ủng hộ, bằng chứng chống lại, điều chưa biết, số lượng nhập đầu, ngưỡng tăng, ngưỡng dừng, ngày xem lại. Không quyết định thay tôi, chỉ nêu câu hỏi quan trọng nhất còn lại.
+H: Phần “bằng chứng chống lại” để trống có ổn không?
++ Không, hãy tìm thêm ít nhất hai ý => Trống thường nghĩa là chưa tìm, không phải không có.
+- Ổn, vậy là món tốt => Món nào cũng có điểm yếu.
+- Xóa mục này cho gọn => Bạn mất phần giúp tránh sai lầm.
+T: Hoàn thành hồ sơ cho một món và ghi quyết định kèm ngày xem lại.
+C: Có bằng chứng hai chiều // Có ngưỡng dừng bằng số // Lần nhập đầu vừa sức

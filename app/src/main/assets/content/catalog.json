@@ -1,5 +1,5 @@
 {
- "contentVersion": 1,
+ "contentVersion": 2,
  "totalLessons": 400,
  "totalPrompts": 2000,
  "courses": [
@@ -117,7 +117,8 @@
    "title": "Hỏi lại khi AI trả lời chưa đúng ý",
    "minutes": 10,
    "free": false,
-   "version": 1
+   "version": 1,
+   "sha256": "e6e068c44d19f2e5e5378ffdd48771efe299e948ed8c870472aea222363e2328"
   },
   {
    "id": "nm07",
@@ -126,7 +127,8 @@
    "title": "Nhận ra khi AI bịa thông tin",
    "minutes": 10,
    "free": false,
-   "version": 1
+   "version": 1,
+   "sha256": "e0b3c5869f53ae27dfc8b0a772b3f09b25609fa4aa0333f8d7a311f490950d21"
   },
   {
    "id": "nm08",
@@ -135,7 +137,8 @@
    "title": "Chọn ChatGPT, Claude hay Gemini cho từng việc",
    "minutes": 10,
    "free": false,
-   "version": 1
+   "version": 1,
+   "sha256": "475675d101be2c0185e19900c67b9ed563fda20ea11c30cc980b4ff3b38649e2"
   },
   {
    "id": "nm09",
@@ -144,7 +147,8 @@
    "title": "Đưa bảng giá và mô tả hàng cho AI đọc",
    "minutes": 10,
    "free": false,
-   "version": 1
+   "version": 1,
+   "sha256": "2d06ef1a531ac836c4537dc0cef47bcec3a085114536889fdb672231cd41e1a0"
   },
   {
    "id": "nm10",
@@ -153,7 +157,8 @@
    "title": "Những thông tin khách hàng không nên dán vào AI",
    "minutes": 10,
    "free": false,
-   "version": 1
+   "version": 1,
+   "sha256": "df800a12143aaecbdc33484ea18d0402185f3107b660902273eaec83cace8226"
   },
   {
    "id": "nm11",
@@ -162,7 +167,8 @@
    "title": "Lưu thông tin shop để khỏi nhập lại mỗi lần",
    "minutes": 10,
    "free": false,
-   "version": 1
+   "version": 1,
+   "sha256": "e6b90870cb448e67c1dbdf5e1bf129aeca6a74ed9793b457444ba84bac5183e6"
   },
   {
    "id": "nm12",
@@ -171,7 +177,8 @@
    "title": "Nhờ AI tóm tắt cuộc trò chuyện dài với khách",
    "minutes": 10,
    "free": false,
-   "version": 1
+   "version": 1,
+   "sha256": "be990c129b536573fa6028a8b4904649a5e1ca5a16d9c1b650638d9537972132"
   },
   {
    "id": "nm13",
@@ -180,7 +187,8 @@
    "title": "Đọc ảnh chụp hóa đơn và phiếu nhập hàng",
    "minutes": 10,
    "free": false,
-   "version": 1
+   "version": 1,
+   "sha256": "46206c8badf594967bcba20d2ef01ddecc231c778f9ac017042c549758fd3350"
   },
   {
    "id": "nm14",
@@ -189,7 +197,8 @@
    "title": "Viết lại một nội dung theo ba giọng khác nhau",
    "minutes": 10,
    "free": false,
-   "version": 1
+   "version": 1,
+   "sha256": "6b22371075b7db3a557575f4ba41bc76de032ed8492d5214ea5f516639491f0d"
   },
   {
    "id": "nm15",
@@ -198,7 +207,8 @@
    "title": "Dịch mô tả hàng nhập sang tiếng Việt tự nhiên",
    "minutes": 10,
    "free": false,
-   "version": 1
+   "version": 1,
+   "sha256": "69cb4a56983ec4ecbd9774fea2b997d38b140470255154d86d462470a7d036cd"
   },
   {
    "id": "nm16",
@@ -207,7 +217,8 @@
    "title": "Dùng giọng nói để ra việc cho AI",
    "minutes": 10,
    "free": false,
-   "version": 1
+   "version": 1,
+   "sha256": "0d35dafc3d63044fa0397e9b639d3045a29a1f72f3befd6575842dcb4cdcc222"
   },
   {
    "id": "nm17",
@@ -216,7 +227,8 @@
    "title": "Biến ý tưởng lộn xộn thành danh sách việc",
    "minutes": 10,
    "free": false,
-   "version": 1
+   "version": 1,
+   "sha256": "230e54f5c645add2f7a5d3a9307e7ea7f87a75df22597686dfc1ccadab86f886"
   },
   {
    "id": "nm18",
@@ -225,7 +237,8 @@
    "title": "Dùng gói miễn phí sao cho đủ",
    "minutes": 10,
    "free": false,
-   "version": 1
+   "version": 1,
+   "sha256": "508492d471194328f6a6bb570a07f606d1123f6d25f0c37d088c5e8fbc241a2c"
   },
   {
    "id": "nm19",
@@ -234,7 +247,8 @@
    "title": "Kiểm tra bản quyền ảnh và chữ trước khi đăng",
    "minutes": 10,
    "free": false,
-   "version": 1
+   "version": 1,
+   "sha256": "bfd3d51aee39f75cbec7da37aa2191521b6f03614da00a2b7c8c46e154c05de8"
   },
   {
    "id": "nm20",
@@ -243,7 +257,8 @@
    "title": "Tổng kết: bộ công cụ AI riêng cho shop của bạn",
    "minutes": 10,
    "free": false,
-   "version": 1
+   "version": 1,
+   "sha256": "449abb5c51cd29bf60d80f63ecb0e6ca050c071e70ebd2ab85d433f50faadd12"
   }
  ]
 }

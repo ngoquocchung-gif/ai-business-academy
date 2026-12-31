@@ -1,0 +1,74 @@
+{
+ "id": "nm16",
+ "version": 1,
+ "courseId": "nhap_mon",
+ "order": 16,
+ "title": "Dùng giọng nói để ra việc cho AI",
+ "goal": "Nói yêu cầu lúc rảnh tay rồi biến thành việc rõ ràng",
+ "outcome": "Ra một việc bằng giọng nói trong một phút",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Dùng giọng nói để ra việc cho AI",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Đang đóng hàng, người bán nói một phút về {san_pham}. AI sắp lại thành ý chính và một bài nháp, dù lúc nói rất lộn xộn."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Nói yêu cầu lúc rảnh tay rồi biến thành việc rõ ràng",
+   "bullets": [
+    "Nói theo thứ tự: tôi cần gì, cho ai, gồm những ý nào.",
+    "Đọc lại tên riêng, giá và số lượng vì dễ nghe nhầm.",
+    "Bảo AI nhắc lại yêu cầu trước khi làm."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tôi vừa đọc yêu cầu bằng giọng nói nên có thể lộn xộn hoặc sai chữ: [DÁN HOẶC ĐỌC NỘI DUNG]\nBước 1: viết lại yêu cầu thành: mục tiêu, người nhận, ý bắt buộc, độ dài. Bước 2: liệt kê từ nghi nghe nhầm, nhất là giá, tên và số. Bước 3: đợi tôi trả lời “đúng” rồi mới viết. Bỏ các từ đệm và phần tôi tự sửa lại giữa chừng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Đọc giá bằng giọng nói xong, việc quan trọng nhất là gì?",
+   "options": [
+    {
+     "text": "Nói to hơn ở lần sau",
+     "ok": false,
+     "why": "Có ích nhưng không sửa được số vừa ghi sai."
+    },
+    {
+     "text": "Cho AI viết luôn để tiết kiệm thời gian",
+     "ok": false,
+     "why": "Lỗi giá sẽ đi thẳng vào bài đăng."
+    },
+    {
+     "text": "Nhìn lại con số AI ghi được",
+     "ok": true,
+     "why": "Số rất dễ bị nghe nhầm và sai giá là sai lớn."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Ra một việc bằng giọng nói trong một phút. Ghi lại những chỗ nghe nhầm và cách nói rõ hơn lần sau.",
+   "saveTitle": "Dùng giọng nói để ra việc cho AI"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Giá và tên đã đối chiếu",
+    "AI nhắc lại đúng yêu cầu",
+    "Kết quả dùng được sau tối đa một lần sửa"
+   ]
+  }
+ ]
+}

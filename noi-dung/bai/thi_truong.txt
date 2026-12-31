@@ -1,0 +1,299 @@
+# Vẽ chân dung khách từ tin nhắn có sẵn
+M: Dùng lời khách từng nhắn để biết ai đang mua và vì sao
+V: Đọc 30 tin hỏi {san_pham}, shop thấy nhiều người cùng lo “{lo_ngai}”. Đó là điều bài đăng chưa từng nhắc tới.
+B: Lấy 30 tin gần nhất, che tên và số điện thoại. // Nhờ AI nhóm theo lý do mua và điều lo. // Đếm số tin ở mỗi nhóm, đọc lại câu gốc.
+P: Phân tích các tin nhắn đã che danh tính về {san_pham}: [DÁN TIN NHẮN]. Nhóm theo: lý do tìm mua, điều lo, câu hỏi trước khi mua. Mỗi nhóm ghi số tin và hai câu trích nguyên văn. Mô tả nhóm khách đông nhất trong 80 chữ. Nêu rõ mẫu này nhỏ nên chưa nói lên điều gì.
+H: 30 tin nhắn cho bạn biết chắc điều gì?
++ Những người đã nhắn hay hỏi gì => Họ là người đã quan tâm, chưa đại diện cho cả thị trường.
+- Toàn bộ thị trường muốn gì => Người không nhắn tin nằm ngoài mẫu này.
+- Tháng sau bán được bao nhiêu => Tin nhắn không dự báo doanh số.
+T: Phân tích 30 tin nhắn và viết một câu tả nhóm khách đông nhất.
+C: Mỗi nhóm có số lượng // Có câu trích nguyên văn // Tên và số điện thoại đã che
+
+# Soạn câu hỏi phỏng vấn khách trong 10 phút
+M: Hỏi khách về việc họ đã làm, không hỏi họ có thích không
+V: Thay vì “chị có thích {san_pham} không”, shop hỏi “lần gần nhất chị mua món này là khi nào, chị phân vân điều gì”.
+B: Viết điều bạn cần quyết định sau cuộc nói chuyện. // Soạn 6 câu hỏi về lần mua gần nhất. // Hỏi 5 khách, ghi nguyên lời họ.
+P: Soạn kịch bản phỏng vấn 10 phút với {khach} để tôi quyết định: [ĐIỀU CẦN QUYẾT ĐỊNH]. Gồm lời mở đầu xin phép, 6 câu hỏi mở về việc đã xảy ra, câu đào sâu cho mỗi câu, lời cảm ơn. Không hỏi dẫn dắt, không hỏi “anh chị có mua không”. Chỉ ra câu nào nên bỏ nếu chỉ còn 5 phút.
+H: Câu hỏi nào cho thông tin đáng tin nhất?
++ “Lần trước mua, điều gì làm anh chị suýt đổi ý?” => Hỏi chuyện đã xảy ra nên câu trả lời có thật.
+- “Shop em bán món này anh chị mua không?” => Người ta hay gật cho vui lòng bạn.
+- “Món này tốt đúng không ạ?” => Câu hỏi đã gài sẵn câu trả lời.
+T: Phỏng vấn ít nhất ba khách, ghi nguyên văn một câu làm bạn bất ngờ.
+C: Câu hỏi về chuyện đã xảy ra // Đã xin phép khách // Có ghi nguyên lời
+
+# Lập bảng so sánh ba đối thủ gần nhất
+M: Biết khách đang so bạn với ai và so ở điểm nào
+V: Shop so {tieu_chi_so} của ba nơi bán. Họ phát hiện không ai ghi rõ thông tin này, thế là có góc nội dung riêng.
+B: Hỏi khách từng cân nhắc nơi nào. // Mở trang công khai, tự ghi giá và chính sách kèm ngày. // Đưa số liệu cho AI xếp bảng, không để AI tự tìm hộ.
+P: Lập bảng so sánh từ dữ liệu tôi tự ghi ngày [NGÀY]: [DÁN DỮ LIỆU 3 NƠI BÁN VÀ SHOP TÔI]. Cột so sánh gồm giá, {tieu_chi_so}, cách tư vấn. Ô không có dữ liệu ghi “chưa biết”. Chỉ ra 2 điểm shop tôi hơn, 2 điểm thua, 2 điểm chưa ai nói rõ. Không chê bai nơi khác.
+H: Vì sao phải ghi ngày cạnh giá đối thủ?
++ Giá thay đổi, số cũ dẫn tới quyết định sai => Có ngày thì biết lúc nào cần xem lại.
+- Để gửi cho khách xem => Bảng này dùng nội bộ.
+- Để bảng đẹp hơn => Mục đích là độ chính xác.
+T: Hoàn thành bảng ba đối thủ và chọn một điểm chưa ai nói rõ để làm nội dung.
+C: Dữ liệu do bạn tự xem // Có ngày ghi // Ô trống ghi “chưa biết”
+
+# Đọc đánh giá công khai để tìm điều khách bực
+M: Tìm nhu cầu chưa được đáp ứng từ đánh giá thấp
+V: Nhiều đánh giá 2 sao về món tương tự {san_pham} phàn nàn hàng khác ảnh. Shop quay video mở hàng thật để trả lời đúng nỗi bực này.
+B: Đọc đánh giá 2 và 3 sao, vì thường nêu lý do cụ thể. // Ghi ý chính, không chép tên người viết. // Nhóm theo nguyên nhân: hàng, giao, tư vấn, kỳ vọng.
+P: Từ các ý tôi ghi lại khi đọc đánh giá công khai về nhóm hàng giống {san_pham}: [DÁN Ý ĐÃ TÓM TẮT], hãy nhóm theo nguyên nhân: chất lượng, sai mô tả, giao hàng, tư vấn, kỳ vọng quá cao. Mỗi nhóm nêu số lần, việc shop tôi làm được trong tuần này, việc cần tiền hoặc thời gian. Đánh dấu nhóm shop tôi cũng có thể mắc.
+H: Vì sao nên đọc đánh giá 2 đến 3 sao?
++ Thường kể rõ điều được và chưa được => Đánh giá 1 sao hay chỉ có cảm xúc.
+- Vì chúng ngắn => Độ dài không phải lý do.
+- Để đem đi chê đối thủ => Mục đích là cải thiện shop của bạn.
+T: Tóm tắt 20 đánh giá, chọn một nỗi bực và làm một thay đổi trong tuần.
+C: Không chép tên người đánh giá // Có số lần cho mỗi nhóm // Có một thay đổi cụ thể ở shop
+
+# Tìm mùa và dịp bán của ngành mình
+M: Lập lịch các dịp khách có lý do mua trong năm
+V: Shop {san_pham} ghi 8 dịp trong năm và mốc chuẩn bị trước 3 tuần, nên không còn cuống khi tới dịp.
+B: Liệt kê dịp theo lịch và dịp riêng của khách. // Đối chiếu với đơn hàng cũ của bạn. // Đặt mốc nhập hàng, làm ảnh, đăng bài.
+P: Gợi ý lịch 12 tháng các dịp có thể liên quan tới {san_pham} cho {khach} ở Việt Nam. Gồm dịp lễ, thời tiết, kỳ học, kỳ lương, dịp cá nhân. Mỗi dịp ghi: lý do khách mua, độ chắc chắn (cao, vừa, đoán), mốc chuẩn bị. Đây là đơn hàng các tháng của tôi: [DÁN NẾU CÓ], hãy chỉ ra dịp nào khớp với số liệu.
+H: AI nói tháng 8 bán chạy nhưng sổ của bạn không thấy vậy. Tin bên nào?
++ Tin sổ của mình, rồi tìm lý do khác biệt => Dữ liệu của shop sát với khách của shop hơn.
+- Tin AI vì biết nhiều hơn => AI đang đoán theo thói quen chung.
+- Bỏ cả hai => Bạn mất cả dữ liệu thật.
+T: Lập lịch dịp bán cho 3 tháng tới, có mốc chuẩn bị cho từng dịp.
+C: Có dịp riêng của khách // Đã so với số liệu cũ // Mỗi dịp có mốc chuẩn bị
+
+# Đặt giá thử và đọc phản ứng của khách
+M: Kiểm tra mức giá bằng phép thử nhỏ
+V: Shop giữ giá {gia} cho {san_pham}, thử thêm một gói kèm dịch vụ. Họ nhìn số người chọn, không đoán.
+B: Tính giá thấp nhất vẫn còn lãi. // Thử hai cách trình bày trong hai tuần. // Ghi số người hỏi, số người mua, lãi mỗi đơn.
+P: Giúp tôi thiết kế phép thử giá cho {san_pham}. Giá hiện tại {gia}, giá vốn và chi phí mỗi đơn: [SỐ]. Đề xuất 3 phép thử hợp pháp và minh bạch: gói kèm, mua hai món, phiên bản khác. Mỗi phép thử ghi: điều muốn biết, số liệu cần theo dõi, thời gian, khi nào dừng. Không gợi ý nâng giá rồi giảm giả.
+H: Bán nhiều hơn ở giá thấp nhưng lãi giảm. Nên xem số nào?
++ Tổng lãi sau mọi chi phí => Đơn nhiều mà lãi ít có thể khiến bạn mệt hơn.
+- Số đơn => Số đơn không cho biết còn lại bao nhiêu tiền.
+- Số lượt thích bài đăng => Lượt thích không trả tiền hàng.
+T: Thiết kế một phép thử giá và ghi mức giá thấp nhất vẫn có lãi.
+C: Có giá sàn // Chỉ thử một thay đổi // Theo dõi tổng lãi
+
+# Phân nhóm khách theo lý do mua
+M: Chia khách theo việc họ cần làm, không chia theo tuổi
+V: Khách của {san_pham} chia ba nhóm: mua dùng ngay, mua tặng, mua thử. Mỗi nhóm cần một lời khuyên khác nhau.
+B: Xem 20 đơn gần nhất, ghi lý do mua nếu biết. // Đặt tên nhóm theo việc khách cần làm. // Viết một câu mở đầu riêng cho mỗi nhóm.
+P: Từ lý do mua của các đơn gần đây: [DÁN DANH SÁCH], chia khách của {san_pham} thành tối đa 4 nhóm theo việc họ cần hoàn thành. Mỗi nhóm có: tên dễ nhớ, tình huống, tiêu chí chọn, điều sẽ làm họ bỏ đi, câu mở đầu dưới 14 chữ. Chỉ ra nhóm nào có ít dữ liệu nhất.
+H: Tên nhóm nào giúp bạn làm nội dung tốt hơn?
++ “Mua tặng mà sợ chọn sai” => Tên nói luôn tình huống và nỗi lo.
+- “Nữ, 25 đến 34” => Trong nhóm này có nhiều lý do mua khác nhau.
+- “Khách tiềm năng” => Ai cũng có thể nằm trong nhóm.
+T: Chia nhóm từ 20 đơn gần nhất và viết câu mở đầu cho hai nhóm lớn nhất.
+C: Tối đa bốn nhóm // Tên nhóm là tình huống // Có câu mở đầu riêng
+
+# Ước lượng quy mô thị trường quanh bạn
+M: Có một con số thô để biết kế hoạch lớn hay nhỏ quá
+V: Shop ước lượng số người phù hợp trong khu vực giao hàng của {san_pham}, ghi rõ từng giả định để sau này sửa lại.
+B: Chọn khu vực bạn thật sự phục vụ được. // Lấy số dân từ nguồn chính thức, tự kiểm tra. // Nhân lần lượt từng tỷ lệ và ghi giả định.
+P: Hướng dẫn tôi ước lượng số khách có thể mua {san_pham} trong khu vực [KHU VỰC]. Số liệu tôi đã tra: [SỐ VÀ NGUỒN]. Lập chuỗi phép tính, mỗi dòng gồm con số, nguồn hoặc nhãn “giả định”. Tính 3 trường hợp thấp, vừa, cao. Chỉ ra giả định ảnh hưởng nhiều nhất và cách kiểm tra bằng tiền ít.
+H: Con số ước lượng dùng để làm gì?
++ Loại bỏ kế hoạch quá xa thực tế => Chỉ cần đúng cỡ hàng trăm hay hàng nghìn.
+- Đưa vào quảng cáo như số thật => Đây là phép tính có giả định.
+- Quyết định chính xác số hàng nhập => Cần số liệu bán thật để quyết định.
+T: Ước lượng cho khu vực của bạn với ba trường hợp. Ghi giả định yếu nhất.
+C: Mỗi số có nguồn hoặc nhãn giả định // Có ba trường hợp // Biết giả định nào cần kiểm tra
+
+# Nghe khách tìm kiếm bằng từ nào
+M: Gom từ khách thật sự gõ thay cho từ trong nghề
+V: Người bán gọi tên theo mã hàng, còn khách gõ theo nhu cầu dùng. Shop đổi tiêu đề bài {san_pham} theo cách khách gõ.
+B: Gõ từ chính vào ô tìm kiếm của sàn và mạng xã hội, ghi các gợi ý hiện ra. // Thêm từ lấy từ tin nhắn khách. // Nhờ AI nhóm theo ý định tìm.
+P: Đây là các cụm từ tôi ghi từ ô gợi ý tìm kiếm và tin nhắn khách về {san_pham}: [DÁN]. Nhóm theo ý định: tìm hiểu, so sánh, sẵn sàng mua, sau khi mua. Mỗi nhóm đề xuất một loại nội dung phù hợp. Đánh dấu từ dễ gây hiểu nhầm về sản phẩm. Không đưa số lượt tìm vì bạn không có dữ liệu này.
+H: AI tự đưa “10.000 lượt tìm mỗi tháng”. Bạn xử lý sao?
++ Bỏ con số, tự xem công cụ có dữ liệu thật => AI không có số liệu tìm kiếm nếu bạn không cung cấp.
+- Dùng vì là số tròn => Số tròn càng đáng nghi.
+- Chia đôi cho an toàn => Nửa con số bịa vẫn là số bịa.
+T: Gom 20 cụm từ thật và đổi tiêu đề một bài theo cách khách nói.
+C: Từ lấy từ nơi khách gõ // Đã nhóm theo ý định // Tiêu đề mới dùng lời khách
+
+# Theo dõi đối thủ mà không sao chép
+M: Học cách khách phản ứng thay vì chép bài
+V: Shop thấy bài hỏi đáp của nơi khác có nhiều câu hỏi thật. Họ trả lời các câu hỏi ấy cho {san_pham} bằng trải nghiệm của mình.
+B: Chọn ba tài khoản cùng khách với bạn. // Mỗi tuần ghi loại nội dung khách hỏi nhiều. // Lấy câu hỏi của khách, không lấy chữ và ảnh.
+P: Tôi ghi lại hoạt động công khai của 3 nơi bán trong tuần: [LOẠI NỘI DUNG, CÂU KHÁCH HỎI NHIỀU]. Hãy tìm: câu hỏi chưa ai trả lời rõ, dạng nội dung khách phản hồi, chủ đề đã quá nhiều người làm. Đề xuất 4 ý riêng cho {san_pham} dựa trên {uu_diem}. Không phỏng lại câu chữ hay ý tưởng hình ảnh của họ.
+H: Đâu là cách học hợp lý?
++ Trả lời câu hỏi của khách bằng chuyện của mình => Bạn có nội dung mới và đáng tin.
+- Chép bài rồi đổi tên sản phẩm => Đây là sao chép và khách dễ nhận ra.
+- Tải ảnh về dùng tạm => Ảnh thuộc về người khác.
+T: Theo dõi ba tài khoản trong một tuần, viết một bài từ câu hỏi chưa ai trả lời rõ.
+C: Không có chữ hoặc ảnh lấy từ nơi khác // Có một câu hỏi thật // Bài dùng trải nghiệm của bạn
+
+# Khảo sát nhanh bằng năm câu hỏi
+M: Làm khảo sát ngắn mà vẫn ra quyết định được
+V: Trước khi thêm phiên bản mới của {san_pham}, shop hỏi năm câu cho khách cũ. Câu hỏi nào không làm thay đổi quyết định thì bỏ.
+B: Viết quyết định cần đưa ra. // Mỗi câu hỏi phải giúp quyết định đó. // Gửi cho người đã mua, nói rõ mất bao lâu.
+P: Soạn khảo sát 5 câu gửi khách từng mua {san_pham} để quyết định: [QUYẾT ĐỊNH]. Gồm 3 câu chọn, 1 câu xếp hạng, 1 câu mở. Với mỗi câu ghi: trả lời thế nào thì tôi sẽ làm gì. Viết lời mời dưới 35 chữ, nói rõ thời gian và tự nguyện. Bỏ câu hỏi về thông tin riêng không cần thiết.
+H: Câu nào nên bỏ khỏi khảo sát?
++ Câu mà trả lời sao bạn cũng làm y như cũ => Câu đó chỉ làm khách mất thời gian.
+- Câu mở duy nhất => Câu mở cho bạn lời thật của khách.
+- Câu về lý do mua => Câu này thường giúp quyết định.
+T: Gửi khảo sát cho ít nhất 10 khách cũ và ghi quyết định bạn rút ra.
+C: Mỗi câu gắn với một hành động // Làm xong dưới 2 phút // Không hỏi thông tin riêng thừa
+
+# Đọc báo cáo dài và lấy đúng phần cần dùng
+M: Tóm tắt tài liệu thị trường mà không hiểu sai
+V: Shop đọc một báo cáo ngành 40 trang, chỉ giữ ba ý liên quan {san_pham} kèm số trang để mở lại.
+B: Kiểm tra ai viết, năm nào, hỏi bao nhiêu người. // Yêu cầu AI trích kèm số trang. // Mở đúng trang để xem lại con số.
+P: Đọc tài liệu tôi đính kèm về [CHỦ ĐỀ]. Trước tiên cho biết: ai thực hiện, thời gian, cỡ mẫu, nơi khảo sát; mục nào không ghi thì nói rõ. Sau đó chọn tối đa 5 ý liên quan tới việc bán {san_pham} cho {khach}, mỗi ý kèm số trang và trích ngắn. Phân biệt số liệu với nhận định của tác giả.
+H: Báo cáo khảo sát ở thành phố lớn, bạn bán ở huyện. Dùng thế nào?
++ Xem như gợi ý rồi hỏi lại khách của mình => Hoàn cảnh khác nhau nên kết quả có thể khác.
+- Áp dụng y nguyên => Khách của bạn không nằm trong mẫu.
+- Bỏ hoàn toàn => Vẫn có thể có câu hỏi hay để kiểm tra.
+T: Lấy ba ý từ một báo cáo, ghi số trang và một câu hỏi để kiểm tra với khách.
+C: Biết cỡ mẫu và thời gian // Mỗi ý có số trang // Đã mở lại trang gốc
+
+# Tìm ngách nhỏ bạn phục vụ tốt nhất
+M: Chọn một nhóm khách hẹp để dễ được nhớ
+V: Thay vì bán {san_pham} cho mọi người, shop nói riêng với {khach}. Bài đăng ít người xem hơn nhưng nhiều tin nhắn đúng nhu cầu hơn.
+B: Liệt kê nhóm khách đã mua và quay lại. // Chấm theo: hiểu rõ, tới được, còn lãi. // Thử nói riêng với một nhóm trong 14 ngày.
+P: Giúp tôi so 4 ngách khách cho {san_pham}: [LIỆT KÊ HOẶC ĐỂ TRỐNG ĐỂ ĐƯỢC HỎI]. Chấm mỗi ngách từ 1 đến 5 theo: tôi hiểu họ, dễ tiếp cận, sẵn sàng trả {gia}, phù hợp với {uu_diem}. Mỗi điểm ghi căn cứ hoặc “chưa có dữ liệu”. Đề xuất phép thử 14 ngày cho ngách cao điểm nhất.
+H: Chọn ngách hẹp có làm mất khách khác không?
++ Bạn vẫn bán cho người khác, chỉ nói chuyện rõ với một nhóm => Thông điệp hẹp giúp người đúng nhận ra mình.
+- Có, vì phải từ chối người khác => Không ai bắt bạn từ chối đơn.
+- Không ảnh hưởng gì nên khỏi chọn => Nói với mọi người thường không ai thấy mình.
+T: Chọn một ngách, viết ba bài nói riêng với nhóm đó và so số tin nhắn.
+C: Có căn cứ cho điểm chấm // Có thời hạn thử // So bằng tin nhắn đúng nhu cầu
+
+# Kiểm tra ý tưởng bằng bài đăng thử
+M: Đo quan tâm trước khi nhập hàng
+V: Shop đăng ảnh phác thảo phiên bản mới của {san_pham}, nói rõ đang thăm dò. Ai muốn được báo thì nhắn một từ.
+B: Nói thật đây là ý tưởng, chưa có hàng. // Đặt một hành động đo được. // Định trước con số đủ để đi tiếp.
+P: Viết bài thăm dò cho ý tưởng: [TẢ Ý TƯỞNG] liên quan {san_pham}. Bài phải nói rõ hàng chưa có, chưa nhận tiền, đang hỏi ý kiến. Mời khách nhắn “[TỪ KHÓA]” nếu muốn được báo. Viết 2 phiên bản khác lợi ích chính. Gợi ý cách đếm và bảng ghi kết quả trong 7 ngày.
+H: Nhiều lượt thích nhưng không ai nhắn từ khóa. Hiểu thế nào?
++ Quan tâm chưa đủ mạnh, cần sửa ý tưởng hoặc hỏi thêm => Nhắn tin tốn công hơn nên đáng tin hơn.
+- Ý tưởng thành công => Lượt thích dễ cho mà không tốn gì.
+- Khách không biết nhắn tin => Họ vẫn nhắn khi thật sự cần.
+T: Đăng một bài thăm dò, đếm sau 7 ngày rồi ghi quyết định.
+C: Nói rõ chưa có hàng // Có con số đặt trước // Có quyết định sau 7 ngày
+
+# Hiểu hành trình từ lúc thấy tới lúc mua
+M: Tìm chỗ khách rơi rụng nhiều nhất
+V: Khách thấy bài {san_pham}, nhắn hỏi, rồi im ở bước chọn. Shop thêm bảng hướng dẫn chọn ngay trong tin trả lời đầu tiên.
+B: Vẽ các bước khách đi qua. // Ghi số người ở mỗi bước trong 30 ngày. // Sửa bước rơi nhiều nhất trước.
+P: Dựa trên số liệu 30 ngày: xem [SỐ], nhắn tin [SỐ], được tư vấn [SỐ], chốt [SỐ], mua lại [SỐ] của {san_pham}, hãy tính tỷ lệ qua từng bước, chỉ ra bước rơi nhiều nhất. Với bước đó, nêu 5 nguyên nhân có thể và cách kiểm tra từng nguyên nhân trong một tuần. Không kết luận nguyên nhân khi chưa kiểm tra.
+H: Ít người nhắn tin nhưng ai nhắn cũng mua. Sửa ở đâu?
++ Bài đăng và lời mời nhắn tin => Khâu tư vấn đang tốt, chỗ hẹp nằm phía trước.
+- Kịch bản chốt đơn => Khâu này đã làm tốt.
+- Giảm giá => Người nhắn vẫn mua ở giá hiện tại.
+T: Tính tỷ lệ từng bước của shop và chọn một bước để sửa trong tuần.
+C: Có số ở mỗi bước // Chỉ chọn một chỗ sửa // Có cách kiểm tra nguyên nhân
+
+# Theo dõi xu hướng mà không chạy theo mọi thứ
+M: Lọc xu hướng nào hợp với hàng và khách của bạn
+V: Một trào lưu đang nổi, shop hỏi ba câu trước khi làm: khách mình có quan tâm, hợp {san_pham}, còn kịp không. Hai câu “không” thì bỏ.
+B: Ghi xu hướng kèm ngày bạn thấy. // Chấm bằng ba câu hỏi cố định. // Chỉ làm thử một nội dung nhỏ.
+P: Đánh giá xu hướng sau cho shop bán {san_pham}: [TẢ XU HƯỚNG, NƠI VÀ NGÀY THẤY]. Trả lời: {khach} có lý do quan tâm không, gắn với sản phẩm có gượng không, còn dùng được bao lâu (ghi rõ là phỏng đoán), rủi ro về bản quyền hoặc phản cảm. Kết luận: làm, chờ hay bỏ, kèm một ý thử tốn dưới 1 giờ.
+H: Xu hướng rất nổi nhưng chẳng liên quan hàng của bạn. Làm gì?
++ Bỏ qua, để dành công cho nội dung phù hợp => Lượt xem không đúng khách không giúp bán hàng.
+- Làm vì đang nổi => Bạn tốn công kéo về người không mua.
+- Đổi sang bán món khác => Một trào lưu chưa đủ lý do đổi hàng.
+T: Chấm ba xu hướng bạn thấy tuần này và làm thử tối đa một cái.
+C: Có ngày ghi nhận // Trả lời đủ ba câu // Có thể nói “bỏ” ít nhất một lần
+
+# Tìm lý do khách không mua
+M: Hỏi người đã từ chối một cách lịch sự
+V: Shop nhắn khách từng hỏi {san_pham}: “Em xin một góp ý để làm tốt hơn, không mời mua lại”. Vài người trả lời thật.
+B: Chọn khách đã hỏi nhưng không mua trong 30 ngày. // Hỏi một câu, cho sẵn vài lựa chọn. // Cảm ơn rồi dừng, không chào bán lại.
+P: Viết 3 cách hỏi khách đã quan tâm {san_pham} mà chưa mua, dưới 40 chữ mỗi cách. Nói rõ mục đích là góp ý, không mời mua. Đưa 5 lựa chọn: giá, chưa hợp nhu cầu, thiếu thông tin, đã mua nơi khác, chưa cần. Soạn lời cảm ơn cho từng câu trả lời, không tranh luận và không chào bán.
+H: Khách trả lời “giá cao”. Bạn đáp lại thế nào?
++ Cảm ơn và ghi nhận => Bạn đã hứa chỉ xin góp ý.
+- Giảm giá ngay để chốt => Khách sẽ thấy lời xin góp ý là cái cớ.
+- Giải thích vì sao giá đúng => Tranh luận làm người sau ngại góp ý.
+T: Hỏi 10 khách chưa mua, nhóm câu trả lời và chọn một điều để sửa.
+C: Không chào bán lại // Có nhóm lý do // Có một việc sẽ sửa
+
+# So sánh kênh bán trước khi mở thêm
+M: Chọn kênh theo khách và sức làm, không theo phong trào
+V: Shop đang bán qua {kenh}. Trước khi mở thêm, họ tính số giờ mỗi tuần và phí mỗi đơn {san_pham} ở kênh mới.
+B: Ghi khách hiện tới từ đâu. // Tra phí trên trang chính thức của từng kênh. // Tính giờ làm và lãi mỗi đơn.
+P: So sánh việc mở thêm kênh [TÊN KÊNH] cho {san_pham}. Dữ liệu: kênh hiện có {kenh}, giờ rảnh mỗi tuần [SỐ], phí tôi tra được ngày [NGÀY]: [SỐ], lãi hiện tại mỗi đơn [SỐ]. Lập bảng: khách có ở đó không, loại nội dung cần làm, giờ mỗi tuần, phí, rủi ro. Kết thúc bằng phép thử 30 ngày và điều kiện dừng.
+H: Đang trả lời tin nhắn không kịp, có nên mở thêm kênh?
++ Chưa, hãy xử lý kịp kênh hiện tại trước => Thêm kênh sẽ thêm khách bị bỏ quên.
+- Có, càng nhiều càng tốt => Phục vụ kém ở nhiều nơi thì hại hơn.
+- Có, rồi thuê người sau => Chi phí tăng khi chưa biết kênh có hiệu quả.
+T: Lập bảng so sánh một kênh mới và viết điều kiện để bắt đầu.
+C: Phí lấy từ trang chính thức // Có số giờ mỗi tuần // Có điều kiện dừng
+
+# Đo thương hiệu bằng lời khách nhắc tới bạn
+M: Biết khách nhớ shop vì điều gì
+V: Khách cũ giới thiệu shop bằng câu “chỗ đó tư vấn kỹ”. Shop dùng chính ý này để giới thiệu {san_pham}.
+B: Hỏi khách quay lại: anh chị kể về shop thế nào? // Gom từ lặp lại. // So với điều bạn đang nói về mình.
+P: Đây là lời khách nói về shop khi giới thiệu hoặc phản hồi, đã xin phép và che tên: [DÁN]. Tìm 3 điều được nhắc nhiều nhất kèm số lần. So với câu shop tự giới thiệu: [CÂU CỦA SHOP]. Chỉ ra điểm lệch. Viết 3 câu giới thiệu mới dùng cách nói của khách, không trích thành lời đánh giá.
+H: Bạn tự nhận “rẻ nhất”, khách lại nhớ “tư vấn kỹ”. Nên nói gì?
++ Nói điều khách thật sự nhớ => Lời khách đã trải nghiệm thì đáng tin hơn.
+- Giữ “rẻ nhất” => Khó chứng minh và dễ bị so giá.
+- Nói cả mười điều => Nhiều quá thì không ai nhớ.
+T: Hỏi 5 khách quay lại và viết lại một câu giới thiệu shop.
+C: Dùng lời khách thật // Đã xin phép nếu trích dẫn // Câu giới thiệu chỉ có một ý
+
+# Phân tích điểm mạnh yếu dựa trên chứng cứ
+M: Làm bảng mạnh, yếu, cơ hội, rủi ro mà dùng được
+V: Điểm mạnh “{uu_diem}” chỉ được ghi khi shop có ảnh, giấy tờ hoặc khách xác nhận.
+B: Với mỗi ý, viết bằng chứng bên cạnh. // Bỏ ý không có bằng chứng. // Ghép một điểm mạnh với một cơ hội thành hành động.
+P: Lập bảng mạnh, yếu, cơ hội, rủi ro cho shop bán {san_pham}. Dữ kiện của tôi: [DÁN]. Mỗi ý phải kèm bằng chứng, ý nào thiếu thì ghi “cần kiểm tra”. Tối đa 3 ý mỗi ô. Sau đó ghép thành 3 hành động trong 30 ngày, mỗi hành động có người làm, hạn và số đo. Không viết ý chung như “cạnh tranh gay gắt”.
+H: Ý nào đủ cụ thể để dùng?
++ “60% tin nhắn hỏi cách chọn, chưa có bảng hướng dẫn” => Có số liệu và chỉ ra việc cần làm.
+- “Thị trường nhiều cạnh tranh” => Shop nào cũng viết được câu này.
+- “Shop có tâm” => Không kiểm tra được.
+T: Hoàn thành bảng với bằng chứng và bắt đầu một hành động trong tuần.
+C: Mỗi ý có bằng chứng // Tối đa ba ý mỗi ô // Có hành động kèm hạn
+
+# Quan sát khách ngoài đời để tìm ý
+M: Ghi điều khách làm thay vì điều họ nói
+V: Shop nhìn khách cầm {san_pham} lật mặt sau tìm thông tin trước. Ảnh thứ hai trong bài đăng vì vậy chụp mặt sau.
+B: Quan sát 5 người khi họ xem hoặc dùng món hàng, có xin phép nếu ghi hình. // Ghi hành động theo thứ tự. // Hỏi một câu sau khi họ làm xong.
+P: Từ ghi chép quan sát 5 người xem hoặc dùng {san_pham}: [DÁN GHI CHÉP HÀNH ĐỘNG], hãy tìm hành động lặp lại, chỗ khựng lại, việc họ làm khác dự kiến. Với mỗi điều, đề xuất thay đổi ở ảnh, mô tả hoặc cách trưng bày. Tách điều quan sát được với cách tôi hiểu nó.
+H: Ghi chép nào có ích nhất?
++ “Lật mặt sau, đọc 10 giây, đặt xuống” => Đây là hành động, người khác cũng thấy được.
+- “Khách có vẻ không thích” => Đó là cách hiểu của bạn.
+- “Khách đông” => Không cho biết họ gặp khó ở đâu.
+T: Quan sát 5 người, tìm một chỗ khựng lại và sửa ảnh hoặc mô tả.
+C: Ghi bằng động từ // Đã xin phép khi quay chụp // Có một thay đổi đã làm
+
+# Dự đoán nhu cầu bằng số liệu cũ
+M: Ước lượng lượng bán tháng tới mà không tự lừa mình
+V: Shop dùng số bán 6 tháng của {san_pham}, bỏ tháng có đơn sỉ bất thường. Con số dự đoán thấp hơn nhưng sát hơn.
+B: Lấy số bán theo tháng, đánh dấu tháng bất thường. // Tính trung bình và khoảng thấp đến cao. // Cuối tháng so lại với thực tế.
+P: Số bán {san_pham} theo tháng: [DÁN SỐ]. Sự kiện đặc biệt: [GHI]. Hãy tính trung bình có và không có tháng bất thường, đưa khoảng dự đoán thấp, vừa, cao cho tháng tới và giải thích phép tính. Nói rõ dữ liệu ít nên sai số lớn. Đề xuất mức nhập hàng cho từng trường hợp nếu hàng về mất [SỐ] ngày.
+H: Chỉ có hai tháng số liệu thì nên làm gì?
++ Dùng khoảng rộng và nhập ít trước => Ít dữ liệu thì không thể đoán chính xác.
+- Nhân đôi tháng trước => Chưa có căn cứ cho mức tăng đó.
+- Không cần ghi số nữa => Có ghi thì tháng sau mới đoán tốt hơn.
+T: Dự đoán tháng tới bằng ba mức và đặt lịch so lại cuối tháng.
+C: Tách tháng bất thường // Có khoảng thấp đến cao // Có lịch so với thực tế
+
+# Lập hồ sơ thị trường một trang
+M: Gom kết quả nghiên cứu thành một trang để cả shop dùng
+V: Một trang về {san_pham} gồm khách chính, ba nỗi lo, ba đối thủ, dịp bán, điều còn chưa biết. Người mới đọc 3 phút là nắm được.
+B: Lấy kết quả từ các bài trước. // Chỉ giữ ý dẫn tới quyết định. // Ghi ngày và người cập nhật.
+P: Tổng hợp ghi chú nghiên cứu sau thành hồ sơ một trang cho shop bán {san_pham}: [DÁN GHI CHÚ]. Mục gồm: khách chính, lý do mua, 3 nỗi lo, 3 nơi khách hay so sánh, dịp bán, quyết định rút ra, điều chưa biết. Mỗi ý ghi nguồn ngắn: tin nhắn, phỏng vấn, đơn hàng hoặc giả định. Tối đa 350 chữ.
+H: Mục “điều chưa biết” để làm gì?
++ Nhắc cả shop cần kiểm tra gì tiếp => Biết mình chưa biết gì giúp tránh quyết định vội.
+- Cho hồ sơ dài hơn => Trang này cần ngắn.
+- Để nhận lỗi => Đây là danh sách việc, không phải lỗi.
+T: Hoàn thành hồ sơ một trang và cho một người khác đọc rồi kể lại.
+C: Không quá một trang // Mỗi ý có nguồn // Có ngày cập nhật
+
+# Tìm nhà cung cấp và mối liên kết quanh khu vực
+M: Lập danh sách người có thể hợp tác vì cùng khách với bạn
+V: Shop bán {san_pham} nhờ tiệm gần đó đặt thẻ giới thiệu. Hai bên có cùng nhóm khách nhưng không bán cùng món.
+B: Nghĩ xem khách ghé đâu trước và sau khi mua hàng của bạn. // Lập danh sách 10 nơi trong bán kính bạn đi được. // Đề nghị một việc nhỏ, có lợi cho cả hai.
+P: Gợi ý các loại cửa hàng hoặc người làm nghề có cùng khách với shop bán {san_pham} cho {khach} nhưng không cạnh tranh. Mỗi loại ghi: vì sao cùng khách, họ được gì, việc hợp tác nhỏ thử trong 2 tuần, điều cần thống nhất trước. Soạn tin nhắn làm quen dưới 60 chữ, không hứa doanh số.
+H: Lời đề nghị nào dễ được nhận lời nhất?
++ Một việc nhỏ, có hạn và nói rõ lợi ích của họ => Dễ thử, dễ dừng nên người ta bớt ngại.
+- “Hợp tác lâu dài cùng phát triển” => Nghe hay nhưng không biết phải làm gì.
+- Nhờ họ quảng cáo giúp miễn phí => Họ không thấy mình được gì.
+T: Lập danh sách 10 nơi, nhắn 3 nơi và ghi phản hồi.
+C: Cùng khách nhưng không cạnh tranh // Lợi ích hai bên rõ // Việc thử có thời hạn
+
+# Tổng kết: ra một quyết định từ nghiên cứu
+M: Biến những gì đã tìm hiểu thành một quyết định và phép thử
+V: Từ hồ sơ của {san_pham}, shop quyết định tập trung vào nhóm khách lo “{lo_ngai}” trong 30 ngày tới.
+B: Viết ba lựa chọn khả thi. // So theo bằng chứng, chi phí, khả năng quay lại nếu sai. // Chọn một và ghi ngày xem lại.
+P: Giúp tôi ra quyết định từ hồ sơ thị trường: [DÁN HỒ SƠ]. Đề xuất 3 lựa chọn cho 30 ngày tới. So sánh theo: bằng chứng ủng hộ, bằng chứng chống lại, chi phí, quay lại dễ hay khó. Hỏi tôi một câu quan trọng nhất trước khi khuyên. Cuối cùng soạn phiếu quyết định gồm việc làm, số đo, ngày xem lại, để tôi tự chọn.
+H: Hai lựa chọn ngang nhau. Nên nghiêng về bên nào?
++ Bên dễ quay lại nếu sai => Bạn học được mà ít thiệt hại.
+- Bên nghe hoành tráng hơn => Cảm giác không phải bằng chứng.
+- Chờ nghiên cứu thêm mãi => Không thử thì không có dữ liệu mới.
+T: Viết phiếu quyết định 30 ngày và đặt lịch nhắc ngày xem lại.
+C: Có bằng chứng ngược chiều // Có số đo // Có ngày xem lại

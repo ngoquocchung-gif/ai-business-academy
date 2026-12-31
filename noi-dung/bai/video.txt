@@ -1,0 +1,489 @@
+# Lên ý tưởng video từ một câu hỏi của khách
+M: Bắt đầu video bằng điều khách đang muốn biết
+V: Khách hỏi “{hoi_tu_van}”. Shop quay 20 giây trả lời ngay bên cạnh {san_pham}.
+B: Chọn câu hỏi có thể trả lời bằng hình. // Viết câu trả lời trong một câu. // Nghĩ cảnh chứng minh câu trả lời.
+K: claude
+P: Câu khách hỏi: “{hoi_tu_van}”. Đề xuất 4 ý video dưới 25 giây về {san_pham}: trả lời trực tiếp, làm thử trước máy, so hai trường hợp, sửa hiểu lầm. Mỗi ý ghi cảnh mở đầu, cảnh chứng minh, câu kết. Chỉ dùng điện thoại và đồ có sẵn. Chọn ý dễ quay nhất và nói vì sao.
+H: Câu hỏi nào hợp làm video nhất?
++ Câu có thể chứng minh bằng hành động => Người xem thấy tận mắt.
+- “Shop mở cửa mấy giờ?” => Một dòng chữ là đủ.
+- “Shop thành lập khi nào?” => Ít ai cần xem video.
+T: Quay một video trả lời câu hỏi thật.
+C: Trả lời một câu hỏi // Có cảnh chứng minh // Dưới 25 giây
+
+# Viết ba giây đầu bằng hình trước chữ
+M: Cho người xem lý do dừng lại ngay khung đầu
+V: Khung đầu là cận cảnh {san_pham} đang được dùng, đi cùng câu “{cau_mo_dau}”.
+B: Chọn hành động đang diễn ra, bỏ phần chào. // Đưa vật chính vào giữa khung. // Tắt tiếng xem còn hiểu không.
+P: Viết 6 cách mở video 3 giây cho {san_pham}. Mỗi cách gồm hình ảnh cụ thể ở giây 0, hành động, câu nói dưới 10 chữ, chữ trên màn hình dưới 6 chữ. Không dùng “xin chào cả nhà”, không giật tít sai. Ghi rõ người xem sẽ hiểu gì nếu tắt tiếng.
+H: Vì sao nên bỏ lời chào?
++ Người xem lướt đi trước khi biết video nói gì => Vài giây đầu cần nêu lý do ở lại.
+- Vì chào là bất lịch sự => Bạn có thể chào sau.
+- Vì video quá dài => Vấn đề là thứ tự.
+T: Quay ba cách mở khác nhau cho cùng một video.
+C: Có hành động ngay khung đầu // Hiểu được khi tắt tiếng // Không sai nội dung
+
+# Dựng bảng cảnh quay cho người không chuyên
+M: Biết quay gì, bao lâu, đứng ở đâu trước khi bật máy
+V: Bảng 6 cảnh của {san_pham} giúp shop quay xong trong 15 phút thay vì cả buổi.
+B: Chia kịch bản thành cảnh dưới 6 giây. // Mỗi cảnh ghi góc máy và hành động. // Gom cảnh cùng chỗ để quay liền.
+P: Chuyển kịch bản sau thành bảng cảnh quay: [DÁN KỊCH BẢN]. Cột: số cảnh, giây, góc máy, hành động, lời, đồ cần có. Quay một mình bằng điện thoại, có hoặc không có giá đỡ: [GHI]. Sau đó sắp lại theo thứ tự quay nhanh nhất và ghi 2 cảnh dự phòng quay thêm để dễ dựng.
+H: Vì sao không quay theo thứ tự trong video?
++ Gom cảnh cùng vị trí đỡ phải dựng lại máy => Thứ tự được sắp lại khi dựng.
+- Để người xem bất ngờ => Người xem không biết thứ tự quay.
+- Vì điện thoại yêu cầu => Điện thoại quay thế nào cũng được.
+T: Lập bảng cảnh và quay một video, ghi tổng thời gian.
+C: Cảnh dưới 6 giây // Cảnh cùng chỗ quay liền // Có cảnh dự phòng
+
+# Quay tay không rung bằng điện thoại
+M: Có hình ổn định mà không cần thiết bị đắt
+V: Shop kê điện thoại lên hộp {san_pham}, tay chỉ di chuyển món hàng. Hình đứng yên và rõ.
+B: Dựa máy vào vật cứng hoặc khép khuỷu tay sát người. // Di chuyển vật thay vì di chuyển máy. // Quay mỗi cảnh dư hai giây đầu cuối.
+P: Cho tôi hướng dẫn quay 5 kiểu cảnh ổn định cho {san_pham} khi không có chân máy: đặt cố định, trượt ngang ngắn, từ trên xuống, tay cầm vật, đi chậm lại gần. Mỗi kiểu ghi: cách đặt máy bằng đồ trong nhà, cách di chuyển, lỗi hay gặp, dùng cho thông tin nào. Ưu tiên an toàn cho máy.
+H: Cách đơn giản nhất để hết rung?
++ Cố định máy, cho sản phẩm di chuyển => Máy đứng yên thì hình đứng yên.
+- Bật zoom xa => Zoom càng xa càng rung rõ.
+- Chạy theo sản phẩm => Hình sẽ giật.
+T: Quay năm kiểu cảnh và chọn ba kiểu bạn làm tốt nhất.
+C: Hình không rung // Có dư đầu cuối // Máy đặt chắc chắn
+
+# Thu tiếng rõ trong shop ồn
+M: Giúp người xem nghe được lời nói
+V: Shop thu lời giới thiệu {san_pham} trong góc có rèm, sau đó ghép vào cảnh quay.
+B: Tắt quạt, đóng cửa, đứng gần máy. // Thu thử 10 giây và nghe bằng tai nghe. // Luôn thêm phụ đề.
+P: Chỗ tôi quay có tiếng ồn: [QUẠT, XE, NGƯỜI NÓI…]. Tôi có [ĐIỆN THOẠI, TAI NGHE CÓ MIC…]. Đề xuất cách thu lời cho video {san_pham}: chọn chỗ, khoảng cách tới mic, thu riêng hay thu trực tiếp, cách kiểm tra. So sánh 2 phương án theo công sức. Kèm 5 điều cần nghe lại trước khi dựng.
+H: Tiếng ồn quá lớn, không tránh được. Cách ổn nhất?
++ Thu lời riêng ở nơi yên tĩnh rồi ghép => Hình và tiếng không nhất thiết thu cùng lúc.
+- Nói to hơn => Tiếng ồn vẫn còn.
+- Bật nhạc to che đi => Lời nói cũng bị che.
+T: Thu cùng một câu ở ba vị trí và chọn chỗ rõ nhất.
+C: Nghe rõ bằng loa điện thoại // Đã kiểm tra bằng tai nghe // Có phụ đề
+
+# Viết lời thoại vừa với số giây
+M: Ước lượng độ dài lời nói trước khi quay
+V: Lời giới thiệu {san_pham} dài 95 chữ đọc mất hơn 30 giây. Cắt còn 65 chữ thì vừa 22 giây.
+B: Tự đo tốc độ: đọc 100 chữ mất bao nhiêu giây. // Tính số chữ cho thời lượng cần. // Đọc to, bấm giờ, cắt câu dài.
+P: Tôi đọc 100 chữ hết [SỐ] giây. Viết lời thoại [SỐ] giây cho {san_pham} với ý chính: [GHI]. Trình bày phép tính số chữ tối đa, chừa 10% cho chỗ nghỉ. Mỗi câu dưới 12 chữ, mỗi câu một ý. Cuối cùng đếm số chữ từng câu và đánh dấu câu nên bỏ nếu còn dài.
+H: Lời dài hơn hình 8 giây. Nên cắt gì trước?
++ Câu lặp ý và câu dẫn => Người xem không mất thông tin.
+- Giá và lời mời => Đây là phần khách cần.
+- Tăng tốc giọng nói thật nhanh => Khó nghe.
+T: Đo tốc độ đọc của bạn và viết lời cho video 20 giây.
+C: Biết số chữ mình đọc mỗi giây // Vừa thời lượng // Mỗi câu một ý
+
+# Thêm phụ đề tiếng Việt đúng dấu
+M: Làm phụ đề dễ đọc và không sai nghĩa
+V: Phụ đề tự động viết sai giá {gia}. Shop soát lại số và tên trước khi xuất video.
+B: Tạo phụ đề bằng công cụ dựng. // Soát tên, giá, số đo, dấu. // Chia dòng theo cụm nghĩa.
+K: capcut
+P: Đây là phụ đề tự động của video {san_pham}: [DÁN]. Sửa lỗi chính tả và dấu, giữ nguyên lời nói. Đánh dấu mọi con số, tên riêng để tôi đối chiếu. Chia thành dòng tối đa 7 chữ, ngắt theo cụm nghĩa, không tách số khỏi đơn vị. Chỉ ra 5 từ khóa nên làm nổi.
+H: Ngắt dòng nào dễ đọc?
++ “Giá chỉ 289 nghìn / đã gồm phí gửi” => Mỗi dòng là một ý trọn.
+- “Giá chỉ 289 / nghìn đã gồm” => Số bị tách khỏi đơn vị.
+- “Giá / chỉ / 289” => Chữ nhấp nháy khó theo dõi.
+T: Thêm phụ đề cho một video và xem lại khi tắt tiếng.
+C: Giá và tên đúng // Ngắt theo cụm nghĩa // Đọc kịp khi tắt tiếng
+
+# Chọn nhạc nền được phép dùng
+M: Dùng nhạc hợp nội dung và không vướng bản quyền
+V: Video {san_pham} dùng nhạc từ thư viện dành cho tài khoản kinh doanh, âm lượng nhỏ hơn lời nói.
+B: Kiểm tra tài khoản bạn là cá nhân hay kinh doanh. // Chọn nhạc trong thư viện được phép dùng để bán hàng. // Lưu tên bài và nơi lấy.
+K: capcut
+P: Tôi cần nhạc cho video {san_pham} dài [SỐ] giây, cảm giác [VUI, NHẸ, GỌN]. Tả loại nhạc nên tìm bằng từ khóa: nhịp, nhạc cụ, năng lượng. Lập bảng kiểm tra quyền sử dụng: nguồn, có cho dùng thương mại không, nền tảng nào, có cần ghi tên không. Không khuyên dùng bài hát phổ biến nếu tôi chưa có quyền.
+H: Dùng 5 giây của bài đang nổi có an toàn không?
++ Không có mốc giây nào tự động được phép => Phải xem quyền sử dụng của bài đó.
+- An toàn vì ngắn => Đây là hiểu lầm phổ biến.
+- An toàn nếu ghi tên ca sĩ => Ghi tên không thay cho quyền dùng.
+T: Chọn ba bản nhạc được phép dùng và ghi nguồn.
+C: Có quyền dùng để bán hàng // Lời nói vẫn nghe rõ // Đã lưu nguồn
+
+# Dựng video ngắn gọn trong 20 phút
+M: Có thứ tự dựng để không sa đà vào hiệu ứng
+V: Shop dựng video {san_pham}: ghép cảnh, cắt thừa, thêm lời, phụ đề, rồi dừng.
+B: Ghép cảnh theo kịch bản trước. // Cắt khoảng lặng và cảnh lặp. // Thêm lời, phụ đề, nhạc theo thứ tự.
+K: capcut
+P: Lập quy trình dựng video [SỐ] giây cho {san_pham} trong 20 phút trên điện thoại, chia theo từng phút. Danh sách cảnh tôi có: [GHI]. Với mỗi bước ghi việc làm, dấu hiệu đã đủ tốt để chuyển bước. Nêu 5 thứ người mới hay mất thời gian mà ít có ích. Không hướng dẫn vị trí nút cụ thể vì ứng dụng hay thay đổi.
+H: Khi nào nên dùng hiệu ứng chuyển cảnh?
++ Khi giúp hiểu thời gian hoặc nơi chốn thay đổi => Hiệu ứng nên có nhiệm vụ.
+- Giữa mọi cảnh => Người xem bị rối.
+- Khi cảnh quay xấu => Hiệu ứng không sửa được cảnh.
+T: Dựng một video trong 20 phút có bấm giờ.
+C: Xong đúng thời gian // Không có khoảng lặng thừa // Tối đa hai hiệu ứng
+
+# Quay mở hộp cho khách thấy đúng thứ nhận được
+M: Cho khách thấy trọn trải nghiệm nhận hàng
+V: Video mở hộp {san_pham} quay liền một mạch, thấy cả lớp chống sốc và tờ hướng dẫn.
+B: Gói y như gói cho khách. // Quay từ trên xuống, không cắt lúc mở. // Đặt từng món ra bàn, nói tên.
+P: Viết kịch bản mở hộp 30 giây cho {san_pham}. Trong hộp có: [LIỆT KÊ]. Bảng gồm giây, hành động tay, góc máy, lời nói ngắn, chữ hiển thị. Quay một mạch ở đoạn mở hộp. Có một câu nói về cách kiểm hàng khi nhận. Không thêm món không có trong đơn bình thường.
+H: Hộp quay video có thêm quà, đơn thường không có. Vấn đề?
++ Khách tưởng ai cũng được tặng => Nội dung phải giống đơn thật.
+- Không sao, quà nhỏ => Khách vẫn sẽ hỏi.
+- Càng hấp dẫn => Nhưng gây thất vọng khi nhận.
+T: Quay mở hộp một đơn giống hệt đơn gửi khách.
+C: Giống đơn thật // Không cắt lúc mở // Có hướng dẫn kiểm hàng
+
+# Làm video hướng dẫn ba bước
+M: Dạy khách dùng sản phẩm trong dưới 40 giây
+V: {san_pham} được hướng dẫn qua ba bước, mỗi bước một góc cận và một lỗi hay gặp.
+B: Tự làm và đếm số bước thật. // Quay cận tay, từ phía người dùng. // Chiếu kết quả cuối lên đầu video.
+P: Viết video hướng dẫn 35 giây cách [VIỆC CẦN LÀM] với {san_pham}, theo hướng dẫn chính thức: [DÁN]. Mở bằng kết quả trong 3 giây, sau đó 3 bước, mỗi bước 8 giây, gồm hành động, góc quay, lời, lỗi hay gặp. Giữ đủ cảnh báo an toàn. Nếu cần hơn 3 bước, nói rõ và chia thành hai video.
+H: Quy trình thật có 7 bước. Nhét vào 3 bước được không?
++ Chia hai video hoặc làm dài hơn => Bỏ bước có thể khiến khách làm sai.
+- Bỏ 4 bước cho gọn => Khách sẽ làm hỏng.
+- Tua thật nhanh => Không ai theo kịp.
+T: Quay hướng dẫn và nhờ một người mới làm theo.
+C: Đủ bước cần thiết // Có cảnh báo // Người mới làm theo được
+
+# Kể chuyện một ngày ở shop
+M: Làm video hậu trường gần gũi mà vẫn liên quan sản phẩm
+V: Từ lúc mở cửa, kiểm {san_pham}, gói đơn đầu tiên, tới lúc giao. Mỗi cảnh chỉ 3 giây.
+B: Quay 10 cảnh 5 giây trong ngày. // Chọn 6 cảnh có việc đang diễn ra. // Viết lời kể sau khi có hình.
+P: Tôi quay được các cảnh trong ngày: [LIỆT KÊ]. Chọn 6 cảnh và sắp thành video 25 giây có mở đầu, một trục trặc nhỏ, kết quả. Viết lời kể ngôi thứ nhất, giọng nói chuyện, không tự khen chăm chỉ. Nhắc cảnh nào cần che địa chỉ, số điện thoại trên đơn hàng.
+H: Đơn hàng trong khung hình lộ tên khách. Làm gì?
++ Che hoặc bỏ cảnh đó => Thông tin khách không được lên mạng.
+- Để vì chạy nhanh => Người xem có thể dừng hình.
+- Xin lỗi khi bị phát hiện => Đã muộn.
+T: Quay một ngày và dựng video 25 giây.
+C: Có việc đang diễn ra // Không lộ thông tin khách // Lời kể tự nhiên
+
+# Quay so sánh hai phiên bản
+M: Giúp khách nhìn ra khác biệt bằng cùng một phép thử
+V: Hai phiên bản {san_pham} được thử cùng cách, cùng góc, đặt cạnh nhau. Khách tự thấy khác gì.
+B: Chọn một phép thử an toàn, lặp lại được. // Giữ nguyên ánh sáng, góc, lực tay. // Nói loại nào hợp với ai.
+P: Lên kịch bản video 30 giây so sánh [PHIÊN BẢN A] và [PHIÊN BẢN B] của {san_pham}. Đề xuất 3 phép thử an toàn thấy được bằng mắt, chọn một. Ghi điều kiện phải giữ giống nhau. Lời kết theo dạng “chọn A nếu…, chọn B nếu…”. Không chê loại rẻ hơn, không suy ra độ bền dài hạn từ một lần thử.
+H: Đổ nước lên hai loại vải một lần rồi kết luận “bền hơn”. Sai ở đâu?
++ Phép thử nước không nói gì về độ bền => Chỉ kết luận đúng điều đã thử.
+- Nên đổ nhiều nước hơn => Vẫn không đo độ bền.
+- Không sai => Khách sẽ hiểu nhầm.
+T: Quay một phép so sánh công bằng.
+C: Cùng điều kiện // Kết luận đúng phép thử // Có gợi ý theo nhu cầu
+
+# Trả lời bình luận bằng video
+M: Biến câu hỏi dưới bài thành nội dung mới
+V: Một bình luận hỏi “{lo_ngai}”. Shop quay 15 giây trả lời, che tên người hỏi.
+B: Chọn câu hỏi nhiều người cùng quan tâm. // Trả lời ngay câu đầu. // Cảm ơn, không tranh cãi.
+P: Bình luận cần trả lời: “[DÁN]”. Viết video 15 đến 20 giây cho {san_pham}: đọc câu hỏi, trả lời ngay, một cảnh chứng minh, mời hỏi tiếp. Nếu bình luận chê, giữ giọng bình tĩnh, công nhận phần đúng. Đưa thêm bản trả lời bằng chữ dưới 30 chữ. Không trích tên hoặc ảnh người bình luận.
+H: Bình luận chê đúng một điểm yếu. Nên làm gì?
++ Thừa nhận và nói cách xử lý => Người xem khác đánh giá qua cách bạn phản hồi.
+- Xóa bình luận => Dễ làm mọi chuyện căng hơn.
+- Quay video chế giễu => Mất thiện cảm với cả người xem.
+T: Quay hai video trả lời bình luận thật.
+C: Trả lời trong câu đầu // Che danh tính // Giọng bình tĩnh
+
+# Tạo video từ ảnh có sẵn
+M: Ghép ảnh thành video có nhịp và có câu chuyện
+V: Sáu ảnh {san_pham} thành video 15 giây: câu hỏi, chi tiết, cách dùng, giá.
+B: Xếp ảnh theo câu chuyện, không theo ngày chụp. // Mỗi ảnh 2 đến 3 giây. // Phóng nhẹ vào chi tiết cần nhìn.
+K: capcut
+P: Tôi có các ảnh {san_pham}: [ĐÁNH SỐ VÀ TẢ]. Sắp thành video 15 giây có mở đầu, 3 ý, kết. Bảng gồm số ảnh, giây, chuyển động nhẹ, chữ dưới 7 chữ, lời đọc. Chỉ ra ảnh nên bỏ và ảnh còn thiếu. Không dùng AI để tạo chuyển động làm sản phẩm biến dạng.
+H: AI làm ảnh chuyển động khiến sản phẩm méo đi. Xử lý?
++ Dùng phóng to thu nhỏ đơn giản => Vẫn sinh động mà sản phẩm đúng.
+- Đăng vì trông lạ => Khách thấy sai hình dáng.
+- Che bằng hiệu ứng => Che đi thứ khách cần xem.
+T: Làm một video từ ảnh có sẵn trong 15 phút.
+C: Có thứ tự câu chuyện // Sản phẩm không biến dạng // Chữ đọc kịp
+
+# Viết yêu cầu tạo cảnh nền bằng AI
+M: Dùng AI cho cảnh phụ, giữ cảnh thật cho sản phẩm
+V: AI tạo cảnh mở đầu {boi_canh}. {san_pham} xuất hiện bằng cảnh quay thật ngay sau đó.
+B: Tả chủ thể, hành động, góc máy, ánh sáng, độ dài. // Mỗi cảnh một hành động. // Ghi rõ không có chữ, logo, người thật.
+K: gemini
+P: Viết 3 yêu cầu tạo cảnh video nền [SỐ] giây, không có sản phẩm của tôi, dùng làm cảnh mở cho {san_pham}. Mỗi yêu cầu gồm: nơi chốn, hành động duy nhất, chuyển động máy chậm, ánh sáng, tông màu, khung dọc 9:16. Loại trừ: chữ, logo, gương mặt người thật, vật trông giống sản phẩm. Ghi điều cần soát sau khi tạo.
+H: Vì sao không để AI tạo cảnh dùng sản phẩm?
++ AI tự đoán cách hoạt động nên dễ sai => Khách sẽ tin điều không có thật.
+- Vì AI không tạo được video => Có công cụ làm được.
+- Vì tốn thời gian => Lý do chính là độ chính xác.
+T: Tạo một cảnh nền và ghép với cảnh sản phẩm thật.
+C: Cảnh AI không chứa sản phẩm // Không có chữ, logo lạ // Ghép tự nhiên
+
+# Gắn nhãn khi dùng hình do AI tạo
+M: Biết khi nào phải cho người xem biết có dùng AI
+V: Video {san_pham} có cảnh mở do AI tạo, shop bật nhãn theo quy định nền tảng và ghi rõ sản phẩm quay thật.
+B: Đọc quy định hiện hành của nền tảng. // Liệt kê cảnh nào do AI tạo. // Bật nhãn và ghi một câu rõ ràng.
+P: Video của tôi có các phần do AI tạo hoặc chỉnh: [LIỆT KÊ]. Quy định nền tảng tôi vừa xem ngày [NGÀY]: [DÁN]. Lập bảng: phần, có làm người xem hiểu nhầm là thật không, có cần nhãn theo quy định trên không, câu ghi chú đề xuất dưới 15 chữ. Phần nào chưa rõ thì ghi để tôi hỏi thêm.
+H: Giọng đọc do AI tạo có cần xem quy định không?
++ Có, âm thanh AI cũng có thể thuộc diện cần nhãn => Đọc quy định đang áp dụng.
+- Không, chỉ hình mới tính => Nhiều quy định gồm cả âm thanh.
+- Chỉ khi khách hỏi => Minh bạch trước tốt hơn.
+T: Rà ba video gần nhất và bổ sung nhãn nếu cần.
+C: Đã đọc quy định hiện hành // Có danh sách phần AI // Ghi chú dễ thấy
+
+# Làm video không lộ mặt
+M: Quay hấp dẫn khi bạn ngại lên hình
+V: Shop chỉ quay tay và {san_pham}, dùng giọng thật của mình. Người xem vẫn thấy gần gũi.
+B: Chọn góc quay tay, từ trên xuống hoặc qua vai. // Dùng giọng nói thật hoặc chữ. // Tạo dấu hiệu riêng: khăn bàn, khay, câu chào.
+P: Đề xuất 7 dạng video không lộ mặt cho shop bán {san_pham}, quay một mình. Mỗi dạng gồm góc máy, hành động tay, cách truyền tải (giọng hoặc chữ), độ khó, một ví dụ câu mở. Gợi ý 3 dấu hiệu hình ảnh giúp người xem nhận ra shop. Nhắc các vật có thể lộ thông tin riêng trong khung hình.
+H: Không lộ mặt thì tạo sự tin tưởng bằng gì?
++ Giọng thật, bàn tay làm việc thật, chi tiết thật => Người xem vẫn thấy có người đứng sau.
+- Dùng ảnh người lạ làm đại diện => Đây là giả mạo.
+- Không thể tin tưởng => Nhiều shop vẫn làm tốt.
+T: Quay hai video không lộ mặt với cùng một dấu hiệu riêng.
+C: Có dấu hiệu nhận ra shop // Không lộ thông tin riêng // Tiếng hoặc chữ rõ ràng
+
+# Lập loạt video nhiều tập
+M: Giữ người xem quay lại bằng một chủ đề nối tiếp
+V: Loạt “7 ngày dùng {san_pham}” mỗi tập một điều phát hiện, tập nào cũng xem riêng được.
+B: Chọn câu hỏi lớn chia được 5 đến 7 phần. // Đặt khung mở và kết cố định. // Quay trước hai tập.
+P: Lên loạt 6 tập, mỗi tập dưới 30 giây, về {san_pham} cho {khach}. Chủ đề: [CÂU HỎI LỚN]. Bảng gồm tên tập, điều người xem biết thêm, cảnh chính, câu dẫn sang tập sau. Tập nào cũng phải hiểu được khi xem riêng. Viết câu mở và câu kết cố định dưới 10 chữ. Chỉ ra tập nào cần dữ liệu thật tôi phải ghi lại.
+H: Tập 3 cần kết quả chưa xảy ra. Nên làm gì?
++ Chờ có kết quả thật rồi quay => Loạt phim mất giá trị nếu dựng kết quả.
+- Quay kết quả giả định trước => Người xem bị lừa.
+- Bỏ luôn loạt video => Chỉ cần đổi lịch.
+T: Lên 6 tập và quay hai tập đầu.
+C: Mỗi tập xem riêng được // Có khung mở kết // Kết quả là thật
+
+# Viết tiêu đề và mô tả cho video
+M: Giúp người xem và công cụ tìm kiếm hiểu video nói gì
+V: Tiêu đề “{hoi_tu_van}” dễ được tìm thấy hơn “Hàng mới về nè”.
+B: Đưa từ khách hay tìm vào câu đầu. // Mô tả thêm thông tin video chưa nói. // Dùng ít thẻ, đúng nội dung.
+P: Video của tôi: [TÓM TẮT NỘI DUNG], về {san_pham}. Viết 5 tiêu đề dưới 60 ký tự, có cụm khách có thể tìm; 2 mô tả dưới 150 ký tự; 4 thẻ đúng nội dung. Ghi cụm từ tìm kiếm mà bạn phỏng đoán và nói rõ đó là phỏng đoán. Không dùng thẻ đang nổi mà không liên quan.
+H: Gắn thẻ xu hướng không liên quan có lợi gì?
++ Không, kéo về người không quan tâm => Họ lướt nhanh và không mua.
+- Tăng đơn => Lượt xem sai người không tạo đơn.
+- Giúp video hay hơn => Thẻ không đổi nội dung.
+T: Viết lại tiêu đề cho ba video cũ.
+C: Có cụm khách hay tìm // Khớp nội dung // Thẻ liên quan
+
+# Chọn khung hình cho từng nơi đăng
+M: Quay một lần, dùng được nhiều nơi
+V: Shop để {san_pham} ở giữa khung khi quay dọc, nên cắt vuông vẫn không mất.
+B: Xem kích thước hiện hành từng nơi. // Giữ nội dung chính ở giữa. // Xuất riêng, không đăng bản có dấu của nơi khác.
+K: capcut
+P: Tôi quay video dọc 9:16 về {san_pham} và muốn đăng ở: {kenh}. Lập bảng gồm nơi đăng, tỷ lệ tôi đã tra: [GHI], vùng dễ bị nút che, phần cần chỉnh lại, độ dài đề xuất và lý do. Chỉ cách đặt chữ để không phải làm lại. Mục nào tôi chưa tra thì để trống, đừng tự điền.
+H: Vì sao nên lưu bản gốc không chữ?
++ Dễ thay chữ và cắt lại cho nơi khác => Chữ đã dính vào hình thì khó sửa.
+- Vì nền tảng cấm chữ => Không cấm.
+- Để tốn bộ nhớ => Bộ nhớ đổi lấy sự linh hoạt.
+T: Xuất một video thành hai khung và xem trên điện thoại.
+C: Nội dung chính không bị cắt // Có bản gốc không chữ // Không dính dấu nền tảng khác
+
+# Quay món ăn, đồ uống cho thật ngon
+M: Bắt được khoảnh khắc hấp dẫn của món thật
+V: Với {san_pham}, shop quay lúc vừa hoàn thành và lúc khách dùng muỗng hoặc rót nước.
+B: Chuẩn bị máy trước khi món xong. // Quay cận, chuyển động chậm. // Giữ đúng phần bán ra.
+P: Lên 6 cảnh quay cho [MÓN], mỗi cảnh dưới 4 giây, nhấn vào chuyển động: rót, cắt, bốc hơi, trộn. Ghi góc, hướng sáng, thời điểm quay trong quá trình làm, âm thanh nên thu. Sắp thành video 18 giây có giá {gia} ở giây [SỐ]. Không dùng mẹo làm giả món ăn và không tăng lượng so với phần bán.
+H: Âm thanh nào nên giữ?
++ Tiếng xèo, tiếng đá, tiếng rót => Âm thanh thật làm món ăn sống động.
+- Tiếng quạt bếp => Gây khó chịu.
+- Không cần âm thanh nào => Mất một phần hấp dẫn.
+T: Quay 6 cảnh cho một món hoặc một thao tác đẹp nhất của shop.
+C: Đúng phần bán // Có chuyển động // Có âm thanh thật
+
+# Quay phòng, nhà hoặc không gian
+M: Giới thiệu không gian trung thực bằng một đường đi
+V: Shop đi từ cửa vào, quay chậm từng phòng. Ghi rõ số đo và chưa chỉnh rộng.
+B: Vẽ đường đi trước khi quay. // Tránh góc quá rộng làm phòng to giả. // Quay cả chỗ chưa đẹp.
+P: Viết kịch bản đi một vòng 45 giây giới thiệu [KHÔNG GIAN], thông tin: [DIỆN TÍCH, HƯỚNG, TÌNH TRẠNG, GIÁ]. Sắp theo đường đi tự nhiên, mỗi điểm dừng ghi giây, điều cần nói, chi tiết cận. Có ít nhất một điểm hạn chế được nói thẳng. Nhắc cách đặt máy để không làm méo diện tích. Không lộ giấy tờ, số nhà nếu chủ chưa đồng ý.
+H: Phòng nhỏ, dùng góc siêu rộng có nên không?
++ Nên hạn chế và ghi rõ số đo => Khách đến xem sẽ không thất vọng.
+- Nên, trông rộng hơn => Khách mất tin khi đến nơi.
+- Chỉ dùng khi khách không hỏi => Vẫn gây hiểu nhầm.
+T: Quay một vòng shop hoặc phòng theo đường đi đã vẽ.
+C: Có số đo // Có điểm hạn chế // Không méo không gian
+
+# Phỏng vấn khách trước máy quay
+M: Lấy lời chia sẻ thật mà khách thoải mái
+V: Shop hỏi khách một câu về lúc phân vân “{lo_ngai}”, không đưa kịch bản để đọc.
+B: Xin phép, nói rõ dùng ở đâu, cho xem trước khi đăng. // Hỏi câu mở, không mớm lời. // Cắt gọn nhưng không đổi ý.
+P: Soạn buổi phỏng vấn 5 phút với khách đã dùng {san_pham}. Gồm tin xin phép có quyền rút lại, 5 câu hỏi mở về trước, trong, sau khi dùng, một câu hỏi về điều chưa hài lòng. Hướng dẫn cách cắt còn 25 giây mà không làm sai ý. Nếu khách được tặng hàng hoặc trả tiền, viết câu công khai điều đó.
+H: Khách nói “ổn, nhưng hơi nặng”. Cắt thành “ổn” được không?
++ Không, vì làm sai ý khách => Giữ cả hai vế hoặc hỏi lại họ.
+- Được, vì video ngắn => Ngắn không cho phép đổi nghĩa.
+- Được, nếu khách không xem => Vẫn là sai.
+T: Phỏng vấn một khách và gửi họ duyệt bản cắt.
+C: Có đồng ý // Ý không bị đổi // Công khai nếu có quà hoặc tiền
+
+# Tối ưu video bằng điểm người xem rời đi
+M: Dùng biểu đồ giữ chân để sửa đúng chỗ
+V: Người xem rời ở giây thứ 6 của video {san_pham}, đúng lúc shop giới thiệu dài về mình.
+B: Tìm giây rơi mạnh nhất. // Xem cảnh và lời ở giây đó. // Làm bản mới chỉ sửa chỗ đó.
+P: Phân tích video {san_pham} dài [SỐ] giây. Kịch bản kèm mốc giây: [DÁN]. Tỷ lệ còn xem tại các mốc: [SỐ LIỆU]. Tìm 2 điểm rơi mạnh nhất, đối chiếu với nội dung, nêu nguyên nhân có thể và cách sửa một phần. Viết lại đoạn đó. Nói rõ điều gì số liệu này không cho biết.
+H: Rơi mạnh ngay giây thứ 2. Sửa gì?
++ Khung hình và câu đầu => Người xem chưa kịp thấy phần sau.
+- Lời mời cuối video => Họ chưa xem tới đó.
+- Nhạc ở giữa => Cũng chưa tới.
+T: Chọn một video, sửa điểm rơi lớn nhất và đăng bản mới.
+C: Dựa trên số liệu // Chỉ sửa một chỗ // So hai bản
+
+# Quay bằng một góc cố định
+M: Làm video nhanh khi không có thời gian dựng
+V: Shop đặt máy một chỗ, gói {san_pham} và trả lời một câu hỏi. Video chỉ cần cắt đầu cuối.
+B: Chọn góc thấy cả tay và sản phẩm. // Chuẩn bị ba ý viết trên giấy. // Quay một lần tối đa 45 giây.
+P: Viết 5 kịch bản video một góc máy, quay liền không cắt, dưới 40 giây, cho {san_pham}. Mỗi kịch bản gồm vị trí máy, việc tay làm, 3 ý để nói, câu kết. Việc tay phải liên quan đến lời nói. Gợi ý cách xử lý khi nói vấp để không phải quay lại.
+H: Nói vấp một chữ giữa chừng. Nên làm gì?
++ Nói lại câu đó và đi tiếp => Người xem quen với cách nói tự nhiên.
+- Quay lại từ đầu mười lần => Tốn thời gian mà mất tự nhiên.
+- Bỏ video => Lỗi nhỏ không đáng.
+T: Quay ba video một góc trong một buổi.
+C: Quay không quá hai lần // Tay làm việc liên quan // Dưới 40 giây
+
+# Viết video giải quyết phân vân trước khi mua
+M: Tập trung vào điều ngăn khách quyết định
+V: Video mở bằng “{lo_ngai}” rồi cho thấy cách kiểm tra ngay trên {san_pham}.
+B: Chọn một điều phân vân. // Nêu nó bằng lời khách. // Cho xem cách khách tự kiểm tra.
+K: claude
+P: Viết kịch bản 28 giây xử lý điều phân vân: “{lo_ngai}”. Bảng gồm giây, hình, lời, chữ. Phần giữa phải cho thấy cách khách tự kiểm tra hoặc chính sách thật: [GHI]. Phần cuối nêu trường hợp chưa nên mua {san_pham}. Không dùng lời trấn an chung, không tạo sợ hãi.
+H: Cho thấy trường hợp chưa nên mua có lợi gì?
++ Khách phù hợp tin bạn hơn => Bạn không cố bán cho tất cả.
+- Làm giảm đơn vô ích => Bớt được đơn dễ đổi trả.
+- Không có lợi => Nhiều khách đánh giá cao sự thẳng thắn.
+T: Quay một video cho điều phân vân hay gặp nhất.
+C: Dùng lời khách // Có cách tự kiểm tra // Có trường hợp chưa nên mua
+
+# Làm video cho người mua tặng
+M: Giúp người mua hộ chọn đúng mà không ngại
+V: Video hướng dẫn chọn {san_pham} làm quà khi chưa biết rõ sở thích người nhận.
+B: Hỏi người mua quà hay sợ điều gì. // Đưa ba câu hỏi họ có thể tự trả lời. // Nói cách đổi nếu không hợp.
+P: Viết video 30 giây cho người mua {san_pham} tặng [NGƯỜI NHẬN]. Mở bằng nỗi lo chọn sai. Đưa 3 câu hỏi giúp họ chọn mà không cần hỏi người nhận, mỗi câu một cảnh. Nêu thời hạn đổi: [GHI], cách gói. Không dùng định kiến về tuổi hoặc giới tính của người nhận.
+H: Thông tin nào người mua tặng cần nhất?
++ Có đổi được không nếu không hợp => Giảm nỗi lo chọn sai.
+- Quy trình sản xuất => Ít ảnh hưởng quyết định.
+- Lịch sử shop => Có thể để sau.
+T: Quay một video cho người mua tặng.
+C: Ba câu hỏi dễ trả lời // Có thông tin đổi // Không định kiến
+
+# Dựng bản dài từ nhiều video ngắn
+M: Gom nội dung cũ thành video hướng dẫn đầy đủ
+V: Năm video ngắn về {san_pham} ghép thành bản 3 phút có mục lục.
+B: Chọn các video cùng chủ đề. // Sắp theo thứ tự người mới cần biết. // Quay thêm câu nối.
+K: capcut
+P: Tôi có các video ngắn: [TIÊU ĐỀ, NỘI DUNG, SỐ GIÂY]. Chọn và sắp thành video 3 đến 4 phút hướng dẫn {khach} về {san_pham}. Bảng gồm thứ tự, đoạn dùng, câu nối cần quay thêm, đoạn trùng cần cắt. Viết phần mở 15 giây nói người xem sẽ biết gì, và mốc thời gian cho từng phần.
+H: Hai video nói cùng một ý. Giữ cả hai?
++ Giữ đoạn rõ hơn => Lặp lại làm người xem bỏ đi.
+- Giữ cả hai cho dài => Dài không phải mục tiêu.
+- Bỏ cả hai => Mất luôn ý đó.
+T: Ghép một video từ ít nhất bốn video cũ.
+C: Có câu nối // Không trùng ý // Có mốc thời gian
+
+# Quay thử thách nhỏ có ích
+M: Mời người xem làm theo một việc đơn giản và an toàn
+V: Shop mời khách chụp cách họ dùng {san_pham} trong 3 ngày, không cần mua thêm gì.
+B: Chọn việc làm xong trong 1 phút. // Nói luật rõ, không tốn tiền. // Hỏi phép trước khi đăng lại bài của khách.
+P: Thiết kế một thử thách 3 đến 5 ngày liên quan {san_pham}, an toàn, dưới 2 phút mỗi ngày, người chưa mua cũng tham gia được. Gồm luật 3 dòng, video mở đầu 20 giây, cách tham gia, lời xin phép đăng lại. Nếu có quà: điều kiện, cách chọn, ngày công bố. Nhắc tôi kiểm tra quy định khuyến mại và quy định nền tảng.
+H: Có quà cho người được nhiều lượt thích nhất. Rủi ro?
++ Dễ có người mua lượt thích => Nên chọn cách công bằng và minh bạch hơn.
+- Không có rủi ro => Rất hay xảy ra tranh cãi.
+- Ít người tham gia => Có thể nhưng không phải vấn đề chính.
+T: Viết luật thử thách và thử với 5 người quen.
+C: An toàn và dễ làm // Luật rõ // Có xin phép đăng lại
+
+# Kiểm tra video trước khi đăng
+M: Có danh sách soát lỗi trong ba phút
+V: Trước khi đăng video {san_pham}, shop thấy giá trên chữ khác giá nói {gia}. Sửa kịp.
+B: Xem một lần tắt tiếng. // Nghe một lần không nhìn. // Xem lần ba chỉ soát giá, tên, thông tin riêng.
+P: Đây là lời thoại, chữ trên màn hình và chú thích của video: [DÁN]. Đối chiếu với dữ kiện đúng: @SP Lập bảng lỗi: giá, tên, số đo, chính tả, lời hứa quá mức, chỗ lời và chữ không khớp. Thêm danh sách tôi phải tự nhìn: khung hình lộ thông tin riêng, logo khác, nhạc. Xếp lỗi theo mức phải sửa.
+H: Lời nói đúng, chữ trên màn hình sai giá. Khách tin cái nào?
++ Nhiều người xem tắt tiếng nên chỉ thấy chữ => Phải sửa trước khi đăng.
+- Tin lời nói => Không phải ai cũng nghe.
+- Không ai để ý => Giá là thứ khách để ý nhất.
+T: Soát ba video bằng cách xem ba lần.
+C: Giá khớp mọi nơi // Không lộ thông tin riêng // Hiểu được khi tắt tiếng
+
+# Lên lịch quay gộp mỗi tuần
+M: Quay nhiều video trong một buổi để đỡ mệt
+V: Sáng thứ Hai shop quay 5 video {san_pham} trong 90 phút, cả tuần chỉ cần đăng.
+B: Chọn các video cùng bối cảnh. // Chuẩn bị đồ, lời, pin, bộ nhớ từ hôm trước. // Quay cảnh khó khi còn khỏe.
+P: Lập buổi quay gộp 90 phút cho [SỐ] video về {san_pham}: [DÁN Ý TƯỞNG]. Nhóm video theo vị trí máy và ánh sáng, sắp thứ tự quay, ghi phút cho từng phần, có nghỉ. Kèm danh sách chuẩn bị tối hôm trước và 3 cảnh dùng chung cho nhiều video. Chỉ ra video nào nên bỏ nếu trễ giờ.
+H: Buổi quay trễ 30 phút. Làm gì?
++ Bỏ video ít quan trọng nhất đã đánh dấu trước => Giữ chất lượng các video còn lại.
+- Quay vội tất cả => Video nào cũng kém.
+- Hủy buổi quay => Mất cả những gì đã chuẩn bị.
+T: Quay gộp ít nhất ba video trong một buổi.
+C: Nhóm theo vị trí máy // Chuẩn bị từ hôm trước // Biết video nào có thể bỏ
+
+# Tạo lời đọc bằng giọng AI hợp lý
+M: Dùng giọng đọc AI rõ ràng và minh bạch
+V: Giọng AI đọc sai tên món. Shop viết lại theo cách đọc rồi tạo lại lời giới thiệu {san_pham}.
+B: Chọn giọng có sẵn trong công cụ, không nhái người thật. // Viết số và tên theo cách đọc. // Nghe hết trước khi ghép.
+K: capcut
+P: Chuẩn bị lời sau cho giọng đọc AI tiếng Việt: [DÁN LỜI]. Viết số, giá, đơn vị, chữ viết tắt thành chữ theo cách đọc. Đánh dấu chỗ nghỉ ngắn, nghỉ dài. Tìm từ dễ đọc sai và đề xuất cách viết thay. Giữ nguyên ý về {san_pham}. Nhắc tôi kiểm tra quy định gắn nhãn âm thanh AI.
+H: Tạo giọng giống một người nổi tiếng được không?
++ Không, khi họ chưa cho phép => Đây là giả mạo và dễ gây hiểu nhầm.
+- Được nếu chỉ hơi giống => Mục đích vẫn là khiến người khác lầm tưởng.
+- Được nếu video ngắn => Độ dài không thay đổi vấn đề.
+T: Tạo một lời đọc 20 giây và sửa ít nhất một chỗ đọc sai.
+C: Số và tên đọc đúng // Không nhái người thật // Đã nghe hết
+
+# Quay sản phẩm có chuyển động đẹp
+M: Dùng chuyển động để khách thấy rõ hơn, không chỉ đẹp hơn
+V: {san_pham} được xoay chậm để lộ mặt sau, thay vì quay máy vòng vòng.
+B: Chọn chuyển động cho thấy một thông tin. // Làm chậm và đều tay. // Lặp ba lần để chọn.
+P: Gợi ý 8 chuyển động sản phẩm hoặc tay cho {san_pham}, mỗi chuyển động cho thấy một thông tin: kích thước, độ mềm, cách mở, mặt sau, âm thanh, trọng lượng. Ghi thời lượng, góc máy, cách thực hiện một mình, lỗi hay gặp. Loại bỏ chuyển động chỉ để đẹp. Chọn 4 cái ghép thành video 12 giây.
+H: Xoay sản phẩm quá nhanh. Người xem mất gì?
++ Không kịp thấy chi tiết => Chuyển động phải đủ chậm để nhìn.
+- Không mất gì vì trông năng động => Khách không thấy được hàng.
+- Âm thanh => Không phải vấn đề chính.
+T: Quay bốn chuyển động và ghép thành video 12 giây.
+C: Mỗi chuyển động một thông tin // Đủ chậm để nhìn // Không rung
+
+# Đo hiệu quả video tới đơn hàng
+M: Nối số xem với tin nhắn và đơn
+V: Video 900 lượt xem mang về 6 đơn {san_pham}. Video 20.000 lượt xem chỉ có 1 đơn.
+B: Cho mỗi video một từ khóa hoặc câu hỏi riêng. // Hỏi khách thấy shop ở đâu. // Ghi bảng mỗi tuần.
+P: Phân tích bảng video: [TÊN, LƯỢT XEM, TỶ LỆ XEM HẾT, TIN NHẮN, ĐƠN, GIỜ LÀM]. Tính đơn trên 1.000 lượt xem và đơn trên giờ làm. Xếp hạng, tìm điểm chung của 3 video tốt nhất, nói rõ phần nào chỉ là phỏng đoán. Đề xuất 2 video nên làm tiếp và 1 kiểu nên dừng. Lưu ý đơn có thể đến sau nhiều ngày.
+H: Video triệu xem nhưng không có đơn. Nên làm tiếp kiểu đó?
++ Chỉ khi mục tiêu là được biết đến và bạn chấp nhận điều đó => Phải rõ mục tiêu mới đánh giá được.
+- Chắc chắn nên => Lượt xem không trả chi phí.
+- Không bao giờ => Có thể có ích cho mục tiêu khác.
+T: Lập bảng 10 video và chọn hai kiểu làm tiếp.
+C: Có đơn trên giờ làm // Có mục tiêu rõ // Biết giới hạn của số liệu
+
+# Quay cảnh bằng đèn trong nhà buổi tối
+M: Có hình đủ sáng khi chỉ quay được sau giờ bán
+V: Shop đặt đèn bàn hắt vào tường trắng, {san_pham} hết bóng gắt và màu không bị vàng quá.
+B: Tắt bớt đèn khác màu nhau. // Hắt đèn vào tường hoặc giấy trắng. // Khóa độ sáng trên điện thoại trước khi quay.
+P: Tôi quay {san_pham} buổi tối, có các đèn: [LOẠI ĐÈN, MÀU SÁNG]. Đề xuất cách đặt 1 đèn và 2 đèn, tả vị trí so với sản phẩm và máy. Giải thích vì sao không nên trộn đèn vàng với đèn trắng. Nêu cách kiểm tra nhấp nháy, chói, ám màu trên màn hình và cách sửa. Nhắc an toàn khi che hoặc chụp vải lên đèn nóng.
+H: Trong phòng có đèn vàng và đèn trắng. Nên làm gì?
++ Tắt một loại, chỉ dùng một màu sáng => Trộn màu khiến sản phẩm chỗ vàng chỗ xanh.
+- Bật hết cho sáng => Càng khó chỉnh màu.
+- Chỉnh sau khi quay => Màu trộn lẫn rất khó sửa.
+T: Quay cùng một cảnh với hai cách đặt đèn.
+C: Một màu ánh sáng // Bóng mềm // Không che vải lên đèn nóng
+
+# Viết lời kết khiến người xem hành động
+M: Kết video bằng một việc nhỏ gắn với nội dung vừa xem
+V: Sau khi chỉ cách chọn {san_pham}, video kết: “{loi_moi}”
+B: Nhắc lại lợi ích trong nửa câu. // Mời một hành động duy nhất. // Giữ khung cuối đủ lâu để đọc.
+P: Viết 8 câu kết dưới 4 giây cho video {san_pham} có nội dung: [TÓM TẮT]. Chia theo mục tiêu: nhắn tin, bình luận câu trả lời, lưu lại, xem sản phẩm. Mỗi câu nối tự nhiên với nội dung vừa xem. Ghi hình ảnh ở khung cuối và thời gian giữ. Không dùng “đừng quên like, share, follow”.
+H: Video dạy cách bảo quản. Lời mời nào hợp nhất?
++ “Lưu lại để lần sau giặt mở ra xem” => Gắn đúng với lý do cần dùng lại.
+- “Mua ngay hôm nay” => Không nối với nội dung.
+- “Theo dõi, thích, chia sẻ, bình luận nhé” => Quá nhiều việc.
+T: Thay câu kết của ba video và so số tin nhắn hoặc lượt lưu.
+C: Một hành động // Nối với nội dung // Khung cuối đọc kịp
+
+# Phát lại nội dung tốt theo góc mới
+M: Quay lại ý từng hiệu quả mà không gây nhàm
+V: Video trả lời “{hoi_tu_van}” tốt từ tháng trước. Shop quay lại với một khách khác và ví dụ khác.
+B: Chọn video có nhiều đơn hoặc tin nhắn. // Giữ câu hỏi, đổi ví dụ và cảnh mở. // Đăng cách nhau vài tuần.
+P: Video cũ hiệu quả: [KỊCH BẢN VÀ SỐ LIỆU]. Tìm phần có thể đã làm nên kết quả, ghi rõ là phỏng đoán. Viết 3 phiên bản mới cho {san_pham}: đổi ví dụ, đổi người hỏi, đổi cách chứng minh. Mỗi bản có cảnh mở khác hẳn và một thông tin mới. Đề xuất khoảng cách đăng và cách so với bản cũ.
+H: Đăng lại y nguyên video cũ mỗi tuần thì sao?
++ Người theo dõi thấy lặp, dễ bỏ qua => Giữ ý nhưng cần đổi chất liệu.
+- Tăng gấp đôi hiệu quả => Không có gì bảo đảm.
+- Bị cấm => Không nhất thiết, nhưng kém hấp dẫn.
+T: Làm một phiên bản mới từ video tốt nhất.
+C: Giữ câu hỏi lõi // Có thông tin mới // Cảnh mở khác
+
+# Lập bảng phân vai khi quay nhiều người
+M: Tránh lộn xộn khi có người phụ
+V: Hai người quay {san_pham}: một người cầm máy và soát tiếng, một người trình bày. Ai cũng biết khi nào bắt đầu.
+B: Giao mỗi người tối đa hai việc. // Thống nhất tín hiệu bắt đầu, dừng. // Xem lại cảnh ngay trước khi chuyển.
+P: Lập kế hoạch quay cho [SỐ NGƯỜI] người, video {san_pham} dài [SỐ] giây, trong [SỐ PHÚT] phút. Phân vai: quay, trình bày, đồ dùng, soát lời và thông tin; ghép vai nếu ít người. Ghi lịch từng 10 phút, tín hiệu khi quay, người quyết định cảnh đạt. Kèm danh sách soát sau mỗi cảnh gồm hình, tiếng, đúng dữ kiện.
+H: Hai người bất đồng về một cảnh. Nên làm gì tại chỗ?
++ Người được giao quyết định chọn, quay thêm một bản nếu kịp => Có người chốt thì không mất thời gian.
+- Tranh luận tới cùng => Hết ánh sáng và năng lượng.
+- Bỏ cảnh => Có thể đó là cảnh cần thiết.
+T: Quay một video hai người với bảng phân vai.
+C: Mỗi người biết việc mình // Có người chốt // Soát cảnh ngay tại chỗ
+
+# Tổng kết: sản xuất một video hoàn chỉnh
+M: Đi trọn từ ý tưởng tới đăng và đo
+V: Shop hoàn thành video {san_pham} dài 25 giây theo quy trình 8 bước và lưu lại thành mẫu.
+B: Chọn câu hỏi, viết kịch bản, lập bảng cảnh. // Quay, dựng, thêm phụ đề, soát. // Đăng, trả lời bình luận, xem số liệu sau 3 ngày.
+P: Làm người quản lý sản xuất cho một video 25 giây về {san_pham}. Dẫn tôi qua 8 bước: câu hỏi của khách, thông điệp, kịch bản, bảng cảnh, chuẩn bị, quay, dựng, soát. Mỗi lượt chỉ làm một bước, hỏi thông tin cần thiết và đưa tiêu chí đạt trước khi chuyển. Cuối cùng gom thành mẫu một trang để tôi dùng lại.
+H: Video đầu tiên chưa hoàn hảo. Có nên đăng?
++ Có, nếu thông tin đúng và nghe rõ => Đăng rồi mới có dữ liệu để làm tốt hơn.
+- Không, chờ hoàn hảo => Có thể không bao giờ đăng.
+- Đăng dù sai giá => Sai thông tin thì phải sửa trước.
+T: Hoàn thành và đăng một video, xem số liệu sau ba ngày.
+C: Đủ tám bước // Thông tin đúng // Có mẫu để dùng lại

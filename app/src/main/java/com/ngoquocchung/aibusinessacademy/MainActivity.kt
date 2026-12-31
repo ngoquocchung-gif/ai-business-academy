@@ -163,7 +163,7 @@ class MainActivity : ComponentActivity() {
             }
             if (route == null || route in tabs.map { it.first }) {
                 val d = LocalDensity.current
-                CompositionLocalProvider(LocalDensity provides Density(d.density, minOf(d.fontScale, 1.1f))) { Tabs(route ?: "home", go) }
+                CompositionLocalProvider(LocalDensity provides Density(d.density, minOf(d.fontScale, 1f))) { Tabs(route ?: "home", go) }
             }
         }
     }
