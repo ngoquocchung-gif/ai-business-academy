@@ -155,7 +155,7 @@ class MainActivity : ComponentActivity() {
                     }
                 }
                 composable("done/{id}") { DoneScreen(u, it.arguments?.getString("id").orEmpty(), go) { nav.open("home") } }
-                composable("prompt/{id}") { PromptDetail(u, it.arguments?.getString("id").orEmpty(), back) }
+                composable("prompt/{id}") { PromptDetail(u, it.arguments?.getString("id").orEmpty(), go, back) }
                 composable("builder") { BuilderScreen(u, vm, back) }
                 composable("journal/{id}") { JournalScreen(u, it.arguments?.getString("id")?.toLongOrNull() ?: 0, vm, back) }
                 composable("setup") { SetupScreen(u, false, { vm.saveProfile(it); back() }, back) }

@@ -18,7 +18,7 @@ Bài mời theo dõi trang có lý do :: Viết bài 60 chữ nói trang đăng 
 Bài chọn giữa hai phiên bản :: So bản [A] và [B] của @SP theo 4 điểm, kết bằng hai câu “chọn A nếu”, “chọn B nếu”.
 Bài kể vì sao bỏ một mẫu :: Viết bài về lý do shop ngừng bán [MẪU]: phản hồi, chất lượng, thay bằng gì. Giọng trách nhiệm.
 Bài khung giờ ít người hỏi :: Viết bài đăng tối muộn 40 chữ về @SP, nhẹ nhàng, dễ đọc khi sắp ngủ, không gây lo thiếu hàng.
-Bài hỏi đáp ba câu :: Chọn 3 câu hỏi phổ biến nhất [DÁN], trả lời mỗi câu dưới 25 chữ thành một bài về @SP.
+Bài hỏi đáp ba câu :: Chọn 3 câu hỏi phổ biến nhất [DÁN], trả lời mỗi câu dưới 25 chữ thành một bài về @SP
 Bài theo ngân sách khách :: Viết bài gợi ý mua gì với [3 MỨC TIỀN], trong đó @SP ở mức phù hợp, không ép mức cao.
 Bài báo lỗi giá đã đăng :: Shop ghi nhầm giá [CŨ], đúng là [MỚI]. Viết bài đính chính, xin lỗi, cách xử lý đơn đã đặt.
 ## Viết quảng cáo | Google
@@ -29,7 +29,7 @@ Nhóm từ khóa theo ý định :: Chia [DANH SÁCH TỪ KHÓA] thành tìm hi�
 Trang đích khớp quảng cáo :: So quảng cáo [DÁN] với trang bán @SP [DÁN], tìm chỗ không khớp lời hứa, giá, hình; đề xuất sửa.
 Lịch thử hai mẫu tìm kiếm :: Lập kế hoạch thử 2 mẫu quảng cáo @SP trong [NGÀY] ngày: chỉ đổi một thứ, ngân sách, số tối thiểu, cách quyết định.
 ## Bài bán hàng | Zalo
-Tin cập nhật buổi sáng :: Viết tin nhật ký Zalo 40 chữ: việc shop hôm nay, đơn sẽ gửi giờ nào, một câu về @SP.
+Tin cập nhật buổi sáng :: Viết tin nhật ký Zalo 40 chữ: việc shop hôm nay, đơn sẽ gửi giờ nào, một câu về @SP
 Tin hỏi ý khách quen về mẫu :: Viết tin hỏi khách quen chọn giữa hai màu của @SP, trả lời bằng một số, cảm ơn dù không trả lời.
 Tin sau khi khách im lặng :: Khách hỏi @SP rồi im 2 ngày. Viết một tin hỏi còn cần thông tin gì, có câu cho phép từ chối.
 Chúc sinh nhật không bán hàng :: Viết tin chúc sinh nhật khách 25 chữ, ấm áp, không kèm mã giảm hay liên kết.
@@ -62,7 +62,7 @@ Biến chuyện dài thành ba câu :: Rút chuyện [DÁN] còn 3 câu: tình h
 ## Tiêu đề và mở đầu | Mọi kênh
 Mở đầu bằng con số thật :: Từ số liệu [DÁN], viết 8 câu mở về @SP, ghi nguồn và thời gian, không làm tròn có lợi.
 Mở đầu bằng cảnh quen thuộc :: Viết 10 câu mở dưới 15 chữ tả khoảnh khắc khách gặp vấn đề mà @SP giúp được.
-Mở đầu ngược mong đợi :: Viết 6 câu mở nói điều shop khuyên khách đừng mua hoặc đừng làm, có lý do thật liên quan @SP.
+Mở đầu ngược mong đợi :: Viết 6 câu mở nói điều shop khuyên khách đừng mua hoặc đừng làm, có lý do thật liên quan @SP
 Tiêu đề hỏi có trả lời :: Viết 10 tiêu đề dạng câu hỏi khách thật hay gõ, bài phía sau phải trả lời được ngay.
 Chấm điểm tiêu đề :: Chấm 8 tiêu đề [DÁN] theo rõ, đúng, tò mò vừa đủ, không giật gân; sửa 3 cái điểm thấp.
 Đổi tiêu đề sáo thành cụ thể :: Viết lại [DÁN 6 TIÊU ĐỀ] bằng cách thêm vật, số, cảnh, người thật; giữ dưới 12 chữ.

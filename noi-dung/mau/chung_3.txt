@@ -6,7 +6,7 @@ Khách hỏi cùng lúc năm câu :: Trả lời [DÁN] theo số 1 đến 5, c�
 Khách viết sai tên hàng :: Viết tin xác nhận lại món khách muốn kèm ảnh, không sửa lỗi khách theo kiểu dạy đời.
 Khách cần hàng trong hôm nay :: Viết tin kiểm tồn, giờ chốt, phí nhanh, rủi ro trễ, lựa chọn đến lấy; không hứa chắc nếu chưa hỏi đơn vị giao.
 Khách nói để suy nghĩ :: Viết 3 câu tôn trọng, gửi một thông tin giúp quyết định, không đặt hạn giả.
-Khách hỏi mua số lượng lớn :: Viết 5 câu hỏi về số lượng, hạn, nơi nhận, hóa đơn, mẫu thử trước khi báo giá @SP.
+Khách hỏi mua số lượng lớn :: Viết 5 câu hỏi về số lượng, hạn, nơi nhận, hóa đơn, mẫu thử trước khi báo giá @SP
 Khách muốn nói chuyện với chủ shop :: Viết tin nhân viên ghi nhận, tóm vấn đề, giờ chủ gọi lại, việc xử lý ngay trong lúc chờ.
 Khách nhầm shop với nơi khác :: Viết tin giúp khách nhận ra nhầm, chỉ cách tìm đúng nơi, giữ thiện cảm.
 Khách khen riêng qua tin nhắn :: Viết câu cảm ơn và xin phép dùng lời khen, nói rõ có thể ẩn tên, từ chối cũng không sao.
@@ -47,7 +47,7 @@ Mô tả mở đầu 2 dòng :: Viết 6 phiên bản hai dòng đầu mô tả 
 Biến thông số thành lợi ích :: Từ thông số [DÁN], viết bảng thông số, nghĩa là gì, khi nào có ích; không thêm tính năng.
 Tách từ khóa chính và phụ :: Từ cụm [DÁN], chọn 1 cụm chính, 6 cụm phụ cho @SP, vị trí đặt, cụm nên tránh.
 Mô tả bộ sản phẩm :: Viết mô tả combo [MÓN]: có gì, dùng chung thế nào, giá từng món, ai không cần mua bộ.
-Hỏi đáp chặn hiểu nhầm :: Từ 10 lý do trả hàng [DÁN], viết 8 câu hỏi đáp đặt trong mô tả @SP.
+Hỏi đáp chặn hiểu nhầm :: Từ 10 lý do trả hàng [DÁN], viết 8 câu hỏi đáp đặt trong mô tả @SP
 Phân loại hàng rõ ràng :: Sắp phân loại [DÁN] theo tên, ảnh, cỡ, giá; tìm nhãn gây nhầm và tên mới.
 Kịch bản 9 ảnh trang bán :: Lên nội dung 9 ảnh @SP: chính, cỡ, chất, dùng, so, đóng gói, bảo hành, lỗi hay nhầm, ai hợp.
 Đánh giá trang sau 14 ngày :: So số liệu trước và sau sửa [DÁN], kiểm mùa, quảng cáo, giá; kết luận mức chắc chắn.
@@ -64,7 +64,7 @@ Câu hỏi dưới giỏ hàng :: Từ bình luận [DÁN], viết 6 trả lời
 Phụ đề và từ khóa video :: Viết phụ đề 150 ký tự cho video @SP, cụm tìm tự nhiên, tối đa 5 nhãn liên quan.
 ## SEO và trang web | Google
 Dàn ý bài so sánh :: Lập dàn ý bài so [A] và [B] giúp người đọc chọn, tiêu chí, bảng, ai hợp, nguồn cần kiểm.
-Thẻ tiêu đề và mô tả trang :: Viết 5 cặp tiêu đề dưới 60 ký tự và mô tả dưới 155 ký tự cho trang @SP.
+Thẻ tiêu đề và mô tả trang :: Viết 5 cặp tiêu đề dưới 60 ký tự và mô tả dưới 155 ký tự cho trang @SP
 Trang câu hỏi thường gặp :: Nhóm 25 câu [DÁN] thành 5 mục, viết trả lời ngắn, loại câu trùng, chỗ cần cập nhật.
 Trang chính sách dễ đọc :: Viết lại chính sách [DÁN] bằng lời thường, giữ đủ điều kiện, thêm ví dụ, nhắc người có chuyên môn kiểm.
 Bài hướng dẫn dùng có hình :: Lập bài hướng dẫn @SP 7 bước, ảnh cần chụp, lỗi, câu hỏi, phần an toàn.

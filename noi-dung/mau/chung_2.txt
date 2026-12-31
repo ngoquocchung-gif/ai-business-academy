@@ -24,7 +24,7 @@ Shorts trả lời một từ khóa :: Từ câu tìm [TỪ KHÓA], viết Short
 Shorts lặp mượt :: Viết kịch bản 18 giây có câu cuối nối tự nhiên về câu đầu, chủ đề @SP, không cắt cụt thông tin.
 Mô tả Shorts :: Viết mô tả 120 chữ cho video [TÓM TẮT], có ý chính, mốc, liên kết đặt ở đâu, công khai nếu có tài trợ.
 Chia video dài thành 5 Shorts :: Từ phụ đề [DÁN], tìm 5 đoạn hiểu được riêng, ghi mốc, câu mở mới, chữ cần thêm.
-Loạt Shorts 10 tập :: Lập 10 tập về [CHỦ ĐỀ], mỗi tập một câu hỏi, tránh trùng, tập nào nên có @SP.
+Loạt Shorts 10 tập :: Lập 10 tập về [CHỦ ĐỀ], mỗi tập một câu hỏi, tránh trùng, tập nào nên có @SP
 ## Kịch bản video | Facebook Reels
 Reels cho khách địa phương :: Viết Reels 25 giây về shop ở [KHU VỰC], đường tới, giờ mở, @SP, một cảnh nhận ra ngay khu đó.
 Reels từ bài viết cũ :: Đổi bài [DÁN] thành Reels 30 giây, chọn một ý, danh sách cảnh, chữ, không đọc nguyên bài.
@@ -35,13 +35,13 @@ Reels mẹo theo mùa :: Viết 4 Reels ngắn cho mùa [GHI], mỗi mẹo dùng
 Ý tưởng khi không có hàng mới :: Đề xuất 15 nội dung từ hàng đang có: cách dùng, bảo quản, so sánh, chuyện nghề, lỗi.
 Ma trận chủ đề và định dạng :: Ghép 5 chủ đề [GHI] với 6 định dạng, chọn 12 ô hợp shop, lý do bỏ ô còn lại.
 Ý tưởng từ một buổi nhập hàng :: Từ các việc trong buổi nhập [DÁN], tìm 8 nội dung quay được mà không lộ giá vốn, nhà cung cấp.
-Ý tưởng cho người ngại lên hình :: Tạo 12 ý dùng tay, bóng, màn hình, đồ vật, giọng nói để giới thiệu @SP.
+Ý tưởng cho người ngại lên hình :: Tạo 12 ý dùng tay, bóng, màn hình, đồ vật, giọng nói để giới thiệu @SP
 Ý tưởng theo ba nỗi băn khoăn :: Khách lo [3 ĐIỀU]. Với mỗi điều tạo 4 nội dung: giải thích, thử, hỏi đáp, trường hợp không hợp.
 Tái dùng nội dung tốt nhất :: Từ 5 bài có kết quả tốt [DÁN], tìm lý do có thể, tạo 10 biến thể khác thật, không chỉ thay từ.
 Lọc ý tưởng theo công sức :: Chấm 20 ý [DÁN] theo hữu ích, dễ làm, khác biệt, liên quan @SP; chọn 6 ý làm tuần này.
 Nội dung cho ngày lễ phù hợp :: Liệt kê dịp trong tháng [THÁNG], chọn 3 dịp hợp @SP thật sự, bỏ dịp gượng ép.
 Ý tưởng hợp tác hai shop :: Shop tôi bán @SP, shop kia bán [GHI]. Tìm 8 nội dung chung có ích, chia việc, công khai hợp tác.
-Loạt bài giải nghĩa thuật ngữ :: Chọn 10 từ khách hay hiểu nhầm trong ngành, giải thích mỗi từ 30 chữ, ví dụ với @SP.
+Loạt bài giải nghĩa thuật ngữ :: Chọn 10 từ khách hay hiểu nhầm trong ngành, giải thích mỗi từ 30 chữ, ví dụ với @SP
 Nội dung từ đánh giá hai chiều :: Từ khen và chê [DÁN], tạo 10 ý trả lời thật, có ý về điểm sẽ cải thiện.
 Ý tưởng 5 phút mỗi ngày :: Lập 14 nội dung mỗi ý làm dưới 5 phút bằng điện thoại, ghi rõ cảnh và câu chữ.
 Lấp chỗ trống trong lịch :: Lịch hiện có [DÁN]. Tìm chủ đề thiếu, loại bài quá nhiều, thêm 6 ý cân bằng.

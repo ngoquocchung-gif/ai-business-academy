@@ -19,6 +19,7 @@ import androidx.work.WorkerParameters
 import com.ngoquocchung.aikinhdoanhbanhang.AcademyApp
 import com.ngoquocchung.aikinhdoanhbanhang.MainActivity
 import com.ngoquocchung.aikinhdoanhbanhang.R
+import com.ngoquocchung.aikinhdoanhbanhang.core.Habit
 import java.time.Duration
 import java.time.LocalDate
 import java.time.LocalDateTime
@@ -31,7 +32,7 @@ class ReminderWorker(context: Context, params: WorkerParameters) : CoroutineWork
     override suspend fun doWork(): Result {
         val box = (applicationContext as AcademyApp).box
         val today = LocalDate.now().toEpochDay()
-        if (!box.prefs.settings.first().reminder || box.dao.dayOf(today) != null) return Result.success()
+        if (!box.prefs.settings.first().reminder || box.dao.dayOf(today)?.let { Habit.active(it.minutes, it.xp) } == true) return Result.success()
         if (!Reminder.allowed(applicationContext)) return Result.success()
         val nm = applicationContext.getSystemService(NotificationManager::class.java)
         nm.createNotificationChannel(NotificationChannel("nhac_hoc", "Nhắc học", NotificationManager.IMPORTANCE_DEFAULT))

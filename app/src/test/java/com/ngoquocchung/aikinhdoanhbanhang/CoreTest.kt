@@ -74,10 +74,25 @@ class CoreTest {
     }
     @Test fun `thong tin nguoi dung thay cho vi du`() {
         val i = industries.first(); val v = PromptEngine.vars(Profile(product = " Áo dài lụa ", price = "900.000đ"), i)
-        assertEquals("Bán Áo dài lụa giá 900.000đ cho ${i.customer}", PromptEngine.fill("Bán {san_pham} giá {gia} cho {khach}", v))
+        assertEquals("Bán Áo dài lụa giá 900.000đ cho [điền khách hàng]", PromptEngine.fill("Bán {san_pham} giá {gia} cho {khach}", v))
         // Ngoặc nhọn hoặc ký tự $ do người dùng gõ không làm hỏng mẫu.
         assertEquals("Giá \$5 {x1}", PromptEngine.fill("Giá {gia}", v + ("gia" to "\$5 {x1}")))
     }
+    @Test fun `khong lay gia va uu diem cua hang mau cho mon cua nguoi dung`() {
+        for (i in industries) for (mon in i.products.drop(1) + "Món tự ghi") {
+            val v = PromptEngine.vars(Profile(industry = i.id, product = mon), i)
+            assertEquals(mon, v["san_pham"]); assertEquals("[điền giá bán]", v["gia"]); assertEquals("[điền ưu điểm có thật]", v["uu_diem"])
+            assertNotEquals(i.vars["giu_nguyen"], v["giu_nguyen"]); assertNotEquals(i.vars["hoi_tu_van"], v["hoi_tu_van"])
+            // Ví dụ trong bài: hoặc trọn món mẫu, hoặc trọn món của người dùng.
+            val d = PromptEngine.demo(Profile(industry = i.id, product = mon), i)
+            assertEquals(i.products.first(), d["san_pham"]); assertEquals(i.price, d["gia"]); assertEquals(i.advantage, d["uu_diem"])
+            assertEquals(mon, PromptEngine.demo(Profile(industry = i.id, product = mon, price = "1đ", advantage = "a"), i)["san_pham"])
+        }
+        val i = industries.first(); assertEquals(i.price, PromptEngine.vars(Profile(), i)["gia"])
+        val all = json.decodeFromString(PromptPack.serializer(), File(dir, "prompts_pro.json").readText()).prompts
+        for (n in industries) for (p in all) assertFalse(p.id, Regex("(?<!\\.)\\.\\.(?!\\.)").containsMatchIn(PromptEngine.fill(p.template, PromptEngine.vars(Profile(industry = n.id), n))))
+    }
+    @Test fun `tich roi bo tich khong tinh la ngay hoc`() { assertFalse(Habit.active(0, 0)); assertTrue(Habit.active(1, 0)); assertTrue(Habit.active(0, 10)) }
     @Test fun `chuoi ngay hoc`() {
         assertEquals(3, Habit.streak(listOf(8, 9, 10), 10)); assertEquals(2, Habit.streak(listOf(8, 9), 10)); assertEquals(0, Habit.streak(listOf(7, 8), 10))
         assertEquals(3, Habit.longest(listOf(1, 5, 6, 7, 9)))

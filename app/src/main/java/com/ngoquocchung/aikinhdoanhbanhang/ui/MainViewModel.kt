@@ -44,13 +44,17 @@ data class Ui(
     val industry: Industry get() = industries.firstOrNull { it.id == profile.industry } ?: industries.last()
     val vars: Map<String, String> get() = PromptEngine.vars(profile, industry)
     val done: Set<String> get() = progress.values.filter { it.done }.map { it.lessonId }.toSet()
-    val streak: Int get() = Habit.streak(days.map { it.day }, today)
+    val streak: Int get() = Habit.streak(learned, today)
+    /** Ngày có học hoặc làm việc thật. Tích rồi bỏ tích thì không tính. */
+    val learned: List<Long> get() = days.filter { Habit.active(it.minutes, it.xp) }.map { it.day }
     val xp: Int get() = days.sumOf { it.xp }
     val minutesToday: Int get() = days.firstOrNull { it.day == today }?.minutes ?: 0
     val lessons: List<LessonMeta> get() = catalog?.lessons.orEmpty().sortedWith(compareBy({ l -> catalog?.courses.orEmpty().indexOfFirst { it.id == l.courseId } }, { it.order }))
     val next: LessonMeta? get() = lessons.firstOrNull { it.id !in done && AccessPolicy.canOpen(it.id, grant) }
     fun taskDone(id: String) = tasks.any { it.day == today && it.taskId == id }
     fun fill(s: String) = PromptEngine.fill(s, vars)
+    /** Điền cho lời giảng và ví dụ, không dùng cho prompt gửi đi. */
+    fun demo(s: String) = PromptEngine.fill(s, PromptEngine.demo(profile, industry))
 }
 
 sealed interface LessonLoad {
@@ -124,7 +128,15 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         box.dao.addToDay(_ui.value.today, 0, if (first) Habit.LESSON_XP else 10)
         then()
     }
-    fun addMinute() = viewModelScope.launch { box.dao.addToDay(LocalDate.now().toEpochDay(), 1, 0) }
+    private var spare = 0L
+    /** Cộng thời gian học, giữ lại phần lẻ dưới một phút cho lần sau. */
+    fun study(ms: Long) {
+        spare += maxOf(0L, ms)
+        val minutes = (spare / 60_000).toInt()
+        if (minutes == 0) return
+        spare %= 60_000
+        viewModelScope.launch { box.dao.addToDay(LocalDate.now().toEpochDay(), minutes, 0) }
+    }
 
     fun toggleTask(t: Task) = viewModelScope.launch {
         val day = _ui.value.today

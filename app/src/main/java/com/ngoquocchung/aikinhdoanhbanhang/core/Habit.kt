@@ -1,11 +1,12 @@
 package com.ngoquocchung.aikinhdoanhbanhang.core
 
-data class DayStat(val day: Long, val minutes: Int, val xp: Int)
 data class Badge(val name: String, val how: String, val icon: String, val earned: Boolean)
 data class Task(val id: String, val text: String, val xp: Int)
 
 object Habit {
     const val LESSON_XP = 50
+
+    fun active(minutes: Int, xp: Int) = minutes > 0 || xp > 0
 
     /** Ngày hôm nay chưa học thì chuỗi vẫn giữ tới hết ngày. */
     fun streak(days: Collection<Long>, today: Long): Int {

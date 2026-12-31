@@ -45,6 +45,7 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -137,7 +138,7 @@ private fun Goal(u: Ui) = Card {
         }
         Column(Modifier.weight(1f), Arrangement.spacedBy(8.dp)) {
             T(if (part >= 1f) "Đã đủ 10 phút hôm nay" else "Đã học ${u.minutesToday}/10 phút hôm nay" + if (u.streak > 1) ", ${u.streak} ngày liền" else "", style = type.labelMedium)
-            val mon = Habit.monday(u.today); val learned = u.days.map { it.day }.toSet()
+            val mon = Habit.monday(u.today); val learned = u.learned.toSet()
             Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween) {
                 week.forEachIndexed { i, name ->
                     val d = mon + i; val on = d in learned
@@ -284,12 +285,15 @@ fun PromptScreen(u: Ui, vm: MainViewModel, go: Go) {
 }
 
 @Composable
-fun PromptDetail(u: Ui, id: String, back: () -> Unit) {
+fun PromptDetail(u: Ui, id: String, go: Go, back: () -> Unit) {
     val p = (u.free.prompts + u.pro?.prompts.orEmpty()).firstOrNull { it.id == id }
     Column(Modifier.fillMaxSize().background(hue.bg)) {
         TopLine(p?.title ?: "Mẫu prompt", back)
         if (p == null) { T("Mẫu này cần gói PRO.", Modifier.padding(20.dp)); return@Column }
-        Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(12.dp)) { PromptPaper(PromptEngine.pieces(p.template, u.vars)) }
+        Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(12.dp)) {
+            PromptPaper(PromptEngine.pieces(p.template, u.vars))
+            if ("{gia}" in p.template && u.profile.product.isNotBlank() && u.profile.price.isBlank() || "{uu_diem}" in p.template && u.profile.product.isNotBlank() && u.profile.advantage.isBlank()) Second("Điền giá và ưu điểm của bạn") { go("builder") }
+        }
         Foot { PromptButtons(u.fill(p.template), AiTools.suggest(p.template, p.tool)) }
     }
 }
@@ -332,7 +336,7 @@ fun ProductFields(u: Ui, vm: MainViewModel) {
     Field("Giá bán", p.price, i.price) { set(p.copy(price = it)) }
     Field("Khách hàng", p.customer, i.customer) { set(p.copy(customer = it)) }
     Field("Ưu điểm có thật", p.advantage, i.advantage) { set(p.copy(advantage = it)) }
-    T("Ô nào để trống sẽ dùng ví dụ của ngành ${i.name.lowercase()}.", style = type.bodySmall, color = hue.muted)
+    T(if (p.product.isBlank()) "Chưa ghi sản phẩm thì app dùng ví dụ của ngành ${i.name.lowercase()}." else "Ô nào để trống, câu lệnh sẽ chừa chỗ trong ngoặc vuông cho bạn điền.", style = type.bodySmall, color = hue.muted)
 }
 
 @Composable
@@ -360,6 +364,10 @@ fun PracticeScreen(u: Ui, vm: MainViewModel, go: Go) {
     val c = LocalContext.current
     val mon = Habit.monday(u.today)
     var day by rememberSaveable(u.today) { mutableStateOf(u.today) }
+    // Tuần đang xem trong lịch: 0 là tuần này, 1 là tuần sau.
+    var shift by rememberSaveable(u.today) { mutableIntStateOf(0) }
+    val shown = mon + shift * 7L
+    fun turn(by: Int) { shift += by; day = if (shift == 0) u.today else mon + shift * 7L }
     var edit by remember { mutableStateOf<ScheduleRow?>(null) }
     val weekStart = LocalDate.ofEpochDay(mon).atStartOfDay(java.time.ZoneId.systemDefault()).toInstant().toEpochMilli()
     val saved = u.journal.count { it.createdAt >= weekStart }
@@ -377,9 +385,15 @@ fun PracticeScreen(u: Ui, vm: MainViewModel, go: Go) {
         item {
             Column(Modifier.padding(20.dp), Arrangement.spacedBy(12.dp)) {
                 H2("Lịch đăng nội dung")
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                    IconBtn("back", "Tuần trước") { turn(-1) }
+                    T(when (shift) { 0 -> "Tuần này"; 1 -> "Tuần sau"; -1 -> "Tuần trước"; else -> "${dayText(shown)} đến ${dayText(shown + 6)}" }, Modifier.weight(1f), type.labelMedium.copy(textAlign = TextAlign.Center))
+                    IconBtn("next", "Tuần sau") { turn(1) }
+                }
+                if (shift == 0) u.schedule.count { it.day > mon + 6 && !it.done }.let { if (it > 0) T("Còn $it nội dung ở các tuần sau. Bấm mũi tên phải để xem.", style = type.bodySmall, color = hue.muted) }
                 Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                     week.forEachIndexed { i, name ->
-                        val d = mon + i; val on = d == day
+                        val d = shown + i; val on = d == day
                         Column(Modifier.weight(1f).heightIn(min = 62.dp).clip(R14).background(if (on) hue.accent else hue.card).border(1.dp, if (on) hue.accent else hue.line, R14).clickable(role = Role.Button) { day = d }.padding(vertical = 8.dp), Arrangement.spacedBy(3.dp), Alignment.CenterHorizontally) {
                             T(name, style = type.labelMedium, color = if (on) hue.onAccent else hue.ink); T(dayText(d), style = type.labelSmall, color = if (on) hue.onAccent else hue.muted)
                             Box(Modifier.size(7.dp).clip(RoundedCornerShape(50)).background(if (u.schedule.any { it.day == d && !it.done }) (if (on) Mango else Pink) else Color.Transparent))
@@ -443,14 +457,20 @@ private fun ScheduleDialog(row: ScheduleRow, close: () -> Unit, save: (ScheduleR
 fun JournalScreen(u: Ui, id: Long, vm: MainViewModel, back: () -> Unit) {
     val old = remember(id, u.ready) { u.journal.firstOrNull { it.id == id } }
     var title by rememberSaveable(old?.id) { mutableStateOf(old?.title.orEmpty()) }
+    var sure by remember { mutableStateOf(false) }
     var text by rememberSaveable(old?.id) { mutableStateOf(old?.content.orEmpty()) }
     val c = LocalContext.current
     Column(Modifier.fillMaxSize().background(hue.bg).imePadding()) {
+        if (sure && old != null) AlertDialog(
+            onDismissRequest = { sure = false }, containerColor = hue.card,
+            title = { T("Xóa kết quả này?", style = type.titleLarge) }, text = { T("Xóa rồi không lấy lại được.") },
+            confirmButton = { Quiet("Xóa") { sure = false; vm.deleteJournal(old.id); back() } }, dismissButton = { Quiet("Giữ lại") { sure = false } },
+        )
         TopLine(if (old == null) "Ghi kết quả" else "Kết quả đã lưu", back)
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(12.dp)) {
             Field("Tên", title, "ví dụ: Bài Facebook số 2") { title = it }
             Field("Nội dung và ghi chú", text, "Dán kết quả AI đã sửa, hoặc ghi điều bạn rút ra", lines = 8) { text = it }
-            if (old != null) { Second("Sao chép nội dung") { c.copy(text) }; Quiet("Xóa kết quả này") { vm.deleteJournal(old.id); back() } }
+            if (old != null) { Second("Sao chép nội dung") { c.copy(text) }; Quiet("Xóa kết quả này") { sure = true } }
         }
         Foot { Main("Lưu", enabled = text.isNotBlank()) { vm.saveJournal(JournalRow(old?.id ?: 0, old?.lessonId.orEmpty(), title.trim().ifEmpty { "Kết quả ngày ${dayText(u.today)}" }, text.trim(), old?.createdAt ?: System.currentTimeMillis())); back() } }
     }
@@ -477,9 +497,9 @@ fun ProfileScreen(u: Ui, vm: MainViewModel, go: Go, askNotify: (() -> Unit) -> U
             Column(Modifier.padding(horizontal = 20.dp), Arrangement.spacedBy(28.dp)) {
                 Card { Row { listOf("${u.xp}" to "điểm", "${u.streak}" to "ngày học liền", "${u.done.size}" to "bài đã xong").forEach { (a, b) -> Column(Modifier.weight(1f)) { T(a, style = type.headlineMedium); T(b, style = type.bodySmall, color = hue.muted) } } } }
                 if (u.grant == null) Banner("Nâng cấp PRO", "Bạn đang dùng gói miễn phí. Xem bảng giá", "star") { go("pro") }
-                else Card(color = hue.good) { T("PRO đang mở", style = type.titleMedium); T(if (u.grant.forever) "Gói trọn đời, không cần gia hạn." else if (u.grant.renews) "Google Play tự gia hạn cho đến khi bạn hủy." else "Bạn đã hủy gia hạn. PRO vẫn mở đến hết kỳ đã trả.") }
+                else Card(color = hue.good) { T("PRO đang mở", style = type.titleMedium); T(if (u.grant.forever && u.grant.renews) "Gói trọn đời đã mở, nhưng thuê bao cũ vẫn tự gia hạn. Hãy hủy ở mục Quản lý hoặc hủy thuê bao bên dưới." else if (u.grant.forever) "Gói trọn đời, không cần gia hạn." else if (u.grant.renews) "Google Play tự gia hạn cho đến khi bạn hủy." else "Bạn đã hủy gia hạn. PRO vẫn mở đến hết kỳ đã trả."); if (!u.grant.forever) Second("Đổi sang gói dài hơn") { go("pro") } }
                 Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                    val badges = Habit.badges(u.done, u.days.map { it.day }, u.journal.size)
+                    val badges = Habit.badges(u.done, u.learned, u.journal.size)
                     H2("Biển hiệu"); T("Đã treo ${badges.count { it.earned }}/${badges.size}", color = hue.muted)
                     Row(Modifier.horizontalScroll(rememberScrollState()), Arrangement.spacedBy(10.dp)) {
                         badges.sortedByDescending { it.earned }.forEach { b ->

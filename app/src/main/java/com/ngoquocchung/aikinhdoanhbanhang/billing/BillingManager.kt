@@ -47,6 +47,8 @@ class BillingManager(
     val grant: StateFlow<Grant?> = _grant
     val state: StateFlow<BuyState> = _state
     private val lock = Mutex()
+    /** Thuê bao đang chạy, cần khi đổi sang gói khác của cùng thuê bao. */
+    @Volatile private var subToken: String? = null
     /** Người xét duyệt đã nhập đúng mã: mở PRO tới khi tắt app, không lưu lại. */
     @Volatile private var review = false
     private val kinds = listOf(BillingClient.ProductType.SUBS, BillingClient.ProductType.INAPP)
@@ -92,14 +94,21 @@ class BillingManager(
     fun buy(activity: Activity, offer: PlanOffer) {
         val params = BillingFlowParams.newBuilder().setProductDetailsParamsList(
             listOf(BillingFlowParams.ProductDetailsParams.newBuilder().setProductDetails(offer.product).apply { offer.token?.let { setOfferToken(it) } }.build()),
-        ).build()
+        ).apply {
+            // Đang có thuê bao mà mua gói khác của thuê bao đó thì phải nói rõ là đổi gói. Trả đủ ngay, phần chưa dùng được cộng vào thời hạn.
+            val old = subToken
+            if (old != null && offer.planId != FOREVER) setSubscriptionUpdateParams(
+                BillingFlowParams.SubscriptionUpdateParams.newBuilder().setOldPurchaseToken(old)
+                    .setSubscriptionReplacementMode(BillingFlowParams.SubscriptionUpdateParams.ReplacementMode.CHARGE_FULL_PRICE).build(),
+            )
+        }.build()
         val r = client.launchBillingFlow(activity, params)
         _state.value = if (r.responseCode == BillingResponseCode.OK) BuyState.WORKING else BuyState.FAILED
     }
 
     override fun onPurchasesUpdated(result: BillingResult, purchases: MutableList<Purchase>?) {
         when (result.responseCode) {
-            BillingResponseCode.OK -> scope.launch { handle(purchases.orEmpty(), true) }
+            BillingResponseCode.OK -> scope.launch { handle(purchases.orEmpty(), true, full = false); refresh(false) }
             BillingResponseCode.USER_CANCELED -> _state.value = BuyState.IDLE
             BillingResponseCode.ITEM_ALREADY_OWNED -> refresh(true)
             else -> _state.value = BuyState.FAILED
@@ -114,7 +123,7 @@ class BillingManager(
     }
     /** Thuê bao và gói trọn đời phải hỏi riêng. Chỉ kết luận khi cả hai câu đều có trả lời. */
     private fun ask(left: List<String>, got: List<Purchase>, byUser: Boolean) {
-        if (left.isEmpty()) { scope.launch { handle(got, byUser) }; return }
+        if (left.isEmpty()) { scope.launch { handle(got, byUser, full = true) }; return }
         client.queryPurchasesAsync(QueryPurchasesParams.newBuilder().setProductType(left.first()).build()) { result, list ->
             if (result.responseCode == BillingResponseCode.OK) ask(left.drop(1), got + list, byUser)
             else if (byUser) _state.value = BuyState.FAILED
@@ -123,11 +132,18 @@ class BillingManager(
     fun unlockForReview(code: String): Boolean = ReviewCode.ok(code).also { if (it) { review = true; _grant.value = _grant.value ?: Grant(System.currentTimeMillis(), false) } }
     fun clearState() { _state.value = BuyState.IDLE }
 
-    private suspend fun handle(purchases: List<Purchase>, byUser: Boolean) = lock.withLock {
+    /** [full] là danh sách đủ mọi giao dịch; ngược lại chỉ có giao dịch vừa mua. */
+    private suspend fun handle(purchases: List<Purchase>, byUser: Boolean, full: Boolean) = lock.withLock {
         val good = purchases.filter { it.purchaseState == Purchase.PurchaseState.PURCHASED && (PRODUCT in it.products || FOREVER in it.products) && check.genuine(it.originalJson, it.signature) }
         val paid = good.firstOrNull { FOREVER in it.products } ?: good.firstOrNull()
-        val now = paid?.let { Grant(System.currentTimeMillis(), it.isAutoRenewing, FOREVER in it.products) }
-        prefs.saveGrant(now); _grant.value = now ?: if (review) Grant(System.currentTimeMillis(), false) else null
+        val sub = good.firstOrNull { PRODUCT in it.products }
+        if (full || sub != null) subToken = sub?.purchaseToken
+        val old = _grant.value
+        // Vừa mua mà đang chờ thanh toán thì gói đang dùng vẫn còn; chỉ danh sách đủ mới kết luận là hết quyền.
+        if (paid != null || full) {
+            val now = paid?.let { Grant(System.currentTimeMillis(), sub?.isAutoRenewing ?: (!full && old?.renews == true), FOREVER in it.products || (!full && old?.forever == true)) }
+            prefs.saveGrant(now); _grant.value = now ?: if (review) Grant(System.currentTimeMillis(), false) else null
+        }
         // Google hoàn tiền sau 3 ngày nếu app không xác nhận đã nhận giao dịch; chưa được thì lần mở app sau làm lại.
         good.filter { !it.isAcknowledged }.forEach { client.acknowledgePurchase(AcknowledgePurchaseParams.newBuilder().setPurchaseToken(it.purchaseToken).build()) { } }
         when {

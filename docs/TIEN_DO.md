@@ -16,3 +16,5 @@ Cập nhật 31/12/2026.
 2.010 mẫu gồm 405 mẫu lấy từ bài học PRO và 1.605 mẫu viết riêng. Mẫu của ngành khác nằm ở nhãn "Ngành khác" trong Kho Prompt.
 
 Người dùng chỉ mua được PRO sau khi tạo gói thuê bao trên Play Console. Trước lúc đó đừng quảng bá là người dùng đã mua được.
+
+Người đang thuê gói tháng đổi được sang gói năm hoặc trọn đời trong màn hình PRO. Phần này chưa thử giao dịch thật.

@@ -90,7 +90,7 @@ Nhiều vai cùng xem một ý :: Xem [Ý TƯỞNG] từ góc khách, kế toán
 Tóm cuộc trò chuyện dài :: Tóm đoạn trên thành quyết định, dữ kiện, việc cần làm, điểm mở để tôi mang sang cuộc mới.
 Yêu cầu nói rõ điều chưa chắc :: Trả lời [CÂU HỎI], chia chắc, có thể, không biết; nêu cách kiểm cho phần chưa chắc.
 Đưa ví dụ để học giọng :: Đây là 3 mẫu tốt, 2 mẫu xấu [DÁN]. Nêu quy tắc bạn rút ra, đợi tôi sửa, rồi viết mẫu mới.
-Biến kết quả tốt thành mẫu :: Từ bài [DÁN], viết prompt có chỗ điền để tạo bài tương tự cho sản phẩm khác, thử với @SP.
+Biến kết quả tốt thành mẫu :: Từ bài [DÁN], viết prompt có chỗ điền để tạo bài tương tự cho sản phẩm khác, thử với @SP
 So hai câu trả lời AI :: So [A] và [B] theo đúng dữ kiện, đủ, rõ, dùng được; chọn từng phần, chỉ ra lỗi cả hai.
 Chia việc lớn thành bước :: Chia [VIỆC LỚN] thành 6 bước, đầu vào, đầu ra, chỗ tôi duyệt; làm bước 1 rồi dừng.
 Kiểm câu trả lời bằng phản biện :: Tìm 5 lý do kết luận [DÁN] có thể sai, xếp theo khả năng, dữ kiện cần để kiểm.

@@ -6,7 +6,7 @@ Lý do không mua :: Viết cách hỏi 5 người đã không mua @SP, giọng 
 Khảo sát 6 câu không dẫn dắt :: Viết khảo sát về [CHỦ ĐỀ], kiểm từng câu có ép ý không, thứ tự, thời gian làm.
 Phân biệt nói và làm :: So điều khách nói [DÁN] với đơn thật [DÁN], tìm chỗ khác, giả thuyết, cách kiểm tiếp.
 Bản đồ hành trình mua :: Vẽ các bước khách từ biết tới dùng @SP, câu hỏi, cảm giác, kênh, chỗ rời đi, việc sửa.
-Khách mua để giải quyết việc gì :: Từ 15 lý do [DÁN], viết câu “khi…, tôi muốn…, để…” cho 4 nhóm mua @SP.
+Khách mua để giải quyết việc gì :: Từ 15 lý do [DÁN], viết câu “khi…, tôi muốn…, để…” cho 4 nhóm mua @SP
 Từ khách hay dùng :: Trích từ và cụm lặp trong tin nhắn [DÁN], tách lời khách và lời shop, chọn 10 từ nên dùng.
 Thử nhu cầu trước khi nhập :: Thiết kế phép thử 7 ngày cho [Ý TƯỞNG], ngân sách [SỐ], số đo, mức đạt; nói rõ hàng chưa có.
 Chọn nhóm khách ưu tiên :: So 3 nhóm [DÁN] theo nhu cầu, tiếp cận, lãi, độ phức tạp; chọn một nhóm cho 60 ngày.
@@ -66,7 +66,7 @@ Chọn cặp phông chữ :: Gợi ý 3 cặp phông có dấu tiếng Việt ch
 Ảnh báo lịch nghỉ :: Lên ảnh báo nghỉ lễ: ngày nghỉ, ngày gửi lại, kênh hỗ trợ; đọc trong 5 giây.
 Ảnh trích câu hỏi khách :: Thiết kế khung câu hỏi thật và trả lời ngắn về @SP, che tên, phân cấp chữ rõ.
 ## Tạo ảnh và video | CapCut
-Kế hoạch dựng video 30 giây :: Từ cảnh [LIỆT KÊ], lập bảng thời gian, cắt, chữ, âm, chuyển cảnh cho video @SP.
+Kế hoạch dựng video 30 giây :: Từ cảnh [LIỆT KÊ], lập bảng thời gian, cắt, chữ, âm, chuyển cảnh cho video @SP
 Chọn đoạn cần cắt bỏ :: Từ phụ đề [DÁN], tìm câu lặp, khoảng lặng, ý thừa; đưa mốc và bản còn dưới 35 giây.
 Phụ đề dễ đọc :: Chia lời [DÁN] thành dòng dưới 7 chữ, đúng nhịp, sửa chính tả, giữ tên riêng, tránh che sản phẩm.
 Âm thanh rõ tiếng nói :: Lập các bước cân tiếng nói, nhạc, tiếng nền cho video [TẢ], cách nghe thử trên loa điện thoại.
