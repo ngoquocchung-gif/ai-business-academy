@@ -20,6 +20,8 @@ jobs:
         with: { node-version: 22 }
       - name: Kiểm thử máy chủ
         run: node --test server/test/*.test.mjs
+      - name: Kiểm tra 400 bài và 2.000 mẫu
+        run: python3 noi-dung/dung.py && git diff --exit-code
       - name: Kiểm thử, lint và build APK
         run: ./gradlew --no-daemon testDebugUnitTest lintDebug assembleDebug
       - name: Đặt tên APK theo app

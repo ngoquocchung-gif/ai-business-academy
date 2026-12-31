@@ -1,0 +1,54 @@
+## Bền vững và giảm rác | Mọi kênh
+Giảm nhựa khi gói hàng :: Từ vật tư đang dùng [DÁN], đề xuất 5 thay đổi cho @SP, chi phí, độ bền, điều cần thử trước.
+Nói về môi trường không phóng đại :: Kiểm câu [DÁN] về xanh, sạch, tái chế; yêu cầu bằng chứng, viết lại đúng mức.
+Thu lại bao bì cũ :: Thiết kế cách nhận lại hộp @SP: nơi, tình trạng, vệ sinh, ưu đãi nhỏ, chi phí, đo.
+Dùng hàng dư để làm có ích :: Từ hàng lỗi nhẹ, vụn [DÁN], tìm bán giảm, làm mẫu, tặng, tái chế; an toàn trước.
+Bài sửa thay vì bỏ :: Viết bài hướng dẫn sửa lỗi nhỏ của @SP, dụng cụ, lúc nên dừng, lúc mua mới hợp lý.
+Tính lượng rác mỗi tháng :: Lập cách cân bao bì bỏ trong 2 tuần, chia loại, mục tiêu giảm, người phụ trách.
+## Khách hàng thân thiết | Mọi kênh
+Chương trình điểm dễ tính :: Thiết kế tích điểm cho @SP: 1 điểm bằng gì, đổi quà, hạn, chi phí, ba ví dụ.
+Hạng khách không gây tủi thân :: Tạo hai mức khách thân, quyền lợi thật, cách nói với khách chưa đạt, chi phí mỗi tháng.
+Cảm ơn khách lâu năm :: Viết tin riêng nhắc món đầu tiên hoặc dịp nhớ được khách đồng ý lưu, không kèm bán.
+Khách thân bớt mua :: Viết tin hỏi trải nghiệm gần đây, một câu mở, không trách, không giảm giá ngay.
+Ưu tiên khách cũ khi hàng ít :: Viết quy tắc đặt trước 24 giờ cho khách cũ, số lượng, công khai với khách mới.
+Kiểm chương trình thân thiết :: Từ [CHI PHÍ, SỐ KHÁCH, MUA LẠI], xem có tạo mua thêm không, nhóm so sánh, giữ hay dừng.
+Quà thân thiết ít tốn :: Tìm 10 lợi ích không phải tiền cho khách thân @SP, công thực hiện, mức khách có thể quý.
+Đổi luật tích điểm :: Viết thông báo đổi luật: khác gì, từ ngày nào, điểm cũ, lý do, thời gian chuyển.
+## Xử lý khủng hoảng nhỏ | Mọi kênh
+Một giờ đầu khi bị nói xấu :: Lập việc 60 phút: xác minh, dừng bài hẹn, người nói, câu tạm, lưu bằng chứng.
+Tuyên bố khi chưa đủ dữ kiện :: Viết 60 chữ: đã biết, đang kiểm, khi nào cập nhật, khách cần liên hệ đâu.
+Xin lỗi đúng việc :: Viết lời xin lỗi về [LỖI] gồm việc xảy ra, trách nhiệm, sửa, bù; bỏ câu “nếu ai cảm thấy”.
+Tin đồn sai về sản phẩm :: Viết phản hồi đưa dữ kiện, nguồn, mời kiểm, không lặp tin đồn trong tiêu đề, không công kích.
+Bình luận dồn dập :: Chia 40 bình luận [DÁN] thành câu hỏi, chê, đùa, công kích; câu trả lời theo nhóm.
+Sau khi mọi việc lắng xuống :: Lập buổi rút kinh nghiệm: mốc thời gian, tín hiệu bỏ lỡ, thay đổi quy trình, ngày kiểm.
+Nhân viên bị khách xúc phạm :: Viết cách chủ shop hỗ trợ nhân viên, trao đổi với khách, giới hạn phục vụ, nghỉ ngắn.
+Lỡ đăng nội dung gây khó chịu :: Viết phản hồi nhận góp ý, gỡ hoặc sửa, điều học, cách duyệt bài lần sau.
+## Hỏi nhanh mỗi ngày | Mọi AI
+Việc quan trọng nhất sáng nay :: Đây là đơn, tin, tồn, hạn [DÁN]. Chọn việc cần làm đầu tiên cho @SP, lý do, 10 phút đầu làm gì.
+Đọc tin khách tìm cảm xúc :: Tin [DÁN]. Nêu điều khách cần, mức gấp, câu hỏi thiếu; không đoán tính cách.
+Viết lại tin lúc đang bực :: Tôi định gửi [DÁN]. Giữ ý cần nói, bỏ câu gây căng, thêm bước tiếp, dưới 50 chữ.
+Kiểm nhanh một bài 30 giây :: Bài [DÁN]. Chỉ nói lỗi quan trọng nhất và một câu sửa, không viết lại cả bài.
+Nghĩ hộ câu trả lời thứ hai :: Tôi đang chọn cách [GHI]. Đưa một cách khác hẳn, lợi, hại, khi nào hợp hơn.
+Tính nhanh có từng bước :: Tính [PHÉP TÍNH] cho đơn @SP, ghi từng bước, đơn vị, kiểm bằng cách thứ hai.
+Đổi ghi chú thành việc :: Ghi chú [DÁN]. Trả danh sách hành động, người, hạn đã nêu; phần chưa rõ để mục hỏi lại.
+Tên tệp cho tài liệu này :: Từ nội dung [TÓM], đề xuất 3 tên tệp không dấu, có ngày, chủ đề, phiên bản.
+Tìm chữ thay cho từ lặp :: Đoạn [DÁN] lặp từ [TỪ]. Sửa bằng cách bỏ hoặc đổi câu, giữ lời tự nhiên.
+Hỏi ba câu trước khi nhập :: Tôi sắp nhập [MÓN, SỐ LƯỢNG]. Hỏi 3 câu có thể khiến tôi đổi quyết định.
+## Hình ảnh cửa hàng | Mọi kênh
+Mặt tiền rõ trong ba giây :: Từ ảnh mặt tiền [TẢ], góp ý tên, món chính, đèn, vật cản, giờ; ưu tiên chi phí thấp.
+Tủ kính thay mỗi tháng :: Lên 3 ý tủ kính cho @SP theo mùa, một món chính, đồ phụ có sẵn, bảng chữ ngắn.
+Góc chụp ảnh không gượng :: Thiết kế góc 1,5 m2 cho khách chụp cùng @SP, ánh sáng, biển nhỏ, lối đi an toàn.
+Mùi và âm thanh trong shop :: Đề xuất mức nhạc, mùi, giờ yên cho shop [LOẠI], lưu ý người nhạy, bản quyền nhạc.
+Bảng hướng dẫn tự chọn :: Viết bảng 4 bước giúp khách tự chọn @SP tại kệ, hình cần vẽ, chữ đọc cách 1 mét.
+Dọn quầy thanh toán :: Danh sách đồ trên quầy [DÁN]. Chọn giữ, cất, bỏ; vị trí mã thanh toán, túi, tờ đổi trả.
+Ánh sáng đúng màu hàng :: Hướng dẫn chọn đèn để @SP nhìn gần ánh sáng ngày, thử tại chỗ, tránh chói mắt.
+Lối đi cho xe lăn và xe đẩy :: Lập phiếu kiểm bậc, cửa, lối, quầy, chỗ quay, cách hỗ trợ; việc sửa rẻ làm trước.
+Bảng tên nhân viên thân thiện :: Viết nội dung bảng tên: tên gọi, việc giúp được, một sở thích tùy chọn, cỡ chữ.
+Chụp shop để đăng bản đồ :: Lên 12 ảnh shop cho bản đồ: cổng, đường vào, chỗ xe, quầy, hàng, giờ; che mặt khách.
+## Mục tiêu 30 ngày | Mọi kênh
+Ba mươi ngày đăng bài đều :: Lập lịch 30 ngày cho @SP với 12 bài chính, 8 tin ngắn, ngày nghỉ, cách làm bù.
+Ba mươi ngày sạch sổ sách :: Chia việc sửa sổ thu chi, tồn, nợ, hóa đơn thành 30 phần mỗi phần 15 phút.
+Ba mươi ngày giảm tin hỏi lại :: Lập kế hoạch sửa ảnh, mô tả, mẫu tin của @SP, đo số câu hỏi lặp mỗi tuần.
+Ba mươi ngày học AI qua việc thật :: Chọn 12 việc shop, mỗi việc một prompt, đo phút tiết kiệm, giữ 5 mẫu tốt nhất.
+Nhìn lại ngày thứ ba mươi :: Hỏi tôi 8 câu về mục tiêu [GHI], so số đầu và cuối, giữ gì, bỏ gì, 30 ngày tới.
+Khi bị hụt nhịp giữa tháng :: Tôi dừng [SỐ] ngày. Rút kế hoạch còn 3 việc, bắt đầu 10 phút hôm nay, không học bù hết.

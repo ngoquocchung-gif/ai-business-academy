@@ -60,9 +60,33 @@ for c, d, ten, so in KHOA:
 trung('Tiêu đề', [(l['id'], l['title']) for l in bai], .8); trung('Prompt', [(l['id'], l['steps'][2]['template'][:-len(CUOI)].replace(SP, '')) for l in bai], .7); trung('Câu hỏi', [(l['id'], l['steps'][3]['title']) for l in bai], .8); trung('Ví dụ', [(l['id'], l['steps'][0]['example']) for l in bai], .75)
 
 mau = []; ids = set()
+
+# Gom các nhóm nhỏ thành ít nhãn lọc trong app. Nhóm không có ở đây là tên nghề: xếp vào "Theo nghề".
+GOM = {k: v for v, ks in {
+    'Viết quảng cáo': 'Viết quảng cáo|Bài bán hàng|Tiêu đề và mở đầu|Bài kể chuyện|Biên tập và giọng văn|Đóng gói thông điệp|Quảng cáo địa phương|Facebook, Zalo',
+    'Ưu đãi và dịp lễ': 'Ưu đãi|Mở hàng và ngày lễ|Sự kiện nhỏ',
+    'Kịch bản video': 'Kịch bản|Kịch bản video|Video|TikTok|Podcast và giọng nói',
+    'Livestream': 'Livestream',
+    'Ảnh và video': 'Tạo ảnh và video|Ảnh|Hình ảnh cửa hàng',
+    'Sàn và tìm kiếm': 'SEO sản phẩm|SEO và trang web|Sàn bán hàng',
+    'Chăm sóc khách': 'Chăm sóc khách hàng|Chăm sóc khách|Kịch bản tư vấn|Khách hàng thân thiết|Trải nghiệm khách|Cộng đồng|Email|Dịch và khách nước ngoài|Xử lý khủng hoảng nhỏ',
+    'Nghiên cứu': 'Nghiên cứu|Nghiên cứu khách hàng|Nghiên cứu đối thủ|Đo lường',
+    'Ý tưởng nội dung': 'Ý tưởng nội dung|Nội dung',
+    'Sản phẩm': 'Sản phẩm|Quản lý sản phẩm|Định vị và thương hiệu',
+    'Kế hoạch': 'Lập kế hoạch kinh doanh|Bán hàng cho người mới|Mục tiêu 30 ngày|Kỹ năng cá nhân người bán',
+    'Chi phí': 'Phân tích chi phí',
+    'Vận hành': 'Quản trị|Tự động hóa|Kho và đóng gói|Giao hàng|Nhân sự nhỏ|Biểu mẫu và tài liệu bán hàng|Bền vững và giảm rác',
+    'Hợp tác và bán sỉ': 'Bán sỉ|Nhà cung cấp|Affiliate|Đàm phán và hợp tác',
+    'An toàn': 'Rủi ro và an toàn|Tuân thủ và minh bạch',
+    'Dùng AI': 'Cơ bản|Viết prompt|Dùng AI hiệu quả|Hỏi nhanh mỗi ngày',
+}.items() for k in ks.split('|')}
+
 def them(id, title, channel, group, template, tool, industry=''):
     if id in ids: loi.append('trùng mã ' + id)
-    ids.add(id); mau.append(dict(id=id, title=title, channel=channel, group=group, template=template, tool=tool, industry=industry))
+    ids.add(id)
+    if group not in GOM: channel = group
+    group = GOM.get(group, 'Theo nghề')
+    mau.append(dict(id=id, title=title, channel=channel, group=group, template=template, tool=tool, industry=industry))
 NHOM = dict(nm='Cơ bản', vp='Viết prompt', tt='Nghiên cứu', sp='Sản phẩm', nd='Viết quảng cáo', ha='Ảnh', vd='Video', fz='Facebook, Zalo', tk='TikTok', sh='Sàn bán hàng', cd='Chăm sóc khách', td='Quản trị')
 for l in bai: them('b_' + l['id'], l['title'], 'Bài học', NHOM[l['id'][:2]], l['steps'][2]['template'], l['tool'])
 # noi-dung/mau/<ngành hoặc chung>_*.txt: dòng "## Nhóm | Kênh | công cụ", rồi mỗi dòng "Tên mẫu :: nội dung"
@@ -84,8 +108,11 @@ for x in bai + mau:
 
 if loi: print('\n'.join(loi)); sys.exit(f'{len(loi)} lỗi')
 ls = free + [dict(id=l['id'], courseId=l['courseId'], order=l['order'], title=l['title'], minutes=l['minutes'], free=False, version=1, sha256=ghi(R + f'lessons/{l["id"]}.json', l)) for l in bai]
+cu = open(R + 'prompts.json').read() if os.path.exists(R + 'prompts.json') else ''
+mau_doi = json.loads(cu or '{}') != dict(prompts=mau)
 ghi(R + 'prompts.json', dict(prompts=mau))
+if len(ls) != 400 or len(mau) != 2000: sys.exit(f'Cần đủ 400 bài và 2000 mẫu, đang có {len(ls)} và {len(mau)}')
 moi = dict(contentVersion=cat['contentVersion'], totalLessons=400, totalPrompts=2000, courses=[dict(id=c, name=t, count=s) for c, _, t, s in KHOA], lessons=ls)
-if moi['lessons'] != cat['lessons']: moi['contentVersion'] += 1
+if moi['lessons'] != cat['lessons'] or mau_doi: moi['contentVersion'] += 1
 ghi(A + 'catalog.json', moi); ghi(R + 'catalog.json', moi)
 print(f'{len(free) + len(bai)} bài, {len(mau)} mẫu prompt, không trùng')

@@ -1,0 +1,63 @@
+## Đồ gia dụng | Shopee, Facebook
+Mô tả nồi theo loại bếp :: Viết mô tả nồi [TÊN] ghi đường kính, dung tích, dùng được bếp nào, nặng bao nhiêu, cách rửa lần đầu.
+Bài chọn máy hút bụi :: Viết bài giúp chọn máy theo sàn, diện tích, tóc thú cưng, độ ồn, chỗ cất; dựa thông số [DÁN].
+Kịch bản tiếng ồn máy xay :: Viết kịch bản 20 giây xay đá và rau, nghe âm thật cách 1 mét, nói tình huống phòng nhỏ.
+Khách báo máy không lên :: Viết 6 bước kiểm nguồn an toàn, dừng khi có mùi khét, cách gửi bảo hành.
+So 3 bình giữ nhiệt :: Thử nước nóng sau 6 giờ trong cùng điều kiện, ghi nhiệt độ, viết bảng và kết luận có giới hạn.
+Hướng dẫn thay lõi lọc :: Viết hướng dẫn từ sách hãng [DÁN], dấu hiệu cần thay, khóa nước, kiểm rò, ngày thay tiếp.
+Bài đồ bếp cho người sống một mình :: Viết bài 5 món đủ nấu, cỡ nhỏ, thứ tự mua, món dùng chung được.
+Bảo hành đồ điện nhỏ :: Viết chính sách bảo hành lời thường: giấy cần, thời gian, lỗi không nhận, nơi gửi.
+Bộ quà tân gia hữu ích :: Tạo 4 bộ quà theo giá, câu hỏi về nhà mới, cách đổi khi trùng đồ.
+Ảnh đồ gia dụng trong bếp thật :: Lên 6 ảnh có người dùng, cỡ so tay, chỗ cất, dây điện, nút bấm, lúc rửa.
+## Đồ thể thao, dã ngoại | Shopee, TikTok
+Mô tả giày chạy đúng cách :: Viết mô tả giày [TÊN] theo độ rộng, đế, trọng lượng, mặt đường, dữ liệu hãng; không nói chữa chấn thương.
+Kịch bản dựng lều một mình :: Viết kịch bản 40 giây dựng lều [TÊN], thời gian thật, bước khó, cách gấp lại.
+Bài danh sách cắm trại đầu tiên :: Viết danh sách 12 món thuê được và nên mua, lưu ý lửa, rác, thời tiết.
+Hỏi trước khi bán vợt :: Viết 5 câu hỏi về trình độ, tần suất, tay, ngân sách, chấn thương; gợi ý thử vợt.
+Khách đổi bóng bị xì :: Viết tin kiểm van, thời gian xì, video, đổi theo điều kiện; giọng thân thiện.
+Thuê đồ dã ngoại :: Viết quy định thuê: cọc, kiểm đồ, trễ, hỏng, vệ sinh, giấy nhận; có ví dụ phí.
+Bài mặc đi núi trời lạnh :: Viết bài ba lớp áo, đồ dự phòng, xem thời tiết, chỗ sản phẩm shop phù hợp.
+Tính lãi cho thuê lều :: Tính vốn, số lần thuê mỗi tháng, công giặt, hư hỏng, chỗ cất; ra số lần thuê để hòa vốn và mức giá thuê hợp lý.
+## Vật liệu, sửa nhà | Zalo, Google Maps
+Khảo sát trước khi báo giá sửa :: Viết 10 câu hỏi và 8 ảnh cần xin cho việc [SỬA GÌ], điều chỉ biết khi tới nơi.
+Báo giá sửa nhà rõ mục :: Trình bày [HẠNG MỤC] theo vật tư, công, số lượng, giá, không gồm, phát sinh, thời gian.
+Nhật ký công trình gửi chủ nhà :: Viết mẫu tin cuối ngày: đã làm, ảnh, vật tư, vướng, mai làm, cần duyệt.
+Bài phân biệt ba loại sơn :: Viết bài so sơn theo nơi dùng, độ bóng, lau, thời gian khô từ dữ liệu hãng [DÁN].
+Khách muốn đổi thiết kế giữa chừng :: Viết phiếu thay đổi: việc, tiền, ngày thêm, ký xác nhận trước khi làm.
+Kịch bản xử lý tường thấm :: Viết kịch bản 30 giây tìm nguồn nước trước khi sơn, dấu hiệu cần gọi thợ, không hứa hết vĩnh viễn.
+Nghiệm thu phòng tắm :: Lập 14 mục kiểm nước, dốc, ron, thông gió, điện an toàn bởi thợ, bàn giao bảo hành.
+Tính gạch cho căn phòng :: Từ dài, rộng, cỡ viên, hao hụt [SỐ %], tính số thùng, làm tròn, giữ viên dự phòng.
+Lịch thợ cho ba nhà :: Xếp lịch 3 công trình theo vật tư, thời gian khô, thợ, đường đi; chỉ ra ngày xung đột.
+Trả lời đánh giá chậm tiến độ :: Viết phản hồi nêu nguyên nhân thật, việc đã khắc phục, liên hệ, không lộ hợp đồng.
+## Thuê xe, vận chuyển | Zalo, Facebook
+Tin nhận đặt xe :: Viết tin hỏi điểm đi, đến, giờ, số người, hành lý, trẻ em, giá gồm gì, cách hủy.
+Báo giá chuyển nhà :: Viết 9 câu hỏi về đồ lớn, tầng, thang, khoảng cách, đóng gói, ngày, bảo hiểm.
+Tài xế tới trễ :: Viết tin báo vị trí, thời gian mới, lựa chọn, bù theo quy định; gửi trước giờ hẹn.
+Bài cho thuê xe máy :: Viết bài giá, giấy tờ, cọc, mũ, xăng, hỗ trợ hỏng, giới hạn vùng; điều kiện lái cần hợp lệ.
+Biên bản giao xe thuê :: Tạo mẫu ghi ảnh, vết xước, km, xăng, đồ kèm, giờ, chữ ký, số hỗ trợ.
+Tính giá chuyến 60 km :: Từ xăng, cầu đường, giờ, hao mòn, quay đầu [DÁN], tính giá tối thiểu và giá chờ.
+Danh sách an toàn trước chuyến :: Lập 10 mục xe, người lái nghỉ đủ, đường, thời tiết, dây an toàn, liên lạc.
+Khách để quên hành lý trên xe :: Viết tin xác nhận món đồ, nơi giữ, giờ trả, phí gửi, thời gian lưu.
+## Quần áo cũ, đồ đã qua sử dụng | Facebook, TikTok
+Bài món cũ có vết :: Viết bài [MÓN] ghi năm mua nếu biết, vết, ảnh gần, số đo, giặt, giá, không đổi vì lý do nào.
+Phân loại tình trạng đồ cũ :: Tạo 5 mức với tiêu chí nhìn thấy được, ví dụ, cách hai người chấm giống nhau.
+Tin nhận ký gửi đồ :: Viết điều kiện nhận, chia tiền, thời gian, giảm giá, đồ không bán, lấy lại.
+Kịch bản lục một bao hàng :: Viết kịch bản 30 giây chọn món, lý do loại, giặt, giá; tôn trọng hàng và người bán.
+Định giá món không nhãn :: Đề xuất khoảng giá từ chất liệu, tình trạng, nhu cầu, công giặt sửa, giá mua; nêu độ chắc.
+Khách hỏi hàng hiệu thật không :: Viết câu trả lời nói căn cứ hiện có, giới hạn, quyền kiểm, không khẳng định khi chưa chắc.
+## Quà tặng, set quà | Facebook, Zalo
+Hỏi về người nhận quà :: Viết 5 câu hỏi về quan hệ, sở thích, ngân sách, ngày, điều tránh; gợi ý đúng 2 bộ.
+Bài quà cho người khó chọn :: Viết bài 3 nhóm quà dùng hết được, dễ đổi, giá, cách hỏi khéo.
+Thiệp cho đồng nghiệp nghỉ việc :: Viết 10 lời chúc 25 chữ, chân thành, vui vừa phải, không nhắc chuyện lương.
+Quà gửi trễ sinh nhật :: Viết tin xin lỗi, phương án ảnh thiệp gửi trước, giao nhanh, hoàn; để khách quyết.
+Tính giá một set quà :: Tính món, hộp, rơm, thiệp, công, hỏng, lưu kho sau dịp; đưa giá ba cỡ.
+Kế hoạch quà Tết doanh nghiệp :: Lập lịch 9 tuần: mẫu, chào, duyệt, đặt, đóng, giao nhiều điểm, đối chiếu.
+## Dịch vụ tự do | Facebook, email
+Giới thiệu dịch vụ một đoạn :: Viết 70 chữ về dịch vụ [GHI]: giúp ai, kết quả bàn giao, cách làm, thời gian, không khoe chung chung.
+Đề xuất cho khách hàng :: Viết đề xuất một trang: vấn đề, phạm vi, không gồm, lịch, giá, lần sửa, bước tiếp.
+Khách đòi thêm việc miễn phí :: Viết tin giữ phạm vi, công nhận nhu cầu, báo giá phần thêm, lựa chọn thay việc.
+Nhắc khách chậm phản hồi :: Viết tin nêu phần đang chờ, ảnh hưởng ngày giao, hạn mới, dưới 60 chữ.
+Tính giá theo dự án :: Từ giờ làm, trao đổi, sửa, thuế cần hỏi, dự phòng, tính giá và giá theo giờ tương ứng.
+Hồ sơ năng lực trung thực :: Viết 4 dự án từ [DÁN], vai trò thật của tôi, việc làm, kết quả đo được, phần đồng đội làm.
+Kết thúc hợp tác êm :: Viết tin dừng nhận việc với khách, thời hạn, bàn giao, giới thiệu người khác nếu có, lời cảm ơn.
+Lịch cho ba khách cùng lúc :: Từ hạn và giờ [DÁN], xếp lịch, chỗ đệm, quy tắc nhận thêm, dấu hiệu quá tải.

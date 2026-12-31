@@ -1,0 +1,99 @@
+## Tự động hóa | Google Sheets, Excel
+Bảng tổng quan từ bảng đơn :: Từ cột [LIỆT KÊ], viết công thức tính đơn, tiền, lãi, hoàn theo tuần và chọn tháng bằng ô thả xuống.
+Tìm dòng trùng :: Viết cách đánh dấu đơn trùng theo mã, số tiền, ngày; phân biệt trùng thật và khách mua hai lần.
+Làm sạch bảng nhập tay :: Bảng có [LỖI]. Lập thứ tự sửa khoảng trắng, ngày, số, tên, giữ bản gốc, kiểm số dòng.
+Tách địa chỉ thành cột :: Viết cách tách [MẪU ĐỊA CHỈ GIẢ] thành tỉnh, xã, đường; báo dòng không chắc, không tự đoán.
+Bảng chọn có giá tự hiện :: Viết công thức chọn món hiện giá, tồn, ảnh; báo rõ khi mã không có thay vì để lỗi.
+Khóa ô quan trọng :: Hướng dẫn bảo vệ công thức, phân quyền nhập, thử với tài khoản khác, cách mở khi cần sửa.
+Biểu đồ đúng loại :: Từ dữ liệu [TẢ], chọn biểu đồ cho câu hỏi [GHI], trục, nhãn, điều dễ gây hiểu sai.
+Bảng chấm công đơn giản :: Thiết kế bảng giờ vào, ra, nghỉ, tổng, ghi chú; công thức qua nửa đêm; kiểm dữ liệu thiếu.
+Theo dõi thu hộ :: Lập bảng đối chiếu tiền thu hộ theo mã vận đơn, ngày trả, chênh, đơn quá [NGÀY] ngày.
+Nhắc tồn thấp :: Viết công thức mức đặt lại từ số bán mỗi ngày, ngày hàng về, dự phòng; tô màu ba mức.
+Bảng ngân sách tháng :: Thiết kế ngân sách dự kiến, thật, chênh, tỷ lệ; cảnh báo vượt 80%; tối đa 12 nhóm.
+Sửa lỗi công thức :: Công thức [DÁN], lỗi [DÁN], dữ liệu giả [DÁN]. Tìm nguyên nhân, sửa, giải thích, cho phép thử.
+Chuyển sổ giấy sang bảng :: Từ mẫu sổ [TẢ], thiết kế cột, thứ tự nhập, kiểm 20 dòng đầu, cách dùng song song một tuần.
+Bảng lịch nội dung :: Thiết kế lịch: ngày, kênh, chủ đề, trạng thái, tệp, người, kết quả; lọc việc hôm nay.
+Gộp dữ liệu nhiều kênh :: Có 3 bảng cột khác nhau [DÁN TÊN CỘT]. Lập bảng khớp cột, chuẩn chung, thứ tự gộp, kiểm tổng.
+Bảng tính hoa hồng :: Viết công thức hoa hồng theo mốc [DÁN], trừ đơn hoàn, tháng chuyển tiếp; ví dụ 4 trường hợp.
+Giải thích bảng người khác làm :: Từ công thức chính [DÁN], giải thích đường đi dữ liệu, ô nhập, ô không nên sửa, rủi ro.
+Mã trạng thái thống nhất :: Tạo 8 trạng thái đơn không chồng nghĩa, ai được đổi, bước tiếp, thời gian tối đa mỗi trạng thái.
+## Tự động hóa | Quy trình
+Luồng khách hỏi tới ghi đơn :: Mô tả luồng từ tin nhắn tới bảng đơn, dữ liệu cần, bước người duyệt, cách xử lý thiếu thông tin.
+Chọn việc bán tự động :: Từ việc lặp [DÁN], đề xuất mẫu tin, phím tắt, bảng, nhắc; ưu tiên cách miễn phí có sẵn.
+Phím tắt câu trả lời :: Tạo bộ 20 mã tắt cho câu hay dùng, mã 2 đến 4 chữ, nội dung, khi nào cần sửa tay.
+Kịch bản trả lời tự động có lối ra :: Viết 6 nút lựa chọn cho tin tự động, mỗi nhánh dưới 40 chữ, luôn có gặp người thật.
+Nhãn hội thoại :: Thiết kế 7 nhãn khách, điều kiện gắn, gỡ, việc tiếp theo; tránh ghi nhận xét xấu hoặc dữ liệu nhạy cảm.
+Báo cáo ngày tự soạn :: Tạo mẫu biến số [DÁN SỐ] thành báo cáo 6 dòng, chỉ nêu thay đổi vượt [SỐ %], không tự suy lý do.
+Quy tắc đặt tên tệp :: Lập mẫu tên cho hóa đơn, ảnh, hợp đồng, báo cáo; ví dụ, ký tự tránh, phiên bản.
+Dọn thư mục shop :: Từ danh sách thư mục [DÁN], đề xuất cây gọn tối đa 3 tầng, bảng chuyển, không xóa tệp tự động.
+Kiểm luồng khi có lỗi :: Luồng [TẢ] vừa lỗi. Lập cách tìm bước hỏng, dữ liệu ảnh hưởng, sửa tay, ngăn lặp, báo khách.
+Tính lợi ích tự động hóa :: Tính phút tiết kiệm, công dựng, chi phí, bảo trì, lỗi cho [LUỒNG]; tháng hoàn lại công.
+Chuỗi prompt cho một bài :: Tách việc viết bài @SP thành 4 bước: dữ kiện, góc, nháp, soát; đầu ra bước này là đầu vào bước sau.
+Lịch nhắc cả năm :: Lập lịch việc định kỳ: thuế cần hỏi, tên miền, giấy tờ, kiểm kho, mật khẩu, sao lưu.
+Bàn giao luồng cho người khác :: Viết tài liệu một trang về luồng [TẢ]: mục đích, tài khoản, chạy, dừng, lỗi, người liên hệ.
+Danh sách quyền đang mở :: Lập bảng ứng dụng có quyền vào tài khoản shop, lý do, người dùng, ngày rà, việc gỡ.
+## Kho và đóng gói | Mọi kênh
+Sơ đồ kho nhỏ :: Kho [M2], hàng [DÁN]. Đề xuất vị trí theo tốc độ bán, trọng lượng, dễ vỡ, hạn dùng, lối đi.
+Quy trình nhặt hàng :: Viết 7 bước nhặt đơn @SP, điểm kiểm mã, cỡ, số lượng, cách xử lý khi thiếu.
+Giảm thời gian gói :: Từ thời gian từng bước [DÁN], tìm chỗ chậm, đổi vị trí dụng cụ, phép thử 20 đơn.
+Quy cách gói theo món :: Lập bảng cho [5 MÓN]: hộp, lót, niêm, nhãn, ảnh, thử rơi an toàn, chi phí.
+Kiểm kho không đóng cửa :: Lập lịch kiểm từng khu trong [NGÀY] ngày, khóa số, đếm hai lần, xử lý chênh.
+Hàng trả về :: Viết quy trình nhận hàng trả @SP: ảnh, tình trạng, bốn hướng xử lý, cập nhật kho, tiền.
+Chênh lệch kho lặp lại :: Từ 3 lần kiểm [DÁN], tìm mẫu theo món, ca, bước; giả thuyết và cách kiểm, không đổ lỗi người.
+Nhãn kệ dễ tìm :: Đặt mã kệ, tầng, ô cho kho nhỏ, cỡ chữ, màu, ví dụ, cách cập nhật khi đổi chỗ.
+Ảnh bằng chứng trước gửi :: Lập quy tắc ảnh hoặc video gói hàng: góc, mã đơn, che địa chỉ, nơi lưu, thời gian xóa.
+Vật tư đóng gói không hết :: Tính mức đặt lại cho hộp, băng, giấy từ đơn mỗi tuần, thời gian giao, chỗ chứa.
+Đơn nhiều món tránh thiếu :: Tạo phiếu soát đơn 5 món trở lên, hai lần đếm, dấu xác nhận, vị trí hóa đơn.
+Hàng dễ vỡ lên đường :: Đề xuất gói [MÓN] theo điểm yếu, lớp lót, khoảng trống, nhãn; cách thử trên hàng lỗi.
+## Giao hàng | Mọi kênh
+So đơn vị giao :: So [DÁN DỮ LIỆU] theo vùng, thời gian, phí, hỏng, hoàn, hỗ trợ; đề xuất dùng ai cho đơn nào.
+Tin khi giao thất bại :: Viết 3 tin theo lý do không nghe máy, sai địa chỉ, hẹn lại; hỏi rõ bước tiếp theo.
+Bảng thời gian giao trung thực :: Từ 100 đơn gần nhất [DÁN], tính khoảng ngày theo vùng, cách ghi để không hứa quá.
+Đơn mất tích :: Viết quy trình từ ngày chậm đầu tiên: tra, mở yêu cầu, báo khách, gửi lại hoặc hoàn, hồ sơ.
+Giao trong khu phố :: Lập tuyến giao 12 điểm [KHU VỰC], giờ, túi, tiền lẻ, dự phòng; không lộ địa chỉ cho người ngoài.
+Phí giao công bằng :: Viết chính sách phí theo vùng, cân, cỡ, ba ví dụ; mức hỗ trợ của shop.
+Đơn hàng quà tặng :: Viết quy trình không để giá trong hộp, thiệp, giờ giao, người nhận, trường hợp từ chối.
+Gửi hàng ngày mưa :: Lập cách chống ướt, chậm, báo trước cho đơn @SP; vật tư, tin mẫu, trách nhiệm.
+Giảm đơn bị từ chối nhận :: Từ lý do [DÁN], đề xuất bước xác nhận, thời gian gửi, nhắc, ảnh; đo trong 30 ngày.
+Khiếu nại với đơn vị giao :: Viết đơn khiếu nại ngắn: mã, sự việc, bằng chứng, đề nghị, hạn; giọng khách quan.
+## Nhân sự nhỏ | Mọi kênh
+Mô tả việc rõ ràng :: Viết bảng việc cho vị trí [GHI]: kết quả, việc ngày, tuần, quyền, người hỗ trợ, cách đánh giá.
+Câu hỏi phỏng vấn thực tế :: Tạo 8 câu hỏi về tình huống bán @SP, dấu hiệu trả lời tốt, câu không nên hỏi.
+Góp ý riêng với nhân viên :: Sự việc: [GHI]. Viết cách góp ý theo quan sát, ảnh hưởng, câu hỏi, thỏa thuận; dưới 3 phút.
+Khen cụ thể :: Từ việc tốt [DÁN], viết 6 lời khen nói rõ hành động và ích lợi, không so người khác.
+Xử lý hai người bất đồng :: Lập cách nghe từng người, tìm điểm chung, quy tắc làm việc, hẹn xem lại; không phán ngay.
+Bảng chia ca công bằng :: Từ giờ rảnh và nhu cầu [DÁN], xếp ca, chia ca khó đều, giờ nghỉ, người dự phòng.
+Đào tạo sản phẩm 30 phút :: Thiết kế buổi học @SP: xem, dùng, 10 câu hỏi khách, đóng vai, kiểm tra nhanh.
+Phỏng vấn khi nhân viên nghỉ :: Viết 7 câu hỏi khi chia tay, thái độ tôn trọng, bàn giao, quyền truy cập, lời cảm ơn.
+Quy định dùng điện thoại lúc bán :: Viết quy định ngắn có lý do, ngoại lệ gia đình, cách nhắc, áp dụng cả chủ shop.
+Thưởng ý tưởng nhỏ :: Thiết kế cách nhận ý tưởng nhân viên mỗi tháng, chọn, thử, thưởng, phản hồi ý bị từ chối.
+Checklist ngày đầu đi làm :: Lập danh sách tài khoản, người gặp, an toàn, việc mẫu, ăn trưa, câu hỏi cuối ngày.
+Người nhà cùng bán hàng :: Viết thỏa thuận gia đình về việc, giờ, tiền, quyết định, nghỉ; giọng nhẹ nhàng, dễ nói.
+## Rủi ro và an toàn | Mọi kênh
+Nhận diện tin giả ngân hàng :: Đọc tin đã che số [DÁN], chỉ dấu hiệu đáng ngờ, việc không làm, cách kiểm qua kênh chính thức.
+Quy trình xác nhận chuyển khoản :: Viết quy trình kiểm tiền vào từ ứng dụng ngân hàng, không dựa ảnh chụp, xử lý sai nội dung.
+Bảo vệ thông tin khách :: Từ cách shop đang lưu [TẢ], tìm chỗ dễ lộ, dữ liệu thừa, thời gian giữ, 7 việc sửa.
+Tài khoản mạng xã hội bị chiếm :: Lập việc 1 giờ đầu: khôi phục chính thức, báo khách, ngân hàng, đổi mật khẩu, bằng chứng.
+Đọc điều khoản trước ký :: Tóm điều khoản [DÁN] bằng lời thường, đánh dấu phí, hủy, phạt, gia hạn; liệt kê câu hỏi cho luật sư.
+Câu hỏi giấy phép kinh doanh :: Lập 10 câu hỏi hỏi cơ quan địa phương về bán [LOẠI HÀNG], nơi tra chính thức; không khẳng định thay.
+Quảng cáo hàng có điều kiện :: Tạo danh sách điều cần kiểm trước khi quảng cáo [LOẠI HÀNG]: giấy, từ cấm, tuổi, cảnh báo, chính sách nền tảng.
+Xử lý ảnh bị lấy cắp :: Viết tin yêu cầu gỡ ảnh, bằng chứng cần giữ, báo nền tảng, bước tiếp; lịch sự, không đe dọa.
+Đơn đặt bất thường :: Lập dấu hiệu đơn cần kiểm thêm, câu xác nhận tôn trọng, giới hạn, tránh phân biệt khách.
+Dự phòng mất điện, mất mạng :: Lập danh sách pin, mạng thay, đơn giấy, tin báo, việc làm được không cần mạng.
+Sản phẩm bị báo có lỗi an toàn :: Viết quy trình tạm ngừng bán, tìm lô, báo khách, liên hệ hãng, thu lại, ghi chép.
+Kiểm câu trả lời AI trước dùng :: Tạo phiếu 8 mục kiểm số, nguồn, ngày, tên, phép tính, riêng tư, lời hứa, giọng.
+## Dùng AI hiệu quả | Mọi AI
+Hỏi ngược trước khi làm :: Tôi muốn [VIỆC]. Hãy hỏi tối đa 5 câu quan trọng nhất, mỗi lượt một câu, rồi mới làm.
+Tạo hồ sơ shop dùng lại :: Phỏng vấn tôi 10 câu để viết hồ sơ shop 200 chữ dán đầu mỗi cuộc trò chuyện; không hỏi dữ liệu mật.
+Sửa prompt yếu :: Prompt [DÁN] cho kết quả [DÁN]. Tìm nguyên nhân, viết lại, giải thích từng thay đổi, cách so hai bản.
+Nhiều vai cùng xem một ý :: Xem [Ý TƯỞNG] từ góc khách, kế toán, người giao, đối thủ; mỗi vai 2 lo ngại, 1 gợi ý.
+Tóm cuộc trò chuyện dài :: Tóm đoạn trên thành quyết định, dữ kiện, việc cần làm, điểm mở để tôi mang sang cuộc mới.
+Yêu cầu nói rõ điều chưa chắc :: Trả lời [CÂU HỎI], chia chắc, có thể, không biết; nêu cách kiểm cho phần chưa chắc.
+Đưa ví dụ để học giọng :: Đây là 3 mẫu tốt, 2 mẫu xấu [DÁN]. Nêu quy tắc bạn rút ra, đợi tôi sửa, rồi viết mẫu mới.
+Biến kết quả tốt thành mẫu :: Từ bài [DÁN], viết prompt có chỗ điền để tạo bài tương tự cho sản phẩm khác, thử với @SP.
+So hai câu trả lời AI :: So [A] và [B] theo đúng dữ kiện, đủ, rõ, dùng được; chọn từng phần, chỉ ra lỗi cả hai.
+Chia việc lớn thành bước :: Chia [VIỆC LỚN] thành 6 bước, đầu vào, đầu ra, chỗ tôi duyệt; làm bước 1 rồi dừng.
+Kiểm câu trả lời bằng phản biện :: Tìm 5 lý do kết luận [DÁN] có thể sai, xếp theo khả năng, dữ kiện cần để kiểm.
+Dạy tôi một khái niệm :: Giải thích [KHÁI NIỆM] bằng ví dụ shop @SP, 120 chữ, rồi hỏi 3 câu kiểm tra, chờ tôi trả lời.
+Xin kết quả đúng định dạng :: Trả [NỘI DUNG] thành bảng 4 cột [TÊN CỘT], mỗi ô dưới 15 chữ, không thêm lời ngoài bảng.
+Soát dữ liệu trước phân tích :: Kiểm bảng [DÁN] về ô trống, trùng, ngày sai, đơn vị lẫn; báo tôi và chờ, chưa phân tích.

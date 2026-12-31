@@ -48,6 +48,7 @@ import com.ngoquocchung.aibusinessacademy.core.AccessPolicy
 import com.ngoquocchung.aibusinessacademy.core.Habit
 import com.ngoquocchung.aibusinessacademy.core.LessonMeta
 import com.ngoquocchung.aibusinessacademy.core.PromptEngine
+import com.ngoquocchung.aibusinessacademy.core.PromptLibrary
 import com.ngoquocchung.aibusinessacademy.data.JournalRow
 import com.ngoquocchung.aibusinessacademy.data.ScheduleRow
 import java.time.LocalDate
@@ -196,19 +197,19 @@ fun CourseScreen(u: Ui, id: String, go: Go, back: () -> Unit) {
 @Composable
 fun PromptScreen(u: Ui, vm: MainViewModel, go: Go) {
     LaunchedEffect(u.grant) { vm.loadProPrompts() }
-    val all = u.free.prompts + u.pro?.prompts.orEmpty().filter { it.industry.isEmpty() || it.industry == u.industry.id }
-    val groups = listOf("Tất cả", "Yêu thích") + all.map { it.group }.distinct()
+    val all = u.free.prompts + u.pro?.prompts.orEmpty()
+    val groups = remember(all.size, u.industry.id) { PromptLibrary.groups(all, u.industry.id) }
     var pick by rememberSaveable { mutableIntStateOf(0) }
     var find by rememberSaveable { mutableStateOf("") }
     val g = groups.getOrElse(pick) { groups[0] }
-    val shown = all.filter { (g == "Tất cả" || g == "Yêu thích" && it.id in u.favorites || it.group == g) && (find.isBlank() || it.title.contains(find.trim(), true)) }
+    val shown = remember(all.size, u.industry.id, u.favorites, g, find) { PromptLibrary.pick(all, g, u.industry.id, u.favorites, find) }
     LazyColumn(Modifier.fillMaxSize()) {
         item { Hero { H1("Kho Prompt", color = Color.White); Banner("Tạo prompt từ sản phẩm của bạn", "Điền vài ô, có ngay prompt. Dùng được khi mất mạng.") { go("builder") } } }
         item { Column(Modifier.padding(20.dp, 16.dp, 20.dp, 8.dp), Arrangement.spacedBy(12.dp)) { Field("Tìm mẫu prompt", find, "ví dụ: Facebook, khách") { find = it }; Chips(groups, pick) { pick = it } } }
         if (shown.isEmpty()) item { T(if (g == "Yêu thích") "Chạm hình trái tim ở một mẫu để lưu vào đây." else "Chưa có mẫu nào khớp.", Modifier.padding(20.dp), color = hue.muted) }
         items(shown, key = { it.id }) { p ->
             Row(Modifier.padding(horizontal = 20.dp, vertical = 5.dp).fillMaxWidth().clip(R12).background(hue.card).clickable(role = Role.Button) { go("prompt/${p.id}") }.padding(16.dp, 8.dp, 4.dp, 8.dp), verticalAlignment = Alignment.CenterVertically) {
-                Column(Modifier.weight(1f)) { T(p.title, style = type.labelMedium); T("${p.channel}, ${p.group.lowercase()}", style = type.bodySmall, color = hue.muted) }
+                Column(Modifier.weight(1f)) { T(p.title, style = type.labelMedium); T(if (p.industry.isEmpty()) "${p.channel}, ${p.group.lowercase()}" else "${u.industries.firstOrNull { it.id == p.industry }?.name ?: "Ngành khác"}, ${p.group.lowercase()}", style = type.bodySmall, color = hue.muted) }
                 val on = p.id in u.favorites
                 IconBtn("heart", if (on) "Bỏ khỏi yêu thích" else "Lưu vào yêu thích", hue.link, on) { vm.toggleFavorite(p.id) }
             }

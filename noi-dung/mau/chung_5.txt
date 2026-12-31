@@ -1,0 +1,72 @@
+## Lập kế hoạch kinh doanh | Mọi kênh
+Kiểm ý tưởng trong 48 giờ :: Ý tưởng: [TẢ]. Lập phép thử 48 giờ dưới [SỐ] đồng, hỏi ai, hỏi gì, dấu hiệu nên làm tiếp hoặc dừng.
+Kế hoạch kinh doanh một trang :: Viết kế hoạch cho @SP gồm khách, vấn đề, hàng, kênh, chi phí, thu, rủi ro, 90 ngày; đánh dấu giả định.
+Câu hỏi khó từ người góp vốn :: Đọc kế hoạch [DÁN], đóng vai người góp vốn hỏi 12 câu khó, xếp theo mức ảnh hưởng.
+Chọn một trong ba hướng :: So [3 HƯỚNG] theo vốn, công, kiến thức, thời gian có tiền về, rủi ro; đề xuất phép thử cho hướng cao điểm.
+Mục tiêu tháng vừa sức :: Từ số liệu 3 tháng [DÁN], đặt mức thấp, vừa, cao cho @SP, việc tuần cần làm, giả định đi kèm.
+Danh sách việc trước ngày mở :: Lập danh sách 21 ngày trước mở shop: giấy tờ cần hỏi, hàng, kênh, giá, thử đơn, dự phòng.
+Kế hoạch khi doanh số giảm :: Doanh số giảm [SỐ %]. Lập cây kiểm tra: lượt xem, hỏi, mua, giá, hàng, mùa; việc 7 ngày đầu.
+Kế hoạch khi đơn tăng gấp ba :: Tìm điểm nghẽn ở tư vấn, gói, kho, giao, đổi trả; quy tắc tạm dừng nhận đơn, người hỗ trợ.
+Giảm phụ thuộc một kênh :: [SỐ %] đơn từ một kênh. Lập kế hoạch 90 ngày dựng kênh thứ hai mà không bỏ kênh chính.
+Mở rộng danh mục có kiểm soát :: Từ khách và hàng [DÁN], tìm 5 món liên quan, chấm phù hợp, vốn, tồn; chọn một món thử.
+Bỏ bớt để tập trung :: Từ danh sách việc, kênh, món [DÁN], chọn 5 thứ nên dừng, ảnh hưởng, cách dừng êm.
+Kịch bản xấu nhất :: Liệt kê 8 rủi ro của shop @SP, khả năng, thiệt hại, dấu hiệu sớm, cách giảm, người theo dõi.
+Kế hoạch bán hàng cuối năm :: Lập lịch 10 tuần cuối năm: nhập, nội dung, ưu đãi, nhân sự, hạn gửi, nghỉ, dọn tồn.
+Khởi động lại sau nghỉ dài :: Lập kế hoạch 7 ngày sau nghỉ [NGÀY]: đơn tồn, tin chưa trả, kho, bài báo mở lại, việc ưu tiên.
+Kế hoạch 90 phút mỗi ngày :: Tôi chỉ có 90 phút. Chia tuần cho bán @SP, nội dung, khách, gói, sổ; việc nào bỏ được.
+Bán song song với công việc chính :: Lập lịch bán hàng ngoài giờ, tránh ảnh hưởng việc chính, giới hạn đơn, giờ nghỉ, quy định công ty cần xem.
+Đánh giá địa điểm bán :: Lập phiếu đếm người, đối thủ, chỗ xe, ánh sáng, giá thuê trong 3 ngày; cách chấm địa điểm.
+Kế hoạch ra mắt nhẹ :: Lập ra mắt @SP cho 30 khách đầu: mời, phản hồi, sửa, mở rộng; không cần quảng cáo lớn.
+Cột mốc nên dừng dự án :: Giúp tôi viết 4 điều kiện dừng [DỰ ÁN] từ trước: tiền, thời gian, phản hồi, sức khỏe; ngày xem lại.
+Nhìn lại quý thẳng thắn :: Từ [KẾT QUẢ DÁN], viết điều tốt, chưa tốt, may mắn, quyết định sai, bài học, 3 việc quý tới.
+Trang tóm tắt cho đối tác :: Viết một trang về shop: làm gì, khách, số liệu thật, cách làm việc, điều cần, liên hệ.
+Kế hoạch bán cho công ty :: Lập cách tiếp cận 10 công ty phù hợp @SP: người cần gặp, lý do, mẫu, theo dõi, không gửi thư hàng loạt.
+Lộ trình thuê người đầu tiên :: Tính việc, giờ, chi phí, dấu hiệu cần người; so làm thêm giờ, thuê ngoài, bán thời gian.
+Lịch xem số cố định :: Lập lịch xem số ngày, tuần, tháng cho shop: số nào, bao lâu, quyết định nào đi kèm.
+## Phân tích chi phí | Mọi kênh
+Tìm khoản lãi bị ăn mất :: Từ giá {gia}, vốn, phí, gói, quảng cáo, hoàn [DÁN], tính lãi từng đơn @SP, xếp khoản lớn nhất.
+Lãi theo kênh bán :: Tính lãi thật của @SP trên từng kênh từ [PHÍ, QUẢNG CÁO, HOÀN, CÔNG], bảng so và lưu ý dữ liệu.
+Phân bổ chi phí chung :: Thuê, điện, mạng [SỐ] mỗi tháng. So 3 cách chia vào món hàng, cách nào dễ và đủ đúng cho shop nhỏ.
+Mức giảm giá tối đa :: Tính mức giảm lớn nhất của @SP mà vẫn lãi [SỐ] mỗi đơn, từng bước, cảnh báo phí ẩn.
+Giá theo ba cách :: Tính giá @SP theo chi phí, theo thị trường [DÁN], theo giá trị; so và chọn khoảng giá.
+Chi phí có được một khách :: Tính tổng quảng cáo, ưu đãi, công chia số khách mới [DÁN]; so lãi đơn đầu và lần mua lại.
+Giá trị khách mua lại :: Từ số lần mua, lãi mỗi đơn [DÁN], ước lượng giá trị 12 tháng, nêu nhóm dữ liệu và giới hạn.
+Ngân sách quảng cáo an toàn :: Lãi trước quảng cáo mỗi đơn [SỐ]. Tính chi phí tối đa mỗi đơn, ngân sách thử, mốc dừng.
+Chi phí một đơn hoàn :: Cộng ship đi, về, gói, công, giảm giá trị hàng; tính ảnh hưởng khi hoàn 3, 8, 15%.
+So hai loại bao bì :: So bao bì [A, B] theo giá, hỏng, thời gian gói, khối lượng tính phí; tính trên 500 đơn.
+Tính tiền giờ của chính mình :: Tổng giờ [SỐ], lãi [SỐ]. Tính thu mỗi giờ, việc giá trị thấp nhất, việc nên thuê.
+Phí thanh toán và sàn :: Lập bảng phí từ trang chính thức tôi chép [DÁN, NGÀY], tính trên đơn 100, 300, 800 nghìn.
+Vốn cần để bắt đầu :: Cộng hàng đầu, dụng cụ, gói, thử nghiệm, dự phòng 2 tháng; chia bắt buộc và để sau.
+Chi phí ẩn khi miễn phí ship :: Tính mức đơn tối thiểu để shop miễn phí giao @SP, ba vùng, ba khối lượng.
+Theo dõi giá vốn thay đổi :: Giá nhập 5 đợt [DÁN]. Tính bình quân, ảnh hưởng lãi, khi nào cần đổi giá bán.
+Thử giá có kiểm soát :: Lập phép thử 2 mức giá @SP ở hai khoảng thời gian, số theo dõi, yếu tố gây nhiễu, cách kết luận.
+So thuê ngoài và tự làm :: So [VIỆC] về giờ, tiền, chất lượng, rủi ro, phụ thuộc trong 6 tháng; điểm chuyển hợp lý.
+Tính thưởng theo lãi :: Thiết kế mức thưởng nhân viên từ lãi, không từ doanh thu; ví dụ 3 tháng, tránh gây bán ép.
+Quỹ dự phòng của shop :: Từ chi phí bắt buộc [DÁN], tính quỹ 1, 2, 3 tháng, cách góp mỗi tuần, khi nào được dùng.
+Kiểm bảng tính giá :: Đọc công thức và số [DÁN], tìm khoản tính hai lần, bỏ sót, nhầm phần trăm; tính lại một ví dụ.
+Lãi khi bán theo bộ :: Bộ gồm [MÓN, VỐN, GIÁ]. Tính lãi, tỷ lệ, công tiết kiệm, món làm giảm lãi, giá bộ hợp lý.
+Tiền nằm trong kho :: Từ [TỒN, VỐN, TỐC ĐỘ], tính vốn đang nằm, số ngày bán hết, 10 món chiếm vốn lâu nhất.
+Chi phí khi giao trễ :: Tính bù khách, thời gian xử lý, hoàn, mất lần mua sau; so với chi phí gửi nhanh hơn.
+Đọc hóa đơn điện của shop :: Từ kWh và thiết bị [DÁN], ước lượng thiết bị tốn nhất, 5 cách giảm, cách đo lại.
+## Bán sỉ | Zalo, email
+Bảng giá sỉ theo mốc :: Từ vốn và phí [DÁN], lập giá @SP cho 5 mốc số lượng, lãi từng mốc, điều kiện, hạn giá.
+Chọn đại lý phù hợp :: Viết 10 câu hỏi cho người muốn lấy sỉ @SP: kênh, khu vực, kinh nghiệm, vốn, cách chăm khách.
+Chính sách đại lý dễ hiểu :: Viết chính sách một trang: giá, đơn tối thiểu, đổi, ảnh, giá bán, vùng, dừng hợp tác; nhắc kiểm pháp lý.
+Nói thật về khả năng bán :: Viết câu trả lời khi người mới hỏi lãi bao nhiêu, không hứa, đưa cách tính và gợi ý thử ít.
+Đơn thử cho cửa hàng :: Thiết kế đơn thử [SỐ] món @SP: cơ cấu, trưng bày, 30 ngày, tiêu chí nhập lại.
+Đại lý phá giá :: Viết tin trao đổi với đại lý bán thấp hơn thỏa thuận, hỏi lý do, nhắc điều đã ký, hướng xử lý; nhắc hỏi luật.
+Gói tài liệu cho đại lý :: Lập danh sách tài liệu: ảnh, mô tả, hỏi đáp, cỡ, bảo quản, điều không được quảng cáo.
+Theo dõi đại lý hằng tháng :: Thiết kế bảng đại lý: đơn, món, trả, thanh toán, phản hồi, lần trao đổi; dấu hiệu cần hỗ trợ.
+Từ chối bán sỉ lúc này :: Viết tin từ chối vì hàng chưa đủ hoặc giá chưa hợp, thời điểm có thể trao đổi lại.
+Thu hồi hàng ký gửi :: Viết quy trình đối chiếu hàng ký gửi, số bán, còn, hỏng, tiền, ký nhận, ngày thu.
+## Nhà cung cấp | Zalo, email
+Tin hỏi hàng đầu tiên :: Viết tin hỏi nguồn @SP dưới 90 chữ: nhu cầu, thông số, lượng, mẫu, giá, thời gian, chứng từ.
+Bảng so nhà cung cấp :: So [4 NƠI] theo giá tới tay, chất lượng mẫu, thời gian, đổi lỗi, giấy tờ, trả lời; trọng số tôi tự đặt.
+Thương lượng ngoài giá :: Đề xuất 8 điều có thể thương lượng khi nhập @SP: đợt giao, đổi lỗi, cỡ, bao bì, trả tiền.
+Báo lô hàng lỗi :: Viết tin nêu số lô, lượng kiểm, lượng lỗi, ảnh, tiêu chuẩn đã thống nhất, đề nghị, hạn trả lời.
+Kiểm mẫu trước đặt lớn :: Tạo phiếu kiểm mẫu @SP 15 mục, cách thử an toàn, mức đạt, ảnh, người ký.
+Chuẩn chất lượng viết rõ :: Đổi yêu cầu mơ hồ [DÁN] thành tiêu chuẩn đo được: cỡ, màu, sai số, lỗi chấp nhận.
+Nguồn dự phòng :: Lập kế hoạch có nguồn thứ hai cho @SP: tìm, thử, lượng nhỏ, khi nào dùng, giữ bí mật hợp lý.
+Hàng về trễ lần hai :: Viết tin trao đổi thẳng về trễ, thiệt hại thật, lịch mới, biện pháp nếu tiếp tục.
+Xin giấy tờ nguồn gốc :: Viết tin xin hóa đơn, chứng từ, nhãn, công bố nếu cần cho [LOẠI HÀNG], nói lý do; nhắc tra yêu cầu chính thức.
+Đánh giá nhà cung cấp mỗi quý :: Chấm từ dữ liệu đơn [DÁN]: đúng hẹn, lỗi, giá, xử lý; ý khen, ý cần sửa, quyết định.
