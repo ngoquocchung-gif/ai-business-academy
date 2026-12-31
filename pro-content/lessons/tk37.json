@@ -1,0 +1,74 @@
+{
+ "id": "tk37",
+ "version": 1,
+ "courseId": "tiktok",
+ "order": 37,
+ "title": "Hỏi thăm người mua từ giỏ hàng",
+ "goal": "Biết khách nghĩ gì sau khi nhận hàng qua TikTok Shop",
+ "outcome": "Hỏi 15 người mua và sửa một nội dung",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Hỏi thăm người mua từ giỏ hàng",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop hỏi: “{san_pham} có giống video không ạ?”. Câu trả lời giúp sửa một cảnh quay gây hiểu nhầm."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Biết khách nghĩ gì sau khi nhận hàng qua TikTok Shop",
+   "bullets": [
+    "Hỏi sau khi hàng giao vài ngày, qua kênh nhắn tin của sàn.",
+    "Hỏi về độ giống video.",
+    "Sửa video nếu nhiều người thấy khác."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết 3 tin hỏi thăm người mua {san_pham} qua hệ thống nhắn tin của sàn, dưới 35 chữ, không đổi quà lấy 5 sao. Câu hỏi chính: sản phẩm có giống video không, điểm nào khác. Lập bảng phân loại câu trả lời: hình ảnh, kích thước, màu, cách dùng, giao hàng. Mỗi loại ghi video hoặc trang nào cần sửa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Nhiều người nói màu khác video. Làm gì trước?",
+   "options": [
+    {
+     "text": "Bảo khách chỉnh màn hình",
+     "ok": false,
+     "why": "Đẩy lỗi sang khách."
+    },
+    {
+     "text": "Tắt phần nhận xét",
+     "ok": false,
+     "why": "Vấn đề vẫn còn."
+    },
+    {
+     "text": "Quay lại cảnh màu và ghi chú rõ",
+     "ok": true,
+     "why": "Sửa nguyên nhân cho người mua sau."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Hỏi 15 người mua và sửa một nội dung.",
+   "saveTitle": "Hỏi thăm người mua từ giỏ hàng"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Không xin 5 sao",
+    "Có phân loại",
+    "Có nội dung được sửa"
+   ]
+  }
+ ]
+}

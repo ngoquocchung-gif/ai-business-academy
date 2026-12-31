@@ -1,0 +1,74 @@
+{
+ "id": "tk17",
+ "version": 1,
+ "courseId": "tiktok",
+ "order": 17,
+ "title": "Đặt hoa hồng cho người giới thiệu",
+ "goal": "Chọn mức hấp dẫn mà shop vẫn có lãi",
+ "outcome": "Tính ba mức và mời năm người",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Đặt hoa hồng cho người giới thiệu",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop tính lãi {san_pham} trước, để lại phần dự phòng hoàn hàng rồi mới công bố hoa hồng."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Chọn mức hấp dẫn mà shop vẫn có lãi",
+   "bullets": [
+    "Tính mức tối đa chịu được.",
+    "Thử với năm người trước.",
+    "Hỗ trợ mẫu và thông tin đúng."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lập phương án hoa hồng cho {san_pham}. Giá {gia}, lãi trước hoa hồng [SỐ], tỷ lệ hoàn [SỐ %]. So 3 mức: thấp, vừa, cao; tính lãi còn lại ở 20, 100, 500 đơn. Viết thư mời người sáng tạo dưới 90 chữ, bộ thông tin sản phẩm đúng để họ dùng, điều không được nói. Có điều kiện xem lại sau 30 ngày.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Người giới thiệu nói sai công dụng. Shop làm gì?",
+   "options": [
+    {
+     "text": "Tăng hoa hồng",
+     "ok": false,
+     "why": "Khuyến khích điều sai."
+    },
+    {
+     "text": "Yêu cầu sửa hoặc gỡ ngay",
+     "ok": true,
+     "why": "Khách sẽ trách cả shop."
+    },
+    {
+     "text": "Kệ vì bán được hàng",
+     "ok": false,
+     "why": "Rủi ro khiếu nại và vi phạm."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Tính ba mức và mời năm người.",
+   "saveTitle": "Đặt hoa hồng cho người giới thiệu"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Vẫn có lãi khi có hoàn hàng",
+    "Có bộ thông tin đúng",
+    "Có hạn xem lại"
+   ]
+  }
+ ]
+}

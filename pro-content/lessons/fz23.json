@@ -1,0 +1,74 @@
+{
+ "id": "fz23",
+ "version": 1,
+ "courseId": "facebook_zalo",
+ "order": 23,
+ "title": "Viết bài kể quá trình chọn hàng",
+ "goal": "Cho người theo dõi thấy cách shop ra quyết định",
+ "outcome": "Viết bài và ghi tiêu chí khách nói tới",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết bài kể quá trình chọn hàng",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop kể đã so {tieu_chi_so} của ba mẫu trước khi nhập {san_pham}."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Cho người theo dõi thấy cách shop ra quyết định",
+   "bullets": [
+    "Ghi ba lựa chọn đã xem.",
+    "Nói tiêu chí theo thứ tự.",
+    "Mời khách góp ý lần chọn sau."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết bài Facebook 140 chữ kể cách shop chọn nhập {san_pham}. Dữ liệu thật: 3 lựa chọn [GHI], tiêu chí {tieu_chi_so}, lý do loại [GHI], điều còn chưa hài lòng [GHI]. Kể theo thời gian, giọng thành thật. Không nêu tên nhà cung cấp hay thương hiệu bị loại. Kết bằng câu hỏi về tiêu chí của khách.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Có nên nói điều mình chưa hài lòng về hàng đang bán?",
+   "options": [
+    {
+     "text": "Chỉ nói khi bị hỏi",
+     "ok": false,
+     "why": "Người không hỏi sẽ bất ngờ."
+    },
+    {
+     "text": "Có, nếu khách cần biết để quyết định",
+     "ok": true,
+     "why": "Thẳng thắn giúp giảm đổi trả."
+    },
+    {
+     "text": "Không bao giờ",
+     "ok": false,
+     "why": "Khách sẽ tự phát hiện."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết bài và ghi tiêu chí khách nói tới.",
+   "saveTitle": "Viết bài kể quá trình chọn hàng"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có tiêu chí rõ",
+    "Có điều chưa hoàn hảo",
+    "Không nêu tên bên bị loại"
+   ]
+  }
+ ]
+}

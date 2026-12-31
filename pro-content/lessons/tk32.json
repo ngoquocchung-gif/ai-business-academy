@@ -1,0 +1,74 @@
+{
+ "id": "tk32",
+ "version": 1,
+ "courseId": "tiktok",
+ "order": 32,
+ "title": "Phối hợp video ngắn và livestream",
+ "goal": "Dùng video kéo người đúng nhu cầu vào buổi phát",
+ "outcome": "Thực hiện kế hoạch cho buổi phát tới",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Phối hợp video ngắn và livestream",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Hai ngày trước buổi live, shop đăng video hỏi “{hoi_tu_van}” và hẹn trả lời kỹ trong buổi."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Dùng video kéo người đúng nhu cầu vào buổi phát",
+   "bullets": [
+    "Chọn một câu hỏi làm chủ đề buổi live.",
+    "Đăng hai video nêu câu hỏi.",
+    "Mở buổi phát bằng câu trả lời đã hẹn."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lập kế hoạch 5 ngày phối hợp video ngắn và một buổi live về {san_pham}. Chủ đề: [CÂU HỎI]. Mỗi ngày gồm nội dung, câu mở, lời hẹn. Buổi live phải trả lời đúng điều đã hứa trong 5 phút đầu. Sau live: 2 video cắt lại. Kèm cách biết người xem đến từ video nào.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Video hẹn “bật mí” nhưng live không nói tới. Hậu quả?",
+   "options": [
+    {
+     "text": "Không sao",
+     "ok": false,
+     "why": "Lòng tin giảm dần."
+    },
+    {
+     "text": "Người xem thấy bị câu kéo",
+     "ok": true,
+     "why": "Lần sau họ không vào."
+    },
+    {
+     "text": "Họ sẽ xem tới cuối để chờ",
+     "ok": false,
+     "why": "Phần lớn bỏ đi."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Thực hiện kế hoạch cho buổi phát tới.",
+   "saveTitle": "Phối hợp video ngắn và livestream"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Giữ đúng lời hẹn",
+    "Trả lời sớm",
+    "Có video cắt lại"
+   ]
+  }
+ ]
+}

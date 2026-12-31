@@ -1,0 +1,74 @@
+{
+ "id": "ha28",
+ "version": 1,
+ "courseId": "hinh_anh",
+ "order": 28,
+ "title": "Phục hồi ảnh cũ của shop",
+ "goal": "Làm rõ ảnh cũ và ghi nhận phần đã chỉnh",
+ "outcome": "Rà mười ảnh cũ, chỉnh ba ảnh còn dùng được và gỡ ảnh sai mẫu",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Phục hồi ảnh cũ của shop",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Ảnh chụp {san_pham} năm trước bị tối. Shop chỉ tăng sáng, không để AI vẽ lại nhãn đã mờ."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Làm rõ ảnh cũ và ghi nhận phần đã chỉnh",
+   "bullets": [
+    "Tìm ảnh gốc dung lượng lớn nhất.",
+    "Chỉnh sáng, cắt khung trước khi dùng AI.",
+    "Không dùng nếu sản phẩm hiện nay đã khác."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Đánh giá ảnh cũ đính kèm của {san_pham}: vấn đề về sáng, nhiễu, nét, màu, khung hình. Phân loại phần chỉnh được an toàn và phần cần đoán. Chỉ thực hiện phần an toàn: tăng sáng nhẹ, giảm nhiễu, cắt khung [TỶ LỆ]. Không vẽ lại chữ, nhãn hoặc chi tiết đã mất. Liệt kê những gì đã thay đổi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Bao bì đã đổi mẫu, ảnh cũ rất đẹp. Dùng không?",
+   "options": [
+    {
+     "text": "Dùng tạm vài tháng",
+     "ok": false,
+     "why": "Mỗi ngày thêm một khách hiểu nhầm."
+    },
+    {
+     "text": "Nhờ AI đổi bao bì trong ảnh",
+     "ok": false,
+     "why": "Dễ sai chi tiết nhãn mới."
+    },
+    {
+     "text": "Không, chụp mẫu hiện tại",
+     "ok": true,
+     "why": "Khách nhận hàng sẽ thấy khác ảnh."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Rà mười ảnh cũ, chỉnh ba ảnh còn dùng được và gỡ ảnh sai mẫu.",
+   "saveTitle": "Phục hồi ảnh cũ của shop"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Chỉ chỉnh phần an toàn",
+    "Sản phẩm trong ảnh vẫn đang bán",
+    "Không vẽ lại chữ"
+   ]
+  }
+ ]
+}

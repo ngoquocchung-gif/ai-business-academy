@@ -1,0 +1,74 @@
+{
+ "id": "nd01",
+ "version": 1,
+ "courseId": "noi_dung",
+ "order": 1,
+ "title": "Viết câu mở đầu từ một tình huống thật",
+ "goal": "Mở bài bằng khoảnh khắc khách từng trải qua",
+ "outcome": "Viết 8 câu, đọc cho hai khách nghe và giữ câu họ gật đầu",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết câu mở đầu từ một tình huống thật",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "“{cau_mo_dau}” giữ người đọc lâu hơn “Shop xin giới thiệu {san_pham}”."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Mở bài bằng khoảnh khắc khách từng trải qua",
+   "bullets": [
+    "Nhớ lại lúc khách cần món này nhất.",
+    "Viết thành một cảnh có thời gian hoặc nơi chốn.",
+    "Cắt còn dưới 15 chữ."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết 8 câu mở đầu cho {san_pham}, mỗi câu tả một tình huống cụ thể mà {khach} gặp trong ngày, dưới 15 chữ, chưa nhắc tên hàng. Mỗi câu dùng một thời điểm khác nhau từ sáng tới tối. Đánh dấu 3 câu dễ hình dung nhất và nói vì sao.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Câu nào là tình huống?",
+   "options": [
+    {
+     "text": "“Sản phẩm chất lượng cho mọi nhà”",
+     "ok": false,
+     "why": "Không có cảnh nào."
+    },
+    {
+     "text": "“Mua ngay kẻo lỡ”",
+     "ok": false,
+     "why": "Đây là lời giục."
+    },
+    {
+     "text": "“Họp xong mới thấy lưng áo ướt”",
+     "ok": true,
+     "why": "Người đọc thấy được cảnh đang xảy ra."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết 8 câu, đọc cho hai khách nghe và giữ câu họ gật đầu.",
+   "saveTitle": "Viết câu mở đầu từ một tình huống thật"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có thời gian hoặc nơi chốn",
+    "Dưới 15 chữ",
+    "Khách thấy đúng chuyện của mình"
+   ]
+  }
+ ]
+}

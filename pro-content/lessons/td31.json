@@ -1,0 +1,74 @@
+{
+ "id": "td31",
+ "version": 1,
+ "courseId": "tu_dong_hoa",
+ "order": 31,
+ "title": "Dịch và trao đổi với đối tác nước ngoài",
+ "goal": "Viết tin rõ, tránh hiểu nhầm khi dùng AI dịch",
+ "outcome": "Dịch một tin hỏi hàng và kiểm tra bản dịch ngược",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Dịch và trao đổi với đối tác nước ngoài",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop hỏi giá {san_pham} bằng câu ngắn, kèm bảng số lượng và ảnh, tránh thành ngữ."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Viết tin rõ, tránh hiểu nhầm khi dùng AI dịch",
+   "bullets": [
+    "Viết tiếng Việt thật đơn giản.",
+    "Dùng số, đơn vị, ngày rõ ràng.",
+    "Dịch ngược để kiểm tra."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Dịch tin sau sang [NGÔN NGỮ] để gửi nhà cung cấp {san_pham}: [DÁN]. Trước khi dịch, chỉ ra câu dễ hiểu nhầm và viết lại đơn giản. Giữ nguyên số, đơn vị, tên mẫu; ghi ngày dạng ngày tháng bằng chữ. Sau bản dịch, dịch ngược sang tiếng Việt và nêu khác biệt. Giọng lịch sự, trực tiếp.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Ghi ngày 03/04 dễ gây nhầm vì sao?",
+   "options": [
+    {
+     "text": "Vì thiếu giờ",
+     "ok": false,
+     "why": "Vấn đề là thứ tự."
+    },
+    {
+     "text": "Vì số quá nhỏ",
+     "ok": false,
+     "why": "Không liên quan."
+    },
+    {
+     "text": "Có nơi hiểu là 3 tháng 4, có nơi là 4 tháng 3",
+     "ok": true,
+     "why": "Hãy viết tên tháng."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Dịch một tin hỏi hàng và kiểm tra bản dịch ngược.",
+   "saveTitle": "Dịch và trao đổi với đối tác nước ngoài"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Câu ngắn",
+    "Số và ngày rõ",
+    "Dịch ngược khớp ý"
+   ]
+  }
+ ]
+}

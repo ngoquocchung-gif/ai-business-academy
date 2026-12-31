@@ -1,0 +1,74 @@
+{
+ "id": "ha33",
+ "version": 1,
+ "courseId": "hinh_anh",
+ "order": 33,
+ "title": "Lưu và đặt tên ảnh khoa học",
+ "goal": "Tìm lại ảnh đúng trong nửa phút",
+ "outcome": "Sắp xếp ảnh của ba món theo quy tắc mới",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Lưu và đặt tên ảnh khoa học",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Ảnh tên “linen-kem_nen-xanh_2026-12” dễ tìm hơn “IMG_4821”."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Tìm lại ảnh đúng trong nửa phút",
+   "bullets": [
+    "Tách ba thư mục: gốc, đã chỉnh, đã đăng.",
+    "Tên gồm món, loại ảnh, tháng.",
+    "Giữ ảnh gốc, không ghi đè."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Thiết kế cách đặt tên và thư mục ảnh cho shop bán {san_pham} và [SỐ] món khác, một đến hai người dùng. Quy tắc tên: ngắn, không dấu, có món, loại ảnh, tháng. Đưa 6 ví dụ, sơ đồ thư mục 3 cấp, cách ghi ảnh nào do AI chỉnh, lịch dọn mỗi tháng. Kèm cách đổi tên dần, không phải làm lại hết một lúc.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Vì sao cần giữ ảnh gốc?",
+   "options": [
+    {
+     "text": "Để làm lại khi bản chỉnh sai hoặc cần khung khác",
+     "ok": true,
+     "why": "Bản đã chỉnh thường mất chi tiết."
+    },
+    {
+     "text": "Để đầy bộ nhớ",
+     "ok": false,
+     "why": "Có thể lưu ở nơi khác."
+    },
+    {
+     "text": "Không cần giữ",
+     "ok": false,
+     "why": "Bạn sẽ phải chụp lại."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Sắp xếp ảnh của ba món theo quy tắc mới.",
+   "saveTitle": "Lưu và đặt tên ảnh khoa học"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Tìm được trong 30 giây",
+    "Có ảnh gốc",
+    "Ghi rõ ảnh AI chỉnh"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "vp03",
+ "version": 1,
+ "courseId": "viet_prompt",
+ "order": 3,
+ "title": "Đặt giới hạn để bài không lan man",
+ "goal": "Dùng con số và điều cấm để kiểm soát kết quả",
+ "outcome": "Viết danh sách 10 từ shop bạn không dùng, thêm vào prompt và thử lại một bài cũ",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Đặt giới hạn để bài không lan man",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Thêm “tối đa 80 chữ, không quá 2 biểu tượng, không dùng từ siêu phẩm” thì bài về {san_pham} gọn lại ngay."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Dùng con số và điều cấm để kiểm soát kết quả",
+   "bullets": [
+    "Đặt giới hạn đo được: số chữ, số câu, số ý.",
+    "Liệt kê từ không dùng.",
+    "Yêu cầu AI tự đếm và báo lại."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết lời giới thiệu cho kênh {kenh}. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}.\nGiới hạn: đúng 4 câu, tối đa 80 chữ, tối đa 1 biểu tượng cảm xúc, không dùng các từ: siêu phẩm, đỉnh cao, số một, cam kết 100%. Viết xong hãy tự đếm số chữ, số câu và báo phần nào vượt giới hạn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Giới hạn nào AI làm theo dễ nhất?",
+   "options": [
+    {
+     "text": "“Đúng 4 câu, dưới 80 chữ”",
+     "ok": true,
+     "why": "Đo được nên kiểm tra được."
+    },
+    {
+     "text": "“Ngắn gọn thôi”",
+     "ok": false,
+     "why": "Mỗi người hiểu ngắn một kiểu."
+    },
+    {
+     "text": "“Đừng viết dở”",
+     "ok": false,
+     "why": "Không nói được phải tránh điều gì."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết danh sách 10 từ shop bạn không dùng, thêm vào prompt và thử lại một bài cũ.",
+   "saveTitle": "Đặt giới hạn để bài không lan man"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Giới hạn đều là con số",
+    "Có danh sách từ cấm",
+    "Bạn đã đếm lại một lần"
+   ]
+  }
+ ]
+}

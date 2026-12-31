@@ -1,0 +1,74 @@
+{
+ "id": "sh18",
+ "version": 1,
+ "courseId": "shopee",
+ "order": 18,
+ "title": "Trang trí gian hàng để dễ tìm món",
+ "goal": "Sắp gian theo nhu cầu khách",
+ "outcome": "Sắp lại gian và nhờ người khác tìm một món trong 15 giây",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Trang trí gian hàng để dễ tìm món",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Mục đầu tiên là “Chọn {san_pham} theo nhu cầu”, tiếp theo là hàng mới và phụ kiện."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Sắp gian theo nhu cầu khách",
+   "bullets": [
+    "Đặt tên mục bằng lời khách.",
+    "Mỗi mục đủ món còn hàng.",
+    "Kiểm tra trên điện thoại."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Sắp xếp gian hàng có [SỐ] món: [DÁN TÊN]. Khách chính: {khach}. Đề xuất tối đa 6 mục theo nhu cầu, thứ tự hiển thị, 4 món đầu mỗi mục, ảnh đầu trang gồm chữ dưới 8 chữ. Chỉ ra món nằm nhiều mục và món không hợp mục nào. Lên lịch soát hàng hết và ảnh hết hạn mỗi tuần.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Mục “Khác” chứa nửa số hàng. Nên?",
+   "options": [
+    {
+     "text": "Chia lại theo nhu cầu khách",
+     "ok": true,
+     "why": "Không ai bấm vào mục không rõ nghĩa."
+    },
+    {
+     "text": "Đổi tên thành “Sản phẩm hay”",
+     "ok": false,
+     "why": "Vẫn không rõ."
+    },
+    {
+     "text": "Để vậy",
+     "ok": false,
+     "why": "Nhiều món không được nhìn thấy."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Sắp lại gian và nhờ người khác tìm một món trong 15 giây.",
+   "saveTitle": "Trang trí gian hàng để dễ tìm món"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Tối đa sáu mục",
+    "Tên mục dễ hiểu",
+    "Tìm món nhanh"
+   ]
+  }
+ ]
+}

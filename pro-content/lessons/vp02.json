@@ -1,0 +1,74 @@
+{
+ "id": "vp02",
+ "version": 1,
+ "courseId": "viet_prompt",
+ "order": 2,
+ "title": "Đưa ví dụ mẫu để AI bắt chước đúng kiểu",
+ "goal": "Dùng hai ví dụ tốt để dạy AI cách viết của shop",
+ "outcome": "Đưa hai bài mẫu, viết một bài mới và nhờ người quen đoán bài nào do AI viết",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Đưa ví dụ mẫu để AI bắt chước đúng kiểu",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop dán hai bài từng được nhiều người hỏi, AI viết bài thứ ba cho {san_pham} với cùng nhịp câu ngắn và cách xưng hô."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Dùng hai ví dụ tốt để dạy AI cách viết của shop",
+   "bullets": [
+    "Chọn hai bài của chính bạn từng có người nhắn hỏi.",
+    "Nói rõ AI cần học điều gì ở ví dụ.",
+    "Nhắc không chép lại dữ kiện của bài mẫu."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Đây là hai bài mẫu của shop:\nMẫu 1: [DÁN]\nMẫu 2: [DÁN]\nHãy nêu 4 đặc điểm chung về nhịp câu, xưng hô, cách mở và cách kết. Sau đó viết bài mới theo đúng kiểu đó. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Không mang giá, tên hay chi tiết từ bài mẫu sang bài mới.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Nên chọn ví dụ mẫu nào?",
+   "options": [
+    {
+     "text": "Bài dài nhất tìm được",
+     "ok": false,
+     "why": "Dài không có nghĩa là đáng học."
+    },
+    {
+     "text": "Bài của mình từng được khách phản hồi",
+     "ok": true,
+     "why": "Vừa đúng giọng, vừa có dấu hiệu hiệu quả."
+    },
+    {
+     "text": "Bài nổi tiếng của thương hiệu lớn",
+     "ok": false,
+     "why": "Giọng và khách của họ khác bạn."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Đưa hai bài mẫu, viết một bài mới và nhờ người quen đoán bài nào do AI viết.",
+   "saveTitle": "Đưa ví dụ mẫu để AI bắt chước đúng kiểu"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Mẫu là bài của bạn",
+    "Bài mới không lẫn dữ kiện cũ",
+    "Nhịp câu giống bài mẫu"
+   ]
+  }
+ ]
+}

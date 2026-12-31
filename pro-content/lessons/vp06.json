@@ -1,0 +1,74 @@
+{
+ "id": "vp06",
+ "version": 1,
+ "courseId": "viet_prompt",
+ "order": 6,
+ "title": "Để AI hỏi lại trước khi làm",
+ "goal": "Biến AI thành người hỏi đúng câu khi bạn chưa biết cần cung cấp gì",
+ "outcome": "Để AI phỏng vấn bạn về sản phẩm chính",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Để AI hỏi lại trước khi làm",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "AI hỏi “khách hay lo điều gì trước khi mua?”. Người bán nhớ ra câu “{lo_ngai}” và bài viết có hẳn một góc mới."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Biến AI thành người hỏi đúng câu khi bạn chưa biết cần cung cấp gì",
+   "bullets": [
+    "Nói mục tiêu trong một câu.",
+    "Giới hạn số câu hỏi, mỗi lượt một câu.",
+    "Trả lời ngắn bằng chuyện thật."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tôi muốn viết bài cho {san_pham} nhưng chưa biết nói gì. Hãy hỏi tôi tối đa 6 câu, mỗi lần chỉ một câu, ưu tiên câu giúp tìm ra lý do thật khiến khách mua. Câu sau dựa vào câu trả lời trước. Khi đủ, tóm tắt điều bạn hiểu trong 4 dòng, chờ tôi xác nhận rồi mới viết.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "AI hỏi 10 câu cùng lúc, bạn ngại trả lời. Sửa sao?",
+   "options": [
+    {
+     "text": "Yêu cầu mỗi lần một câu, tối đa 6 câu",
+     "ok": true,
+     "why": "Dễ trả lời và câu sau bám sát câu trước."
+    },
+    {
+     "text": "Bỏ qua, bảo AI tự đoán",
+     "ok": false,
+     "why": "Bài sẽ quay về chung chung."
+    },
+    {
+     "text": "Trả lời “sao cũng được”",
+     "ok": false,
+     "why": "AI không có thêm dữ kiện nào."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Để AI phỏng vấn bạn về sản phẩm chính. Lưu câu trả lời làm bạn thấy bất ngờ nhất.",
+   "saveTitle": "Để AI hỏi lại trước khi làm"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Mỗi lượt một câu hỏi",
+    "Bạn trả lời bằng chuyện thật",
+    "Bản tóm tắt được bạn xác nhận"
+   ]
+  }
+ ]
+}

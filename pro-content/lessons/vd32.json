@@ -1,0 +1,74 @@
+{
+ "id": "vd32",
+ "version": 1,
+ "courseId": "video",
+ "order": 32,
+ "title": "Lên lịch quay gộp mỗi tuần",
+ "goal": "Quay nhiều video trong một buổi để đỡ mệt",
+ "outcome": "Quay gộp ít nhất ba video trong một buổi",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Lên lịch quay gộp mỗi tuần",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Sáng thứ Hai shop quay 5 video {san_pham} trong 90 phút, cả tuần chỉ cần đăng."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Quay nhiều video trong một buổi để đỡ mệt",
+   "bullets": [
+    "Chọn các video cùng bối cảnh.",
+    "Chuẩn bị đồ, lời, pin, bộ nhớ từ hôm trước.",
+    "Quay cảnh khó khi còn khỏe."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lập buổi quay gộp 90 phút cho [SỐ] video về {san_pham}: [DÁN Ý TƯỞNG]. Nhóm video theo vị trí máy và ánh sáng, sắp thứ tự quay, ghi phút cho từng phần, có nghỉ. Kèm danh sách chuẩn bị tối hôm trước và 3 cảnh dùng chung cho nhiều video. Chỉ ra video nào nên bỏ nếu trễ giờ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Buổi quay trễ 30 phút. Làm gì?",
+   "options": [
+    {
+     "text": "Hủy buổi quay",
+     "ok": false,
+     "why": "Mất cả những gì đã chuẩn bị."
+    },
+    {
+     "text": "Bỏ video ít quan trọng nhất đã đánh dấu trước",
+     "ok": true,
+     "why": "Giữ chất lượng các video còn lại."
+    },
+    {
+     "text": "Quay vội tất cả",
+     "ok": false,
+     "why": "Video nào cũng kém."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Quay gộp ít nhất ba video trong một buổi.",
+   "saveTitle": "Lên lịch quay gộp mỗi tuần"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Nhóm theo vị trí máy",
+    "Chuẩn bị từ hôm trước",
+    "Biết video nào có thể bỏ"
+   ]
+  }
+ ]
+}

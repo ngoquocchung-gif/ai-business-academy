@@ -1,0 +1,74 @@
+{
+ "id": "fz01",
+ "version": 1,
+ "courseId": "facebook_zalo",
+ "order": 1,
+ "title": "Hoàn thiện trang Facebook bán hàng",
+ "goal": "Khách vào trang biết ngay shop bán gì và liên hệ ra sao",
+ "outcome": "Sửa trang và nhờ người lạ trả lời năm câu hỏi trên",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Hoàn thiện trang Facebook bán hàng",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Trang của shop ghi rõ bán {san_pham} cho {khach}, khu vực giao và giờ trả lời."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Khách vào trang biết ngay shop bán gì và liên hệ ra sao",
+   "bullets": [
+    "Mở trang bằng tài khoản lạ và xem trong 10 giây.",
+    "Bổ sung giới thiệu, giờ, địa chỉ, nút nhắn tin.",
+    "Ghim bài trả lời câu hỏi hay gặp nhất."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Soát trang Facebook của shop từ thông tin tôi dán: [TÊN, GIỚI THIỆU, GIỜ, ĐỊA CHỈ, BÀI GHIM]. Đóng vai khách lần đầu ghé, trả lời: shop bán gì, cho ai, giá khoảng bao nhiêu, làm sao mua, có đáng tin không. Chỉ ra 5 chỗ thiếu theo thứ tự ưu tiên. Viết phần giới thiệu dưới 100 ký tự. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Bài ghim tốt nhất nên là gì?",
+   "options": [
+    {
+     "text": "Bài nhiều lượt thích nhất",
+     "ok": false,
+     "why": "Có thể không nói về việc mua hàng."
+    },
+    {
+     "text": "Bài mới nhất",
+     "ok": false,
+     "why": "Bài mới tự ở trên rồi."
+    },
+    {
+     "text": "Bài giúp khách mới hiểu và bắt đầu mua",
+     "ok": true,
+     "why": "Người mới xem bài đầu trang trước."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Sửa trang và nhờ người lạ trả lời năm câu hỏi trên.",
+   "saveTitle": "Hoàn thiện trang Facebook bán hàng"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Hiểu shop trong 10 giây",
+    "Có giờ trả lời thật",
+    "Bài ghim có ích"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "tk24",
+ "version": 1,
+ "courseId": "tiktok",
+ "order": 24,
+ "title": "Tạo ưu đãi riêng cho buổi live",
+ "goal": "Có lý do để mua trong buổi phát mà vẫn trung thực",
+ "outcome": "Tính chi phí và công bố một ưu đãi có giới hạn thật",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tạo ưu đãi riêng cho buổi live",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Người đặt {san_pham} trong buổi được tặng tư vấn cách chọn, shop ghi rõ thời gian và số lượng thật."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Có lý do để mua trong buổi phát mà vẫn trung thực",
+   "bullets": [
+    "Chọn ưu đãi tính được chi phí.",
+    "Đặt trên hệ thống đúng thời gian.",
+    "Hết thì dừng thật."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Đề xuất 5 ưu đãi cho buổi livestream {san_pham}, chi phí tối đa mỗi đơn [SỐ]. Mỗi ưu đãi ghi chi phí, điều kiện, cách kiểm tra khách đã nhận, câu công bố dưới 25 chữ. Tính khi có 10 và 50 đơn. Không tăng giá trước rồi giảm, không nói số lượng còn lại nếu không khớp kho.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Nói “còn 5 suất” khi kho còn 100?",
+   "options": [
+    {
+     "text": "Không được, đó là khan hiếm giả",
+     "ok": true,
+     "why": "Chỉ nói đúng số suất ưu đãi đã đặt."
+    },
+    {
+     "text": "Được, ai cũng nói vậy",
+     "ok": false,
+     "why": "Vẫn là nói sai."
+    },
+    {
+     "text": "Được nếu là giá sốc",
+     "ok": false,
+     "why": "Càng dễ bị khiếu nại."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Tính chi phí và công bố một ưu đãi có giới hạn thật.",
+   "saveTitle": "Tạo ưu đãi riêng cho buổi live"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Biết chi phí",
+    "Khớp hệ thống",
+    "Dừng đúng hẹn"
+   ]
+  }
+ ]
+}

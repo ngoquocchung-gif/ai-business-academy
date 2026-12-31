@@ -1,0 +1,74 @@
+{
+ "id": "cd24",
+ "version": 1,
+ "courseId": "chot_don",
+ "order": 24,
+ "title": "Viết lời cảm ơn khiến khách nhớ",
+ "goal": "Cảm ơn cụ thể, có ích",
+ "outcome": "Viết tay lời cảm ơn cho mười đơn",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết lời cảm ơn khiến khách nhớ",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "“Cảm ơn chị đã chọn {san_pham}. Lần đầu dùng chị nhớ xem {tieu_chi_so} trước nhé.”"
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Cảm ơn cụ thể, có ích",
+   "bullets": [
+    "Nhắc điều riêng của đơn đó.",
+    "Thêm một mẹo ngắn.",
+    "Ký tên người gói hàng."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết 8 lời cảm ơn cho khách mua {san_pham}: 4 lời viết tay trong hộp dưới 25 chữ, 4 tin nhắn dưới 35 chữ. Mỗi lời có chỗ điền một chi tiết riêng, một mẹo đúng theo hướng dẫn [DÁN]. Không kèm mã giảm giá ở mọi lời, không xin 5 sao. Giọng ấm áp, không sến. Đánh dấu lời hợp cho khách quay lại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Lời nào đáng nhớ hơn?",
+   "options": [
+    {
+     "text": "“Hộp này Hà gói, chị gửi quà sinh nhật nên em buộc thêm nơ”",
+     "ok": true,
+     "why": "Có người thật và chi tiết riêng."
+    },
+    {
+     "text": "“Trân trọng cảm ơn quý khách”",
+     "ok": false,
+     "why": "Khách đọc rất nhiều lần rồi."
+    },
+    {
+     "text": "“Mua nữa nhé!”",
+     "ok": false,
+     "why": "Giống mời chào hơn cảm ơn."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết tay lời cảm ơn cho mười đơn.",
+   "saveTitle": "Viết lời cảm ơn khiến khách nhớ"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có chi tiết riêng",
+    "Có mẹo ích lợi",
+    "Không xin đánh giá tốt"
+   ]
+  }
+ ]
+}

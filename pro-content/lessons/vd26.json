@@ -1,0 +1,74 @@
+{
+ "id": "vd26",
+ "version": 1,
+ "courseId": "video",
+ "order": 26,
+ "title": "Quay bằng một góc cố định",
+ "goal": "Làm video nhanh khi không có thời gian dựng",
+ "outcome": "Quay ba video một góc trong một buổi",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Quay bằng một góc cố định",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop đặt máy một chỗ, gói {san_pham} và trả lời một câu hỏi. Video chỉ cần cắt đầu cuối."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Làm video nhanh khi không có thời gian dựng",
+   "bullets": [
+    "Chọn góc thấy cả tay và sản phẩm.",
+    "Chuẩn bị ba ý viết trên giấy.",
+    "Quay một lần tối đa 45 giây."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết 5 kịch bản video một góc máy, quay liền không cắt, dưới 40 giây, cho {san_pham}. Mỗi kịch bản gồm vị trí máy, việc tay làm, 3 ý để nói, câu kết. Việc tay phải liên quan đến lời nói. Gợi ý cách xử lý khi nói vấp để không phải quay lại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Nói vấp một chữ giữa chừng. Nên làm gì?",
+   "options": [
+    {
+     "text": "Bỏ video",
+     "ok": false,
+     "why": "Lỗi nhỏ không đáng."
+    },
+    {
+     "text": "Nói lại câu đó và đi tiếp",
+     "ok": true,
+     "why": "Người xem quen với cách nói tự nhiên."
+    },
+    {
+     "text": "Quay lại từ đầu mười lần",
+     "ok": false,
+     "why": "Tốn thời gian mà mất tự nhiên."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Quay ba video một góc trong một buổi.",
+   "saveTitle": "Quay bằng một góc cố định"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Quay không quá hai lần",
+    "Tay làm việc liên quan",
+    "Dưới 40 giây"
+   ]
+  }
+ ]
+}

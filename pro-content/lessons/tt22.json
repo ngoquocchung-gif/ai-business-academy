@@ -1,0 +1,74 @@
+{
+ "id": "tt22",
+ "version": 1,
+ "courseId": "thi_truong",
+ "order": 22,
+ "title": "Dự đoán nhu cầu bằng số liệu cũ",
+ "goal": "Ước lượng lượng bán tháng tới mà không tự lừa mình",
+ "outcome": "Dự đoán tháng tới bằng ba mức và đặt lịch so lại cuối tháng",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Dự đoán nhu cầu bằng số liệu cũ",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop dùng số bán 6 tháng của {san_pham}, bỏ tháng có đơn sỉ bất thường. Con số dự đoán thấp hơn nhưng sát hơn."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Ước lượng lượng bán tháng tới mà không tự lừa mình",
+   "bullets": [
+    "Lấy số bán theo tháng, đánh dấu tháng bất thường.",
+    "Tính trung bình và khoảng thấp đến cao.",
+    "Cuối tháng so lại với thực tế."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Số bán {san_pham} theo tháng: [DÁN SỐ]. Sự kiện đặc biệt: [GHI]. Hãy tính trung bình có và không có tháng bất thường, đưa khoảng dự đoán thấp, vừa, cao cho tháng tới và giải thích phép tính. Nói rõ dữ liệu ít nên sai số lớn. Đề xuất mức nhập hàng cho từng trường hợp nếu hàng về mất [SỐ] ngày.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Chỉ có hai tháng số liệu thì nên làm gì?",
+   "options": [
+    {
+     "text": "Nhân đôi tháng trước",
+     "ok": false,
+     "why": "Chưa có căn cứ cho mức tăng đó."
+    },
+    {
+     "text": "Không cần ghi số nữa",
+     "ok": false,
+     "why": "Có ghi thì tháng sau mới đoán tốt hơn."
+    },
+    {
+     "text": "Dùng khoảng rộng và nhập ít trước",
+     "ok": true,
+     "why": "Ít dữ liệu thì không thể đoán chính xác."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Dự đoán tháng tới bằng ba mức và đặt lịch so lại cuối tháng.",
+   "saveTitle": "Dự đoán nhu cầu bằng số liệu cũ"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Tách tháng bất thường",
+    "Có khoảng thấp đến cao",
+    "Có lịch so với thực tế"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "sh16",
+ "version": 1,
+ "courseId": "shopee",
+ "order": 16,
+ "title": "Trả lời chat trên sàn nhanh và đủ",
+ "goal": "Giữ khách trong lúc họ đang so sánh",
+ "outcome": "Lưu mười mẫu và đo thời gian trả lời",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Trả lời chat trên sàn nhanh và đủ",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Khách hỏi “còn {san_pham} không?”. Shop trả lời còn, thời gian gửi và hỏi về cách chọn trong một tin."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Giữ khách trong lúc họ đang so sánh",
+   "bullets": [
+    "Trả lời câu hỏi trước.",
+    "Thêm một thông tin giúp quyết định.",
+    "Không dẫn khách ra ngoài sàn."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết mẫu trả lời chat trên sàn cho 10 câu hỏi về {san_pham}: còn hàng, cách chọn, thời gian gửi, đổi trả, chất liệu, giá sỉ, giao gấp, đổi địa chỉ, hủy đơn, bảo hành. Mỗi câu dưới 35 chữ, có chỗ điền. Tuân theo quy định chat của sàn: [DÁN]. Đánh dấu câu phải kiểm tra kho hoặc đơn trước.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách rủ mua ngoài sàn cho rẻ. Trả lời?",
+   "options": [
+    {
+     "text": "Đồng ý vì đỡ phí",
+     "ok": false,
+     "why": "Mất bảo vệ của sàn."
+    },
+    {
+     "text": "Gửi số tài khoản",
+     "ok": false,
+     "why": "Dễ tranh chấp."
+    },
+    {
+     "text": "Từ chối lịch sự và hỗ trợ đặt trên sàn",
+     "ok": true,
+     "why": "Tránh vi phạm và rủi ro cho cả hai."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Lưu mười mẫu và đo thời gian trả lời.",
+   "saveTitle": "Trả lời chat trên sàn nhanh và đủ"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Trả lời câu hỏi trước",
+    "Có chỗ điền",
+    "Trong hệ thống của sàn"
+   ]
+  }
+ ]
+}

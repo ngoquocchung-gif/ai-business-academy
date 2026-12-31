@@ -1,0 +1,74 @@
+{
+ "id": "td37",
+ "version": 1,
+ "courseId": "tu_dong_hoa",
+ "order": 37,
+ "title": "Chuẩn bị phương án khi có sự cố",
+ "goal": "Biết làm gì khi mất mạng, hết hàng, chủ shop ốm",
+ "outcome": "Viết phương án cho hai sự cố dễ xảy ra nhất",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Chuẩn bị phương án khi có sự cố",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Chủ shop ốm ba ngày. Nhờ tờ phương án, người nhà biết đơn {san_pham} nào phải gửi và tin nào cần trả lời."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Biết làm gì khi mất mạng, hết hàng, chủ shop ốm",
+   "bullets": [
+    "Chọn năm sự cố dễ xảy ra.",
+    "Viết việc làm trong giờ đầu.",
+    "Để tờ phương án ở nơi dễ thấy."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lập phương án cho 5 sự cố của shop bán {san_pham}: chủ vắng 3 ngày, mất mạng hoặc điện, mất tài khoản bán hàng, nhà cung cấp trễ, đơn tăng đột biến. Mỗi sự cố ghi dấu hiệu, việc giờ đầu, việc ngày đầu, người liên hệ, tin báo khách dưới 40 chữ, điều không nên làm. Chỉ ra thông tin cần chuẩn bị từ bây giờ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Tài khoản bán hàng bị khóa. Việc đầu tiên?",
+   "options": [
+    {
+     "text": "Trả tiền cho người lạ hứa mở khóa",
+     "ok": false,
+     "why": "Dễ bị lừa."
+    },
+    {
+     "text": "Lập mười tài khoản mới",
+     "ok": false,
+     "why": "Có thể bị khóa tiếp."
+    },
+    {
+     "text": "Vào trang hỗ trợ chính thức, báo khách qua kênh khác",
+     "ok": true,
+     "why": "Giữ liên lạc và xử lý đúng nơi."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết phương án cho hai sự cố dễ xảy ra nhất.",
+   "saveTitle": "Chuẩn bị phương án khi có sự cố"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có việc giờ đầu",
+    "Có người thay",
+    "Có tin báo khách"
+   ]
+  }
+ ]
+}

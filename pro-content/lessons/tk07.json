@@ -1,0 +1,74 @@
+{
+ "id": "tk07",
+ "version": 1,
+ "courseId": "tiktok",
+ "order": 7,
+ "title": "Viết kịch bản dẫn tới giỏ hàng",
+ "goal": "Chuyển từ nội dung sang lời mời mua mà không đột ngột",
+ "outcome": "Dùng ba câu chuyển trong ba video",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết kịch bản dẫn tới giỏ hàng",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Sau khi chỉ cách chọn {san_pham}, câu chuyển là: “Loại mình vừa thử nằm ở giỏ hàng, xem kỹ {tieu_chi_so} trước nhé.”"
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Chuyển từ nội dung sang lời mời mua mà không đột ngột",
+   "bullets": [
+    "Giải quyết xong câu hỏi của video.",
+    "Nối bằng thứ vừa cho xem.",
+    "Nhắc khách kiểm tra một điều trước khi mua."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết 6 câu chuyển từ nội dung sang giỏ hàng cho {san_pham}, dưới 20 chữ. Mỗi câu nối với một dạng video: hướng dẫn, so sánh, đánh giá, hậu trường, trả lời câu hỏi, sửa hiểu lầm. Mỗi câu nhắc khách kiểm tra một thông tin trước khi đặt. Không giục, không nói sắp hết nếu tôi không cung cấp số thật.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Nhắc khách kiểm tra trước khi mua có làm giảm đơn?",
+   "options": [
+    {
+     "text": "Có, không nên nhắc",
+     "ok": false,
+     "why": "Đổi trả cũng tốn tiền."
+    },
+    {
+     "text": "Không ai nghe",
+     "ok": false,
+     "why": "Nhiều người cần lời nhắc đó."
+    },
+    {
+     "text": "Có thể giảm đơn sai, bớt hoàn hàng",
+     "ok": true,
+     "why": "Đơn đúng nhu cầu có lợi hơn."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Dùng ba câu chuyển trong ba video.",
+   "saveTitle": "Viết kịch bản dẫn tới giỏ hàng"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Nối với nội dung",
+    "Có lời nhắc kiểm tra",
+    "Không giục"
+   ]
+  }
+ ]
+}

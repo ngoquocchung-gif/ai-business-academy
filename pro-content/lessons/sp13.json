@@ -1,0 +1,74 @@
+{
+ "id": "sp13",
+ "version": 1,
+ "courseId": "san_pham",
+ "order": 13,
+ "title": "Kiểm hàng khi nhận và ghi nhận lỗi",
+ "goal": "Có quy trình 10 phút để không lọt hàng lỗi tới khách",
+ "outcome": "Dùng phiếu kiểm cho lô hàng gần nhất và sửa điểm nào khó kiểm",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Kiểm hàng khi nhận và ghi nhận lỗi",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop kiểm {san_pham} theo 6 điểm rồi chụp ảnh lỗi ngay lúc mở kiện. Nhà cung cấp đổi vì có bằng chứng."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Có quy trình 10 phút để không lọt hàng lỗi tới khách",
+   "bullets": [
+    "Quay lúc mở kiện hàng.",
+    "Đếm số lượng, kiểm mẫu theo tỷ lệ đã định.",
+    "Báo lỗi trong thời hạn đã thỏa thuận."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lập phiếu kiểm hàng một trang cho {san_pham}. Gồm: thông tin lô, đếm số lượng, 6 điểm kiểm tra nhìn được bằng mắt, mức lỗi nhẹ và nặng, chỗ dán ảnh, kết luận nhận hay trả. Nếu nhập [SỐ] món thì gợi ý cách chọn ngẫu nhiên để kiểm và nói rõ kiểm mẫu có thể bỏ sót. Soạn tin báo lỗi gửi nhà cung cấp kèm số liệu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Phát hiện lỗi sau khi đã gửi cho khách. Làm gì trước?",
+   "options": [
+    {
+     "text": "Chờ khách phàn nàn",
+     "ok": false,
+     "why": "Lúc đó họ đã bực."
+    },
+    {
+     "text": "Xóa ảnh lỗi",
+     "ok": false,
+     "why": "Bạn cần ảnh để làm việc với nhà cung cấp."
+    },
+    {
+     "text": "Chủ động báo khách và đổi hàng",
+     "ok": true,
+     "why": "Khách nghe từ bạn trước sẽ dễ thông cảm hơn."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Dùng phiếu kiểm cho lô hàng gần nhất và sửa điểm nào khó kiểm.",
+   "saveTitle": "Kiểm hàng khi nhận và ghi nhận lỗi"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Kiểm xong trong 10 phút",
+    "Có ảnh lỗi",
+    "Phân biệt lỗi nặng nhẹ"
+   ]
+  }
+ ]
+}

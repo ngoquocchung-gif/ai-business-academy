@@ -1,0 +1,74 @@
+{
+ "id": "nd24",
+ "version": 1,
+ "courseId": "noi_dung",
+ "order": 24,
+ "title": "Viết chú thích ảnh không thừa",
+ "goal": "Để chữ nói điều ảnh chưa nói",
+ "outcome": "Viết lại chú thích cho năm ảnh đang đăng",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết chú thích ảnh không thừa",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Ảnh đã cho thấy {san_pham}. Chú thích thêm chi tiết không nhìn ra: {uu_diem}."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Để chữ nói điều ảnh chưa nói",
+   "bullets": [
+    "Nhìn ảnh, viết ra điều ai cũng thấy.",
+    "Gạch bỏ những điều đó.",
+    "Thêm thông tin về kích thước, cảm giác, cách dùng."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Ảnh cho thấy: [TẢ ẢNH]. Viết 6 chú thích dưới 30 chữ cho {san_pham}, không nhắc lại thứ đã thấy trong ảnh. Mỗi chú thích thêm một loại thông tin: số đo, cảm giác khi dùng, mẹo, lý do chọn góc chụp, câu hỏi, giá. Đánh dấu chú thích nào cần tôi xác nhận số liệu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Ảnh chụp áo xanh trên móc. Chú thích nào có ích?",
+   "options": [
+    {
+     "text": "“Vai rộng 40 cm, người 1m60 mặc dài ngang hông”",
+     "ok": true,
+     "why": "Thêm điều ảnh không cho biết."
+    },
+    {
+     "text": "“Áo xanh treo trên móc”",
+     "ok": false,
+     "why": "Ảnh đã nói rồi."
+    },
+    {
+     "text": "“Đẹp quá đi thôi”",
+     "ok": false,
+     "why": "Không thêm thông tin."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết lại chú thích cho năm ảnh đang đăng.",
+   "saveTitle": "Viết chú thích ảnh không thừa"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Không lặp điều đã thấy",
+    "Thêm thông tin thật",
+    "Dưới 30 chữ"
+   ]
+  }
+ ]
+}

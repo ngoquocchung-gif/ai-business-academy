@@ -1,0 +1,74 @@
+{
+ "id": "cd27",
+ "version": 1,
+ "courseId": "chot_don",
+ "order": 27,
+ "title": "Chăm khách quen mà không giảm giá mãi",
+ "goal": "Tạo quyền lợi có ý nghĩa và tính được chi phí",
+ "outcome": "Hỏi năm khách quen và chọn ba quyền lợi",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Chăm khách quen mà không giảm giá mãi",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Khách quen của {san_pham} được xem hàng trước, được nhắc lịch, được ưu tiên hỗ trợ."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Tạo quyền lợi có ý nghĩa và tính được chi phí",
+   "bullets": [
+    "Hỏi khách quen thích gì ở shop.",
+    "Chọn quyền lợi tốn ít, có ích nhiều.",
+    "Viết điều kiện rõ."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Thiết kế chương trình khách quen cho shop bán {san_pham}, có [SỐ] khách mua từ 2 lần. Đề xuất 6 quyền lợi không phải giảm giá, ghi chi phí mỗi khách, công vận hành, vì sao có ích. Chọn 3, viết điều kiện dưới 50 chữ, tin mời. Tính chi phí khi có 50 và 200 khách. Nêu cách kết thúc chương trình công bằng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách quen chỉ mua khi có giảm giá. Vì sao?",
+   "options": [
+    {
+     "text": "Có thể shop đã tập cho họ chờ giảm",
+     "ok": true,
+     "why": "Cần quyền lợi khác ngoài giá."
+    },
+    {
+     "text": "Khách nào cũng vậy",
+     "ok": false,
+     "why": "Không hẳn."
+    },
+    {
+     "text": "Giảm chưa đủ sâu",
+     "ok": false,
+     "why": "Làm vấn đề nặng thêm."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Hỏi năm khách quen và chọn ba quyền lợi.",
+   "saveTitle": "Chăm khách quen mà không giảm giá mãi"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Biết chi phí mỗi khách",
+    "Không chỉ là giảm giá",
+    "Điều kiện rõ"
+   ]
+  }
+ ]
+}

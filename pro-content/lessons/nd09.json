@@ -1,0 +1,74 @@
+{
+ "id": "nd09",
+ "version": 1,
+ "courseId": "noi_dung",
+ "order": 9,
+ "title": "Viết bài danh sách khách muốn lưu lại",
+ "goal": "Tạo nội dung có ích kể cả khi khách chưa mua",
+ "outcome": "Viết một danh sách 5 mục, đếm số lượt lưu hoặc chia sẻ sau 3 ngày",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết bài danh sách khách muốn lưu lại",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "“5 điều cần xem trước khi mua {san_pham}” được khách gửi cho nhau, dù shop chỉ nhắc hàng của mình một lần."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Tạo nội dung có ích kể cả khi khách chưa mua",
+   "bullets": [
+    "Chọn một việc khách phải tự làm hoặc tự chọn.",
+    "Viết 5 mục, mỗi mục một hành động.",
+    "Kiểm tra từng mục bằng kinh nghiệm thật."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết bài danh sách 5 mục giúp {khach} [VIỆC CẦN LÀM] liên quan {san_pham}. Mỗi mục gồm: hành động, cách kiểm tra bằng mắt hoặc tay, dấu hiệu nên tránh. Mỗi mục dưới 35 chữ. Có một mục giúp khách tiết kiệm tiền. Không biến danh sách thành lời khen sản phẩm của tôi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách lưu bài khi nào?",
+   "options": [
+    {
+     "text": "Khi biết sẽ cần dùng lại",
+     "ok": true,
+     "why": "Nội dung giúp làm một việc cụ thể."
+    },
+    {
+     "text": "Khi bài có nhiều biểu tượng",
+     "ok": false,
+     "why": "Trang trí không tạo ra giá trị."
+    },
+    {
+     "text": "Khi bài toàn khen sản phẩm",
+     "ok": false,
+     "why": "Không có gì để dùng lại."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết một danh sách 5 mục, đếm số lượt lưu hoặc chia sẻ sau 3 ngày.",
+   "saveTitle": "Viết bài danh sách khách muốn lưu lại"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Mỗi mục là hành động",
+    "Có ích dù không mua",
+    "Đã kiểm tra bằng thực tế"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "sh22",
+ "version": 1,
+ "courseId": "shopee",
+ "order": 22,
+ "title": "Viết chính sách gian hàng dễ hiểu",
+ "goal": "Khách biết trước khi nào được đổi, ai trả phí",
+ "outcome": "Viết chính sách và nhờ một khách đọc rồi giải thích lại",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết chính sách gian hàng dễ hiểu",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Chính sách {san_pham} viết thành 5 câu hỏi, khớp với quy định của sàn."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Khách biết trước khi nào được đổi, ai trả phí",
+   "bullets": [
+    "Đọc chính sách chung của sàn.",
+    "Ghi thêm cam kết riêng làm được.",
+    "Dùng ví dụ thay cho từ pháp lý."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết chính sách gian hàng bán {san_pham} dạng hỏi đáp: đổi trả, hàng lỗi, giao trễ, kiểm hàng, bảo hành. Quy định sàn: [DÁN]. Cam kết của shop: [GHI]. Mỗi câu dưới 45 chữ kèm ví dụ. Không viết điều trái với sàn. Đánh dấu chỗ mâu thuẫn để tôi sửa. Giữ đầy đủ điều kiện.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Shop ghi “không đổi trả dưới mọi hình thức” dù sàn cho phép. Sao?",
+   "options": [
+    {
+     "text": "Bảo vệ được shop",
+     "ok": false,
+     "why": "Quy định của sàn vẫn áp dụng."
+    },
+    {
+     "text": "Không ai đọc",
+     "ok": false,
+     "why": "Khách đọc khi có vấn đề."
+    },
+    {
+     "text": "Trái quy định và làm khách e ngại",
+     "ok": true,
+     "why": "Phải sửa cho khớp."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết chính sách và nhờ một khách đọc rồi giải thích lại.",
+   "saveTitle": "Viết chính sách gian hàng dễ hiểu"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Khớp quy định sàn",
+    "Có ví dụ",
+    "Đủ điều kiện"
+   ]
+  }
+ ]
+}

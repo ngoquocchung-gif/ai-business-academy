@@ -1,0 +1,74 @@
+{
+ "id": "vd06",
+ "version": 1,
+ "courseId": "video",
+ "order": 6,
+ "title": "Viết lời thoại vừa với số giây",
+ "goal": "Ước lượng độ dài lời nói trước khi quay",
+ "outcome": "Đo tốc độ đọc của bạn và viết lời cho video 20 giây",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết lời thoại vừa với số giây",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Lời giới thiệu {san_pham} dài 95 chữ đọc mất hơn 30 giây. Cắt còn 65 chữ thì vừa 22 giây."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Ước lượng độ dài lời nói trước khi quay",
+   "bullets": [
+    "Tự đo tốc độ: đọc 100 chữ mất bao nhiêu giây.",
+    "Tính số chữ cho thời lượng cần.",
+    "Đọc to, bấm giờ, cắt câu dài."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tôi đọc 100 chữ hết [SỐ] giây. Viết lời thoại [SỐ] giây cho {san_pham} với ý chính: [GHI]. Trình bày phép tính số chữ tối đa, chừa 10% cho chỗ nghỉ. Mỗi câu dưới 12 chữ, mỗi câu một ý. Cuối cùng đếm số chữ từng câu và đánh dấu câu nên bỏ nếu còn dài.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Lời dài hơn hình 8 giây. Nên cắt gì trước?",
+   "options": [
+    {
+     "text": "Câu lặp ý và câu dẫn",
+     "ok": true,
+     "why": "Người xem không mất thông tin."
+    },
+    {
+     "text": "Giá và lời mời",
+     "ok": false,
+     "why": "Đây là phần khách cần."
+    },
+    {
+     "text": "Tăng tốc giọng nói thật nhanh",
+     "ok": false,
+     "why": "Khó nghe."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Đo tốc độ đọc của bạn và viết lời cho video 20 giây.",
+   "saveTitle": "Viết lời thoại vừa với số giây"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Biết số chữ mình đọc mỗi giây",
+    "Vừa thời lượng",
+    "Mỗi câu một ý"
+   ]
+  }
+ ]
+}

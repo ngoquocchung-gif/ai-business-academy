@@ -1,0 +1,74 @@
+{
+ "id": "cd19",
+ "version": 1,
+ "courseId": "chot_don",
+ "order": 19,
+ "title": "Tạo kịch bản tư vấn cho người phụ bán",
+ "goal": "Người mới trả lời đúng mà không máy móc",
+ "outcome": "Viết hướng dẫn và cho một người luyện ba tình huống",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tạo kịch bản tư vấn cho người phụ bán",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Kịch bản {san_pham} gồm mục tiêu từng bước, câu gợi ý, điều không được hứa."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Người mới trả lời đúng mà không máy móc",
+   "bullets": [
+    "Ghi lại ba cuộc tư vấn tốt nhất của bạn.",
+    "Rút thành năm bước.",
+    "Cho người mới luyện với AI."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Từ 3 cuộc tư vấn tốt, đã che tên: [DÁN], rút thành hướng dẫn 5 bước cho người phụ bán {san_pham}. Mỗi bước gồm mục tiêu, 2 câu gợi ý, dấu hiệu chuyển bước, lỗi hay gặp. Thêm bảng: tự quyết được, phải hỏi chủ shop. Viết 3 tình huống luyện tập kèm tiêu chí chấm. Không bắt đọc nguyên văn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Người mới gặp câu không có trong hướng dẫn. Nên dặn?",
+   "options": [
+    {
+     "text": "Tự nghĩ ra câu trả lời",
+     "ok": false,
+     "why": "Dễ hứa điều không có."
+    },
+    {
+     "text": "Không trả lời",
+     "ok": false,
+     "why": "Khách bị bỏ rơi."
+    },
+    {
+     "text": "Nói “em hỏi lại rồi báo ngay” và chuyển cho bạn",
+     "ok": true,
+     "why": "Tốt hơn trả lời sai."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết hướng dẫn và cho một người luyện ba tình huống.",
+   "saveTitle": "Tạo kịch bản tư vấn cho người phụ bán"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Năm bước rõ ràng",
+    "Có giới hạn quyền",
+    "Đã luyện tập"
+   ]
+  }
+ ]
+}

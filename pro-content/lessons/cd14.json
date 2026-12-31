@@ -1,0 +1,74 @@
+{
+ "id": "cd14",
+ "version": 1,
+ "courseId": "chot_don",
+ "order": 14,
+ "title": "Chăm sóc sau bán trong 30 ngày",
+ "goal": "Hỏi thăm đúng lúc để khách dùng tốt",
+ "outcome": "Chạy lịch cho mười khách mới",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Chăm sóc sau bán trong 30 ngày",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Ngày 2 shop hỏi {san_pham} tới nguyên vẹn chưa, ngày 10 gửi mẹo dùng, ngày 30 hỏi góp ý."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Hỏi thăm đúng lúc để khách dùng tốt",
+   "bullets": [
+    "Chọn ba mốc theo cách khách dùng.",
+    "Mỗi mốc một mục đích.",
+    "Ghi vấn đề và xử lý ngay."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Thiết kế lịch chăm sóc 30 ngày cho khách mua {san_pham}. Ba mốc phù hợp cách dùng [GHI]. Mỗi mốc có mục đích, tin dưới 40 chữ, câu trả lời khi khách ổn hoặc gặp vấn đề, việc cần ghi. Không chào bán ở hai mốc đầu. Có cách ngừng gửi. Tính thời gian mỗi tuần nếu có [SỐ] khách.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Vì sao chưa chào bán ở hai lần đầu?",
+   "options": [
+    {
+     "text": "Vì khách chưa có tiền",
+     "ok": false,
+     "why": "Không có căn cứ."
+    },
+    {
+     "text": "Khách cần thấy bạn quan tâm thật",
+     "ok": true,
+     "why": "Niềm tin có trước lần mua sau."
+    },
+    {
+     "text": "Vì hết hàng",
+     "ok": false,
+     "why": "Không liên quan."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Chạy lịch cho mười khách mới.",
+   "saveTitle": "Chăm sóc sau bán trong 30 ngày"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Ba mốc có mục đích",
+    "Có xử lý vấn đề",
+    "Có thể từ chối nhận tin"
+   ]
+  }
+ ]
+}

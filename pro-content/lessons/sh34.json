@@ -1,0 +1,74 @@
+{
+ "id": "sh34",
+ "version": 1,
+ "courseId": "shopee",
+ "order": 34,
+ "title": "Quay video ngắn cho trang sản phẩm",
+ "goal": "Dùng video trả lời điều ảnh không nói được",
+ "outcome": "Quay và gắn một video cho món bán chạy",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Quay video ngắn cho trang sản phẩm",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Video {san_pham} dài 20 giây: {quay_can} Sau đó là cảnh đang sử dụng."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Dùng video trả lời điều ảnh không nói được",
+   "bullets": [
+    "Chọn ba điều khó thấy qua ảnh.",
+    "Quay nền gọn, không lời cũng hiểu.",
+    "Kiểm tra thời lượng, dung lượng theo sàn."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lên video 20 giây cho trang sản phẩm {san_pham}, người xem thường tắt tiếng. Chọn 4 điều ảnh khó thể hiện: chuyển động, kích thước khi cầm, cách mở hoặc dùng, chất liệu. Bảng gồm giây, cảnh, chữ dưới 5 chữ. Tuân theo yêu cầu video của sàn: [DÁN]. Không có thông tin liên hệ, logo khác, nhạc chưa rõ quyền.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Video trang sản phẩm khác video mạng xã hội ở đâu?",
+   "options": [
+    {
+     "text": "Phải dài hơn",
+     "ok": false,
+     "why": "Thường nên ngắn."
+    },
+    {
+     "text": "Phải có người dẫn",
+     "ok": false,
+     "why": "Không bắt buộc."
+    },
+    {
+     "text": "Người xem đã quan tâm, cần thông tin hơn là câu kéo",
+     "ok": true,
+     "why": "Vào thẳng chi tiết."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Quay và gắn một video cho món bán chạy.",
+   "saveTitle": "Quay video ngắn cho trang sản phẩm"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Hiểu khi tắt tiếng",
+    "Trả lời điều ảnh thiếu",
+    "Đúng yêu cầu của sàn"
+   ]
+  }
+ ]
+}

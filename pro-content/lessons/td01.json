@@ -1,0 +1,74 @@
+{
+ "id": "td01",
+ "version": 1,
+ "courseId": "tu_dong_hoa",
+ "order": 1,
+ "title": "Vẽ quy trình trước khi tự động hóa",
+ "goal": "Nhìn rõ các bước để biết chỗ nào đáng dùng máy",
+ "outcome": "Vẽ quy trình xử lý một đơn và bỏ một bước thừa",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Vẽ quy trình trước khi tự động hóa",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Đơn {san_pham} đi qua 9 bước. Có 3 bước chép tay cùng một địa chỉ, đó là chỗ nên sửa trước."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Nhìn rõ các bước để biết chỗ nào đáng dùng máy",
+   "bullets": [
+    "Đi theo một đơn từ đầu tới cuối.",
+    "Ghi bước, người làm, thời gian, công cụ.",
+    "Đánh dấu bước lặp và bước hay sai."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Giúp tôi vẽ quy trình [TÊN VIỆC] của shop bán {san_pham}. Các bước tôi quan sát: [DÁN]. Trình bày bảng: bước, người làm, đầu vào, đầu ra, phút, lỗi hay gặp. Chỉ ra bước chép lại thông tin, bước chờ, bước cần người quyết định. Đề xuất 2 bước nên bỏ hoặc gộp trước khi nghĩ tới công cụ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Quy trình đang lộn xộn. Nên mua phần mềm ngay?",
+   "options": [
+    {
+     "text": "Có, phần mềm sẽ sắp xếp giúp",
+     "ok": false,
+     "why": "Phần mềm làm theo cái bạn đưa vào."
+    },
+    {
+     "text": "Không cần làm gì",
+     "ok": false,
+     "why": "Bạn vẫn mất thời gian mỗi ngày."
+    },
+    {
+     "text": "Dọn quy trình trước",
+     "ok": true,
+     "why": "Tự động hóa chỗ rối chỉ làm rối nhanh hơn."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Vẽ quy trình xử lý một đơn và bỏ một bước thừa.",
+   "saveTitle": "Vẽ quy trình trước khi tự động hóa"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Quan sát từ đơn thật",
+    "Có thời gian từng bước",
+    "Đã bỏ hoặc gộp ít nhất một bước"
+   ]
+  }
+ ]
+}

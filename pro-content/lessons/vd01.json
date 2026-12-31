@@ -1,0 +1,74 @@
+{
+ "id": "vd01",
+ "version": 1,
+ "courseId": "video",
+ "order": 1,
+ "title": "Lên ý tưởng video từ một câu hỏi của khách",
+ "goal": "Bắt đầu video bằng điều khách đang muốn biết",
+ "outcome": "Quay một video trả lời câu hỏi thật",
+ "minutes": 10,
+ "tool": "claude",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Lên ý tưởng video từ một câu hỏi của khách",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Khách hỏi “{hoi_tu_van}”. Shop quay 20 giây trả lời ngay bên cạnh {san_pham}."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Bắt đầu video bằng điều khách đang muốn biết",
+   "bullets": [
+    "Chọn câu hỏi có thể trả lời bằng hình.",
+    "Viết câu trả lời trong một câu.",
+    "Nghĩ cảnh chứng minh câu trả lời."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Câu khách hỏi: “{hoi_tu_van}”. Đề xuất 4 ý video dưới 25 giây về {san_pham}: trả lời trực tiếp, làm thử trước máy, so hai trường hợp, sửa hiểu lầm. Mỗi ý ghi cảnh mở đầu, cảnh chứng minh, câu kết. Chỉ dùng điện thoại và đồ có sẵn. Chọn ý dễ quay nhất và nói vì sao.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude"
+  },
+  {
+   "type": "choice",
+   "title": "Câu hỏi nào hợp làm video nhất?",
+   "options": [
+    {
+     "text": "“Shop mở cửa mấy giờ?”",
+     "ok": false,
+     "why": "Một dòng chữ là đủ."
+    },
+    {
+     "text": "“Shop thành lập khi nào?”",
+     "ok": false,
+     "why": "Ít ai cần xem video."
+    },
+    {
+     "text": "Câu có thể chứng minh bằng hành động",
+     "ok": true,
+     "why": "Người xem thấy tận mắt."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Quay một video trả lời câu hỏi thật.",
+   "saveTitle": "Lên ý tưởng video từ một câu hỏi của khách"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Trả lời một câu hỏi",
+    "Có cảnh chứng minh",
+    "Dưới 25 giây"
+   ]
+  }
+ ]
+}

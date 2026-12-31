@@ -1,0 +1,74 @@
+{
+ "id": "nd31",
+ "version": 1,
+ "courseId": "noi_dung",
+ "order": 31,
+ "title": "Viết kịch bản nói cho người ngại máy quay",
+ "goal": "Soạn lời nói tự nhiên từ cách bạn vẫn tư vấn",
+ "outcome": "Ghi âm một phút, làm kịch bản và quay thử hai lần",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết kịch bản nói cho người ngại máy quay",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Người bán ghi âm lúc giải thích {san_pham} cho khách, rồi nhờ AI sắp lại thành lời nói 30 giây."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Soạn lời nói tự nhiên từ cách bạn vẫn tư vấn",
+   "bullets": [
+    "Ghi âm bạn giải thích như với bạn bè.",
+    "Chuyển thành chữ, giữ từ quen miệng.",
+    "Chia ý thành các câu ngắn có chỗ nghỉ."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Đây là lời tôi nói tự nhiên về {san_pham}: [DÁN BẢN CHÉP LỜI]. Sắp lại thành kịch bản nói 30 giây, giữ từ quen miệng của tôi, câu dưới 12 chữ, dấu gạch chéo ở chỗ nghỉ. Bỏ ý lặp. Đưa thêm bản chỉ có 5 từ khóa để tôi liếc thay vì đọc. Không biến thành văn viết.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Đọc kịch bản thấy gượng. Sửa sao?",
+   "options": [
+    {
+     "text": "Đọc nhanh hơn",
+     "ok": false,
+     "why": "Càng khó nghe."
+    },
+    {
+     "text": "Thêm từ hoa mỹ",
+     "ok": false,
+     "why": "Càng xa cách nói thật."
+    },
+    {
+     "text": "Thay bằng từ bạn vẫn nói hằng ngày",
+     "ok": true,
+     "why": "Gượng thường do chữ không phải của mình."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Ghi âm một phút, làm kịch bản và quay thử hai lần.",
+   "saveTitle": "Viết kịch bản nói cho người ngại máy quay"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Giữ từ quen miệng",
+    "Câu ngắn có chỗ nghỉ",
+    "Nói không cần đọc từng chữ"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "td23",
+ "version": 1,
+ "courseId": "tu_dong_hoa",
+ "order": 23,
+ "title": "Quản lý mật khẩu và quyền truy cập",
+ "goal": "Mỗi người chỉ có quyền cần cho việc mình",
+ "outcome": "Lập bảng và gỡ ít nhất một quyền thừa",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Quản lý mật khẩu và quyền truy cập",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Người gói {san_pham} xem được đơn, không xem được báo cáo tiền và không đổi được tài khoản nhận tiền."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Mỗi người chỉ có quyền cần cho việc mình",
+   "bullets": [
+    "Lập danh sách tài khoản và người có quyền.",
+    "Dùng trình quản lý mật khẩu, bật hai lớp.",
+    "Rà lại khi có người nghỉ."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lập bảng quyền truy cập cho shop có các vai trò [LIỆT KÊ] và công cụ [LIỆT KÊ]. Mỗi ô ghi: không, xem, sửa, quản trị, kèm lý do. Áp dụng nguyên tắc quyền tối thiểu. Viết quy trình khi có người mới, đổi việc, nghỉ việc, mất điện thoại. Lịch rà mỗi quý. Không yêu cầu hay ghi mật khẩu nào vào bảng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Ghi mật khẩu chung lên giấy dán màn hình?",
+   "options": [
+    {
+     "text": "Ổn nếu viết nhỏ",
+     "ok": false,
+     "why": "Vẫn đọc được."
+    },
+    {
+     "text": "Ai đi ngang cũng thấy",
+     "ok": true,
+     "why": "Dùng trình quản lý mật khẩu."
+    },
+    {
+     "text": "Tiện nên giữ",
+     "ok": false,
+     "why": "Rủi ro rất lớn."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Lập bảng và gỡ ít nhất một quyền thừa.",
+   "saveTitle": "Quản lý mật khẩu và quyền truy cập"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Quyền tối thiểu",
+    "Có quy trình nghỉ việc",
+    "Không lưu mật khẩu trong bảng"
+   ]
+  }
+ ]
+}

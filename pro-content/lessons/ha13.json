@@ -1,0 +1,74 @@
+{
+ "id": "ha13",
+ "version": 1,
+ "courseId": "hinh_anh",
+ "order": 13,
+ "title": "Tạo ảnh cho dịp lễ mà không rối",
+ "goal": "Thêm không khí dịp lễ nhưng sản phẩm vẫn là chính",
+ "outcome": "Làm một ảnh dịp lễ và hỏi người khác thấy gì đầu tiên",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tạo ảnh cho dịp lễ mà không rối",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Ảnh {san_pham} chỉ thêm một cành hoa và đổi màu nền, không phủ kín họa tiết."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Thêm không khí dịp lễ nhưng sản phẩm vẫn là chính",
+   "bullets": [
+    "Chọn một biểu tượng và một màu của dịp.",
+    "Đặt ở rìa khung hình.",
+    "So với ảnh thường xem còn nhận ra shop không."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Chỉnh ảnh {san_pham} đính kèm cho dịp [TÊN DỊP]. Thêm tối đa 2 chi tiết trang trí ở rìa khung, màu nền [MÀU]. Giữ nguyên {giu_nguyen}, sản phẩm vẫn chiếm phần lớn sự chú ý. Không dùng hình ảnh tôn giáo, quốc kỳ hay nhân vật có bản quyền. Không thêm quà tặng khi tôi không có chương trình tặng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Ảnh lễ có hộp quà nhưng shop không tặng quà?",
+   "options": [
+    {
+     "text": "Giữ vì cho đẹp",
+     "ok": false,
+     "why": "Gây hiểu nhầm về ưu đãi."
+    },
+    {
+     "text": "Ghi chú rất nhỏ",
+     "ok": false,
+     "why": "Nhiều người sẽ không thấy."
+    },
+    {
+     "text": "Bỏ hộp quà",
+     "ok": true,
+     "why": "Khách có thể tưởng mua hàng được tặng."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Làm một ảnh dịp lễ và hỏi người khác thấy gì đầu tiên.",
+   "saveTitle": "Tạo ảnh cho dịp lễ mà không rối"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Thấy sản phẩm trước tiên",
+    "Tối đa hai chi tiết",
+    "Không gợi ý quà không có"
+   ]
+  }
+ ]
+}

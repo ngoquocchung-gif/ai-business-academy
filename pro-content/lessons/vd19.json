@@ -1,0 +1,74 @@
+{
+ "id": "vd19",
+ "version": 1,
+ "courseId": "video",
+ "order": 19,
+ "title": "Lập loạt video nhiều tập",
+ "goal": "Giữ người xem quay lại bằng một chủ đề nối tiếp",
+ "outcome": "Lên 6 tập và quay hai tập đầu",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Lập loạt video nhiều tập",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Loạt “7 ngày dùng {san_pham}” mỗi tập một điều phát hiện, tập nào cũng xem riêng được."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Giữ người xem quay lại bằng một chủ đề nối tiếp",
+   "bullets": [
+    "Chọn câu hỏi lớn chia được 5 đến 7 phần.",
+    "Đặt khung mở và kết cố định.",
+    "Quay trước hai tập."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lên loạt 6 tập, mỗi tập dưới 30 giây, về {san_pham} cho {khach}. Chủ đề: [CÂU HỎI LỚN]. Bảng gồm tên tập, điều người xem biết thêm, cảnh chính, câu dẫn sang tập sau. Tập nào cũng phải hiểu được khi xem riêng. Viết câu mở và câu kết cố định dưới 10 chữ. Chỉ ra tập nào cần dữ liệu thật tôi phải ghi lại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Tập 3 cần kết quả chưa xảy ra. Nên làm gì?",
+   "options": [
+    {
+     "text": "Quay kết quả giả định trước",
+     "ok": false,
+     "why": "Người xem bị lừa."
+    },
+    {
+     "text": "Bỏ luôn loạt video",
+     "ok": false,
+     "why": "Chỉ cần đổi lịch."
+    },
+    {
+     "text": "Chờ có kết quả thật rồi quay",
+     "ok": true,
+     "why": "Loạt phim mất giá trị nếu dựng kết quả."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Lên 6 tập và quay hai tập đầu.",
+   "saveTitle": "Lập loạt video nhiều tập"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Mỗi tập xem riêng được",
+    "Có khung mở kết",
+    "Kết quả là thật"
+   ]
+  }
+ ]
+}

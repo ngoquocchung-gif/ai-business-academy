@@ -1,0 +1,74 @@
+{
+ "id": "vd11",
+ "version": 1,
+ "courseId": "video",
+ "order": 11,
+ "title": "Làm video hướng dẫn ba bước",
+ "goal": "Dạy khách dùng sản phẩm trong dưới 40 giây",
+ "outcome": "Quay hướng dẫn và nhờ một người mới làm theo",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Làm video hướng dẫn ba bước",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "{san_pham} được hướng dẫn qua ba bước, mỗi bước một góc cận và một lỗi hay gặp."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Dạy khách dùng sản phẩm trong dưới 40 giây",
+   "bullets": [
+    "Tự làm và đếm số bước thật.",
+    "Quay cận tay, từ phía người dùng.",
+    "Chiếu kết quả cuối lên đầu video."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết video hướng dẫn 35 giây cách [VIỆC CẦN LÀM] với {san_pham}, theo hướng dẫn chính thức: [DÁN]. Mở bằng kết quả trong 3 giây, sau đó 3 bước, mỗi bước 8 giây, gồm hành động, góc quay, lời, lỗi hay gặp. Giữ đủ cảnh báo an toàn. Nếu cần hơn 3 bước, nói rõ và chia thành hai video.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Quy trình thật có 7 bước. Nhét vào 3 bước được không?",
+   "options": [
+    {
+     "text": "Tua thật nhanh",
+     "ok": false,
+     "why": "Không ai theo kịp."
+    },
+    {
+     "text": "Chia hai video hoặc làm dài hơn",
+     "ok": true,
+     "why": "Bỏ bước có thể khiến khách làm sai."
+    },
+    {
+     "text": "Bỏ 4 bước cho gọn",
+     "ok": false,
+     "why": "Khách sẽ làm hỏng."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Quay hướng dẫn và nhờ một người mới làm theo.",
+   "saveTitle": "Làm video hướng dẫn ba bước"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Đủ bước cần thiết",
+    "Có cảnh báo",
+    "Người mới làm theo được"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "td07",
+ "version": 1,
+ "courseId": "tu_dong_hoa",
+ "order": 7,
+ "title": "Tính điểm hòa vốn",
+ "goal": "Biết cần bán bao nhiêu để không lỗ",
+ "outcome": "Tính điểm hòa vốn và so với số bán hiện tại",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tính điểm hòa vốn",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Chi phí cố định mỗi tháng chia cho lãi mỗi {san_pham} ra số món tối thiểu phải bán."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Biết cần bán bao nhiêu để không lỗ",
+   "bullets": [
+    "Cộng chi phí cố định.",
+    "Tính lãi gộp mỗi món.",
+    "Chia và làm tròn lên."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tính điểm hòa vốn cho shop: chi phí cố định mỗi tháng [LIỆT KÊ], giá {san_pham} {gia}, chi phí biến đổi mỗi món [LIỆT KÊ]. Trình bày từng bước, ra số món mỗi tháng và mỗi ngày với [SỐ] ngày bán. Tính lại khi giá giảm 5%, chi phí tăng 10%. Cho biết yếu tố nào ảnh hưởng nhiều nhất. Hỏi khoản nào còn thiếu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Chi phí cố định 9 triệu, lãi mỗi món 60 nghìn. Cần bán?",
+   "options": [
+    {
+     "text": "90 món",
+     "ok": false,
+     "why": "Chưa đủ, chỉ được 5,4 triệu."
+    },
+    {
+     "text": "540 món",
+     "ok": false,
+     "why": "Nhân sai phép tính."
+    },
+    {
+     "text": "150 món",
+     "ok": true,
+     "why": "9.000.000 chia 60.000."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Tính điểm hòa vốn và so với số bán hiện tại.",
+   "saveTitle": "Tính điểm hòa vốn"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Đủ chi phí cố định",
+    "Lãi mỗi món đã trừ phí",
+    "Biết số món mỗi ngày"
+   ]
+  }
+ ]
+}

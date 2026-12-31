@@ -1,0 +1,74 @@
+{
+ "id": "cd02",
+ "version": 1,
+ "courseId": "chot_don",
+ "order": 2,
+ "title": "Tư vấn hai lựa chọn thay vì mười",
+ "goal": "Giúp khách quyết định dễ hơn",
+ "outcome": "Tư vấn năm khách bằng hai lựa chọn",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tư vấn hai lựa chọn thay vì mười",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop đưa hai phiên bản {san_pham}, nói khác nhau ở {tieu_chi_so} và hợp với ai."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Giúp khách quyết định dễ hơn",
+   "bullets": [
+    "Loại các món không hợp nhu cầu.",
+    "Đưa hai lựa chọn, một khuyến nghị.",
+    "Giải thích bằng nhu cầu khách đã nói."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Khách nói: “[NHU CẦU, CHE TÊN]”. Hàng tôi có: [DANH SÁCH KÈM GIÁ, ĐẶC ĐIỂM]. Chọn 2 lựa chọn, viết tin tư vấn dưới 60 chữ: mỗi lựa chọn một dòng, khác nhau ở đâu, em khuyên loại nào và vì sao. Nếu không có món hợp thì nói thẳng. Kèm câu hỏi giúp khách chọn. Không đẩy món đắt hơn khi không cần.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Món rẻ hơn đã đủ nhu cầu khách. Nên khuyên?",
+   "options": [
+    {
+     "text": "Không khuyên gì",
+     "ok": false,
+     "why": "Khách đang cần bạn giúp."
+    },
+    {
+     "text": "Khuyên món rẻ và nói vì sao đủ",
+     "ok": true,
+     "why": "Khách tin và quay lại."
+    },
+    {
+     "text": "Khuyên món đắt để lãi hơn",
+     "ok": false,
+     "why": "Dễ mất khách lâu dài."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Tư vấn năm khách bằng hai lựa chọn.",
+   "saveTitle": "Tư vấn hai lựa chọn thay vì mười"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Tối đa hai lựa chọn",
+    "Có lý do theo nhu cầu",
+    "Trung thực về món rẻ hơn"
+   ]
+  }
+ ]
+}

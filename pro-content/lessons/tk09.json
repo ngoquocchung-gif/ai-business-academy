@@ -1,0 +1,74 @@
+{
+ "id": "tk09",
+ "version": 1,
+ "courseId": "tiktok",
+ "order": 9,
+ "title": "Viết kịch bản livestream 60 phút",
+ "goal": "Chia một giờ thành các vòng để người vào sau vẫn hiểu",
+ "outcome": "Phát theo kịch bản và ghi vòng nào có nhiều câu hỏi",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết kịch bản livestream 60 phút",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Mỗi vòng 15 phút: giới thiệu {san_pham}, cho xem kỹ, trả lời câu hỏi, nhắc cách mua."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Chia một giờ thành các vòng để người vào sau vẫn hiểu",
+   "bullets": [
+    "Viết vòng 15 phút.",
+    "Đổi ví dụ ở mỗi vòng.",
+    "Chuẩn bị 10 câu hỏi để hỏi người xem."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết kịch bản livestream 60 phút gồm 4 vòng cho {san_pham}, giá {gia}. Mỗi vòng có mở lại cho người mới, cho xem hàng, hỏi đáp, nhắc cách mua, một nội dung có ích khác nhau. Viết lời gợi ý dạng gạch đầu dòng, không viết nguyên văn. Kèm 10 câu hỏi tương tác, 5 câu nói khi vắng người, xử lý khi báo sai giá.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Vì sao cần nhắc lại sau mỗi vòng?",
+   "options": [
+    {
+     "text": "Người xem vào liên tục, không ai xem từ đầu",
+     "ok": true,
+     "why": "Vòng ngắn giúp họ bắt kịp."
+    },
+    {
+     "text": "Để kéo dài thời gian",
+     "ok": false,
+     "why": "Mục đích là cho người mới."
+    },
+    {
+     "text": "Vì bạn dễ quên",
+     "ok": false,
+     "why": "Có giấy ghi chú."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Phát theo kịch bản và ghi vòng nào có nhiều câu hỏi.",
+   "saveTitle": "Viết kịch bản livestream 60 phút"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Mỗi vòng tự đủ",
+    "Có câu hỏi tương tác",
+    "Có cách sửa khi nói sai"
+   ]
+  }
+ ]
+}

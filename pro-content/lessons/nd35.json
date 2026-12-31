@@ -1,0 +1,74 @@
+{
+ "id": "nd35",
+ "version": 1,
+ "courseId": "noi_dung",
+ "order": 35,
+ "title": "Viết bài giới thiệu hàng mới có lý do",
+ "goal": "Nói vì sao shop chọn món này cho khách",
+ "outcome": "Viết bài cho món mới nhất, nêu ít nhất một lý do loại món khác",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết bài giới thiệu hàng mới có lý do",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop kể đã xem ba mẫu trước khi chọn {san_pham} và vì sao loại hai mẫu kia."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Nói vì sao shop chọn món này cho khách",
+   "bullets": [
+    "Ghi tiêu chí bạn dùng để chọn.",
+    "Kể món bị loại và lý do.",
+    "Nói ai nên đợi thêm."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết bài 120 chữ giới thiệu hàng mới {san_pham}. Quá trình chọn: đã xem [SỐ] mẫu, loại vì [LÝ DO], chọn vì {uu_diem}. Kể như đang nói với khách quen. Có một câu nói ai chưa cần mua. Không dùng “hot trend”, “về hàng rồi cả nhà ơi”. Kết bằng lời mời: “{loi_moi}”.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Lý do nào thuyết phục khách hơn?",
+   "options": [
+    {
+     "text": "“Ai cũng khen”",
+     "ok": false,
+     "why": "Không kiểm tra được."
+    },
+    {
+     "text": "“Bên em loại hai mẫu vì đường may lệch”",
+     "ok": true,
+     "why": "Cho thấy bạn đã chọn kỹ."
+    },
+    {
+     "text": "“Hàng mới về siêu xinh”",
+     "ok": false,
+     "why": "Không nói vì sao đáng mua."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết bài cho món mới nhất, nêu ít nhất một lý do loại món khác.",
+   "saveTitle": "Viết bài giới thiệu hàng mới có lý do"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có tiêu chí chọn",
+    "Có người chưa cần mua",
+    "Không dùng câu quen tai"
+   ]
+  }
+ ]
+}

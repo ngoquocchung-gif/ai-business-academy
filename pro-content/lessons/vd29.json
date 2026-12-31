@@ -1,0 +1,74 @@
+{
+ "id": "vd29",
+ "version": 1,
+ "courseId": "video",
+ "order": 29,
+ "title": "Dựng bản dài từ nhiều video ngắn",
+ "goal": "Gom nội dung cũ thành video hướng dẫn đầy đủ",
+ "outcome": "Ghép một video từ ít nhất bốn video cũ",
+ "minutes": 10,
+ "tool": "capcut",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Dựng bản dài từ nhiều video ngắn",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Năm video ngắn về {san_pham} ghép thành bản 3 phút có mục lục."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Gom nội dung cũ thành video hướng dẫn đầy đủ",
+   "bullets": [
+    "Chọn các video cùng chủ đề.",
+    "Sắp theo thứ tự người mới cần biết.",
+    "Quay thêm câu nối."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tôi có các video ngắn: [TIÊU ĐỀ, NỘI DUNG, SỐ GIÂY]. Chọn và sắp thành video 3 đến 4 phút hướng dẫn {khach} về {san_pham}. Bảng gồm thứ tự, đoạn dùng, câu nối cần quay thêm, đoạn trùng cần cắt. Viết phần mở 15 giây nói người xem sẽ biết gì, và mốc thời gian cho từng phần.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "capcut"
+  },
+  {
+   "type": "choice",
+   "title": "Hai video nói cùng một ý. Giữ cả hai?",
+   "options": [
+    {
+     "text": "Bỏ cả hai",
+     "ok": false,
+     "why": "Mất luôn ý đó."
+    },
+    {
+     "text": "Giữ đoạn rõ hơn",
+     "ok": true,
+     "why": "Lặp lại làm người xem bỏ đi."
+    },
+    {
+     "text": "Giữ cả hai cho dài",
+     "ok": false,
+     "why": "Dài không phải mục tiêu."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Ghép một video từ ít nhất bốn video cũ.",
+   "saveTitle": "Dựng bản dài từ nhiều video ngắn"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có câu nối",
+    "Không trùng ý",
+    "Có mốc thời gian"
+   ]
+  }
+ ]
+}

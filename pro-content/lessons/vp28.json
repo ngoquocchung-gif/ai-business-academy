@@ -1,0 +1,74 @@
+{
+ "id": "vp28",
+ "version": 1,
+ "courseId": "viet_prompt",
+ "order": 28,
+ "title": "Lập thư viện prompt cho cả shop",
+ "goal": "Sắp xếp prompt để ai trong shop cũng tìm được trong nửa phút",
+ "outcome": "Đổi tên và phân nhóm toàn bộ prompt đang có",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Lập thư viện prompt cho cả shop",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Thay vì tên “prompt mới 2”, shop đặt “Facebook, giới thiệu hàng mới, 100 chữ”. Người phụ bán tìm là thấy."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Sắp xếp prompt để ai trong shop cũng tìm được trong nửa phút",
+   "bullets": [
+    "Đặt tên theo kênh, việc và độ dài.",
+    "Ghi ngày dùng gần nhất và kết quả.",
+    "Mỗi tháng bỏ prompt không ai dùng."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Đây là các prompt shop đang có: [DÁN DANH SÁCH]. Hãy lập bảng thư viện gồm: tên mới theo mẫu “kênh, việc, độ dài”, khi nào dùng, chỗ cần điền, người hay dùng, lần dùng gần nhất (để trống cho tôi điền). Gộp prompt trùng mục đích và nói rõ gộp vì sao. Đề xuất tối đa 5 nhóm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Tên prompt nào dễ tìm nhất?",
+   "options": [
+    {
+     "text": "“Prompt xịn số 3”",
+     "ok": false,
+     "why": "Phải mở ra mới biết."
+    },
+    {
+     "text": "“Bản cuối cùng thật”",
+     "ok": false,
+     "why": "Vài tuần sau không ai nhớ."
+    },
+    {
+     "text": "“Zalo, nhắc lịch hẹn, 30 chữ”",
+     "ok": true,
+     "why": "Nhìn tên biết ngay dùng ở đâu và làm gì."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Đổi tên và phân nhóm toàn bộ prompt đang có. Nhờ người khác tìm thử một prompt trong 30 giây.",
+   "saveTitle": "Lập thư viện prompt cho cả shop"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Tên có kênh và việc",
+    "Tối đa năm nhóm",
+    "Người khác tìm được nhanh"
+   ]
+  }
+ ]
+}

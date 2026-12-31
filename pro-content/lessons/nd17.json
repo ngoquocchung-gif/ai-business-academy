@@ -1,0 +1,74 @@
+{
+ "id": "nd17",
+ "version": 1,
+ "courseId": "noi_dung",
+ "order": 17,
+ "title": "Viết bài xin lỗi khi có sự cố",
+ "goal": "Nhận lỗi rõ ràng và nói cách khắc phục",
+ "outcome": "Soạn sẵn mẫu cho hai sự cố hay gặp nhất của shop",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết bài xin lỗi khi có sự cố",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Lô {san_pham} giao trễ hai ngày. Shop đăng: chuyện gì xảy ra, ai bị ảnh hưởng, shop làm gì, hạn hoàn thành."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Nhận lỗi rõ ràng và nói cách khắc phục",
+   "bullets": [
+    "Ghi sự thật đã xác minh.",
+    "Nói việc đã làm và việc sẽ làm kèm hạn.",
+    "Liên hệ riêng người bị ảnh hưởng."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết thông báo sự cố 120 chữ. Sự việc đã xác minh: [GHI]. Khách bị ảnh hưởng: [AI]. Cách khắc phục: [GHI], hạn [NGÀY]. Liên hệ: [CÁCH]. Mở đầu bằng lời xin lỗi và sự việc, không đổ lỗi, không dùng “nếu có gây bất tiện”, không hứa điều chưa chắc. Soạn thêm tin riêng cho khách bị ảnh hưởng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Câu xin lỗi nào chân thành hơn?",
+   "options": [
+    {
+     "text": "“Do bên vận chuyển nên shop cũng rất tiếc”",
+     "ok": false,
+     "why": "Khách mua của bạn, không mua của họ."
+    },
+    {
+     "text": "“Shop giao trễ hai ngày, đây là lỗi của shop”",
+     "ok": true,
+     "why": "Nói thẳng việc xảy ra và nhận trách nhiệm."
+    },
+    {
+     "text": "“Xin lỗi nếu ai cảm thấy bất tiện”",
+     "ok": false,
+     "why": "Đẩy vấn đề về cảm giác của khách."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Soạn sẵn mẫu cho hai sự cố hay gặp nhất của shop.",
+   "saveTitle": "Viết bài xin lỗi khi có sự cố"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Nêu đúng sự việc",
+    "Có hạn khắc phục",
+    "Không đổ lỗi"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "cd09",
+ "version": 1,
+ "courseId": "chot_don",
+ "order": 9,
+ "title": "Báo hết hàng mà không mất khách",
+ "goal": "Đưa lựa chọn khi món khách muốn không còn",
+ "outcome": "Soạn ba tin và lưu thành mẫu",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Báo hết hàng mà không mất khách",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "{san_pham} khách chọn đã hết. Shop nói ngày dự kiến có lại và một lựa chọn gần giống."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Đưa lựa chọn khi món khách muốn không còn",
+   "bullets": [
+    "Báo ngay khi biết.",
+    "Cho ba lựa chọn: chờ, đổi, hoàn tiền.",
+    "Không đẩy món khác xa nhu cầu."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết tin báo hết {san_pham} cho 3 tình huống: khách mới hỏi, đã đặt chưa trả tiền, đã trả tiền. Mỗi tin dưới 55 chữ gồm xin lỗi ngắn, tình trạng thật, lựa chọn, hạn phản hồi. Ngày có lại: [GHI HOẶC CHƯA RÕ]. Món thay thế: [GHI], nêu điểm khác. Với khách đã trả tiền, hoàn tiền phải là lựa chọn rõ ràng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Chưa biết ngày hàng về. Nói gì?",
+   "options": [
+    {
+     "text": "“Em chưa có ngày chắc chắn, có tin sẽ báo”",
+     "ok": true,
+     "why": "Trung thực và có hẹn."
+    },
+    {
+     "text": "“Mai có ạ”",
+     "ok": false,
+     "why": "Dễ thất hứa."
+    },
+    {
+     "text": "“Sắp có”",
+     "ok": false,
+     "why": "Khách không biết nên chờ hay không."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Soạn ba tin và lưu thành mẫu.",
+   "saveTitle": "Báo hết hàng mà không mất khách"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Nói thật tình trạng",
+    "Có lựa chọn hoàn tiền",
+    "Món thay thế liên quan"
+   ]
+  }
+ ]
+}

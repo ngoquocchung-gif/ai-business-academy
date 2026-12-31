@@ -1,0 +1,74 @@
+{
+ "id": "fz32",
+ "version": 1,
+ "courseId": "facebook_zalo",
+ "order": 32,
+ "title": "Mời khách giới thiệu bạn bè",
+ "goal": "Có chương trình giới thiệu đơn giản và sòng phẳng",
+ "outcome": "Viết điều kiện và mời năm khách cũ",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Mời khách giới thiệu bạn bè",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Khách cũ giới thiệu người mua {san_pham}, cả hai nhận cùng một quyền lợi ghi rõ từ đầu."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Có chương trình giới thiệu đơn giản và sòng phẳng",
+   "bullets": [
+    "Chọn quyền lợi bạn trả được lâu dài.",
+    "Viết điều kiện trong ba câu.",
+    "Ghi sổ ai giới thiệu ai."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Thiết kế chương trình giới thiệu cho shop bán {san_pham}. Lãi mỗi đơn [SỐ]. So 3 dạng quyền lợi và tính chi phí khi có 10, 50 người tham gia. Viết điều kiện dưới 60 chữ, tin mời khách cũ, tin cảm ơn, bảng theo dõi. Không trả thưởng nhiều tầng, không yêu cầu khách nhắn hàng loạt cho bạn bè.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Có nên thưởng cho người giới thiệu của người giới thiệu?",
+   "options": [
+    {
+     "text": "Nên, nếu số tiền nhỏ",
+     "ok": false,
+     "why": "Cách vận hành vẫn có vấn đề."
+    },
+    {
+     "text": "Không, chỉ thưởng một tầng cho đơn thật",
+     "ok": true,
+     "why": "Nhiều tầng dễ thành mô hình bị cấm."
+    },
+    {
+     "text": "Nên, để lan nhanh",
+     "ok": false,
+     "why": "Rủi ro pháp lý lớn."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết điều kiện và mời năm khách cũ.",
+   "saveTitle": "Mời khách giới thiệu bạn bè"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Một tầng duy nhất",
+    "Điều kiện dưới ba câu",
+    "Có sổ ghi"
+   ]
+  }
+ ]
+}

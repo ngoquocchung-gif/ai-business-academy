@@ -1,0 +1,74 @@
+{
+ "id": "sp11",
+ "version": 1,
+ "courseId": "san_pham",
+ "order": 11,
+ "title": "Chọn phiên bản để không bị loạn hàng",
+ "goal": "Giảm số phiên bản mà vẫn đủ cho khách chọn",
+ "outcome": "Phân nhóm phiên bản của một món và viết hướng dẫn chọn",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Chọn phiên bản để không bị loạn hàng",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "{san_pham} từng có 12 phiên bản. Số liệu cho thấy 4 phiên bản mang về phần lớn đơn, nên shop dừng nhập phần còn lại."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Giảm số phiên bản mà vẫn đủ cho khách chọn",
+   "bullets": [
+    "Xếp phiên bản theo số bán và lãi.",
+    "Hỏi lý do trước khi bỏ một phiên bản.",
+    "Giữ một phiên bản dễ chọn cho người mới."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Phân tích các phiên bản của {san_pham}: [TÊN, SỐ BÁN 90 NGÀY, LÃI, TỒN KHO]. Xếp vào 4 nhóm: giữ, theo dõi, bán hết rồi dừng, cần thêm dữ liệu. Chỉ ra phiên bản bán ít nhưng khách quan trọng hay mua. Viết hướng dẫn chọn dưới 50 chữ giúp khách phân biệt các phiên bản còn lại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách nói “nhiều quá không biết chọn cái nào”. Nghĩa là gì?",
+   "options": [
+    {
+     "text": "Khách khó tính",
+     "ok": false,
+     "why": "Đây là lỗi trình bày của shop."
+    },
+    {
+     "text": "Cần bớt lựa chọn hoặc hướng dẫn rõ hơn",
+     "ok": true,
+     "why": "Quá nhiều lựa chọn khiến khách hoãn mua."
+    },
+    {
+     "text": "Cần thêm phiên bản",
+     "ok": false,
+     "why": "Sẽ rối hơn."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Phân nhóm phiên bản của một món và viết hướng dẫn chọn.",
+   "saveTitle": "Chọn phiên bản để không bị loạn hàng"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Dựa trên số bán và lãi",
+    "Có lý do trước khi bỏ",
+    "Hướng dẫn chọn ngắn gọn"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "fz30",
+ "version": 1,
+ "courseId": "facebook_zalo",
+ "order": 30,
+ "title": "Xây thói quen trả lời tin nhắn mỗi ngày",
+ "goal": "Trả lời đều mà không dính vào điện thoại cả ngày",
+ "outcome": "Áp dụng ba khung giờ trong năm ngày và đo thời gian chờ trung bình",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Xây thói quen trả lời tin nhắn mỗi ngày",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop trả lời tin {san_pham} vào ba khung giờ, ngoài giờ có tin tự động nói rõ."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Trả lời đều mà không dính vào điện thoại cả ngày",
+   "bullets": [
+    "Xem khách hay nhắn lúc nào.",
+    "Đặt ba khung giờ, mỗi khung 20 phút.",
+    "Xếp thứ tự: đơn đang giao, khách sẵn sàng mua, hỏi chung."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tin nhắn trung bình mỗi ngày: [SỐ], giờ đông: [GHI], thời gian tôi có: [GHI]. Lập lịch trả lời gồm khung giờ, thứ tự ưu tiên, việc xử lý trong một lần chạm, tin tự động ngoài giờ. Đưa cách nhận ra tin khẩn. Tính xem thời gian hiện có đủ không và cần cắt gì nếu thiếu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Tin nào nên trả lời trước?",
+   "options": [
+    {
+     "text": "Khách có đơn đang gặp trục trặc",
+     "ok": true,
+     "why": "Họ đã trả tiền và đang cần giúp."
+    },
+    {
+     "text": "Người hỏi chung chung",
+     "ok": false,
+     "why": "Có thể trả lời sau."
+    },
+    {
+     "text": "Tin mới nhất",
+     "ok": false,
+     "why": "Mới nhất chưa chắc quan trọng nhất."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Áp dụng ba khung giờ trong năm ngày và đo thời gian chờ trung bình.",
+   "saveTitle": "Xây thói quen trả lời tin nhắn mỗi ngày"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có khung giờ cố định",
+    "Có thứ tự ưu tiên",
+    "Khách biết khi nào được trả lời"
+   ]
+  }
+ ]
+}

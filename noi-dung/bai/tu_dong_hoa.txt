@@ -1,0 +1,479 @@
+# Vẽ quy trình trước khi tự động hóa
+M: Nhìn rõ các bước để biết chỗ nào đáng dùng máy
+V: Đơn {san_pham} đi qua 9 bước. Có 3 bước chép tay cùng một địa chỉ, đó là chỗ nên sửa trước.
+B: Đi theo một đơn từ đầu tới cuối. // Ghi bước, người làm, thời gian, công cụ. // Đánh dấu bước lặp và bước hay sai.
+P: Giúp tôi vẽ quy trình [TÊN VIỆC] của shop bán {san_pham}. Các bước tôi quan sát: [DÁN]. Trình bày bảng: bước, người làm, đầu vào, đầu ra, phút, lỗi hay gặp. Chỉ ra bước chép lại thông tin, bước chờ, bước cần người quyết định. Đề xuất 2 bước nên bỏ hoặc gộp trước khi nghĩ tới công cụ.
+H: Quy trình đang lộn xộn. Nên mua phần mềm ngay?
++ Dọn quy trình trước => Tự động hóa chỗ rối chỉ làm rối nhanh hơn.
+- Có, phần mềm sẽ sắp xếp giúp => Phần mềm làm theo cái bạn đưa vào.
+- Không cần làm gì => Bạn vẫn mất thời gian mỗi ngày.
+T: Vẽ quy trình xử lý một đơn và bỏ một bước thừa.
+C: Quan sát từ đơn thật // Có thời gian từng bước // Đã bỏ hoặc gộp ít nhất một bước
+
+# Chọn việc nên giao cho AI
+M: Xếp việc theo lợi ích và rủi ro
+V: Soạn nháp mô tả {san_pham} hợp để giao AI. Chuyển tiền cho nhà cung cấp thì không.
+B: Liệt kê việc lặp trong tuần. // Chấm: tốn giờ, dễ kiểm tra, hậu quả khi sai. // Bắt đầu với việc tốn giờ mà ít rủi ro.
+P: Các việc tôi làm mỗi tuần và số phút: [DÁN]. Chấm từng việc 1 đến 5 theo: tốn thời gian, lặp lại, dễ kiểm tra kết quả, hậu quả nếu sai, có dữ liệu nhạy cảm. Chia 4 nhóm: giao AI soạn rồi tôi duyệt, tự động hoàn toàn, giữ cho người, nên bỏ. Chọn 2 việc bắt đầu và viết cách kiểm tra kết quả.
+H: Việc nào phải giữ cho người quyết định?
++ Hoàn tiền giá trị lớn => Sai sót ảnh hưởng tiền và quan hệ với khách.
+- Đặt tên tệp ảnh => Rủi ro thấp.
+- Soạn nháp bài đăng => Bạn duyệt trước khi đăng.
+T: Chấm mười việc và giao AI một việc trong tuần.
+C: Có chấm rủi ro // Có cách kiểm tra // Bắt đầu nhỏ
+
+# Lập bảng theo dõi đơn hàng
+M: Biết mọi đơn đang ở đâu trong một cái nhìn
+V: Mỗi dòng là một đơn {san_pham}, có trạng thái, ngày hẹn, người xử lý. Đơn trễ tự đổi màu.
+B: Chọn tối đa mười cột cần thiết. // Dùng danh sách chọn cho trạng thái. // Thêm điều kiện tô màu đơn sắp trễ.
+P: Thiết kế bảng tính theo dõi đơn cho shop [SỐ] đơn mỗi ngày. Đề xuất cột, kiểu dữ liệu, danh sách chọn trạng thái, 5 dòng ví dụ giả định. Viết công thức tính số ngày còn lại và quy tắc tô màu khi còn 1 ngày hoặc quá hạn. Nói rõ công thức dành cho [GOOGLE SHEETS/EXCEL]. Hạn chế lưu địa chỉ, số điện thoại nếu không cần.
+H: Mỗi người ghi trạng thái một kiểu. Hậu quả?
++ Không lọc và đếm được => Dùng danh sách chọn cố định.
+- Bảng phong phú hơn => Khó dùng hơn.
+- Không ảnh hưởng => Báo cáo sẽ sai.
+T: Lập bảng và nhập đơn trong ba ngày.
+C: Tối đa mười cột // Trạng thái chọn từ danh sách // Đơn trễ nổi bật
+
+# Viết công thức bảng tính bằng AI
+M: Nhờ AI viết công thức và tự kiểm tra
+V: Shop cần tổng lãi {san_pham} theo tháng. AI viết công thức, shop thử với ba dòng đã biết đáp án.
+B: Tả cột, dòng bắt đầu, kết quả mong muốn. // Đưa vài dòng ví dụ kèm đáp án. // Thử với ô trống, số âm.
+P: Tôi dùng [GOOGLE SHEETS/EXCEL], dấu phân cách [PHẨY/CHẤM PHẨY]. Cột: A ngày, B món, C số lượng, D giá bán, E chi phí. Dữ liệu từ dòng 2. Viết công thức tính lãi theo món và theo tháng. Giải thích từng phần bằng lời thường. Cho 3 dòng thử kèm kết quả đúng, cách xử lý ô trống. Nếu có nhiều cách, chọn cách dễ sửa nhất.
+H: Công thức báo lỗi. Gửi gì cho AI?
++ Công thức, thông báo lỗi và vài dòng dữ liệu mẫu => AI có đủ manh mối.
+- “Không chạy” => Không biết lỗi ở đâu.
+- Toàn bộ tệp có tên khách => Lộ thông tin không cần thiết.
+T: Tạo một công thức và kiểm tra bằng ba dòng tính tay.
+C: Khớp với tính tay // Xử lý ô trống // Bạn hiểu công thức làm gì
+
+# Theo dõi thu chi mỗi ngày
+M: Biết tiền vào, tiền ra mà không cần phần mềm lớn
+V: Shop ghi tiền bán {san_pham}, tiền nhập, phí, tiền rút dùng riêng. Cuối ngày đếm khớp.
+B: Tách tiền shop và tiền riêng. // Dùng ít nhóm chi. // Đối chiếu cuối ngày.
+P: Thiết kế sổ thu chi hằng ngày cho shop nhỏ bán {san_pham}. Đề xuất cột, 8 nhóm chi, cách ghi tiền mặt và chuyển khoản, tiền chủ rút. Viết công thức số dư, cách đối chiếu cuối ngày, cách tìm chênh lệch. Cho 6 dòng ví dụ giả định. Nhắc phần nào nên hỏi kế toán hoặc cơ quan thuế.
+H: Lấy tiền shop đi chợ mà không ghi. Vấn đề?
++ Không biết shop lãi hay lỗ thật => Ghi vào mục chủ rút.
+- Không sao vì là tiền mình => Số liệu sẽ sai.
+- Tính là chi phí bán hàng => Làm sai lãi.
+T: Ghi đủ bảy ngày và đối chiếu mỗi tối.
+C: Tách tiền riêng // Cuối ngày khớp // Dưới tám nhóm chi
+
+# Đọc báo cáo lãi lỗ đơn giản
+M: Hiểu bốn con số quan trọng của tháng
+V: Doanh thu {san_pham} tăng nhưng chi phí giao và hoàn hàng cũng tăng. Lãi cuối tháng thấp hơn.
+B: Lấy doanh thu, giá vốn, chi phí bán, chi phí cố định. // So với tháng trước. // Hỏi khoản nào đổi nhiều nhất.
+P: Từ số liệu tháng: doanh thu [SỐ], hàng trả [SỐ], giá vốn [SỐ], phí bán [SỐ], quảng cáo [SỐ], mặt bằng [SỐ], lương [SỐ], khác [SỐ]; tháng trước [DÁN]. Lập báo cáo lãi lỗ một trang, tính tỷ lệ trên doanh thu. Giải thích bằng lời thường 3 thay đổi lớn nhất. Đưa câu hỏi cần kiểm tra. Không thay thế tư vấn kế toán.
+H: Doanh thu 100 triệu, vậy lãi 100 triệu?
++ Không, còn phải trừ giá vốn và mọi chi phí => Doanh thu chỉ là tiền bán hàng.
+- Đúng => Nhầm lẫn rất hay gặp.
+- Gần đúng nếu bán online => Online cũng có chi phí.
+T: Lập báo cáo tháng gần nhất và tìm khoản đổi nhiều nhất.
+C: Trừ hàng trả // Có so tháng trước // Biết khoản cần xem
+
+# Tính điểm hòa vốn
+M: Biết cần bán bao nhiêu để không lỗ
+V: Chi phí cố định mỗi tháng chia cho lãi mỗi {san_pham} ra số món tối thiểu phải bán.
+B: Cộng chi phí cố định. // Tính lãi gộp mỗi món. // Chia và làm tròn lên.
+P: Tính điểm hòa vốn cho shop: chi phí cố định mỗi tháng [LIỆT KÊ], giá {san_pham} {gia}, chi phí biến đổi mỗi món [LIỆT KÊ]. Trình bày từng bước, ra số món mỗi tháng và mỗi ngày với [SỐ] ngày bán. Tính lại khi giá giảm 5%, chi phí tăng 10%. Cho biết yếu tố nào ảnh hưởng nhiều nhất. Hỏi khoản nào còn thiếu.
+H: Chi phí cố định 9 triệu, lãi mỗi món 60 nghìn. Cần bán?
++ 150 món => 9.000.000 chia 60.000.
+- 90 món => Chưa đủ, chỉ được 5,4 triệu.
+- 540 món => Nhân sai phép tính.
+T: Tính điểm hòa vốn và so với số bán hiện tại.
+C: Đủ chi phí cố định // Lãi mỗi món đã trừ phí // Biết số món mỗi ngày
+
+# Dự báo dòng tiền 8 tuần
+M: Thấy trước tuần nào thiếu tiền
+V: Tuần thứ năm phải trả tiền nhập {san_pham} trước khi tiền từ sàn về. Shop xin chia hai đợt từ sớm.
+B: Ghi tiền chắc chắn vào, ra theo tuần. // Tách khoản dự kiến. // Chuẩn bị cách xử lý tuần âm.
+P: Lập dự báo dòng tiền 8 tuần. Số dư hiện có [SỐ]. Khoản vào chắc chắn [NGÀY, SỐ], dự kiến [NGÀY, SỐ, MỨC CHẮC]. Khoản ra [NGÀY, SỐ]. Tính số dư cuối mỗi tuần theo hai trường hợp: chỉ khoản chắc và gồm khoản dự kiến. Đánh dấu tuần dưới mức an toàn [SỐ]. Đề xuất 4 cách xử lý sớm. Không đưa lời khuyên vay nợ cụ thể.
+H: Có lãi mà vẫn thiếu tiền mặt được không?
++ Được, khi tiền nằm trong hàng tồn hoặc chưa thu => Lãi và tiền mặt là hai chuyện.
+- Không thể => Rất nhiều shop gặp cảnh này.
+- Chỉ khi ghi sai => Ghi đúng vẫn có thể xảy ra.
+T: Lập dự báo và xử lý trước một tuần rủi ro.
+C: Tách khoản chắc và dự kiến // Có mức an toàn // Có phương án sớm
+
+# Viết quy trình để người khác làm được
+M: Biến việc trong đầu thành hướng dẫn một trang
+V: Quy trình gói {san_pham} có 7 bước, ảnh mẫu và dấu hiệu đạt. Người mới làm đúng từ đơn thứ ba.
+B: Quay màn hình hoặc quay tay khi làm. // Viết từng bước kèm dấu hiệu đạt. // Cho người khác làm thử mà bạn không nhắc.
+P: Từ mô tả tôi nói tự nhiên về việc [TÊN VIỆC]: [DÁN], viết quy trình một trang. Gồm mục đích, khi nào làm, đồ cần có, các bước bắt đầu bằng động từ, dấu hiệu đạt từng bước, lỗi hay gặp, khi nào phải hỏi. Đánh dấu chỗ mô tả còn thiếu và hỏi tôi. Thêm ô ghi phiên bản, ngày, người chịu trách nhiệm.
+H: Người làm thử hỏi 5 câu. Nghĩa là gì?
++ Quy trình thiếu 5 chỗ cần bổ sung => Câu hỏi là quà để sửa tài liệu.
+- Người đó kém => Tài liệu mới là thứ đang được thử.
+- Quy trình quá dễ => Ngược lại.
+T: Viết một quy trình và cho người khác làm thử.
+C: Mỗi bước một hành động // Có dấu hiệu đạt // Đã sửa sau khi thử
+
+# Lập danh sách kiểm tra đầu ngày, cuối ngày
+M: Không quên việc nhỏ nhưng quan trọng
+V: Cuối ngày shop soát 6 điều: đơn {san_pham}, tin nhắn, tiền, kho, khóa cửa, việc mai.
+B: Ghi việc từng bị quên. // Giữ mỗi danh sách dưới tám dòng. // Bỏ dòng không ai cần.
+P: Tạo hai danh sách kiểm tra cho shop bán {san_pham}: mở cửa và đóng cửa hoặc bắt đầu và kết thúc ngày online. Sự cố từng xảy ra: [DÁN]. Mỗi danh sách tối đa 8 dòng, mỗi dòng là hành động kiểm tra được, sắp theo đường đi hoặc thứ tự màn hình. Ghi hậu quả nếu bỏ sót. Đề xuất cách xem lại danh sách mỗi tháng.
+H: Danh sách có 30 dòng. Chuyện gì xảy ra?
++ Mọi người đánh dấu cho xong => Danh sách ngắn mới được làm thật.
+- Không sót gì => Dài quá sẽ bị bỏ qua.
+- Tiết kiệm thời gian => Tốn thời gian hơn.
+T: Dùng hai danh sách trong bảy ngày rồi bỏ dòng thừa.
+C: Dưới tám dòng // Kiểm tra được // Dựa trên sự cố thật
+
+# Tự động nhắc việc theo lịch
+M: Để lịch nhớ thay cho bạn
+V: Mỗi thứ Hai lịch nhắc đếm {san_pham}, ngày 25 nhắc kiểm hóa đơn, mỗi quý nhắc đổi mật khẩu.
+B: Liệt kê việc theo ngày, tuần, tháng. // Đặt nhắc sớm hơn hạn. // Ghi luôn cách làm trong lời nhắc.
+P: Từ các việc định kỳ của shop: [DÁN], lập lịch nhắc gồm tên, tần suất, thời điểm, nhắc trước bao lâu, người nhận, nội dung nhắc có sẵn đường dẫn hoặc bước đầu tiên. Gộp việc có thể làm cùng lúc. Loại lời nhắc không dẫn tới hành động. Tối đa 3 lời nhắc mỗi ngày. Kèm việc hằng quý hay bị quên.
+H: Lời nhắc nào có ích nhất?
++ “Đếm 5 món bán chạy, mở bảng Kho” => Biết làm gì và ở đâu.
+- “Kho!” => Phải nghĩ lại từ đầu.
+- “Cố gắng lên” => Không phải việc.
+T: Tạo năm lời nhắc và dùng hai tuần.
+C: Có hành động // Có người nhận // Không quá ba mỗi ngày
+
+# Kết nối biểu mẫu với bảng tính
+M: Thu thông tin một lần, không chép lại
+V: Khách đặt trước {san_pham} điền biểu mẫu, dữ liệu vào thẳng bảng, shop chỉ cần kiểm tra.
+B: Chỉ hỏi thông tin cần. // Dùng lựa chọn thay cho gõ tự do. // Thử ba lần với dữ liệu sai.
+P: Thiết kế biểu mẫu [MỤC ĐÍCH] cho shop bán {san_pham}. Mỗi câu ghi loại ô, bắt buộc hay không, lý do cần, cách tránh nhập sai. Tối đa 8 câu. Viết lời mở đầu nói dữ liệu dùng làm gì, giữ bao lâu. Đề xuất cột trong bảng tính, tin xác nhận sau khi gửi, 5 trường hợp thử. Không hỏi giấy tờ cá nhân hay thông tin thẻ.
+H: Ô số điện thoại để gõ tự do. Rủi ro?
++ Mỗi người gõ một kiểu, dễ thiếu số => Đặt kiểm tra định dạng.
+- Không có rủi ro => Bạn sẽ mất công sửa.
+- Khách không điền được => Vẫn điền được nhưng dễ sai.
+T: Tạo biểu mẫu và nhờ ba người điền thử.
+C: Tối đa tám câu // Có lời giải thích // Đã thử dữ liệu sai
+
+# Hiểu tự động hóa bằng kích hoạt và hành động
+M: Biết mô tả một luồng tự động trước khi dựng
+V: Khi có dòng mới trong bảng đặt trước {san_pham}, hệ thống gửi tin xác nhận nháp cho shop duyệt.
+B: Viết: khi nào xảy ra, nếu điều kiện gì, thì làm gì. // Nghĩ trường hợp lỗi. // Cho người duyệt ở bước quan trọng.
+P: Giúp tôi mô tả luồng tự động cho việc: [VIỆC]. Viết theo dạng: khi, nếu, thì. Ghi dữ liệu cần, công cụ có thể dùng (nêu loại, không khẳng định giá), quyền truy cập, 5 trường hợp lỗi, cách báo lỗi, bước phải có người duyệt. Đưa phiên bản làm tay để thử trong 3 ngày trước khi dựng thật.
+H: Luồng gửi tin cho khách bị chạy hai lần. Cần gì?
++ Đánh dấu đã gửi và kiểm tra trước khi gửi => Tránh gửi trùng.
+- Gửi xin lỗi tự động lần ba => Càng phiền.
+- Không cần xử lý => Khách sẽ khó chịu.
+T: Mô tả một luồng và chạy tay ba ngày.
+C: Đủ khi, nếu, thì // Có xử lý lỗi // Có bước duyệt
+
+# Thử luồng tự động an toàn
+M: Kiểm tra bằng dữ liệu giả trước khi dùng thật
+V: Shop thử luồng nhắc lấy {san_pham} với năm dòng giả, gửi về chính mình, rồi mới bật cho khách.
+B: Tạo dữ liệu thử gồm ca đúng, thiếu, trùng. // Gửi kết quả về tài khoản của mình. // Bật cho nhóm nhỏ trước.
+P: Lập kế hoạch thử cho luồng tự động: [MÔ TẢ]. Tạo 10 ca thử với dữ liệu giả: bình thường, thiếu ô, sai định dạng, trùng, ký tự tiếng Việt, số lớn, ngoài giờ. Mỗi ca ghi kết quả mong đợi. Viết các bước bật dần, cách tắt khẩn cấp, nhật ký cần lưu, người được báo khi lỗi. Tiêu chí để dùng thật.
+H: Vì sao cần nút tắt khẩn cấp?
++ Khi lỗi, máy sai rất nhanh và nhiều => Phải dừng được ngay.
+- Để tiết kiệm điện => Không phải lý do.
+- Vì máy hay tự tắt => Không liên quan.
+T: Thử mười ca cho một luồng.
+C: Có ca lỗi // Có cách tắt // Bật từng phần
+
+# Quản lý hàng tồn bằng ba nhóm
+M: Dành công sức cho món quan trọng nhất
+V: {san_pham} thuộc nhóm A nên đếm mỗi tuần. Phụ kiện nhỏ nhóm C đếm mỗi tháng.
+B: Tính tiền bán được của từng món. // Chia nhóm A, B, C. // Đặt lịch đếm và mức tồn riêng.
+P: Phân nhóm tồn kho từ bảng: [TÊN, SỐ BÁN 90 NGÀY, GIÁ VỐN, TỒN]. Tính giá trị bán theo vốn, xếp giảm dần, cộng dồn phần trăm, chia nhóm A, B, C với ngưỡng bạn giải thích. Đề xuất lịch đếm, tồn an toàn, người phụ trách từng nhóm. Chỉ ra món bán ít nhưng thiếu thì ảnh hưởng lớn để xử lý riêng.
+H: Đếm mọi món mỗi ngày có tốt không?
++ Tốn công, nên ưu tiên món giá trị cao => Phân nhóm giúp dùng thời gian hợp lý.
+- Rất tốt cho mọi shop => Khó duy trì.
+- Không bao giờ cần đếm => Số liệu sẽ lệch dần.
+T: Chia nhóm toàn bộ hàng và đếm nhóm A.
+C: Dựa trên số liệu 90 ngày // Có lịch đếm // Có ngoại lệ hợp lý
+
+# Lập lịch nhập hàng hợp lý
+M: Tránh hết hàng và tránh ôm vốn
+V: Shop nhập {san_pham} hai tuần một lần vì số bán ổn định, giữ hàng dự phòng cho bốn ngày.
+B: Tính số bán trung bình mỗi ngày. // Ghi thời gian hàng về lâu nhất. // Tính lượng nhập theo vốn cho phép.
+P: Tính kế hoạch nhập {san_pham}: bán trung bình [SỐ] mỗi ngày, ngày cao nhất [SỐ], hàng về sau [SỐ] đến [SỐ] ngày, tồn [SỐ], vốn tối đa [SỐ], đặt tối thiểu [SỐ]. Đưa mức đặt lại, lượng nhập, ngày đặt tiếp theo, trình bày phép tính. So hai cách: nhập ít nhiều lần và nhập nhiều ít lần, gồm phí chở và vốn nằm.
+H: Nhập nhiều được giảm 5% nhưng bán 6 tháng mới hết. Nên?
++ So phần giảm với vốn nằm và rủi ro hàng cũ => Rẻ hơn chưa chắc lợi hơn.
+- Nhập ngay vì rẻ => Có thể kẹt tiền.
+- Không bao giờ nhập nhiều => Có lúc vẫn hợp lý.
+T: Tính lịch nhập cho ba món nhóm A.
+C: Dùng thời gian về lâu nhất // Trong giới hạn vốn // Có ngày đặt cụ thể
+
+# Tuyển người phụ bán bằng mô tả rõ
+M: Tìm đúng người và nói thật về công việc
+V: Tin tuyển ghi giờ làm, lương, việc gói {san_pham}, thời gian thử, cách đánh giá.
+B: Viết năm việc chính. // Ghi lương, giờ, nơi làm. // Chuẩn bị bài thử có trả công nếu dài.
+P: Viết tin tuyển [VỊ TRÍ] cho shop bán {san_pham}. Thông tin: giờ [GHI], lương [GHI], nơi [GHI], việc [GHI]. Dưới 180 chữ, nói cả phần vất vả. Chỉ yêu cầu điều cần cho công việc, không phân biệt giới tính, tuổi, ngoại hình, quê quán. Soạn 6 câu hỏi phỏng vấn về việc đã làm, một bài thử 15 phút, bảng chấm.
+H: Ghi “ưu tiên nữ xinh” có hợp lý?
++ Không, phân biệt và không liên quan công việc => Hãy nêu kỹ năng cần có.
+- Hợp lý vì bán hàng => Ngoại hình không phải kỹ năng.
+- Hợp lý nếu shop nhỏ => Quy mô không thay đổi điều này.
+T: Viết tin và nhờ hai người đọc nói lại công việc.
+C: Có lương và giờ // Yêu cầu liên quan // Có bảng chấm
+
+# Hướng dẫn nhân viên mới tuần đầu
+M: Có lịch học và kiểm tra rõ ràng
+V: Ngày 1 biết hàng, ngày 2 gói {san_pham}, ngày 3 trả lời khách có người kèm, ngày 5 tự làm.
+B: Chia theo ngày, mỗi ngày một kỹ năng. // Làm mẫu, làm cùng, tự làm. // Hỏi khó khăn cuối ngày.
+P: Lập kế hoạch 5 ngày hướng dẫn người mới ở vị trí [GHI] cho shop bán {san_pham}. Mỗi ngày có mục tiêu, tài liệu, làm mẫu, thực hành, kiểm tra 10 phút, câu hỏi cuối ngày. Ghi điều được tự làm từ ngày nào. Có kế hoạch cho người học chậm hơn. Viết lời chào ngày đầu và mẫu góp ý cuối tuần.
+H: Người mới sai lỗi nhỏ ngày thứ hai. Phản ứng?
++ Chỉ rõ lỗi, làm mẫu lại, cho thử tiếp => Sai là một phần của việc học.
+- Mắng trước mặt khách => Mất tự tin.
+- Làm thay luôn => Người mới không học được.
+T: Dùng kế hoạch cho người mới hoặc tự rà lại tài liệu.
+C: Mỗi ngày một kỹ năng // Có thực hành // Có góp ý hai chiều
+
+# Giao việc và theo dõi không soi mói
+M: Người nhận hiểu kết quả cần có
+V: “Trước 3 giờ, gói xong 12 đơn {san_pham}, chụp ảnh từng đơn, thiếu hàng thì nhắn em ngay.”
+B: Nói kết quả, hạn, tiêu chí. // Hỏi họ hiểu thế nào. // Hẹn một điểm kiểm tra.
+P: Viết lại các việc tôi hay giao mơ hồ: [DÁN] thành lời giao rõ gồm kết quả, hạn, tiêu chí đạt, quyền quyết định, khi nào báo lại. Mỗi việc dưới 50 chữ, giọng tôn trọng. Thêm một câu hỏi để kiểm tra người nhận hiểu. Lập bảng theo dõi 5 cột. Viết cách góp ý khi trễ hạn mà không công kích cá nhân.
+H: “Làm đẹp cái kệ nhé” thiếu gì?
++ Tiêu chí thế nào là đẹp và khi nào xong => Mỗi người hiểu một kiểu.
+- Lời khen => Có thì tốt nhưng không làm rõ việc.
+- Không thiếu gì => Dễ phải làm lại.
+T: Giao ba việc theo cách mới và so kết quả.
+C: Có hạn và tiêu chí // Đã hỏi lại // Có một điểm kiểm tra
+
+# Họp ngắn 15 phút hiệu quả
+M: Cuộc họp kết thúc bằng việc và người làm
+V: Shop họp 15 phút sáng thứ Hai: tồn {san_pham}, vấn đề tuần trước, ba việc tuần này.
+B: Gửi chủ đề từ trước. // Mỗi mục có số phút. // Chốt việc, người, hạn.
+P: Lập chương trình họp 15 phút cho [SỐ] người ở shop bán {san_pham}. Vấn đề cần bàn: [DÁN]. Tách mục cần quyết định, cần góp ý, chỉ cần thông báo; mục thông báo chuyển thành tin nhắn. Ghi phút, người dẫn. Sau họp, tôi sẽ dán ghi chú để bạn làm biên bản: quyết định, việc, người, hạn, điều chưa rõ.
+H: Không có gì cần quyết định. Nên?
++ Bỏ họp, gửi tin nhắn => Tiết kiệm thời gian cho mọi người.
+- Vẫn họp cho đủ => Mọi người dần chán.
+- Họp lâu hơn => Càng tốn.
+T: Tổ chức một cuộc họp 15 phút và gửi biên bản trong ngày.
+C: Có chủ đề gửi trước // Đúng giờ // Mỗi việc có người và hạn
+
+# Dùng AI phân tích dữ liệu bán hàng
+M: Đặt câu hỏi đúng và kiểm tra câu trả lời
+V: Shop hỏi: “Món nào hay đi cùng {san_pham}?” thay vì “phân tích giúp tôi”.
+B: Xóa thông tin khách, đặt tên cột rõ. // Hỏi từng câu cụ thể. // Kiểm tra tổng và một dòng bất kỳ.
+P: Tôi đính kèm hoặc dán bảng bán hàng đã bỏ thông tin khách, cột: [LIỆT KÊ]. Trước tiên cho biết số dòng, khoảng ngày, tổng tiền, ô trống, dòng bất thường. Chờ tôi xác nhận. Sau đó trả lời: 1) 5 món lãi nhất, 2) món mua cùng {san_pham}, 3) ngày bán mạnh. Mỗi kết quả ghi cách tính và giới hạn. Không vẽ kết luận vượt dữ liệu.
+H: Tổng AI đưa ra khác tổng trong sổ. Làm gì?
++ Dừng lại, tìm dòng khác nhau => Kết luận phía sau sẽ sai theo.
+- Dùng phần còn lại => Có thể đã đọc thiếu dữ liệu.
+- Lấy số trung bình => Không có ý nghĩa.
+T: Phân tích một tháng và tự kiểm tra hai kết quả.
+C: Đã bỏ thông tin khách // Tổng khớp // Có giới hạn kết luận
+
+# Lập bảng số liệu một trang
+M: Nhìn một trang là biết việc cần làm
+V: Trang của shop có 6 số: đơn {san_pham}, lãi, tin nhắn, thời gian trả lời, tồn, hàng hoàn.
+B: Chọn số dẫn tới hành động. // Đặt ngưỡng bình thường. // Cập nhật cùng thời điểm.
+P: Thiết kế bảng số liệu tuần cho shop bán {san_pham}. Mục tiêu quý: [GHI]. Đề xuất tối đa 7 số, mỗi số có công thức, nguồn, người cập nhật, ngưỡng xanh vàng đỏ do tôi điền, việc làm khi đỏ. Tách số đo kết quả và số đo việc làm. Loại số chỉ để ngắm. Vẽ bố cục bằng chữ cho màn hình điện thoại.
+H: Số nào nên bỏ khỏi bảng?
++ Số mà đỏ hay xanh bạn cũng không làm gì => Nó chỉ gây nhiễu.
+- Số khó đạt => Khó vẫn có thể quan trọng.
+- Số lãi => Rất cần.
+T: Lập bảng và dùng trong bốn tuần.
+C: Tối đa bảy số // Có việc làm khi vượt ngưỡng // Cập nhật đều
+
+# Quản lý mật khẩu và quyền truy cập
+M: Mỗi người chỉ có quyền cần cho việc mình
+V: Người gói {san_pham} xem được đơn, không xem được báo cáo tiền và không đổi được tài khoản nhận tiền.
+B: Lập danh sách tài khoản và người có quyền. // Dùng trình quản lý mật khẩu, bật hai lớp. // Rà lại khi có người nghỉ.
+P: Lập bảng quyền truy cập cho shop có các vai trò [LIỆT KÊ] và công cụ [LIỆT KÊ]. Mỗi ô ghi: không, xem, sửa, quản trị, kèm lý do. Áp dụng nguyên tắc quyền tối thiểu. Viết quy trình khi có người mới, đổi việc, nghỉ việc, mất điện thoại. Lịch rà mỗi quý. Không yêu cầu hay ghi mật khẩu nào vào bảng.
+H: Ghi mật khẩu chung lên giấy dán màn hình?
++ Ai đi ngang cũng thấy => Dùng trình quản lý mật khẩu.
+- Tiện nên giữ => Rủi ro rất lớn.
+- Ổn nếu viết nhỏ => Vẫn đọc được.
+T: Lập bảng và gỡ ít nhất một quyền thừa.
+C: Quyền tối thiểu // Có quy trình nghỉ việc // Không lưu mật khẩu trong bảng
+
+# Sao lưu dữ liệu shop
+M: Khôi phục được khi mất máy hoặc mất tệp
+V: Bảng đơn {san_pham}, ảnh gốc, sổ thu chi được sao lưu mỗi tuần. Shop đã thử mở lại một bản.
+B: Xếp dữ liệu theo mức quan trọng. // Giữ bản ở hai nơi khác nhau. // Thử khôi phục mỗi quý.
+P: Lập kế hoạch sao lưu cho shop: dữ liệu gồm [LIỆT KÊ], thiết bị [GHI]. Với mỗi loại: mất thì ảnh hưởng gì, tần suất, nơi lưu 1, nơi lưu 2, người làm, giữ bao lâu, có thông tin khách không. Viết bước khôi phục đơn giản và lịch thử. Nhắc bảo vệ bản sao có thông tin cá nhân.
+H: Có bản sao nhưng chưa từng mở thử. Rủi ro?
++ Có thể hỏng mà không biết => Phải thử khôi phục.
+- Không có rủi ro => Nhiều người phát hiện lỗi khi quá muộn.
+- Tốn chỗ lưu => Không phải rủi ro chính.
+T: Sao lưu dữ liệu quan trọng nhất và khôi phục thử.
+C: Hai nơi lưu // Đã thử mở // Có lịch
+
+# Viết email và công văn đơn giản
+M: Soạn thư công việc ngắn, đúng mục đích
+V: Thư gửi nhà cung cấp {san_pham} nêu mã đơn, số thiếu, đề nghị, hạn trả lời trong 90 chữ.
+B: Ghi mục đích trong một câu. // Đưa dữ kiện và đề nghị cụ thể. // Kết bằng hạn và cách liên hệ.
+P: Viết email gửi [NGƯỜI NHẬN] về [VIỆC]. Dữ kiện: [GHI]. Tôi muốn họ: [HÀNH ĐỘNG], trước [HẠN]. Dưới 120 chữ, tiêu đề dưới 9 chữ nói rõ việc, giọng lịch sự. Viết thêm bản nhắc sau 3 ngày. Đánh dấu thông tin cần đính kèm. Với văn bản có hậu quả pháp lý, nhắc tôi nhờ người có chuyên môn xem.
+H: Tiêu đề email nào tốt nhất?
++ “Đơn 1024 thiếu 6 món, nhờ xác nhận trước thứ Tư” => Biết việc và hạn ngay.
+- “Chào anh chị” => Không biết về việc gì.
+- “GẤP!!!” => Gây khó chịu mà không rõ việc.
+T: Viết một email đang trì hoãn và gửi đi.
+C: Có dữ kiện // Có đề nghị và hạn // Dưới 120 chữ
+
+# Soạn thỏa thuận hợp tác cơ bản
+M: Ghi rõ điều đã thống nhất trước khi làm
+V: Shop và người làm ảnh thống nhất số ảnh {san_pham}, hạn, tiền, quyền sử dụng, số lần sửa.
+B: Liệt kê điều hai bên đã nói miệng. // Hỏi “nếu… thì sao”. // Nhờ người có chuyên môn xem khi giá trị lớn.
+P: Lập danh sách điểm cần thống nhất cho hợp tác: [TẢ]. Gồm công việc, sản phẩm bàn giao, hạn, tiền và lịch trả, sửa đổi, quyền sử dụng hình ảnh, bảo mật, hủy, tranh chấp. Mỗi điểm ghi câu hỏi hai bên phải trả lời. Viết bản tóm tắt thỏa thuận bằng lời thường. Đây không phải hợp đồng pháp lý; ghi khi nào nên gặp luật sư.
+H: Bạn bè làm chung có cần ghi thỏa thuận?
++ Có, giúp tránh hiểu nhầm => Ghi rõ là để giữ tình bạn.
+- Không, ghi là thiếu tin tưởng => Trí nhớ mỗi người khác nhau.
+- Chỉ ghi khi cãi nhau => Lúc đó đã khó thống nhất.
+T: Viết bản tóm tắt cho một hợp tác đang có.
+C: Có trường hợp hủy // Có lịch trả tiền // Hai bên xác nhận bằng chữ
+
+# Phân tích đối tượng chi phí để cắt giảm
+M: Cắt khoản ít giá trị mà không hại khách
+V: Shop bỏ hai phần mềm không dùng, giữ lớp chống sốc cho {san_pham}.
+B: Xếp chi phí từ lớn tới nhỏ. // Hỏi: bỏ đi khách có thấy khác không. // Thử cắt một khoản trong 30 ngày.
+P: Danh sách chi phí 3 tháng: [DÁN]. Phân nhóm: khách cảm nhận được, giữ shop hoạt động, có thể thay, có thể bỏ. Tìm khoản trùng, khoản tự gia hạn, khoản tăng bất thường. Đề xuất 5 việc tiết kiệm, ghi số tiền, rủi ro, cách thử. Không đề xuất cắt an toàn, chất lượng tối thiểu, nghĩa vụ thuế hay lương.
+H: Khoản nào không nên cắt đầu tiên?
++ Khoản bảo đảm an toàn và chất lượng hàng => Cắt ở đây sẽ trả giá đắt hơn.
+- Phần mềm không ai mở => Nên xem để bỏ.
+- Đăng ký trùng => Nên bỏ ngay.
+T: Cắt một khoản và theo dõi 30 ngày.
+C: Không hại khách // Có số tiền tiết kiệm // Có thời hạn thử
+
+# Lập kế hoạch quý trong một trang
+M: Chọn ba ưu tiên và nói không với phần còn lại
+V: Quý này shop chỉ làm: sửa trang {san_pham}, giảm hàng hoàn, đều video. Mở kênh mới để quý sau.
+B: Nhìn lại quý trước bằng số. // Chọn tối đa ba ưu tiên. // Mỗi ưu tiên có số đo và việc tuần đầu.
+P: Lập kế hoạch quý một trang. Kết quả quý trước: [SỐ]. Nguồn lực: [GIỜ, TIỀN, NGƯỜI]. Ý tưởng đang có: [DÁN]. Chọn 3 ưu tiên, giải thích vì sao; liệt kê điều không làm quý này. Mỗi ưu tiên gồm số đo, mốc tháng, người phụ trách, rủi ro, việc tuần đầu. Hỏi tôi nếu các ưu tiên vượt nguồn lực.
+H: Có 11 ưu tiên trong quý. Thực chất là gì?
++ Không có ưu tiên nào => Cần chọn lại còn ba.
+- Shop tham vọng => Tham vọng cần tập trung.
+- Kế hoạch đầy đủ => Khó hoàn thành.
+T: Viết kế hoạch quý và danh sách không làm.
+C: Tối đa ba ưu tiên // Có số đo // Có danh sách không làm
+
+# Dùng AI làm trợ lý lập lịch tuần
+M: Sắp tuần theo sức và hạn thật
+V: Shop đưa giờ bận, hạn giao {san_pham}, việc sâu. AI xếp lịch có khoảng trống cho phát sinh.
+B: Ghi giờ cố định trước. // Đặt việc cần tập trung vào lúc khỏe nhất. // Chừa ít nhất 20% thời gian trống.
+P: Sắp lịch tuần cho tôi. Giờ làm [GHI], việc cố định [GHI], hạn [GHI], việc cần làm kèm phút [DÁN], lúc tôi tỉnh táo nhất [GHI]. Chừa 20% trống, gom việc giống nhau, có giờ nghỉ. Nếu tổng vượt quá, chỉ ra việc nên dời thay vì nhồi. Trả bảng theo ngày và 3 việc quan trọng nhất tuần.
+H: Lịch kín từ sáng tới tối. Vấn đề?
++ Một việc phát sinh là đổ cả lịch => Cần khoảng trống.
+- Rất năng suất => Khó giữ được.
+- AI sắp sai => Có thể do bạn đưa quá nhiều việc.
+T: Theo lịch một tuần và ghi việc nào mất nhiều hơn dự tính.
+C: Có khoảng trống // Có ba việc chính // Có giờ nghỉ
+
+# Tạo mẫu văn bản dùng lại
+M: Viết một lần, dùng nhiều lần, ít sai
+V: Mẫu báo giá {san_pham} có chỗ điền tên, số lượng, hạn. Điều khoản cố định không ai sửa nhầm.
+B: Chọn văn bản dùng từ ba lần. // Tách phần cố định và phần điền. // Thêm bước soát trước khi gửi.
+P: Biến văn bản sau thành mẫu dùng lại: [DÁN]. Tách phần cố định, phần điền, phần tùy chọn. Đặt chỗ điền viết hoa trong ngoặc vuông kèm ví dụ. Viết hướng dẫn dùng 5 dòng, danh sách soát 6 điểm, tên tệp và ngày phiên bản. Chỉ ra điều khoản cần người có chuyên môn kiểm tra. Giữ nguyên nghĩa.
+H: Gửi báo giá còn sót tên khách cũ. Ngăn bằng?
++ Luôn bắt đầu từ mẫu trống và soát chỗ điền => Không sửa từ bản đã gửi người khác.
+- Cẩn thận hơn => Khi vội vẫn sót.
+- Không ghi tên khách => Có văn bản cần tên.
+T: Tạo ba mẫu shop dùng nhiều nhất.
+C: Chỗ điền nổi bật // Có danh sách soát // Có ngày phiên bản
+
+# Dịch và trao đổi với đối tác nước ngoài
+M: Viết tin rõ, tránh hiểu nhầm khi dùng AI dịch
+V: Shop hỏi giá {san_pham} bằng câu ngắn, kèm bảng số lượng và ảnh, tránh thành ngữ.
+B: Viết tiếng Việt thật đơn giản. // Dùng số, đơn vị, ngày rõ ràng. // Dịch ngược để kiểm tra.
+P: Dịch tin sau sang [NGÔN NGỮ] để gửi nhà cung cấp {san_pham}: [DÁN]. Trước khi dịch, chỉ ra câu dễ hiểu nhầm và viết lại đơn giản. Giữ nguyên số, đơn vị, tên mẫu; ghi ngày dạng ngày tháng bằng chữ. Sau bản dịch, dịch ngược sang tiếng Việt và nêu khác biệt. Giọng lịch sự, trực tiếp.
+H: Ghi ngày 03/04 dễ gây nhầm vì sao?
++ Có nơi hiểu là 3 tháng 4, có nơi là 4 tháng 3 => Hãy viết tên tháng.
+- Vì thiếu giờ => Vấn đề là thứ tự.
+- Vì số quá nhỏ => Không liên quan.
+T: Dịch một tin hỏi hàng và kiểm tra bản dịch ngược.
+C: Câu ngắn // Số và ngày rõ // Dịch ngược khớp ý
+
+# Xử lý tệp hàng loạt với AI hướng dẫn
+M: Đổi tên, gộp, tách tệp an toàn
+V: 120 ảnh {san_pham} được đổi tên theo mẫu. Shop thử trên bản sao năm ảnh trước.
+B: Sao chép dữ liệu ra thư mục thử. // Tả quy tắc và ví dụ trước, sau. // Chạy thử năm tệp rồi mới chạy hết.
+P: Hướng dẫn tôi [ĐỔI TÊN/GỘP/TÁCH] [SỐ] tệp loại [GHI] trên [WINDOWS/MAC/ĐIỆN THOẠI]. Quy tắc: [VÍ DỤ TRƯỚC, SAU]. Ưu tiên cách có sẵn, không cần cài thêm. Nếu dùng lệnh, giải thích từng dòng, có chế độ xem trước, không xóa hay ghi đè tệp gốc. Nêu cách hoàn tác, xử lý tên trùng và dấu tiếng Việt.
+H: AI đưa một đoạn lệnh bạn không hiểu. Chạy luôn?
++ Hỏi giải thích, thử trên bản sao => Lệnh sai có thể làm mất tệp.
+- Chạy vì AI viết => Bạn chịu hậu quả.
+- Nhờ AI hứa là an toàn => Lời hứa không khôi phục được tệp.
+T: Xử lý một thư mục bản sao rồi mới làm thư mục thật.
+C: Có bản sao // Đã xem trước // Biết cách hoàn tác
+
+# Đánh giá công cụ mới trước khi mua
+M: Thử có tiêu chí để không mua theo cảm hứng
+V: Shop thử công cụ quản lý đơn {san_pham} 14 ngày, đo phút tiết kiệm mỗi ngày rồi mới quyết.
+B: Viết vấn đề cần giải quyết. // Đặt ba tiêu chí đạt. // Kiểm tra cách xuất dữ liệu và hủy.
+P: Đánh giá công cụ [TÊN HOẶC LOẠI] cho vấn đề: [GHI]. Thông tin tôi lấy từ trang chính thức ngày [NGÀY]: [GIÁ, TÍNH NĂNG]. Lập bảng: có giải quyết đúng vấn đề, phút tiết kiệm, công học, dữ liệu lưu ở đâu, xuất ra được không, cách hủy, chi phí năm. Kế hoạch thử 14 ngày với 3 tiêu chí. Nêu cách làm không cần công cụ.
+H: Điều gì hay bị quên hỏi trước khi dùng?
++ Muốn rời đi thì lấy dữ liệu ra thế nào => Tránh bị kẹt.
+- Màu giao diện => Ít quan trọng.
+- Ai làm ra công cụ => Có ích nhưng không phải trước nhất.
+T: Thử hoặc rà lại một công cụ đang trả tiền.
+C: Có vấn đề rõ // Có số phút tiết kiệm // Biết cách rời đi
+
+# Viết quy định dùng AI trong shop
+M: Mọi người dùng AI thống nhất và an toàn
+V: Shop quy định: không dán thông tin khách, luôn soát giá {san_pham}, ghi chú ảnh do AI tạo.
+B: Liệt kê việc đang dùng AI. // Chia được phép, cần duyệt, không được. // Đọc cùng nhau và cập nhật mỗi quý.
+P: Viết quy định dùng AI một trang cho shop [SỐ] người bán {san_pham}. Các việc đang dùng: [DÁN]. Gồm nguyên tắc chung, ba nhóm việc: được phép, cần người duyệt, không được; dữ liệu không được đưa vào; cách soát kết quả; minh bạch với khách; làm gì khi có lỗi. Lời thường, mỗi mục có ví dụ. Kèm 5 tình huống hỏi đáp.
+H: Nhân viên dán cả danh sách khách vào AI để viết tin. Xử lý?
++ Dừng, xóa nếu được, nhắc quy định và chỉ cách che dữ liệu => Vừa sửa vừa dạy.
+- Bỏ qua vì đã xong => Sẽ lặp lại.
+- Cấm mọi việc dùng AI => Mất lợi ích của những việc an toàn.
+T: Viết quy định và thảo luận 15 phút cùng nhóm.
+C: Có ba nhóm việc // Có dữ liệu cấm // Có ví dụ
+
+# Phân tích nguyên nhân gốc của lỗi lặp lại
+M: Sửa một lần cho hết thay vì chữa triệu chứng
+V: Gửi nhầm {san_pham} nhiều lần. Hỏi “vì sao” năm lần, shop thấy hai hộp giống nhau đặt cạnh nhau.
+B: Tả lỗi bằng dữ kiện. // Hỏi vì sao tới khi gặp điều sửa được. // Thay đổi quy trình, đo lại.
+P: Lỗi lặp lại: [TẢ, SỐ LẦN, THỜI ĐIỂM]. Dẫn tôi hỏi “vì sao” từng bước, mỗi lần một câu, yêu cầu bằng chứng. Phân biệt nguyên nhân đã xác nhận và phỏng đoán. Không dừng ở “do người bất cẩn”. Khi tìm được, đề xuất 3 cách sửa: làm lỗi không thể xảy ra, phát hiện sớm, giảm hậu quả. Kèm cách đo trong 14 ngày.
+H: “Do bạn A bất cẩn” có phải nguyên nhân gốc?
++ Chưa, hỏi tiếp vì sao quy trình cho phép lỗi xảy ra => Người khác cũng sẽ mắc.
+- Đúng, đổi người là xong => Lỗi vẫn còn đó.
+- Không cần tìm => Lỗi sẽ quay lại.
+T: Phân tích một lỗi và sửa quy trình.
+C: Có bằng chứng từng bước // Sửa quy trình // Đo lại
+
+# Chuẩn bị số liệu làm việc với kế toán
+M: Gom giấy tờ gọn, đúng hạn, ít hỏi lại
+V: Shop xếp hóa đơn nhập {san_pham}, sao kê, báo cáo sàn theo tháng trước khi gửi kế toán.
+B: Hỏi kế toán cần gì và khi nào. // Đặt thư mục theo tháng. // Ghi chú khoản chưa rõ.
+P: Lập danh sách tài liệu shop bán {san_pham} cần chuẩn bị hằng tháng để trao đổi với kế toán hoặc cơ quan thuế. Gồm loại giấy tờ, lấy ở đâu, tên tệp mẫu, người phụ trách, hạn nội bộ. Soạn 8 câu hỏi cần hỏi về nghĩa vụ của tôi. Không khẳng định mức thuế hay hạn nộp, vì quy định có thể đã đổi; ghi nơi tra chính thức.
+H: AI trả lời mức thuế rất cụ thể. Dùng luôn?
++ Hỏi lại kế toán hoặc cơ quan thuế => Quy định thay đổi và tùy hoàn cảnh.
+- Dùng luôn => Sai có thể bị phạt.
+- Hỏi AI lần nữa => Không phải nguồn chính thức.
+T: Chuẩn bị bộ hồ sơ của tháng gần nhất.
+C: Có danh sách và hạn // Khoản chưa rõ được ghi // Quy định hỏi nguồn chính thức
+
+# Chuẩn bị phương án khi có sự cố
+M: Biết làm gì khi mất mạng, hết hàng, chủ shop ốm
+V: Chủ shop ốm ba ngày. Nhờ tờ phương án, người nhà biết đơn {san_pham} nào phải gửi và tin nào cần trả lời.
+B: Chọn năm sự cố dễ xảy ra. // Viết việc làm trong giờ đầu. // Để tờ phương án ở nơi dễ thấy.
+P: Lập phương án cho 5 sự cố của shop bán {san_pham}: chủ vắng 3 ngày, mất mạng hoặc điện, mất tài khoản bán hàng, nhà cung cấp trễ, đơn tăng đột biến. Mỗi sự cố ghi dấu hiệu, việc giờ đầu, việc ngày đầu, người liên hệ, tin báo khách dưới 40 chữ, điều không nên làm. Chỉ ra thông tin cần chuẩn bị từ bây giờ.
+H: Tài khoản bán hàng bị khóa. Việc đầu tiên?
++ Vào trang hỗ trợ chính thức, báo khách qua kênh khác => Giữ liên lạc và xử lý đúng nơi.
+- Trả tiền cho người lạ hứa mở khóa => Dễ bị lừa.
+- Lập mười tài khoản mới => Có thể bị khóa tiếp.
+T: Viết phương án cho hai sự cố dễ xảy ra nhất.
+C: Có việc giờ đầu // Có người thay // Có tin báo khách
+
+# Đo thời gian tiết kiệm nhờ AI
+M: Biết AI giúp thật hay chỉ tạo thêm việc
+V: Viết mô tả {san_pham} từ 40 phút còn 15 phút, gồm cả thời gian soát lỗi.
+B: Đo cách cũ ba lần. // Đo cách mới, tính cả soát và sửa. // So chất lượng bằng cùng tiêu chí.
+P: So sánh hai cách làm [VIỆC]: làm tay [CÁC LẦN ĐO], dùng AI [PHÚT SOẠN, PHÚT SOÁT, PHÚT SỬA]. Tính trung bình, tiết kiệm mỗi tháng với [SỐ] lần. So chất lượng theo tiêu chí: [GHI]. Cho biết khi nào nên bỏ AI ở việc này. Đề xuất cách giảm thời gian soát mà không tăng rủi ro. Nói rõ nếu số lần đo quá ít.
+H: Soạn 2 phút nhưng sửa 45 phút. Kết luận?
++ Cách này chưa hiệu quả, xem lại prompt hoặc làm tay => Phải tính tổng thời gian.
+- Rất nhanh vì soạn chỉ 2 phút => Bỏ quên thời gian sửa.
+- Bỏ soát để nhanh hơn => Tăng rủi ro.
+T: Đo hai việc và quyết định giữ, sửa hay bỏ.
+C: Tính cả thời gian soát // Có so chất lượng // Có quyết định
+
+# Chuyển ghi chú giọng nói thành sổ việc của shop
+M: Không để ý và việc phát sinh trôi mất trong ngày
+V: Lúc giao {san_pham}, chủ shop nói vài câu vào điện thoại. Tối đến AI gom thành ba việc, một ý và một điều cần hỏi.
+B: Nói mỗi ghi chú dưới 30 giây, bắt đầu bằng loại: việc, ý, hỏi. // Cuối ngày gom một lần. // Chuyển việc vào bảng theo dõi, xóa bản ghi có thông tin riêng.
+P: Đây là các ghi chú giọng nói đã chuyển thành chữ trong ngày: [DÁN]. Phân loại: việc cần làm, ý tưởng, điều cần hỏi, thông tin cần lưu. Với việc cần làm, ghi hành động, người làm, hạn nếu có nói; không tự đặt hạn. Đánh dấu chỗ nghi nghe nhầm tên, số, giá. Gộp ý trùng. Trả bảng để tôi dán vào sổ việc của shop.
+H: Ghi chú có số điện thoại khách. Làm gì trước khi đưa cho AI?
++ Che số rồi mới dán => Không cần số để phân loại việc.
+- Dán nguyên cho nhanh => Lộ thông tin khách.
+- Đổi sai một số => Dễ gây nhầm về sau.
+T: Ghi chú bằng giọng nói ba ngày và gom mỗi tối.
+C: Không sót việc // Hạn không bị tự thêm // Đã che thông tin khách
+
+# Tổng kết: hệ thống vận hành cho shop nhỏ
+M: Ghép quy trình, bảng số, lịch và quy định thành một bộ
+V: Bộ vận hành của shop {san_pham} gồm 5 quy trình, 1 bảng đơn, 1 bảng số, lịch nhắc và quy định dùng AI.
+B: Gom tài liệu đã làm trong khóa. // Bỏ thứ không ai dùng. // Đặt người giữ và ngày xem lại.
+P: Rà soát bộ vận hành của shop: [DÁN DANH SÁCH TÀI LIỆU VÀ TÌNH TRẠNG]. Kiểm tra 6 mảng: bán, giao, chăm khách, kho, tiền, an toàn dữ liệu. Chỉ ra mảng thiếu, tài liệu trùng, việc phụ thuộc hoàn toàn vào tôi. Lập kế hoạch 30 ngày hoàn thiện, mỗi tuần một mảng. Viết trang mục lục để người mới tìm được trong 1 phút.
+H: Dấu hiệu nào cho thấy hệ thống hoạt động tốt?
++ Bạn nghỉ một ngày, việc vẫn chạy => Quy trình không nằm riêng trong đầu bạn.
+- Có rất nhiều tài liệu => Nhiều chưa chắc được dùng.
+- Dùng nhiều phần mềm => Công cụ không phải mục tiêu.
+T: Hoàn thành mục lục và thử nghỉ nửa ngày.
+C: Đủ sáu mảng // Có người giữ tài liệu // Việc chạy khi bạn vắng

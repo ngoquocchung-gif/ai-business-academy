@@ -1,0 +1,74 @@
+{
+ "id": "cd11",
+ "version": 1,
+ "courseId": "chot_don",
+ "order": 11,
+ "title": "Xử lý hàng lỗi hoặc thiếu",
+ "goal": "Giải quyết nhanh, công bằng, có ghi nhận",
+ "outcome": "Viết bảng quyết định và áp dụng cho ba ca cũ",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Xử lý hàng lỗi hoặc thiếu",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Khách nhận {san_pham} bị lỗi. Shop xin một ảnh, đưa hai cách giải quyết và hẹn thời gian."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Giải quyết nhanh, công bằng, có ghi nhận",
+   "bullets": [
+    "Xin lỗi và chỉ xin bằng chứng cần thiết.",
+    "Cho khách chọn cách xử lý.",
+    "Ghi lỗi vào sổ để sửa gốc."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Soạn quy trình xử lý {san_pham} lỗi hoặc thiếu. Chính sách: [DÁN]. Gồm câu mở đầu dưới 30 chữ, thông tin cần xin, bảng quyết định theo loại lỗi: đổi, gửi bù, hoàn tiền; thời hạn, ai trả phí. Viết tin cho từng bước. Trường hợp liên quan an toàn thì yêu cầu ngừng dùng và chuyển ngay cho người chịu trách nhiệm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách gửi ảnh lỗi rõ ràng. Có nên yêu cầu thêm video, hóa đơn, ảnh hộp?",
+   "options": [
+    {
+     "text": "Không ghi lại gì",
+     "ok": false,
+     "why": "Mất dữ liệu để sửa gốc."
+    },
+    {
+     "text": "Chỉ xin thêm khi thật cần",
+     "ok": true,
+     "why": "Bắt khách chứng minh quá nhiều làm họ bực."
+    },
+    {
+     "text": "Càng nhiều càng tốt",
+     "ok": false,
+     "why": "Kéo dài khó chịu."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết bảng quyết định và áp dụng cho ba ca cũ.",
+   "saveTitle": "Xử lý hàng lỗi hoặc thiếu"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Xin lỗi trước",
+    "Có lựa chọn",
+    "Có ghi nguyên nhân"
+   ]
+  }
+ ]
+}

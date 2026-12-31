@@ -1,0 +1,74 @@
+{
+ "id": "fz17",
+ "version": 1,
+ "courseId": "facebook_zalo",
+ "order": 17,
+ "title": "Viết tin nhắn Zalo ngắn mà đủ",
+ "goal": "Gửi tin khách đọc trong một lần nhìn",
+ "outcome": "Rút gọn mười mẫu tin shop hay dùng",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết tin nhắn Zalo ngắn mà đủ",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "“Chào anh chị, {san_pham} còn hàng, giá {gia}. Mình cần em tư vấn cách chọn không ạ?”"
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Gửi tin khách đọc trong một lần nhìn",
+   "bullets": [
+    "Một tin một mục đích.",
+    "Thông tin chính ở câu đầu.",
+    "Hỏi một câu."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Rút các tin nhắn sau cho Zalo: [DÁN 5 TIN DÀI]. Mỗi tin dưới 35 chữ, thông tin quan trọng ở câu đầu, một câu hỏi hoặc hành động. Giữ lịch sự, không viết tắt khó hiểu, không quá một biểu tượng. Tin nào cần chia làm hai thì giải thích vì sao. Áp dụng cho {san_pham}.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Gửi 7 tin rời liên tiếp, khách thấy sao?",
+   "options": [
+    {
+     "text": "Đọc kỹ hơn",
+     "ok": false,
+     "why": "Dễ sót ý."
+    },
+    {
+     "text": "Máy kêu liên tục, dễ khó chịu",
+     "ok": true,
+     "why": "Gom lại thành một hoặc hai tin."
+    },
+    {
+     "text": "Thấy shop nhiệt tình",
+     "ok": false,
+     "why": "Thường ngược lại."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Rút gọn mười mẫu tin shop hay dùng.",
+   "saveTitle": "Viết tin nhắn Zalo ngắn mà đủ"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Dưới 35 chữ",
+    "Một mục đích",
+    "Câu đầu có thông tin chính"
+   ]
+  }
+ ]
+}

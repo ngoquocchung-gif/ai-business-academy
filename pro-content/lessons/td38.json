@@ -1,0 +1,74 @@
+{
+ "id": "td38",
+ "version": 1,
+ "courseId": "tu_dong_hoa",
+ "order": 38,
+ "title": "Đo thời gian tiết kiệm nhờ AI",
+ "goal": "Biết AI giúp thật hay chỉ tạo thêm việc",
+ "outcome": "Đo hai việc và quyết định giữ, sửa hay bỏ",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Đo thời gian tiết kiệm nhờ AI",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Viết mô tả {san_pham} từ 40 phút còn 15 phút, gồm cả thời gian soát lỗi."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Biết AI giúp thật hay chỉ tạo thêm việc",
+   "bullets": [
+    "Đo cách cũ ba lần.",
+    "Đo cách mới, tính cả soát và sửa.",
+    "So chất lượng bằng cùng tiêu chí."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "So sánh hai cách làm [VIỆC]: làm tay [CÁC LẦN ĐO], dùng AI [PHÚT SOẠN, PHÚT SOÁT, PHÚT SỬA]. Tính trung bình, tiết kiệm mỗi tháng với [SỐ] lần. So chất lượng theo tiêu chí: [GHI]. Cho biết khi nào nên bỏ AI ở việc này. Đề xuất cách giảm thời gian soát mà không tăng rủi ro. Nói rõ nếu số lần đo quá ít.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Soạn 2 phút nhưng sửa 45 phút. Kết luận?",
+   "options": [
+    {
+     "text": "Bỏ soát để nhanh hơn",
+     "ok": false,
+     "why": "Tăng rủi ro."
+    },
+    {
+     "text": "Cách này chưa hiệu quả, xem lại prompt hoặc làm tay",
+     "ok": true,
+     "why": "Phải tính tổng thời gian."
+    },
+    {
+     "text": "Rất nhanh vì soạn chỉ 2 phút",
+     "ok": false,
+     "why": "Bỏ quên thời gian sửa."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Đo hai việc và quyết định giữ, sửa hay bỏ.",
+   "saveTitle": "Đo thời gian tiết kiệm nhờ AI"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Tính cả thời gian soát",
+    "Có so chất lượng",
+    "Có quyết định"
+   ]
+  }
+ ]
+}

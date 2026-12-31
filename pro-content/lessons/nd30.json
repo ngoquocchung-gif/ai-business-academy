@@ -1,0 +1,74 @@
+{
+ "id": "nd30",
+ "version": 1,
+ "courseId": "noi_dung",
+ "order": 30,
+ "title": "Biên tập bài cho đúng giọng thương hiệu",
+ "goal": "Giữ giọng nhất quán khi nhiều người cùng viết",
+ "outcome": "Lập bảng giọng và nhờ người khác dùng để viết một bài",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Biên tập bài cho đúng giọng thương hiệu",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop có bảng “nói thế này, không nói thế kia”. Bài {san_pham} do người mới viết vẫn đúng giọng."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Giữ giọng nhất quán khi nhiều người cùng viết",
+   "bullets": [
+    "Chọn 3 tính từ tả giọng shop.",
+    "Mỗi tính từ có câu nên và không nên.",
+    "Soát bài mới bằng bảng này."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Từ 5 bài đúng giọng nhất: [DÁN], lập bảng giọng thương hiệu gồm 4 đặc điểm. Mỗi đặc điểm có: giải thích, 2 câu nên viết, 2 câu không nên viết, lỗi người mới hay mắc. Sau đó soát bài này: [DÁN BÀI MỚI], chỉ ra câu lệch giọng và sửa tối thiểu. Giữ nguyên thông tin về {san_pham}.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Mô tả giọng nào dùng được?",
+   "options": [
+    {
+     "text": "“Xưng em, câu ngắn, có ví dụ, không dùng siêu”",
+     "ok": true,
+     "why": "Người khác làm theo và kiểm tra được."
+    },
+    {
+     "text": "“Trẻ trung, năng động”",
+     "ok": false,
+     "why": "Mỗi người hiểu một kiểu."
+    },
+    {
+     "text": "“Chuyên nghiệp”",
+     "ok": false,
+     "why": "Không nói phải viết thế nào."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Lập bảng giọng và nhờ người khác dùng để viết một bài.",
+   "saveTitle": "Biên tập bài cho đúng giọng thương hiệu"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Mỗi đặc điểm có câu mẫu",
+    "Người khác áp dụng được",
+    "Bài mới đúng giọng"
+   ]
+  }
+ ]
+}

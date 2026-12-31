@@ -1,0 +1,74 @@
+{
+ "id": "vd31",
+ "version": 1,
+ "courseId": "video",
+ "order": 31,
+ "title": "Kiểm tra video trước khi đăng",
+ "goal": "Có danh sách soát lỗi trong ba phút",
+ "outcome": "Soát ba video bằng cách xem ba lần",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Kiểm tra video trước khi đăng",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Trước khi đăng video {san_pham}, shop thấy giá trên chữ khác giá nói {gia}. Sửa kịp."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Có danh sách soát lỗi trong ba phút",
+   "bullets": [
+    "Xem một lần tắt tiếng.",
+    "Nghe một lần không nhìn.",
+    "Xem lần ba chỉ soát giá, tên, thông tin riêng."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Đây là lời thoại, chữ trên màn hình và chú thích của video: [DÁN]. Đối chiếu với dữ kiện đúng: Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Lập bảng lỗi: giá, tên, số đo, chính tả, lời hứa quá mức, chỗ lời và chữ không khớp. Thêm danh sách tôi phải tự nhìn: khung hình lộ thông tin riêng, logo khác, nhạc. Xếp lỗi theo mức phải sửa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Lời nói đúng, chữ trên màn hình sai giá. Khách tin cái nào?",
+   "options": [
+    {
+     "text": "Tin lời nói",
+     "ok": false,
+     "why": "Không phải ai cũng nghe."
+    },
+    {
+     "text": "Không ai để ý",
+     "ok": false,
+     "why": "Giá là thứ khách để ý nhất."
+    },
+    {
+     "text": "Nhiều người xem tắt tiếng nên chỉ thấy chữ",
+     "ok": true,
+     "why": "Phải sửa trước khi đăng."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Soát ba video bằng cách xem ba lần.",
+   "saveTitle": "Kiểm tra video trước khi đăng"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Giá khớp mọi nơi",
+    "Không lộ thông tin riêng",
+    "Hiểu được khi tắt tiếng"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "fz31",
+ "version": 1,
+ "courseId": "facebook_zalo",
+ "order": 31,
+ "title": "Viết bài tin tức ngành theo cách của shop",
+ "goal": "Đưa tin có ích và có nguồn cho khách",
+ "outcome": "Viết một bài tin có nguồn rõ ràng",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết bài tin tức ngành theo cách của shop",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Có thay đổi ảnh hưởng tới người mua {san_pham}. Shop tóm tắt ba dòng, dẫn nguồn và nói khách cần làm gì."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Đưa tin có ích và có nguồn cho khách",
+   "bullets": [
+    "Đọc bài gốc từ nguồn đáng tin.",
+    "Tách sự kiện và ý kiến của bạn.",
+    "Viết điều khách nên làm."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tin gốc tôi đã đọc: [DÁN VÀ GHI NGUỒN, NGÀY]. Viết bài Facebook 110 chữ cho khách mua {san_pham}: chuyện gì xảy ra, ảnh hưởng thế nào, khách nên làm gì, điều chưa rõ. Tách phần ý kiến của shop bằng câu riêng. Không suy đoán, không gây hoang mang. Chép đúng con số từ tin gốc và ghi nguồn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Tin chỉ thấy trên một trang lạ. Đăng không?",
+   "options": [
+    {
+     "text": "Đăng kèm “nghe nói”",
+     "ok": false,
+     "why": "Vẫn là lan truyền tin chưa kiểm chứng."
+    },
+    {
+     "text": "Đăng rồi xóa nếu sai",
+     "ok": false,
+     "why": "Người đọc đã tin mất rồi."
+    },
+    {
+     "text": "Chờ tìm được nguồn đáng tin",
+     "ok": true,
+     "why": "Đăng tin sai làm mất uy tín của shop."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết một bài tin có nguồn rõ ràng.",
+   "saveTitle": "Viết bài tin tức ngành theo cách của shop"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có nguồn và ngày",
+    "Tách sự kiện với ý kiến",
+    "Có việc khách nên làm"
+   ]
+  }
+ ]
+}

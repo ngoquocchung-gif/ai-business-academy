@@ -1,0 +1,74 @@
+{
+ "id": "td02",
+ "version": 1,
+ "courseId": "tu_dong_hoa",
+ "order": 2,
+ "title": "Chọn việc nên giao cho AI",
+ "goal": "Xếp việc theo lợi ích và rủi ro",
+ "outcome": "Chấm mười việc và giao AI một việc trong tuần",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Chọn việc nên giao cho AI",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Soạn nháp mô tả {san_pham} hợp để giao AI. Chuyển tiền cho nhà cung cấp thì không."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Xếp việc theo lợi ích và rủi ro",
+   "bullets": [
+    "Liệt kê việc lặp trong tuần.",
+    "Chấm: tốn giờ, dễ kiểm tra, hậu quả khi sai.",
+    "Bắt đầu với việc tốn giờ mà ít rủi ro."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Các việc tôi làm mỗi tuần và số phút: [DÁN]. Chấm từng việc 1 đến 5 theo: tốn thời gian, lặp lại, dễ kiểm tra kết quả, hậu quả nếu sai, có dữ liệu nhạy cảm. Chia 4 nhóm: giao AI soạn rồi tôi duyệt, tự động hoàn toàn, giữ cho người, nên bỏ. Chọn 2 việc bắt đầu và viết cách kiểm tra kết quả.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Việc nào phải giữ cho người quyết định?",
+   "options": [
+    {
+     "text": "Soạn nháp bài đăng",
+     "ok": false,
+     "why": "Bạn duyệt trước khi đăng."
+    },
+    {
+     "text": "Hoàn tiền giá trị lớn",
+     "ok": true,
+     "why": "Sai sót ảnh hưởng tiền và quan hệ với khách."
+    },
+    {
+     "text": "Đặt tên tệp ảnh",
+     "ok": false,
+     "why": "Rủi ro thấp."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Chấm mười việc và giao AI một việc trong tuần.",
+   "saveTitle": "Chọn việc nên giao cho AI"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có chấm rủi ro",
+    "Có cách kiểm tra",
+    "Bắt đầu nhỏ"
+   ]
+  }
+ ]
+}

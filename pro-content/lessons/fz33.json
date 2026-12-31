@@ -1,0 +1,74 @@
+{
+ "id": "fz33",
+ "version": 1,
+ "courseId": "facebook_zalo",
+ "order": 33,
+ "title": "Kiểm tra dấu hiệu lừa đảo khi bán hàng",
+ "goal": "Nhận ra tình huống nguy hiểm trước khi mất tiền",
+ "outcome": "Viết quy tắc ba dòng về nhận tiền và dán ở chỗ đóng hàng",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Kiểm tra dấu hiệu lừa đảo khi bán hàng",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Có người đặt nhiều {san_pham}, gửi ảnh chuyển khoản và giục giao ngay. Shop mở ứng dụng ngân hàng thì chưa có tiền."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Nhận ra tình huống nguy hiểm trước khi mất tiền",
+   "bullets": [
+    "Chỉ tin số dư trong ứng dụng ngân hàng.",
+    "Không bấm đường dẫn lạ, không đưa mã xác nhận.",
+    "Dừng lại khi bị giục."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tình huống tôi đang gặp: [TẢ, ĐÃ CHE THÔNG TIN RIÊNG]. Liệt kê dấu hiệu bất thường, dấu hiệu bình thường, điều cần kiểm tra trước khi giao hàng. Soạn câu trả lời lịch sự để có thêm thời gian. Nếu tôi đã lỡ bấm đường dẫn hoặc đưa mã, ghi các bước khẩn cấp: liên hệ ngân hàng qua số chính thức, đổi mật khẩu, báo cơ quan chức năng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách gửi ảnh chuyển khoản thành công. Giao hàng chưa?",
+   "options": [
+    {
+     "text": "Chưa, chờ tiền vào tài khoản",
+     "ok": true,
+     "why": "Ảnh có thể bị làm giả."
+    },
+    {
+     "text": "Giao luôn vì có ảnh",
+     "ok": false,
+     "why": "Đây là cách nhiều shop bị lừa."
+    },
+    {
+     "text": "Giao một nửa",
+     "ok": false,
+     "why": "Vẫn có thể mất hàng."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết quy tắc ba dòng về nhận tiền và dán ở chỗ đóng hàng.",
+   "saveTitle": "Kiểm tra dấu hiệu lừa đảo khi bán hàng"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Chỉ tin số dư thật",
+    "Không chia sẻ mã xác nhận",
+    "Có số liên hệ chính thức của ngân hàng"
+   ]
+  }
+ ]
+}

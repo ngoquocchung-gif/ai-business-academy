@@ -1,0 +1,74 @@
+{
+ "id": "vd27",
+ "version": 1,
+ "courseId": "video",
+ "order": 27,
+ "title": "Viết video giải quyết phân vân trước khi mua",
+ "goal": "Tập trung vào điều ngăn khách quyết định",
+ "outcome": "Quay một video cho điều phân vân hay gặp nhất",
+ "minutes": 10,
+ "tool": "claude",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết video giải quyết phân vân trước khi mua",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Video mở bằng “{lo_ngai}” rồi cho thấy cách kiểm tra ngay trên {san_pham}."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Tập trung vào điều ngăn khách quyết định",
+   "bullets": [
+    "Chọn một điều phân vân.",
+    "Nêu nó bằng lời khách.",
+    "Cho xem cách khách tự kiểm tra."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết kịch bản 28 giây xử lý điều phân vân: “{lo_ngai}”. Bảng gồm giây, hình, lời, chữ. Phần giữa phải cho thấy cách khách tự kiểm tra hoặc chính sách thật: [GHI]. Phần cuối nêu trường hợp chưa nên mua {san_pham}. Không dùng lời trấn an chung, không tạo sợ hãi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "claude"
+  },
+  {
+   "type": "choice",
+   "title": "Cho thấy trường hợp chưa nên mua có lợi gì?",
+   "options": [
+    {
+     "text": "Khách phù hợp tin bạn hơn",
+     "ok": true,
+     "why": "Bạn không cố bán cho tất cả."
+    },
+    {
+     "text": "Làm giảm đơn vô ích",
+     "ok": false,
+     "why": "Bớt được đơn dễ đổi trả."
+    },
+    {
+     "text": "Không có lợi",
+     "ok": false,
+     "why": "Nhiều khách đánh giá cao sự thẳng thắn."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Quay một video cho điều phân vân hay gặp nhất.",
+   "saveTitle": "Viết video giải quyết phân vân trước khi mua"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Dùng lời khách",
+    "Có cách tự kiểm tra",
+    "Có trường hợp chưa nên mua"
+   ]
+  }
+ ]
+}

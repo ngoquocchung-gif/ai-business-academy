@@ -1,0 +1,74 @@
+{
+ "id": "ha37",
+ "version": 1,
+ "courseId": "hinh_anh",
+ "order": 37,
+ "title": "Tách nền sản phẩm sạch viền",
+ "goal": "Có ảnh sản phẩm nền trong suốt để ghép vào nhiều mẫu",
+ "outcome": "Tách nền ba sản phẩm và soi viền trên hai nền",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tách nền sản phẩm sạch viền",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop tách nền {san_pham} rồi đặt lên nền tối để soi. Viền trắng còn sót lộ ra ngay."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Có ảnh sản phẩm nền trong suốt để ghép vào nhiều mẫu",
+   "bullets": [
+    "Chụp trên nền khác hẳn màu sản phẩm.",
+    "Tách nền bằng công cụ bạn quen.",
+    "Đặt thử lên nền trắng và nền đen để soi viền."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tách {san_pham} trong ảnh đính kèm khỏi nền, xuất ảnh nền trong suốt nếu bạn hỗ trợ, nếu không thì dùng nền trắng tinh. Giữ đủ mọi phần của sản phẩm: {giu_nguyen}. Không làm mượt mất tua, lông, quai hoặc phần mảnh. Báo những vùng viền khó và hướng dẫn tôi cách kiểm tra bằng nền sáng, nền tối.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Phần quai mảnh bị cắt mất sau khi tách. Làm gì?",
+   "options": [
+    {
+     "text": "Để vậy vì nhỏ",
+     "ok": false,
+     "why": "Khách sẽ thắc mắc về sản phẩm."
+    },
+    {
+     "text": "Vẽ quai mới bằng AI",
+     "ok": false,
+     "why": "Dễ sai hình dáng thật."
+    },
+    {
+     "text": "Chụp lại trên nền tương phản hơn hoặc sửa tay vùng đó",
+     "ok": true,
+     "why": "Công cụ cần thấy rõ ranh giới mới tách đúng."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Tách nền ba sản phẩm và soi viền trên hai nền.",
+   "saveTitle": "Tách nền sản phẩm sạch viền"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Không mất phần mảnh",
+    "Không còn viền trắng",
+    "Ghép lên nền tối vẫn sạch"
+   ]
+  }
+ ]
+}

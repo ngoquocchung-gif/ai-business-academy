@@ -1,0 +1,74 @@
+{
+ "id": "sh26",
+ "version": 1,
+ "courseId": "shopee",
+ "order": 26,
+ "title": "Chuẩn bị nội dung cho sản phẩm mới trên sàn",
+ "goal": "Đăng món mới có đủ mọi thứ khách cần",
+ "outcome": "Dùng danh sách để đăng hoặc soát lại một món",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Chuẩn bị nội dung cho sản phẩm mới trên sàn",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Trước khi đăng {san_pham}, shop soát tên, 7 ảnh, video, bảng chọn, giá, tồn, chính sách."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Đăng món mới có đủ mọi thứ khách cần",
+   "bullets": [
+    "Dùng danh sách soát cố định.",
+    "Tự mua thử một đơn.",
+    "Xem lại sau 7 ngày."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tạo danh sách soát đăng sản phẩm mới trên sàn gồm 20 điểm cho {san_pham}, chia: thông tin, ảnh và video, giá và phí, kho, giao hàng, pháp lý. Mỗi điểm có cách kiểm tra đạt hoặc chưa. Đánh dấu 6 điểm bắt buộc trước khi mở bán. Viết lịch xem lại sau 1, 7, 30 ngày với số cần nhìn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Quên đặt tồn kho đúng khi mở bán. Rủi ro?",
+   "options": [
+    {
+     "text": "Chỉ ảnh hưởng báo cáo",
+     "ok": false,
+     "why": "Ảnh hưởng trực tiếp tới đơn."
+    },
+    {
+     "text": "Bán quá số hàng có",
+     "ok": true,
+     "why": "Phải hủy đơn và ảnh hưởng gian hàng."
+    },
+    {
+     "text": "Không sao, nhập thêm",
+     "ok": false,
+     "why": "Khách phải chờ."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Dùng danh sách để đăng hoặc soát lại một món.",
+   "saveTitle": "Chuẩn bị nội dung cho sản phẩm mới trên sàn"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Sáu điểm bắt buộc đạt",
+    "Đã đặt thử",
+    "Có lịch xem lại"
+   ]
+  }
+ ]
+}

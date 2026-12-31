@@ -334,6 +334,18 @@ H: “Do chatbot trả lời, không phải shop” là câu trả lời thế n
 T: Viết nguyên tắc xử lý báo sai giá.
 C: Đính chính ngay // Có lựa chọn cho khách // Có cách ngăn lặp lại
 
+# Gợi ý mua thêm sau khi khách đã chọn
+M: Thêm một món có ích vào đúng thời điểm
+V: Khách chốt {san_pham}. Shop hỏi: “Mình có sẵn đồ bảo quản chưa ạ? Có rồi thì khỏi mua thêm.”
+B: Chờ khách quyết định món chính. // Hỏi xem khách đã có món phụ chưa. // Khách nói không thì dừng ngay.
+P: Khách vừa chọn {san_pham}. Món phụ tôi có: [DANH SÁCH, GIÁ]. Chọn tối đa 1 món thật sự giúp ích, giải thích. Viết 3 cách gợi ý dưới 28 chữ, bắt đầu bằng câu hỏi khách đã có chưa. Viết câu đáp khi khách từ chối. Nếu không có món nào hữu ích thì khuyên không gợi ý. Tính ảnh hưởng tới tổng tiền để báo rõ.
+H: Khách đã từ chối món phụ. Bạn nên?
++ Xác nhận đơn chính và đi tiếp => Ép thêm có thể làm mất cả đơn.
+- Hỏi lại lần nữa => Khách thấy bị ép.
+- Tự thêm vào giỏ => Sai và gây mất tin.
+T: Gợi ý với mười đơn và ghi phản ứng.
+C: Sau khi chốt món chính // Tối đa một món // Dừng khi khách từ chối
+
 # Tổng kết: sổ tay chăm sóc khách hàng
 M: Gom kịch bản, chính sách, quyền quyết định vào một nơi
 V: Sổ tay {san_pham} dài sáu trang, người mới đọc một buổi là trả lời được phần lớn câu hỏi.

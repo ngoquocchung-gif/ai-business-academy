@@ -1,0 +1,74 @@
+{
+ "id": "tk18",
+ "version": 1,
+ "courseId": "tiktok",
+ "order": 18,
+ "title": "Tìm và mời người sáng tạo phù hợp",
+ "goal": "Chọn theo nội dung và người xem, không theo số theo dõi",
+ "outcome": "Lập danh sách tám người và mời ba người",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tìm và mời người sáng tạo phù hợp",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Người có video hỏi đáp về đồ giống {san_pham} hợp hơn người nhảy theo nhạc với triệu theo dõi."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Chọn theo nội dung và người xem, không theo số theo dõi",
+   "bullets": [
+    "Xem 10 video gần nhất và bình luận.",
+    "Ghi lý do phù hợp cụ thể.",
+    "Mời bằng tin riêng, không dán hàng loạt."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tôi ghi thông tin công khai của 8 người sáng tạo: [CHỦ ĐỀ, KIỂU BÌNH LUẬN, VÍ DỤ VIDEO]. Chấm theo: hợp với {khach}, cách nói trung thực, tương tác có câu hỏi thật, từng giới thiệu món tương tự. Chọn 3 người, viết tin mời riêng dưới 80 chữ nhắc tới một video cụ thể. Ghi dấu hiệu tương tác ảo cần kiểm tra thêm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Bình luận toàn biểu tượng và “hay quá”. Nghĩ gì?",
+   "options": [
+    {
+     "text": "Cần kiểm tra thêm chất lượng tương tác",
+     "ok": true,
+     "why": "Câu hỏi thật là dấu hiệu tốt hơn."
+    },
+    {
+     "text": "Rất nhiều người yêu thích",
+     "ok": false,
+     "why": "Có thể nhưng không chắc."
+    },
+    {
+     "text": "Chắc chắn là giả",
+     "ok": false,
+     "why": "Chưa đủ cơ sở kết luận."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Lập danh sách tám người và mời ba người.",
+   "saveTitle": "Tìm và mời người sáng tạo phù hợp"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có lý do phù hợp",
+    "Tin nhắn riêng",
+    "Đã đọc bình luận"
+   ]
+  }
+ ]
+}

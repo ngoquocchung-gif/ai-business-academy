@@ -1,0 +1,74 @@
+{
+ "id": "sh29",
+ "version": 1,
+ "courseId": "shopee",
+ "order": 29,
+ "title": "Tạo khách quay lại trên sàn",
+ "goal": "Khiến khách nhớ gian hàng ở lần mua sau",
+ "outcome": "Chuẩn bị thứ có ích trong hộp cho 30 đơn",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tạo khách quay lại trên sàn",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Khách mua {san_pham} nhận tờ hướng dẫn hữu ích và lời mời theo dõi gian để nhận nhắc thay mới."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Khiến khách nhớ gian hàng ở lần mua sau",
+   "bullets": [
+    "Làm tốt đơn đầu tiên.",
+    "Thêm một thứ có ích trong hộp.",
+    "Nhắc lại đúng chu kỳ qua công cụ của sàn."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lên kế hoạch tăng khách mua lại cho {san_pham} trên sàn, tỷ lệ hiện tại [SỐ %], chu kỳ dùng [SỐ] ngày. Gồm nội dung trong hộp, tin nhắn hợp quy định sàn, voucher cho lần hai có tính lãi, món gợi ý tiếp theo. Mỗi việc ghi chi phí mỗi khách, cách đo. Không xin thông tin để kéo khách ra ngoài sàn nếu quy định cấm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Món dùng bền 3 năm. Nên mời mua lại sau 30 ngày?",
+   "options": [
+    {
+     "text": "Không liên lạc bao giờ",
+     "ok": false,
+     "why": "Mất cơ hội giúp khách."
+    },
+    {
+     "text": "Gợi ý phụ kiện hoặc cách bảo quản",
+     "ok": true,
+     "why": "Đúng với nhu cầu thật."
+    },
+    {
+     "text": "Mời mua thêm cái nữa",
+     "ok": false,
+     "why": "Khách chưa cần."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Chuẩn bị thứ có ích trong hộp cho 30 đơn.",
+   "saveTitle": "Tạo khách quay lại trên sàn"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Hợp chu kỳ dùng",
+    "Đúng quy định sàn",
+    "Có chi phí mỗi khách"
+   ]
+  }
+ ]
+}

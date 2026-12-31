@@ -1,0 +1,74 @@
+{
+ "id": "sp03",
+ "version": 1,
+ "courseId": "san_pham",
+ "order": 3,
+ "title": "Tính đủ giá vốn trước khi đặt giá",
+ "goal": "Không bỏ sót chi phí nhỏ khi tính giá vốn",
+ "outcome": "Tính lại giá vốn một món đang bán và so với con số bạn vẫn dùng",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tính đủ giá vốn trước khi đặt giá",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Giá nhập của {san_pham} chỉ là một dòng. Thêm phí chở, hao hụt, bao bì và mẫu thử, giá vốn thật cao hơn hẳn."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Không bỏ sót chi phí nhỏ khi tính giá vốn",
+   "bullets": [
+    "Ghi mọi khoản từ lúc đặt hàng tới lúc sẵn sàng bán.",
+    "Chia khoản chung cho số món bán được, không chia cho số nhập.",
+    "Thêm tỷ lệ hỏng dự kiến."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tính giá vốn thật cho một lô {san_pham}. Số lượng nhập [SỐ], đơn giá [SỐ], phí chở [SỐ], thuế hoặc phí khác [SỐ], bao bì mỗi món [SỐ], số món lỗi dự kiến [SỐ], chi phí ảnh và mẫu [SỐ]. Trình bày từng bước, chia cho số món bán được. Hỏi tôi nếu thiếu khoản thường gặp. Kết quả gồm giá vốn mỗi món và khoản lớn nhất ngoài giá nhập.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Nhập 100 món, 5 món hỏng. Chia chi phí cho bao nhiêu?",
+   "options": [
+    {
+     "text": "95 món bán được",
+     "ok": true,
+     "why": "95 món phải gánh chi phí của cả lô."
+    },
+    {
+     "text": "100 món",
+     "ok": false,
+     "why": "Kết quả thấp hơn thực tế."
+    },
+    {
+     "text": "5 món",
+     "ok": false,
+     "why": "Không có ý nghĩa."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Tính lại giá vốn một món đang bán và so với con số bạn vẫn dùng.",
+   "saveTitle": "Tính đủ giá vốn trước khi đặt giá"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có phí chở và bao bì",
+    "Đã tính hàng hỏng",
+    "Chia cho số bán được"
+   ]
+  }
+ ]
+}

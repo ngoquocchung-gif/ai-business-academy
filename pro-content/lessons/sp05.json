@@ -1,0 +1,74 @@
+{
+ "id": "sp05",
+ "version": 1,
+ "courseId": "san_pham",
+ "order": 5,
+ "title": "Đặt tên sản phẩm dễ nhớ và dễ tìm",
+ "goal": "Có tên vừa nói rõ món gì vừa riêng của shop",
+ "outcome": "Chọn hai tên, đọc cho ba người nghe rồi nhờ họ viết lại",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Đặt tên sản phẩm dễ nhớ và dễ tìm",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Tên “{san_pham} dáng rộng đi làm” giúp khách hiểu ngay. Tên “Mã SP0123” thì không ai nhớ."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Có tên vừa nói rõ món gì vừa riêng của shop",
+   "bullets": [
+    "Viết loại hàng và đặc điểm chính trước.",
+    "Thêm một từ riêng của shop nếu cần.",
+    "Đọc qua điện thoại xem người nghe viết lại đúng không."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Đề xuất 12 tên cho {san_pham}, chia 3 nhóm: mô tả rõ, gợi tình huống dùng, có từ riêng của shop. Mỗi tên dưới 6 từ, dễ đọc, không dùng tên thương hiệu khác, không ngụ ý công dụng chưa chứng minh. Với mỗi tên ghi điểm dễ nhầm khi nghe. Nhắc tôi tự tra xem tên đã có người dùng hay đăng ký chưa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Tên hay nhưng một thương hiệu khác đang dùng?",
+   "options": [
+    {
+     "text": "Dùng vì shop mình nhỏ",
+     "ok": false,
+     "why": "Quy mô nhỏ không miễn trách nhiệm."
+    },
+    {
+     "text": "Bỏ và chọn tên khác",
+     "ok": true,
+     "why": "Tránh tranh chấp và khách nhầm lẫn."
+    },
+    {
+     "text": "Thêm một chữ rồi dùng",
+     "ok": false,
+     "why": "Vẫn có thể gây nhầm."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Chọn hai tên, đọc cho ba người nghe rồi nhờ họ viết lại.",
+   "saveTitle": "Đặt tên sản phẩm dễ nhớ và dễ tìm"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Nghe là hiểu món gì",
+    "Đã tra tên trùng",
+    "Người nghe viết lại đúng"
+   ]
+  }
+ ]
+}

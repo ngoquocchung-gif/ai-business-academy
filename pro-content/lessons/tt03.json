@@ -1,0 +1,74 @@
+{
+ "id": "tt03",
+ "version": 1,
+ "courseId": "thi_truong",
+ "order": 3,
+ "title": "Lập bảng so sánh ba đối thủ gần nhất",
+ "goal": "Biết khách đang so bạn với ai và so ở điểm nào",
+ "outcome": "Hoàn thành bảng ba đối thủ và chọn một điểm chưa ai nói rõ để làm nội dung",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Lập bảng so sánh ba đối thủ gần nhất",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop so {tieu_chi_so} của ba nơi bán. Họ phát hiện không ai ghi rõ thông tin này, thế là có góc nội dung riêng."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Biết khách đang so bạn với ai và so ở điểm nào",
+   "bullets": [
+    "Hỏi khách từng cân nhắc nơi nào.",
+    "Mở trang công khai, tự ghi giá và chính sách kèm ngày.",
+    "Đưa số liệu cho AI xếp bảng, không để AI tự tìm hộ."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lập bảng so sánh từ dữ liệu tôi tự ghi ngày [NGÀY]: [DÁN DỮ LIỆU 3 NƠI BÁN VÀ SHOP TÔI]. Cột so sánh gồm giá, {tieu_chi_so}, cách tư vấn. Ô không có dữ liệu ghi “chưa biết”. Chỉ ra 2 điểm shop tôi hơn, 2 điểm thua, 2 điểm chưa ai nói rõ. Không chê bai nơi khác.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Vì sao phải ghi ngày cạnh giá đối thủ?",
+   "options": [
+    {
+     "text": "Giá thay đổi, số cũ dẫn tới quyết định sai",
+     "ok": true,
+     "why": "Có ngày thì biết lúc nào cần xem lại."
+    },
+    {
+     "text": "Để gửi cho khách xem",
+     "ok": false,
+     "why": "Bảng này dùng nội bộ."
+    },
+    {
+     "text": "Để bảng đẹp hơn",
+     "ok": false,
+     "why": "Mục đích là độ chính xác."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Hoàn thành bảng ba đối thủ và chọn một điểm chưa ai nói rõ để làm nội dung.",
+   "saveTitle": "Lập bảng so sánh ba đối thủ gần nhất"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Dữ liệu do bạn tự xem",
+    "Có ngày ghi",
+    "Ô trống ghi “chưa biết”"
+   ]
+  }
+ ]
+}

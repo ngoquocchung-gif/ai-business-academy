@@ -1,0 +1,74 @@
+{
+ "id": "fz26",
+ "version": 1,
+ "courseId": "facebook_zalo",
+ "order": 26,
+ "title": "Hợp tác với người có ảnh hưởng nhỏ",
+ "goal": "Chọn người hợp khách của bạn và thỏa thuận rõ",
+ "outcome": "Lập danh sách 5 người và gửi một lời mời",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Hợp tác với người có ảnh hưởng nhỏ",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop chọn một người 3.000 theo dõi nhưng bình luận toàn là {khach}, gửi {san_pham} dùng thử và cho phép nói thật."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Chọn người hợp khách của bạn và thỏa thuận rõ",
+   "bullets": [
+    "Đọc bình luận, đừng chỉ nhìn số theo dõi.",
+    "Viết thỏa thuận: việc, tiền, hạn, quyền dùng hình.",
+    "Yêu cầu công khai hợp tác."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Soạn tin mời hợp tác gửi [NGƯỜI SÁNG TẠO] về {san_pham}, dưới 90 chữ, nêu vì sao hợp với người theo dõi của họ, việc đề nghị, quyền lợi [GHI], cho phép nêu cả điểm chưa thích. Kèm bảng thỏa thuận: nội dung, hạn, số lần sửa, quyền sử dụng, cách ghi hợp tác, cách trả tiền.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Có nên yêu cầu họ chỉ khen?",
+   "options": [
+    {
+     "text": "Có, nhưng đừng để lộ",
+     "ok": false,
+     "why": "Thiếu minh bạch."
+    },
+    {
+     "text": "Không, để họ nói trải nghiệm thật",
+     "ok": true,
+     "why": "Lời khen theo yêu cầu gây hiểu nhầm."
+    },
+    {
+     "text": "Có, vì mình trả tiền",
+     "ok": false,
+     "why": "Bạn trả cho công việc, không trả cho lời nói dối."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Lập danh sách 5 người và gửi một lời mời.",
+   "saveTitle": "Hợp tác với người có ảnh hưởng nhỏ"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Khách của họ khớp với bạn",
+    "Thỏa thuận bằng chữ",
+    "Công khai hợp tác"
+   ]
+  }
+ ]
+}

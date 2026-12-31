@@ -1,0 +1,74 @@
+{
+ "id": "nd38",
+ "version": 1,
+ "courseId": "noi_dung",
+ "order": 38,
+ "title": "Dùng phép so sánh đời thường để giải thích",
+ "goal": "Làm điều khó hiểu trở nên dễ hình dung",
+ "outcome": "Thay ba thông số bằng so sánh và hỏi khách xem họ hiểu thế nào",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Dùng phép so sánh đời thường để giải thích",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop giải thích thông số của {san_pham} bằng thứ khách cầm hằng ngày, thay vì chỉ ghi con số."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Làm điều khó hiểu trở nên dễ hình dung",
+   "bullets": [
+    "Chọn một thông số khách hay hỏi lại.",
+    "Tìm vật quen có kích thước hoặc cảm giác gần giống.",
+    "Kiểm tra bằng cách đặt hai thứ cạnh nhau."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Khách khó hiểu các thông số sau của {san_pham}: [LIỆT KÊ]. Với mỗi thông số, đưa 3 cách so sánh bằng vật hoặc việc quen thuộc ở Việt Nam, dưới 15 chữ. Ghi độ chính xác: gần đúng, chỉ gợi cảm giác, hoặc dễ gây hiểu nhầm. Luôn giữ con số gốc bên cạnh.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "So sánh nào nên tránh?",
+   "options": [
+    {
+     "text": "“Nặng bằng một quả táo” khi đã cân",
+     "ok": false,
+     "why": "Khách hình dung được ngay."
+    },
+    {
+     "text": "So sánh làm khách tưởng món hàng có tính năng không có",
+     "ok": true,
+     "why": "Dễ hiểu không được đánh đổi bằng sai."
+    },
+    {
+     "text": "“Dày như ba tờ giấy” khi đã đo",
+     "ok": false,
+     "why": "Cụ thể và kiểm tra được."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Thay ba thông số bằng so sánh và hỏi khách xem họ hiểu thế nào.",
+   "saveTitle": "Dùng phép so sánh đời thường để giải thích"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Vẫn giữ con số gốc",
+    "Đã đối chiếu thật",
+    "Khách hiểu đúng"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "td32",
+ "version": 1,
+ "courseId": "tu_dong_hoa",
+ "order": 32,
+ "title": "Xử lý tệp hàng loạt với AI hướng dẫn",
+ "goal": "Đổi tên, gộp, tách tệp an toàn",
+ "outcome": "Xử lý một thư mục bản sao rồi mới làm thư mục thật",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Xử lý tệp hàng loạt với AI hướng dẫn",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "120 ảnh {san_pham} được đổi tên theo mẫu. Shop thử trên bản sao năm ảnh trước."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Đổi tên, gộp, tách tệp an toàn",
+   "bullets": [
+    "Sao chép dữ liệu ra thư mục thử.",
+    "Tả quy tắc và ví dụ trước, sau.",
+    "Chạy thử năm tệp rồi mới chạy hết."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Hướng dẫn tôi [ĐỔI TÊN/GỘP/TÁCH] [SỐ] tệp loại [GHI] trên [WINDOWS/MAC/ĐIỆN THOẠI]. Quy tắc: [VÍ DỤ TRƯỚC, SAU]. Ưu tiên cách có sẵn, không cần cài thêm. Nếu dùng lệnh, giải thích từng dòng, có chế độ xem trước, không xóa hay ghi đè tệp gốc. Nêu cách hoàn tác, xử lý tên trùng và dấu tiếng Việt.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "AI đưa một đoạn lệnh bạn không hiểu. Chạy luôn?",
+   "options": [
+    {
+     "text": "Nhờ AI hứa là an toàn",
+     "ok": false,
+     "why": "Lời hứa không khôi phục được tệp."
+    },
+    {
+     "text": "Hỏi giải thích, thử trên bản sao",
+     "ok": true,
+     "why": "Lệnh sai có thể làm mất tệp."
+    },
+    {
+     "text": "Chạy vì AI viết",
+     "ok": false,
+     "why": "Bạn chịu hậu quả."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Xử lý một thư mục bản sao rồi mới làm thư mục thật.",
+   "saveTitle": "Xử lý tệp hàng loạt với AI hướng dẫn"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có bản sao",
+    "Đã xem trước",
+    "Biết cách hoàn tác"
+   ]
+  }
+ ]
+}

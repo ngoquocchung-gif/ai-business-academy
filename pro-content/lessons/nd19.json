@@ -1,0 +1,74 @@
+{
+ "id": "nd19",
+ "version": 1,
+ "courseId": "noi_dung",
+ "order": 19,
+ "title": "Viết lời giới thiệu shop trong ba câu",
+ "goal": "Có đoạn giới thiệu dùng được cho mọi kênh",
+ "outcome": "Chọn một phiên bản, đặt lên mọi kênh và hỏi người lạ xem shop bán gì",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết lời giới thiệu shop trong ba câu",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "“Bên em bán {san_pham} cho {khach}. Điểm khác là {uu_diem}. {loi_moi}”"
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Có đoạn giới thiệu dùng được cho mọi kênh",
+   "bullets": [
+    "Câu một: bán gì cho ai.",
+    "Câu hai: khác ở điểm kiểm tra được.",
+    "Câu ba: bắt đầu bằng cách nào."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết 5 phiên bản giới thiệu shop, mỗi bản đúng 3 câu, dưới 45 chữ. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Câu 1 nói bán gì cho ai, câu 2 nói điểm khác có thể kiểm tra, câu 3 nói cách bắt đầu. Bản 1 cho trang cá nhân, bản 2 cho sàn, bản 3 để nói khi gặp mặt, bản 4 ngắn nhất, bản 5 có chút vui.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Câu “uy tín chất lượng” nên thay bằng gì?",
+   "options": [
+    {
+     "text": "“Uy tín số một”",
+     "ok": false,
+     "why": "Càng khó chứng minh."
+    },
+    {
+     "text": "Bỏ trống",
+     "ok": false,
+     "why": "Mất cơ hội nói điểm khác."
+    },
+    {
+     "text": "Một điều khách kiểm tra được, như cho xem hàng trước",
+     "ok": true,
+     "why": "Uy tín do khách kết luận."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Chọn một phiên bản, đặt lên mọi kênh và hỏi người lạ xem shop bán gì.",
+   "saveTitle": "Viết lời giới thiệu shop trong ba câu"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Đúng ba câu",
+    "Có điểm khác kiểm tra được",
+    "Người lạ hiểu ngay"
+   ]
+  }
+ ]
+}

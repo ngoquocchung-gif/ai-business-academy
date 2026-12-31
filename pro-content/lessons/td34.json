@@ -1,0 +1,74 @@
+{
+ "id": "td34",
+ "version": 1,
+ "courseId": "tu_dong_hoa",
+ "order": 34,
+ "title": "Viết quy định dùng AI trong shop",
+ "goal": "Mọi người dùng AI thống nhất và an toàn",
+ "outcome": "Viết quy định và thảo luận 15 phút cùng nhóm",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết quy định dùng AI trong shop",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop quy định: không dán thông tin khách, luôn soát giá {san_pham}, ghi chú ảnh do AI tạo."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Mọi người dùng AI thống nhất và an toàn",
+   "bullets": [
+    "Liệt kê việc đang dùng AI.",
+    "Chia được phép, cần duyệt, không được.",
+    "Đọc cùng nhau và cập nhật mỗi quý."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết quy định dùng AI một trang cho shop [SỐ] người bán {san_pham}. Các việc đang dùng: [DÁN]. Gồm nguyên tắc chung, ba nhóm việc: được phép, cần người duyệt, không được; dữ liệu không được đưa vào; cách soát kết quả; minh bạch với khách; làm gì khi có lỗi. Lời thường, mỗi mục có ví dụ. Kèm 5 tình huống hỏi đáp.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Nhân viên dán cả danh sách khách vào AI để viết tin. Xử lý?",
+   "options": [
+    {
+     "text": "Bỏ qua vì đã xong",
+     "ok": false,
+     "why": "Sẽ lặp lại."
+    },
+    {
+     "text": "Cấm mọi việc dùng AI",
+     "ok": false,
+     "why": "Mất lợi ích của những việc an toàn."
+    },
+    {
+     "text": "Dừng, xóa nếu được, nhắc quy định và chỉ cách che dữ liệu",
+     "ok": true,
+     "why": "Vừa sửa vừa dạy."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết quy định và thảo luận 15 phút cùng nhóm.",
+   "saveTitle": "Viết quy định dùng AI trong shop"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có ba nhóm việc",
+    "Có dữ liệu cấm",
+    "Có ví dụ"
+   ]
+  }
+ ]
+}

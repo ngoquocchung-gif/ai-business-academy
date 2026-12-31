@@ -1,0 +1,74 @@
+{
+ "id": "fz18",
+ "version": 1,
+ "courseId": "facebook_zalo",
+ "order": 18,
+ "title": "Gửi tin cho nhiều khách mà không làm phiền",
+ "goal": "Gửi đúng nhóm, đúng lý do, có cách từ chối",
+ "outcome": "Gửi một tin cho nhóm nhỏ đã đồng ý và ghi phản hồi",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Gửi tin cho nhiều khách mà không làm phiền",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop chỉ báo {san_pham} về lại cho 18 người đã nhờ báo, không gửi cả danh bạ."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Gửi đúng nhóm, đúng lý do, có cách từ chối",
+   "bullets": [
+    "Lọc người đã đồng ý hoặc đã hỏi.",
+    "Viết lý do họ nhận tin.",
+    "Ghi người từ chối và ngừng gửi."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết tin báo [NỘI DUNG] về {san_pham} cho nhóm khách: [LÝ DO HỌ Ở TRONG NHÓM]. Câu đầu nói vì sao họ nhận tin. Dưới 45 chữ, có câu từ chối dễ trả lời. Viết 2 phiên bản. Kèm quy tắc tần suất, cách ghi người từ chối, câu hỏi cần kiểm tra về quy định tin nhắn quảng cáo hiện hành.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách trả lời “đừng gửi nữa”. Làm gì?",
+   "options": [
+    {
+     "text": "Xin lỗi, ghi lại và ngừng gửi",
+     "ok": true,
+     "why": "Tôn trọng là cách giữ thiện cảm."
+    },
+    {
+     "text": "Gửi thêm một ưu đãi cuối",
+     "ok": false,
+     "why": "Đã bị yêu cầu dừng."
+    },
+    {
+     "text": "Hỏi vì sao nhiều lần",
+     "ok": false,
+     "why": "Càng làm phiền."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Gửi một tin cho nhóm nhỏ đã đồng ý và ghi phản hồi.",
+   "saveTitle": "Gửi tin cho nhiều khách mà không làm phiền"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Người nhận có lý do",
+    "Có cách từ chối",
+    "Đã lưu người từ chối"
+   ]
+  }
+ ]
+}

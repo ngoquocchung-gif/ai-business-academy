@@ -1,0 +1,74 @@
+{
+ "id": "ha36",
+ "version": 1,
+ "courseId": "hinh_anh",
+ "order": 36,
+ "title": "Chuẩn bị ảnh in tờ rơi hoặc bảng hiệu",
+ "goal": "Tránh ảnh vỡ và sai màu khi in",
+ "outcome": "Hỏi nhà in và chuẩn bị một tệp đúng yêu cầu",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Chuẩn bị ảnh in tờ rơi hoặc bảng hiệu",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Ảnh {san_pham} đẹp trên điện thoại nhưng in khổ lớn bị vỡ. Shop hỏi nhà in trước về kích thước và định dạng."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Tránh ảnh vỡ và sai màu khi in",
+   "bullets": [
+    "Hỏi nhà in khổ, độ phân giải, định dạng, phần chừa lề.",
+    "Dùng ảnh gốc lớn nhất.",
+    "In thử một bản nhỏ."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tôi cần in [TỜ RƠI/BẢNG HIỆU] khổ [KÍCH THƯỚC] có ảnh {san_pham}. Ảnh hiện có [RỘNG x CAO] điểm ảnh. Tính độ phân giải khi in khổ đó và cho biết đủ nét ở khoảng cách nhìn [GHI] không, trình bày phép tính. Soạn 6 câu hỏi cho nhà in. Đề xuất nội dung chữ: tiêu đề, giá, địa chỉ, cách liên hệ; mỗi phần tối đa bao nhiêu chữ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Vì sao nên in thử?",
+   "options": [
+    {
+     "text": "Màu trên giấy khác màu màn hình",
+     "ok": true,
+     "why": "Một bản thử rẻ hơn in lại cả lô."
+    },
+    {
+     "text": "Để có quà cho nhà in",
+     "ok": false,
+     "why": "Không phải lý do."
+    },
+    {
+     "text": "Nhà in bắt buộc",
+     "ok": false,
+     "why": "Có nơi không bắt buộc nhưng bạn vẫn nên làm."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Hỏi nhà in và chuẩn bị một tệp đúng yêu cầu.",
+   "saveTitle": "Chuẩn bị ảnh in tờ rơi hoặc bảng hiệu"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Đủ độ phân giải",
+    "Có chừa lề",
+    "Đã xem bản in thử"
+   ]
+  }
+ ]
+}

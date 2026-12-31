@@ -1,0 +1,74 @@
+{
+ "id": "fz15",
+ "version": 1,
+ "courseId": "facebook_zalo",
+ "order": 15,
+ "title": "Thiết lập Zalo cho việc bán hàng",
+ "goal": "Có tài khoản và thông tin rõ để khách yên tâm nhắn",
+ "outcome": "Hoàn thành danh sách và nhờ bạn xem thử trang của bạn",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Thiết lập Zalo cho việc bán hàng",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Zalo của shop có ảnh đại diện nhận ra được, giới thiệu {san_pham}, giờ trả lời, tin nhắn nhanh."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Có tài khoản và thông tin rõ để khách yên tâm nhắn",
+   "bullets": [
+    "Tách việc riêng và việc bán nếu có thể.",
+    "Điền thông tin, giờ làm việc.",
+    "Xem tính năng hiện có trong ứng dụng, vì hay thay đổi."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lập danh sách kiểm tra khi dùng Zalo để bán {san_pham}: ảnh đại diện, tên hiển thị, giới thiệu, danh mục hàng, tin nhắn nhanh, giờ trả lời, quyền riêng tư, sao lưu. Mỗi mục viết nội dung mẫu cho shop tôi. Không khẳng định vị trí nút hoặc gói phí; hãy ghi điều tôi cần tự xem trong ứng dụng hoặc trang chính thức.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Dùng chung Zalo cá nhân và bán hàng có rủi ro gì?",
+   "options": [
+    {
+     "text": "Dễ lẫn tin và khách thấy bài riêng tư",
+     "ok": true,
+     "why": "Nên tách hoặc chỉnh quyền xem."
+    },
+    {
+     "text": "Không rủi ro",
+     "ok": false,
+     "why": "Nhiều người từng gửi nhầm tin."
+    },
+    {
+     "text": "Khách không mua",
+     "ok": false,
+     "why": "Không phải vấn đề chính."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Hoàn thành danh sách và nhờ bạn xem thử trang của bạn.",
+   "saveTitle": "Thiết lập Zalo cho việc bán hàng"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Biết ngay shop bán gì",
+    "Quyền riêng tư đã xem",
+    "Có tin nhắn nhanh"
+   ]
+  }
+ ]
+}

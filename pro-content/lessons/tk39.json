@@ -1,0 +1,74 @@
+{
+ "id": "tk39",
+ "version": 1,
+ "courseId": "tiktok",
+ "order": 39,
+ "title": "Chăm sóc người theo dõi thành khách quen",
+ "goal": "Giữ quan hệ sau lần xem hoặc lần mua đầu",
+ "outcome": "Thực hiện tuần đầu và báo lại một góp ý",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Chăm sóc người theo dõi thành khách quen",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop nhớ câu hỏi cũ về {san_pham} và làm video cập nhật cho đúng nhóm người đã hỏi."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Giữ quan hệ sau lần xem hoặc lần mua đầu",
+   "bullets": [
+    "Ghi người hay hỏi và chủ đề họ quan tâm.",
+    "Trả lời tên câu hỏi trong video mới.",
+    "Cho họ góp ý chủ đề sau."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Thiết kế 4 tuần chăm sóc người theo dõi kênh {san_pham} mà không giảm giá liên tục. Mỗi tuần gồm một nội dung theo yêu cầu, một câu hỏi xin ý kiến, một lần báo lại kết quả, một cách cảm ơn không tốn tiền. Viết lời mẫu ngắn. Kèm số cần theo dõi: người xem quay lại, bình luận có câu hỏi, đơn mua lại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Cách cảm ơn nào vừa ý nghĩa vừa bền?",
+   "options": [
+    {
+     "text": "Làm nội dung theo câu hỏi của họ",
+     "ok": true,
+     "why": "Người theo dõi thấy mình được lắng nghe."
+    },
+    {
+     "text": "Tặng quà mỗi ngày",
+     "ok": false,
+     "why": "Shop khó kham nổi."
+    },
+    {
+     "text": "Nhắn riêng hàng loạt",
+     "ok": false,
+     "why": "Dễ thành làm phiền."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Thực hiện tuần đầu và báo lại một góp ý.",
+   "saveTitle": "Chăm sóc người theo dõi thành khách quen"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Không dựa vào giảm giá",
+    "Có báo lại",
+    "Có số người quay lại"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "vd37",
+ "version": 1,
+ "courseId": "video",
+ "order": 37,
+ "title": "Viết lời kết khiến người xem hành động",
+ "goal": "Kết video bằng một việc nhỏ gắn với nội dung vừa xem",
+ "outcome": "Thay câu kết của ba video và so số tin nhắn hoặc lượt lưu",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết lời kết khiến người xem hành động",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Sau khi chỉ cách chọn {san_pham}, video kết: “{loi_moi}”"
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Kết video bằng một việc nhỏ gắn với nội dung vừa xem",
+   "bullets": [
+    "Nhắc lại lợi ích trong nửa câu.",
+    "Mời một hành động duy nhất.",
+    "Giữ khung cuối đủ lâu để đọc."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết 8 câu kết dưới 4 giây cho video {san_pham} có nội dung: [TÓM TẮT]. Chia theo mục tiêu: nhắn tin, bình luận câu trả lời, lưu lại, xem sản phẩm. Mỗi câu nối tự nhiên với nội dung vừa xem. Ghi hình ảnh ở khung cuối và thời gian giữ. Không dùng “đừng quên like, share, follow”.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Video dạy cách bảo quản. Lời mời nào hợp nhất?",
+   "options": [
+    {
+     "text": "“Mua ngay hôm nay”",
+     "ok": false,
+     "why": "Không nối với nội dung."
+    },
+    {
+     "text": "“Theo dõi, thích, chia sẻ, bình luận nhé”",
+     "ok": false,
+     "why": "Quá nhiều việc."
+    },
+    {
+     "text": "“Lưu lại để lần sau giặt mở ra xem”",
+     "ok": true,
+     "why": "Gắn đúng với lý do cần dùng lại."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Thay câu kết của ba video và so số tin nhắn hoặc lượt lưu.",
+   "saveTitle": "Viết lời kết khiến người xem hành động"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Một hành động",
+    "Nối với nội dung",
+    "Khung cuối đọc kịp"
+   ]
+  }
+ ]
+}

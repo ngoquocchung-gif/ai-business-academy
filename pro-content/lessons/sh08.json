@@ -1,0 +1,74 @@
+{
+ "id": "sh08",
+ "version": 1,
+ "courseId": "shopee",
+ "order": 8,
+ "title": "Trả lời đánh giá tốt có ích hơn",
+ "goal": "Dùng câu trả lời để giúp người mua sau",
+ "outcome": "Trả lời mười đánh giá theo cách mới",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Trả lời đánh giá tốt có ích hơn",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Khách khen {san_pham}. Shop cảm ơn và thêm một mẹo bảo quản cho người đọc khác."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Dùng câu trả lời để giúp người mua sau",
+   "bullets": [
+    "Nhắc đúng điều khách viết.",
+    "Thêm một thông tin hữu ích.",
+    "Không dán cùng một câu."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết câu trả lời cho các đánh giá tốt sau: [DÁN, CHE TÊN]. Mỗi câu dưới 35 chữ, nhắc chi tiết khách nêu, thêm một mẹo hoặc thông tin đúng về {san_pham}: [DỮ KIỆN]. Không xin mua thêm ở mọi câu, không lộ thông tin đơn. Các câu phải khác nhau về cách mở đầu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Dán “Cảm ơn quý khách” cho 100 đánh giá thì sao?",
+   "options": [
+    {
+     "text": "Không nên trả lời gì cả",
+     "ok": false,
+     "why": "Mất cơ hội nói chuyện."
+    },
+    {
+     "text": "Lịch sự nhưng không giúp ai",
+     "ok": true,
+     "why": "Thêm chi tiết sẽ có ích cho người xem sau."
+    },
+    {
+     "text": "Rất chuyên nghiệp",
+     "ok": false,
+     "why": "Trông như máy trả lời."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Trả lời mười đánh giá theo cách mới.",
+   "saveTitle": "Trả lời đánh giá tốt có ích hơn"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Nhắc chi tiết khách viết",
+    "Có thông tin thêm",
+    "Không trùng câu"
+   ]
+  }
+ ]
+}

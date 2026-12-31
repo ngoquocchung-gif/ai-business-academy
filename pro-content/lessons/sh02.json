@@ -1,0 +1,74 @@
+{
+ "id": "sh02",
+ "version": 1,
+ "courseId": "shopee",
+ "order": 2,
+ "title": "Viết tên sản phẩm dễ tìm trên sàn",
+ "goal": "Tên có loại hàng, đặc điểm, đối tượng, không nhồi chữ",
+ "outcome": "Viết lại tên cho năm món",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết tên sản phẩm dễ tìm trên sàn",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "“{san_pham} cho {khach}, xem rõ {tieu_chi_so}” đọc hiểu được ngay cả khi bị cắt bớt."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Tên có loại hàng, đặc điểm, đối tượng, không nhồi chữ",
+   "bullets": [
+    "Gõ thử vào ô tìm kiếm của sàn, ghi gợi ý.",
+    "Đặt loại hàng lên đầu.",
+    "Đối chiếu độ dài và quy định đặt tên."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết 6 tên sản phẩm trên sàn cho {san_pham}. Từ khách hay gõ tôi ghi được: [DÁN]. Đặc điểm thật: {uu_diem}. Giới hạn ký tự hiện hành: [SỐ]. Cấu trúc: loại hàng, đặc điểm, đối tượng hoặc dịp dùng, quy cách. Không lặp từ, không dùng thương hiệu khác. Cho biết 30 ký tự đầu của mỗi tên đã đủ hiểu chưa.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Tên có từ “hàng hiệu” dù không phải. Sao?",
+   "options": [
+    {
+     "text": "Không ai để ý",
+     "ok": false,
+     "why": "Sàn và khách đều có thể báo cáo."
+    },
+    {
+     "text": "Sai sự thật và có thể vi phạm",
+     "ok": true,
+     "why": "Bỏ ngay."
+    },
+    {
+     "text": "Giúp dễ tìm hơn",
+     "ok": false,
+     "why": "Khách sẽ khiếu nại."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết lại tên cho năm món.",
+   "saveTitle": "Viết tên sản phẩm dễ tìm trên sàn"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Hiểu ngay từ 30 ký tự đầu",
+    "Dùng từ khách tìm",
+    "Không lặp từ"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "vp11",
+ "version": 1,
+ "courseId": "viet_prompt",
+ "order": 11,
+ "title": "Tả khách hàng để AI viết đúng người",
+ "goal": "Mô tả khách bằng tình huống thay vì chỉ tuổi và giới tính",
+ "outcome": "Viết chân dung một khách từ ba tin nhắn thật rồi dùng để viết lại một câu mở đầu",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tả khách hàng để AI viết đúng người",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "“{khach}” chưa đủ. Thêm “hay xem điện thoại lúc 9 giờ tối, từng mua hụt một lần” thì câu mở đầu khác hẳn."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Mô tả khách bằng tình huống thay vì chỉ tuổi và giới tính",
+   "bullets": [
+    "Ghi lúc nào khách nghĩ tới món này.",
+    "Ghi điều họ đã thử và điều họ ngại.",
+    "Dùng lời khách từng nhắn, đã che tên."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Từ dữ kiện thật sau, viết chân dung một khách tiêu biểu dưới 120 chữ. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Lời khách từng nhắn: [DÁN 3 CÂU ĐÃ CHE TÊN].\nGồm: tình huống khiến họ cần, điều đang dùng tạm, điều lo, câu họ sẽ nói với bạn bè. Tách rõ ý từ lời khách và ý suy đoán.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Chi tiết nào giúp viết câu mở đầu tốt nhất?",
+   "options": [
+    {
+     "text": "Khách thích màu gì",
+     "ok": false,
+     "why": "Chỉ có ích nếu liên quan sản phẩm."
+    },
+    {
+     "text": "Tình huống khiến khách cần món đó",
+     "ok": true,
+     "why": "Người đọc nhận ra mình trong tình huống."
+    },
+    {
+     "text": "Khách sinh năm nào",
+     "ok": false,
+     "why": "Ít khi giúp được câu chữ."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết chân dung một khách từ ba tin nhắn thật rồi dùng để viết lại một câu mở đầu.",
+   "saveTitle": "Tả khách hàng để AI viết đúng người"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có tình huống cụ thể",
+    "Phần suy đoán được đánh dấu",
+    "Không lộ danh tính khách"
+   ]
+  }
+ ]
+}

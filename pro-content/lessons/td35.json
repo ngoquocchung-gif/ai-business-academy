@@ -1,0 +1,74 @@
+{
+ "id": "td35",
+ "version": 1,
+ "courseId": "tu_dong_hoa",
+ "order": 35,
+ "title": "Phân tích nguyên nhân gốc của lỗi lặp lại",
+ "goal": "Sửa một lần cho hết thay vì chữa triệu chứng",
+ "outcome": "Phân tích một lỗi và sửa quy trình",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Phân tích nguyên nhân gốc của lỗi lặp lại",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Gửi nhầm {san_pham} nhiều lần. Hỏi “vì sao” năm lần, shop thấy hai hộp giống nhau đặt cạnh nhau."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Sửa một lần cho hết thay vì chữa triệu chứng",
+   "bullets": [
+    "Tả lỗi bằng dữ kiện.",
+    "Hỏi vì sao tới khi gặp điều sửa được.",
+    "Thay đổi quy trình, đo lại."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lỗi lặp lại: [TẢ, SỐ LẦN, THỜI ĐIỂM]. Dẫn tôi hỏi “vì sao” từng bước, mỗi lần một câu, yêu cầu bằng chứng. Phân biệt nguyên nhân đã xác nhận và phỏng đoán. Không dừng ở “do người bất cẩn”. Khi tìm được, đề xuất 3 cách sửa: làm lỗi không thể xảy ra, phát hiện sớm, giảm hậu quả. Kèm cách đo trong 14 ngày.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "“Do bạn A bất cẩn” có phải nguyên nhân gốc?",
+   "options": [
+    {
+     "text": "Không cần tìm",
+     "ok": false,
+     "why": "Lỗi sẽ quay lại."
+    },
+    {
+     "text": "Chưa, hỏi tiếp vì sao quy trình cho phép lỗi xảy ra",
+     "ok": true,
+     "why": "Người khác cũng sẽ mắc."
+    },
+    {
+     "text": "Đúng, đổi người là xong",
+     "ok": false,
+     "why": "Lỗi vẫn còn đó."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Phân tích một lỗi và sửa quy trình.",
+   "saveTitle": "Phân tích nguyên nhân gốc của lỗi lặp lại"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có bằng chứng từng bước",
+    "Sửa quy trình",
+    "Đo lại"
+   ]
+  }
+ ]
+}

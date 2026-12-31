@@ -1,0 +1,74 @@
+{
+ "id": "sh19",
+ "version": 1,
+ "courseId": "shopee",
+ "order": 19,
+ "title": "Tạo combo trên sàn có lãi",
+ "goal": "Tăng giá trị đơn bằng món thật sự đi cùng nhau",
+ "outcome": "Mở một combo và so lãi mỗi đơn sau hai tuần",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tạo combo trên sàn có lãi",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Combo {san_pham} kèm món phụ tiết kiệm phí đóng gói. Khách được giảm mà shop vẫn đủ lãi."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Tăng giá trị đơn bằng món thật sự đi cùng nhau",
+   "bullets": [
+    "Tìm món hay mua chung.",
+    "Tính phần phí tiết kiệm được.",
+    "Ghi rõ giá lẻ từng món."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Đề xuất 3 combo trên sàn cho {san_pham} từ dữ liệu đơn: [DÁN]. Chi phí từng món, phí sàn, đóng gói: [DÁN]. Tính lãi khi bán lẻ và bán combo, phần tiết kiệm do đi chung đơn. Đặt tên combo theo nhu cầu, mô tả dưới 40 chữ, ảnh cần chụp. Không đưa món tồn vô dụng. Chỉ ra combo không nên làm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Phần giảm cho combo nên lấy từ đâu?",
+   "options": [
+    {
+     "text": "Từ việc tăng giá lẻ trước đó",
+     "ok": false,
+     "why": "Là giảm giá giả."
+    },
+    {
+     "text": "Từ chất lượng món phụ",
+     "ok": false,
+     "why": "Khách sẽ nhận ra."
+    },
+    {
+     "text": "Từ chi phí tiết kiệm được khi gộp đơn",
+     "ok": true,
+     "why": "Khách có lợi mà lãi vẫn giữ."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Mở một combo và so lãi mỗi đơn sau hai tuần.",
+   "saveTitle": "Tạo combo trên sàn có lãi"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Món liên quan",
+    "Lãi đã tính",
+    "Giá lẻ rõ ràng"
+   ]
+  }
+ ]
+}

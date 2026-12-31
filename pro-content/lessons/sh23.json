@@ -1,0 +1,74 @@
+{
+ "id": "sh23",
+ "version": 1,
+ "courseId": "shopee",
+ "order": 23,
+ "title": "Tận dụng câu hỏi trong phần hỏi đáp sản phẩm",
+ "goal": "Biến câu hỏi công khai thành cải tiến trang",
+ "outcome": "Sửa trang theo ba câu hỏi lặp nhiều nhất",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tận dụng câu hỏi trong phần hỏi đáp sản phẩm",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Ba người hỏi về {tieu_chi_so}. Shop đưa thông tin này lên ảnh thứ ba."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Biến câu hỏi công khai thành cải tiến trang",
+   "bullets": [
+    "Mỗi tuần chép câu hỏi mới.",
+    "Trả lời đầy đủ, dễ hiểu.",
+    "Câu hỏi lặp từ ba lần thì sửa trang."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Các câu hỏi công khai về {san_pham} tháng này: [DÁN]. Nhóm, đếm số lần. Viết câu trả lời dưới 40 chữ dựa trên dữ kiện [DÁN]. Với câu lặp từ 3 lần, đề xuất sửa ở đâu: tên, ảnh số mấy, dòng mô tả, bảng chọn; viết nội dung thay thế. Đánh dấu câu hỏi cho thấy khách đang hiểu sai.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Câu hỏi giống nhau vẫn xuất hiện sau khi sửa mô tả. Nên?",
+   "options": [
+    {
+     "text": "Xóa phần hỏi đáp",
+     "ok": false,
+     "why": "Mất nguồn thông tin."
+    },
+    {
+     "text": "Đưa thông tin lên ảnh hoặc vị trí cao hơn",
+     "ok": true,
+     "why": "Nhiều khách chỉ xem ảnh."
+    },
+    {
+     "text": "Trách khách không đọc",
+     "ok": false,
+     "why": "Không giải quyết được."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Sửa trang theo ba câu hỏi lặp nhiều nhất.",
+   "saveTitle": "Tận dụng câu hỏi trong phần hỏi đáp sản phẩm"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có số lần",
+    "Sửa đúng vị trí",
+    "Câu hỏi giảm sau đó"
+   ]
+  }
+ ]
+}

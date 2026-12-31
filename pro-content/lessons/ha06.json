@@ -1,0 +1,74 @@
+{
+ "id": "ha06",
+ "version": 1,
+ "courseId": "hinh_anh",
+ "order": 6,
+ "title": "Bố cục để chừa chỗ cho chữ",
+ "goal": "Lên khung ảnh trước khi thêm tiêu đề",
+ "outcome": "Làm một ảnh có vùng trống và thêm tiêu đề dưới 7 chữ",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Bố cục để chừa chỗ cho chữ",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop để {san_pham} lệch phải, chừa phần trái trống cho tiêu đề và giá {gia}."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Lên khung ảnh trước khi thêm tiêu đề",
+   "bullets": [
+    "Quyết định chữ nằm đâu trước khi chụp.",
+    "Chừa một phần ba khung hình.",
+    "Tránh vùng bị nút hoặc tên tài khoản che."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tạo ảnh quảng cáo {san_pham} từ ảnh đính kèm, tỷ lệ [1:1, 4:5 hoặc 9:16]. Đặt sản phẩm ở bên phải, chừa khoảng một phần ba bên trái là nền trơn để tôi tự thêm chữ. Không viết chữ vào ảnh. Giữ nguyên {giu_nguyen}. Tả vùng trống bắt đầu từ đâu đến đâu theo phần trăm chiều ngang và chiều cao.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Vì sao nên tự thêm chữ thay vì để AI viết vào ảnh?",
+   "options": [
+    {
+     "text": "Chữ tiếng Việt do AI vẽ dễ sai dấu và khó sửa",
+     "ok": true,
+     "why": "Thêm bằng công cụ thiết kế thì sửa giá rất nhanh."
+    },
+    {
+     "text": "Vì ảnh có chữ bị cấm",
+     "ok": false,
+     "why": "Nhiều nơi vẫn cho phép."
+    },
+    {
+     "text": "Vì chữ làm ảnh xấu",
+     "ok": false,
+     "why": "Chữ rõ ràng giúp khách hiểu."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Làm một ảnh có vùng trống và thêm tiêu đề dưới 7 chữ.",
+   "saveTitle": "Bố cục để chừa chỗ cho chữ"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Chữ không đè sản phẩm",
+    "Đọc được khi thu nhỏ",
+    "Dấu tiếng Việt đúng"
+   ]
+  }
+ ]
+}

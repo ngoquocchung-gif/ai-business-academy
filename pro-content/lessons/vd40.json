@@ -1,0 +1,74 @@
+{
+ "id": "vd40",
+ "version": 1,
+ "courseId": "video",
+ "order": 40,
+ "title": "Tổng kết: sản xuất một video hoàn chỉnh",
+ "goal": "Đi trọn từ ý tưởng tới đăng và đo",
+ "outcome": "Hoàn thành và đăng một video, xem số liệu sau ba ngày",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tổng kết: sản xuất một video hoàn chỉnh",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop hoàn thành video {san_pham} dài 25 giây theo quy trình 8 bước và lưu lại thành mẫu."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Đi trọn từ ý tưởng tới đăng và đo",
+   "bullets": [
+    "Chọn câu hỏi, viết kịch bản, lập bảng cảnh.",
+    "Quay, dựng, thêm phụ đề, soát.",
+    "Đăng, trả lời bình luận, xem số liệu sau 3 ngày."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Làm người quản lý sản xuất cho một video 25 giây về {san_pham}. Dẫn tôi qua 8 bước: câu hỏi của khách, thông điệp, kịch bản, bảng cảnh, chuẩn bị, quay, dựng, soát. Mỗi lượt chỉ làm một bước, hỏi thông tin cần thiết và đưa tiêu chí đạt trước khi chuyển. Cuối cùng gom thành mẫu một trang để tôi dùng lại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Video đầu tiên chưa hoàn hảo. Có nên đăng?",
+   "options": [
+    {
+     "text": "Không, chờ hoàn hảo",
+     "ok": false,
+     "why": "Có thể không bao giờ đăng."
+    },
+    {
+     "text": "Đăng dù sai giá",
+     "ok": false,
+     "why": "Sai thông tin thì phải sửa trước."
+    },
+    {
+     "text": "Có, nếu thông tin đúng và nghe rõ",
+     "ok": true,
+     "why": "Đăng rồi mới có dữ liệu để làm tốt hơn."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Hoàn thành và đăng một video, xem số liệu sau ba ngày.",
+   "saveTitle": "Tổng kết: sản xuất một video hoàn chỉnh"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Đủ tám bước",
+    "Thông tin đúng",
+    "Có mẫu để dùng lại"
+   ]
+  }
+ ]
+}

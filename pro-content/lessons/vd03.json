@@ -1,0 +1,74 @@
+{
+ "id": "vd03",
+ "version": 1,
+ "courseId": "video",
+ "order": 3,
+ "title": "Dựng bảng cảnh quay cho người không chuyên",
+ "goal": "Biết quay gì, bao lâu, đứng ở đâu trước khi bật máy",
+ "outcome": "Lập bảng cảnh và quay một video, ghi tổng thời gian",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Dựng bảng cảnh quay cho người không chuyên",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Bảng 6 cảnh của {san_pham} giúp shop quay xong trong 15 phút thay vì cả buổi."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Biết quay gì, bao lâu, đứng ở đâu trước khi bật máy",
+   "bullets": [
+    "Chia kịch bản thành cảnh dưới 6 giây.",
+    "Mỗi cảnh ghi góc máy và hành động.",
+    "Gom cảnh cùng chỗ để quay liền."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Chuyển kịch bản sau thành bảng cảnh quay: [DÁN KỊCH BẢN]. Cột: số cảnh, giây, góc máy, hành động, lời, đồ cần có. Quay một mình bằng điện thoại, có hoặc không có giá đỡ: [GHI]. Sau đó sắp lại theo thứ tự quay nhanh nhất và ghi 2 cảnh dự phòng quay thêm để dễ dựng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Vì sao không quay theo thứ tự trong video?",
+   "options": [
+    {
+     "text": "Gom cảnh cùng vị trí đỡ phải dựng lại máy",
+     "ok": true,
+     "why": "Thứ tự được sắp lại khi dựng."
+    },
+    {
+     "text": "Để người xem bất ngờ",
+     "ok": false,
+     "why": "Người xem không biết thứ tự quay."
+    },
+    {
+     "text": "Vì điện thoại yêu cầu",
+     "ok": false,
+     "why": "Điện thoại quay thế nào cũng được."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Lập bảng cảnh và quay một video, ghi tổng thời gian.",
+   "saveTitle": "Dựng bảng cảnh quay cho người không chuyên"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Cảnh dưới 6 giây",
+    "Cảnh cùng chỗ quay liền",
+    "Có cảnh dự phòng"
+   ]
+  }
+ ]
+}

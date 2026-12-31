@@ -1,0 +1,74 @@
+{
+ "id": "vd39",
+ "version": 1,
+ "courseId": "video",
+ "order": 39,
+ "title": "Lập bảng phân vai khi quay nhiều người",
+ "goal": "Tránh lộn xộn khi có người phụ",
+ "outcome": "Quay một video hai người với bảng phân vai",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Lập bảng phân vai khi quay nhiều người",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Hai người quay {san_pham}: một người cầm máy và soát tiếng, một người trình bày. Ai cũng biết khi nào bắt đầu."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Tránh lộn xộn khi có người phụ",
+   "bullets": [
+    "Giao mỗi người tối đa hai việc.",
+    "Thống nhất tín hiệu bắt đầu, dừng.",
+    "Xem lại cảnh ngay trước khi chuyển."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lập kế hoạch quay cho [SỐ NGƯỜI] người, video {san_pham} dài [SỐ] giây, trong [SỐ PHÚT] phút. Phân vai: quay, trình bày, đồ dùng, soát lời và thông tin; ghép vai nếu ít người. Ghi lịch từng 10 phút, tín hiệu khi quay, người quyết định cảnh đạt. Kèm danh sách soát sau mỗi cảnh gồm hình, tiếng, đúng dữ kiện.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Hai người bất đồng về một cảnh. Nên làm gì tại chỗ?",
+   "options": [
+    {
+     "text": "Người được giao quyết định chọn, quay thêm một bản nếu kịp",
+     "ok": true,
+     "why": "Có người chốt thì không mất thời gian."
+    },
+    {
+     "text": "Tranh luận tới cùng",
+     "ok": false,
+     "why": "Hết ánh sáng và năng lượng."
+    },
+    {
+     "text": "Bỏ cảnh",
+     "ok": false,
+     "why": "Có thể đó là cảnh cần thiết."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Quay một video hai người với bảng phân vai.",
+   "saveTitle": "Lập bảng phân vai khi quay nhiều người"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Mỗi người biết việc mình",
+    "Có người chốt",
+    "Soát cảnh ngay tại chỗ"
+   ]
+  }
+ ]
+}

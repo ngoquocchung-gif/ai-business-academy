@@ -1,0 +1,74 @@
+{
+ "id": "tt17",
+ "version": 1,
+ "courseId": "thi_truong",
+ "order": 17,
+ "title": "Tìm lý do khách không mua",
+ "goal": "Hỏi người đã từ chối một cách lịch sự",
+ "outcome": "Hỏi 10 khách chưa mua, nhóm câu trả lời và chọn một điều để sửa",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tìm lý do khách không mua",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop nhắn khách từng hỏi {san_pham}: “Em xin một góp ý để làm tốt hơn, không mời mua lại”. Vài người trả lời thật."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Hỏi người đã từ chối một cách lịch sự",
+   "bullets": [
+    "Chọn khách đã hỏi nhưng không mua trong 30 ngày.",
+    "Hỏi một câu, cho sẵn vài lựa chọn.",
+    "Cảm ơn rồi dừng, không chào bán lại."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết 3 cách hỏi khách đã quan tâm {san_pham} mà chưa mua, dưới 40 chữ mỗi cách. Nói rõ mục đích là góp ý, không mời mua. Đưa 5 lựa chọn: giá, chưa hợp nhu cầu, thiếu thông tin, đã mua nơi khác, chưa cần. Soạn lời cảm ơn cho từng câu trả lời, không tranh luận và không chào bán.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách trả lời “giá cao”. Bạn đáp lại thế nào?",
+   "options": [
+    {
+     "text": "Giải thích vì sao giá đúng",
+     "ok": false,
+     "why": "Tranh luận làm người sau ngại góp ý."
+    },
+    {
+     "text": "Cảm ơn và ghi nhận",
+     "ok": true,
+     "why": "Bạn đã hứa chỉ xin góp ý."
+    },
+    {
+     "text": "Giảm giá ngay để chốt",
+     "ok": false,
+     "why": "Khách sẽ thấy lời xin góp ý là cái cớ."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Hỏi 10 khách chưa mua, nhóm câu trả lời và chọn một điều để sửa.",
+   "saveTitle": "Tìm lý do khách không mua"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Không chào bán lại",
+    "Có nhóm lý do",
+    "Có một việc sẽ sửa"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "ha32",
+ "version": 1,
+ "courseId": "hinh_anh",
+ "order": 32,
+ "title": "Dựng ảnh giải thích chính sách",
+ "goal": "Biến điều khoản dài thành hình dễ hiểu",
+ "outcome": "Làm ảnh chính sách và nhờ người khác giải thích lại",
+ "minutes": 10,
+ "tool": "canva",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Dựng ảnh giải thích chính sách",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Chính sách đổi {san_pham} thành ba ô: bao nhiêu ngày, cần giữ gì, ai trả phí gửi."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Biến điều khoản dài thành hình dễ hiểu",
+   "bullets": [
+    "Rút chính sách thành ba câu hỏi.",
+    "Mỗi ô một câu trả lời.",
+    "Giữ đủ mọi điều kiện quan trọng."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Chuyển chính sách sau thành ảnh 3 đến 4 ô: [DÁN CHÍNH SÁCH]. Mỗi ô có câu hỏi của khách và câu trả lời dưới 14 chữ. Không bỏ điều kiện làm khách hiểu nhầm; điều kiện nào không vừa ô thì đưa vào phần chú thích bài viết. Đối chiếu từng ý với bản gốc và liệt kê ý nào chưa có trong ảnh.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "canva"
+  },
+  {
+   "type": "choice",
+   "title": "Rút “đổi trong 3 ngày nếu còn tem” thành “đổi trong 3 ngày”. Ổn không?",
+   "options": [
+    {
+     "text": "Ổn, nói sau cũng được",
+     "ok": false,
+     "why": "Nói sau là quá muộn."
+    },
+    {
+     "text": "Không, đã bỏ mất điều kiện còn tem",
+     "ok": true,
+     "why": "Khách sẽ tranh cãi khi bị từ chối."
+    },
+    {
+     "text": "Ổn, vì gọn hơn",
+     "ok": false,
+     "why": "Gọn nhưng sai."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Làm ảnh chính sách và nhờ người khác giải thích lại.",
+   "saveTitle": "Dựng ảnh giải thích chính sách"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Đủ điều kiện quan trọng",
+    "Người đọc hiểu đúng",
+    "Khớp bản gốc"
+   ]
+  }
+ ]
+}

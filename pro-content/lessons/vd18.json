@@ -1,0 +1,74 @@
+{
+ "id": "vd18",
+ "version": 1,
+ "courseId": "video",
+ "order": 18,
+ "title": "Làm video không lộ mặt",
+ "goal": "Quay hấp dẫn khi bạn ngại lên hình",
+ "outcome": "Quay hai video không lộ mặt với cùng một dấu hiệu riêng",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Làm video không lộ mặt",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop chỉ quay tay và {san_pham}, dùng giọng thật của mình. Người xem vẫn thấy gần gũi."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Quay hấp dẫn khi bạn ngại lên hình",
+   "bullets": [
+    "Chọn góc quay tay, từ trên xuống hoặc qua vai.",
+    "Dùng giọng nói thật hoặc chữ.",
+    "Tạo dấu hiệu riêng: khăn bàn, khay, câu chào."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Đề xuất 7 dạng video không lộ mặt cho shop bán {san_pham}, quay một mình. Mỗi dạng gồm góc máy, hành động tay, cách truyền tải (giọng hoặc chữ), độ khó, một ví dụ câu mở. Gợi ý 3 dấu hiệu hình ảnh giúp người xem nhận ra shop. Nhắc các vật có thể lộ thông tin riêng trong khung hình.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Không lộ mặt thì tạo sự tin tưởng bằng gì?",
+   "options": [
+    {
+     "text": "Giọng thật, bàn tay làm việc thật, chi tiết thật",
+     "ok": true,
+     "why": "Người xem vẫn thấy có người đứng sau."
+    },
+    {
+     "text": "Dùng ảnh người lạ làm đại diện",
+     "ok": false,
+     "why": "Đây là giả mạo."
+    },
+    {
+     "text": "Không thể tin tưởng",
+     "ok": false,
+     "why": "Nhiều shop vẫn làm tốt."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Quay hai video không lộ mặt với cùng một dấu hiệu riêng.",
+   "saveTitle": "Làm video không lộ mặt"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có dấu hiệu nhận ra shop",
+    "Không lộ thông tin riêng",
+    "Tiếng hoặc chữ rõ ràng"
+   ]
+  }
+ ]
+}

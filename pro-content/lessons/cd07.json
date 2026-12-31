@@ -1,0 +1,74 @@
+{
+ "id": "cd07",
+ "version": 1,
+ "courseId": "chot_don",
+ "order": 7,
+ "title": "Hướng dẫn khách đặt hàng thật dễ",
+ "goal": "Bớt bước và bớt nhầm khi khách đã quyết định",
+ "outcome": "Dùng mẫu cho mười đơn và đếm số lượt nhắn",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Hướng dẫn khách đặt hàng thật dễ",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop gửi một mẫu ngắn cho đơn {san_pham}: món, số lượng, địa chỉ, giờ nhận."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Bớt bước và bớt nhầm khi khách đã quyết định",
+   "bullets": [
+    "Chỉ hỏi thông tin cần để giao.",
+    "Gom vào một tin.",
+    "Xác nhận lại tổng tiền."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Thiết kế các bước đặt {san_pham} qua tin nhắn, ít lượt nhất. Viết mẫu thu thông tin dưới 40 chữ, tin xác nhận đầy đủ món, số lượng, giá {gia}, phí gửi, tổng, ngày nhận, cách sửa. Đếm số lượt nhắn trước và sau. Nhắc khách không gửi mã xác nhận ngân hàng. Có cách xử lý khi thiếu số nhà.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Thông tin nào không cần hỏi để giao hàng?",
+   "options": [
+    {
+     "text": "Số điện thoại nhận hàng",
+     "ok": false,
+     "why": "Người giao cần để gọi."
+    },
+    {
+     "text": "Địa chỉ",
+     "ok": false,
+     "why": "Bắt buộc phải có."
+    },
+    {
+     "text": "Ngày sinh",
+     "ok": true,
+     "why": "Chỉ hỏi điều cần cho đơn."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Dùng mẫu cho mười đơn và đếm số lượt nhắn.",
+   "saveTitle": "Hướng dẫn khách đặt hàng thật dễ"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Ít thông tin nhất có thể",
+    "Có tổng tiền",
+    "Khách xác nhận lại"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "tt10",
+ "version": 1,
+ "courseId": "thi_truong",
+ "order": 10,
+ "title": "Theo dõi đối thủ mà không sao chép",
+ "goal": "Học cách khách phản ứng thay vì chép bài",
+ "outcome": "Theo dõi ba tài khoản trong một tuần, viết một bài từ câu hỏi chưa ai trả lời rõ",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Theo dõi đối thủ mà không sao chép",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop thấy bài hỏi đáp của nơi khác có nhiều câu hỏi thật. Họ trả lời các câu hỏi ấy cho {san_pham} bằng trải nghiệm của mình."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Học cách khách phản ứng thay vì chép bài",
+   "bullets": [
+    "Chọn ba tài khoản cùng khách với bạn.",
+    "Mỗi tuần ghi loại nội dung khách hỏi nhiều.",
+    "Lấy câu hỏi của khách, không lấy chữ và ảnh."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tôi ghi lại hoạt động công khai của 3 nơi bán trong tuần: [LOẠI NỘI DUNG, CÂU KHÁCH HỎI NHIỀU]. Hãy tìm: câu hỏi chưa ai trả lời rõ, dạng nội dung khách phản hồi, chủ đề đã quá nhiều người làm. Đề xuất 4 ý riêng cho {san_pham} dựa trên {uu_diem}. Không phỏng lại câu chữ hay ý tưởng hình ảnh của họ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Đâu là cách học hợp lý?",
+   "options": [
+    {
+     "text": "Chép bài rồi đổi tên sản phẩm",
+     "ok": false,
+     "why": "Đây là sao chép và khách dễ nhận ra."
+    },
+    {
+     "text": "Tải ảnh về dùng tạm",
+     "ok": false,
+     "why": "Ảnh thuộc về người khác."
+    },
+    {
+     "text": "Trả lời câu hỏi của khách bằng chuyện của mình",
+     "ok": true,
+     "why": "Bạn có nội dung mới và đáng tin."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Theo dõi ba tài khoản trong một tuần, viết một bài từ câu hỏi chưa ai trả lời rõ.",
+   "saveTitle": "Theo dõi đối thủ mà không sao chép"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Không có chữ hoặc ảnh lấy từ nơi khác",
+    "Có một câu hỏi thật",
+    "Bài dùng trải nghiệm của bạn"
+   ]
+  }
+ ]
+}

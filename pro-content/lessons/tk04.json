@@ -1,0 +1,74 @@
+{
+ "id": "tk04",
+ "version": 1,
+ "courseId": "tiktok",
+ "order": 4,
+ "title": "Chọn sản phẩm liên kết để giới thiệu",
+ "goal": "Chọn món bạn có thể nói thật về nó",
+ "outcome": "Chấm năm món và chọn một món để dùng thử",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Chọn sản phẩm liên kết để giới thiệu",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Người làm kênh chỉ nhận giới thiệu món đã dùng thử, có người bán trả lời nhanh và đánh giá rõ ràng."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Chọn món bạn có thể nói thật về nó",
+   "bullets": [
+    "Lọc theo chủ đề kênh.",
+    "Đọc đánh giá thấp, xem chính sách đổi trả.",
+    "Mua hoặc xin mẫu dùng thử."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Chấm điểm các sản phẩm liên kết tôi đang xem: [TÊN, GIÁ, HOA HỒNG, SỐ ĐÁNH GIÁ, Ý CHÍNH ĐÁNH GIÁ THẤP]. Tiêu chí: hợp kênh, tôi có dùng thật, dễ chứng minh trên video, ít khiếu nại, người bán hỗ trợ tốt. Loại món có công dụng khó chứng minh. Ghi điều cần hỏi người bán. Hoa hồng chỉ được chiếm tối đa 20% điểm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Món hoa hồng rất cao nhưng nhiều đánh giá xấu. Nhận không?",
+   "options": [
+    {
+     "text": "Nhận vì tiền nhiều",
+     "ok": false,
+     "why": "Mất người theo dõi còn đắt hơn."
+    },
+    {
+     "text": "Nhận nhưng tắt bình luận",
+     "ok": false,
+     "why": "Che đi vấn đề."
+    },
+    {
+     "text": "Không, uy tín kênh đáng giá hơn",
+     "ok": true,
+     "why": "Người xem sẽ nhớ bạn đã giới thiệu."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Chấm năm món và chọn một món để dùng thử.",
+   "saveTitle": "Chọn sản phẩm liên kết để giới thiệu"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Đã đọc đánh giá thấp",
+    "Có kế hoạch dùng thử",
+    "Hợp chủ đề kênh"
+   ]
+  }
+ ]
+}

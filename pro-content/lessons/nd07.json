@@ -1,0 +1,74 @@
+{
+ "id": "nd07",
+ "version": 1,
+ "courseId": "noi_dung",
+ "order": 7,
+ "title": "So sánh hai lựa chọn một cách công bằng",
+ "goal": "Giúp khách tự chọn thay vì chê lựa chọn kia",
+ "outcome": "Viết bài so sánh và hỏi một khách xem họ có chọn được không",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "So sánh hai lựa chọn một cách công bằng",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop so {san_pham} với món phổ thông theo {tieu_chi_so}, nói rõ lúc nào nên chọn loại rẻ hơn."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Giúp khách tự chọn thay vì chê lựa chọn kia",
+   "bullets": [
+    "Chọn hai lựa chọn khách hay phân vân.",
+    "Dùng cùng tiêu chí cho cả hai.",
+    "Kết luận theo nhu cầu, không theo tốt hay xấu."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết bài so sánh hai lựa chọn: [A] và [B] cho {khach}. Dữ kiện: [DÁN]. Tiêu chí: {tieu_chi_so}, giá, công bảo quản. Trình bày bảng ngắn, sau đó “Chọn A nếu…”, “Chọn B nếu…”, “Chưa cần mua nếu…”. Không nêu tên thương hiệu khác, ô không có dữ liệu ghi “chưa rõ”.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Bài so sánh đáng tin nhất khi nào?",
+   "options": [
+    {
+     "text": "Khi món của mình thắng mọi mặt",
+     "ok": false,
+     "why": "Nghe giống quảng cáo."
+    },
+    {
+     "text": "Khi không nói giá",
+     "ok": false,
+     "why": "Thiếu điều khách muốn biết nhất."
+    },
+    {
+     "text": "Khi có cả trường hợp nên chọn món còn lại",
+     "ok": true,
+     "why": "Khách thấy bạn không thiên vị."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết bài so sánh và hỏi một khách xem họ có chọn được không.",
+   "saveTitle": "So sánh hai lựa chọn một cách công bằng"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Cùng tiêu chí",
+    "Có “chưa cần mua nếu”",
+    "Không chê thương hiệu khác"
+   ]
+  }
+ ]
+}

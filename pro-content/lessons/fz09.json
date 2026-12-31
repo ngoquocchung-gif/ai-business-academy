@@ -1,0 +1,74 @@
+{
+ "id": "fz09",
+ "version": 1,
+ "courseId": "facebook_zalo",
+ "order": 9,
+ "title": "Chạy quảng cáo Facebook với ngân sách nhỏ",
+ "goal": "Thử quảng cáo mà không đốt tiền",
+ "outcome": "Tính mức chi tối đa cho một đơn và viết điều kiện dừng",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Chạy quảng cáo Facebook với ngân sách nhỏ",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop đặt giới hạn tổng, chạy hai mẫu cho {san_pham} và tính tiền cho mỗi đơn, không phải mỗi tin nhắn."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Thử quảng cáo mà không đốt tiền",
+   "bullets": [
+    "Tính số tiền tối đa chịu được cho một đơn.",
+    "Đặt giới hạn tổng và ngày dừng.",
+    "Ghi đơn thật từ từng mẫu."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Giúp tôi lên kế hoạch thử quảng cáo cho {san_pham}. Giá bán {gia}, lãi trước quảng cáo mỗi đơn [SỐ], ngân sách tối đa [SỐ], khu vực [GHI]. Tính mức chi tối đa cho một đơn mà không lỗ. Đề xuất 2 mẫu khác một yếu tố, số liệu cần ghi, điều kiện dừng. Không hứa kết quả; nhắc tôi xem chính sách quảng cáo hiện hành.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Có nhiều tin nhắn rẻ nhưng không ra đơn. Nên?",
+   "options": [
+    {
+     "text": "Xem lại người nhắn và lời quảng cáo trước khi tăng tiền",
+     "ok": true,
+     "why": "Tin nhắn rẻ chưa chắc đúng khách."
+    },
+    {
+     "text": "Tăng gấp đôi ngân sách",
+     "ok": false,
+     "why": "Tốn gấp đôi cho vấn đề cũ."
+    },
+    {
+     "text": "Khóa nút nhắn tin",
+     "ok": false,
+     "why": "Mất luôn khách thật."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Tính mức chi tối đa cho một đơn và viết điều kiện dừng.",
+   "saveTitle": "Chạy quảng cáo Facebook với ngân sách nhỏ"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Biết mức hòa vốn",
+    "Có giới hạn tổng",
+    "Đo tới đơn hàng"
+   ]
+  }
+ ]
+}

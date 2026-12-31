@@ -1,0 +1,74 @@
+{
+ "id": "tk38",
+ "version": 1,
+ "courseId": "tiktok",
+ "order": 38,
+ "title": "Đặt lời hứa đúng mức trong video liên kết",
+ "goal": "Nói kết quả thực tế thay vì hứa thay người bán",
+ "outcome": "Phân loại lời quảng cáo của một món và quay lại lời thoại",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Đặt lời hứa đúng mức trong video liên kết",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "“Mình dùng {san_pham} 10 ngày, thấy hợp việc này, chưa thử việc kia” đáng tin hơn “ai mua cũng mê”."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Nói kết quả thực tế thay vì hứa thay người bán",
+   "bullets": [
+    "Tách điều bạn trải nghiệm với điều người bán nói.",
+    "Ghi rõ điều chưa thử.",
+    "Chỉ người xem tới chính sách chính thức."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Đây là lời quảng cáo người bán gửi cho {san_pham}: [DÁN]. Trải nghiệm thật của tôi: [GHI]. Phân loại từng câu: tôi xác nhận được, chỉ là lời người bán, không nên nói. Viết lại thành lời thoại 25 giây chỉ dùng phần xác nhận được, có câu nói điều tôi chưa thử. Không hứa về bảo hành hay giao hàng thay người bán.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Người xem hỏi về bảo hành của người bán. Trả lời?",
+   "options": [
+    {
+     "text": "Lờ đi",
+     "ok": false,
+     "why": "Người xem mất tin."
+    },
+    {
+     "text": "Dẫn tới trang chính sách và nói mình không quyết định việc này",
+     "ok": true,
+     "why": "Đúng vai trò người giới thiệu."
+    },
+    {
+     "text": "“Yên tâm bảo hành trọn đời”",
+     "ok": false,
+     "why": "Bạn không có quyền hứa."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Phân loại lời quảng cáo của một món và quay lại lời thoại.",
+   "saveTitle": "Đặt lời hứa đúng mức trong video liên kết"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Tách hai nguồn thông tin",
+    "Có điều chưa thử",
+    "Không hứa thay"
+   ]
+  }
+ ]
+}

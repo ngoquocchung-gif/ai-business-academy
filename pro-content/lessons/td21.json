@@ -1,0 +1,74 @@
+{
+ "id": "td21",
+ "version": 1,
+ "courseId": "tu_dong_hoa",
+ "order": 21,
+ "title": "Dùng AI phân tích dữ liệu bán hàng",
+ "goal": "Đặt câu hỏi đúng và kiểm tra câu trả lời",
+ "outcome": "Phân tích một tháng và tự kiểm tra hai kết quả",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Dùng AI phân tích dữ liệu bán hàng",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop hỏi: “Món nào hay đi cùng {san_pham}?” thay vì “phân tích giúp tôi”."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Đặt câu hỏi đúng và kiểm tra câu trả lời",
+   "bullets": [
+    "Xóa thông tin khách, đặt tên cột rõ.",
+    "Hỏi từng câu cụ thể.",
+    "Kiểm tra tổng và một dòng bất kỳ."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tôi đính kèm hoặc dán bảng bán hàng đã bỏ thông tin khách, cột: [LIỆT KÊ]. Trước tiên cho biết số dòng, khoảng ngày, tổng tiền, ô trống, dòng bất thường. Chờ tôi xác nhận. Sau đó trả lời: 1) 5 món lãi nhất, 2) món mua cùng {san_pham}, 3) ngày bán mạnh. Mỗi kết quả ghi cách tính và giới hạn. Không vẽ kết luận vượt dữ liệu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Tổng AI đưa ra khác tổng trong sổ. Làm gì?",
+   "options": [
+    {
+     "text": "Dừng lại, tìm dòng khác nhau",
+     "ok": true,
+     "why": "Kết luận phía sau sẽ sai theo."
+    },
+    {
+     "text": "Dùng phần còn lại",
+     "ok": false,
+     "why": "Có thể đã đọc thiếu dữ liệu."
+    },
+    {
+     "text": "Lấy số trung bình",
+     "ok": false,
+     "why": "Không có ý nghĩa."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Phân tích một tháng và tự kiểm tra hai kết quả.",
+   "saveTitle": "Dùng AI phân tích dữ liệu bán hàng"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Đã bỏ thông tin khách",
+    "Tổng khớp",
+    "Có giới hạn kết luận"
+   ]
+  }
+ ]
+}

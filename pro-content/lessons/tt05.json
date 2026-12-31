@@ -1,0 +1,74 @@
+{
+ "id": "tt05",
+ "version": 1,
+ "courseId": "thi_truong",
+ "order": 5,
+ "title": "Tìm mùa và dịp bán của ngành mình",
+ "goal": "Lập lịch các dịp khách có lý do mua trong năm",
+ "outcome": "Lập lịch dịp bán cho 3 tháng tới, có mốc chuẩn bị cho từng dịp",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tìm mùa và dịp bán của ngành mình",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop {san_pham} ghi 8 dịp trong năm và mốc chuẩn bị trước 3 tuần, nên không còn cuống khi tới dịp."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Lập lịch các dịp khách có lý do mua trong năm",
+   "bullets": [
+    "Liệt kê dịp theo lịch và dịp riêng của khách.",
+    "Đối chiếu với đơn hàng cũ của bạn.",
+    "Đặt mốc nhập hàng, làm ảnh, đăng bài."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Gợi ý lịch 12 tháng các dịp có thể liên quan tới {san_pham} cho {khach} ở Việt Nam. Gồm dịp lễ, thời tiết, kỳ học, kỳ lương, dịp cá nhân. Mỗi dịp ghi: lý do khách mua, độ chắc chắn (cao, vừa, đoán), mốc chuẩn bị. Đây là đơn hàng các tháng của tôi: [DÁN NẾU CÓ], hãy chỉ ra dịp nào khớp với số liệu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "AI nói tháng 8 bán chạy nhưng sổ của bạn không thấy vậy. Tin bên nào?",
+   "options": [
+    {
+     "text": "Bỏ cả hai",
+     "ok": false,
+     "why": "Bạn mất cả dữ liệu thật."
+    },
+    {
+     "text": "Tin sổ của mình, rồi tìm lý do khác biệt",
+     "ok": true,
+     "why": "Dữ liệu của shop sát với khách của shop hơn."
+    },
+    {
+     "text": "Tin AI vì biết nhiều hơn",
+     "ok": false,
+     "why": "AI đang đoán theo thói quen chung."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Lập lịch dịp bán cho 3 tháng tới, có mốc chuẩn bị cho từng dịp.",
+   "saveTitle": "Tìm mùa và dịp bán của ngành mình"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có dịp riêng của khách",
+    "Đã so với số liệu cũ",
+    "Mỗi dịp có mốc chuẩn bị"
+   ]
+  }
+ ]
+}

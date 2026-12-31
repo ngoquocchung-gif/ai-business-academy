@@ -1,0 +1,74 @@
+{
+ "id": "fz10",
+ "version": 1,
+ "courseId": "facebook_zalo",
+ "order": 10,
+ "title": "Viết mẫu tin nhắn chào của trang",
+ "goal": "Trả lời ngay khi bạn chưa kịp cầm máy",
+ "outcome": "Cài tin chào và thử bằng tài khoản khác",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết mẫu tin nhắn chào của trang",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Tin chào hỏi khách cần gì về {san_pham}, đưa ba lựa chọn và nói khi nào có người trả lời."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Trả lời ngay khi bạn chưa kịp cầm máy",
+   "bullets": [
+    "Viết dưới 50 chữ, nói rõ đây là tin tự động.",
+    "Cho ba lựa chọn hay gặp.",
+    "Cập nhật giờ khi nghỉ lễ."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết 3 tin chào tự động cho trang bán {san_pham}: trong giờ, ngoài giờ, ngày nghỉ. Mỗi tin dưới 50 chữ, cho biết là tự động, thời gian người thật trả lời [GHI], 3 lựa chọn gồm hỏi giá, tư vấn chọn, đơn đã đặt. Soạn câu trả lời ngắn cho từng lựa chọn. Có lối gặp người thật ngay.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Tin tự động nên giả làm người thật?",
+   "options": [
+    {
+     "text": "Nên cho thân thiện",
+     "ok": false,
+     "why": "Khách sẽ thấy bị lừa khi hỏi tiếp."
+    },
+    {
+     "text": "Nên đặt tên giả",
+     "ok": false,
+     "why": "Càng gây hiểu nhầm."
+    },
+    {
+     "text": "Không, nói rõ là tin tự động",
+     "ok": true,
+     "why": "Khách biết khi nào sẽ có người trả lời."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Cài tin chào và thử bằng tài khoản khác.",
+   "saveTitle": "Viết mẫu tin nhắn chào của trang"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Nói rõ là tự động",
+    "Có ba lựa chọn",
+    "Có lối gặp người thật"
+   ]
+  }
+ ]
+}

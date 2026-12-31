@@ -1,0 +1,74 @@
+{
+ "id": "tk36",
+ "version": 1,
+ "courseId": "tiktok",
+ "order": 36,
+ "title": "Tạo quy trình sản xuất 5 video mỗi tuần",
+ "goal": "Có nhịp làm việc giữ được nhiều tháng",
+ "outcome": "Chạy quy trình một tuần và ghi giờ thật",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tạo quy trình sản xuất 5 video mỗi tuần",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Thứ Hai chọn ý, thứ Ba quay năm video {san_pham}, thứ Tư dựng, các ngày còn lại đăng và trả lời."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Có nhịp làm việc giữ được nhiều tháng",
+   "bullets": [
+    "Đo thời gian từng khâu trong hai tuần.",
+    "Gom việc giống nhau.",
+    "Có hai video dự phòng."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Thiết kế quy trình 5 video mỗi tuần cho kênh {san_pham}, tôi có [SỐ] giờ, [SỐ] người. Chia: chọn ý, viết, quay, dựng, soát, đăng, trả lời, xem số. Ghi phút mỗi việc, việc làm gộp, việc nhờ AI, việc phải tự làm. Có mức tối thiểu khi bận. Nếu tổng giờ vượt quá, giảm số video thay vì giấu đi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Tuần bận chỉ còn 2 giờ. Nên?",
+   "options": [
+    {
+     "text": "Làm mức tối thiểu và dùng video dự phòng",
+     "ok": true,
+     "why": "Giữ nhịp mà không kiệt sức."
+    },
+    {
+     "text": "Thức đêm làm đủ",
+     "ok": false,
+     "why": "Không bền."
+    },
+    {
+     "text": "Nghỉ một tháng",
+     "ok": false,
+     "why": "Mất nhịp lâu."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Chạy quy trình một tuần và ghi giờ thật.",
+   "saveTitle": "Tạo quy trình sản xuất 5 video mỗi tuần"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Tổng giờ thực tế",
+    "Có mức tối thiểu",
+    "Có video dự phòng"
+   ]
+  }
+ ]
+}

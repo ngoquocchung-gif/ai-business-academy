@@ -1,0 +1,74 @@
+{
+ "id": "ha38",
+ "version": 1,
+ "courseId": "hinh_anh",
+ "order": 38,
+ "title": "Tạo ảnh cho khách theo từng nhu cầu",
+ "goal": "Cùng món hàng nhưng mỗi nhóm khách thấy đúng chuyện của mình",
+ "outcome": "Làm hai ảnh cho hai nhóm và ghi lý do mua trong tin nhắn",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tạo ảnh cho khách theo từng nhu cầu",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop làm hai ảnh {san_pham}: một cảnh dùng hằng ngày, một cảnh làm quà. Tin nhắn hỏi quà tăng ở ảnh thứ hai."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Cùng món hàng nhưng mỗi nhóm khách thấy đúng chuyện của mình",
+   "bullets": [
+    "Chọn hai nhóm khách có lý do mua khác nhau.",
+    "Đổi bối cảnh và câu chữ, giữ nguyên sản phẩm.",
+    "Theo dõi riêng từng ảnh."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Hai nhóm khách của {san_pham}: nhóm 1 [LÝ DO MUA], nhóm 2 [LÝ DO MUA]. Với mỗi nhóm, đề xuất một ảnh gồm: bối cảnh, vật phụ, thời điểm trong ngày, tiêu đề dưới 7 chữ, điều cần tránh. Sản phẩm giữ nguyên {giu_nguyen}. Không dùng khuôn mẫu về giới tính, vùng miền hay nghề nghiệp.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Muốn biết ảnh nào hợp nhóm nào, cần theo dõi gì?",
+   "options": [
+    {
+     "text": "Cảm nhận của bạn",
+     "ok": false,
+     "why": "Dễ thiên vị ảnh mình thích."
+    },
+    {
+     "text": "Nội dung tin nhắn từ từng ảnh",
+     "ok": true,
+     "why": "Khách nói họ cần gì khi nhắn."
+    },
+    {
+     "text": "Tổng lượt thích của trang",
+     "ok": false,
+     "why": "Không biết đến từ ảnh nào."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Làm hai ảnh cho hai nhóm và ghi lý do mua trong tin nhắn.",
+   "saveTitle": "Tạo ảnh cho khách theo từng nhu cầu"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Bối cảnh khác nhau rõ",
+    "Sản phẩm giống nhau",
+    "Không dùng khuôn mẫu"
+   ]
+  }
+ ]
+}

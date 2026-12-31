@@ -1,0 +1,74 @@
+{
+ "id": "vp10",
+ "version": 1,
+ "courseId": "viet_prompt",
+ "order": 10,
+ "title": "Viết prompt dùng lại được cho nhiều sản phẩm",
+ "goal": "Biến một prompt tốt thành mẫu có chỗ điền",
+ "outcome": "Tạo một mẫu và nhờ người khác điền cho sản phẩm khác",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết prompt dùng lại được cho nhiều sản phẩm",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop thay “{san_pham}” bằng [TÊN HÀNG], giá bằng [GIÁ]. Từ đó người phụ bán cũng viết được bài."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Biến một prompt tốt thành mẫu có chỗ điền",
+   "bullets": [
+    "Lấy prompt đã cho kết quả tốt.",
+    "Thay phần hay đổi bằng chữ hoa trong ngoặc vuông.",
+    "Ghi một ví dụ đã điền ngay bên dưới."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Đây là prompt đã dùng tốt cho một sản phẩm: [DÁN PROMPT]\nHãy chuyển thành mẫu dùng lại: 1) thay phần thay đổi bằng chỗ điền viết hoa trong ngoặc vuông, 2) giữ nguyên phần quy tắc, 3) lập bảng giải thích từng chỗ điền kèm ví dụ, 4) thêm dòng xử lý khi người dùng bỏ trống một chỗ. Đưa bản mẫu và một bản đã điền.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Phần nào không nên biến thành chỗ điền?",
+   "options": [
+    {
+     "text": "Tên sản phẩm",
+     "ok": false,
+     "why": "Đây là thứ thay đổi nhiều nhất."
+    },
+    {
+     "text": "Giá bán",
+     "ok": false,
+     "why": "Mỗi món một giá nên cần chỗ điền."
+    },
+    {
+     "text": "Quy tắc an toàn như không hứa quá mức",
+     "ok": true,
+     "why": "Quy tắc phải luôn có, không để người dùng quên điền."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Tạo một mẫu và nhờ người khác điền cho sản phẩm khác. Sửa chỗ họ thấy khó hiểu.",
+   "saveTitle": "Viết prompt dùng lại được cho nhiều sản phẩm"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Chỗ điền dễ nhận ra",
+    "Có ví dụ đã điền",
+    "Người khác dùng được không cần hỏi"
+   ]
+  }
+ ]
+}

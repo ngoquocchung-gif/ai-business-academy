@@ -1,0 +1,74 @@
+{
+ "id": "td09",
+ "version": 1,
+ "courseId": "tu_dong_hoa",
+ "order": 9,
+ "title": "Viết quy trình để người khác làm được",
+ "goal": "Biến việc trong đầu thành hướng dẫn một trang",
+ "outcome": "Viết một quy trình và cho người khác làm thử",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết quy trình để người khác làm được",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Quy trình gói {san_pham} có 7 bước, ảnh mẫu và dấu hiệu đạt. Người mới làm đúng từ đơn thứ ba."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Biến việc trong đầu thành hướng dẫn một trang",
+   "bullets": [
+    "Quay màn hình hoặc quay tay khi làm.",
+    "Viết từng bước kèm dấu hiệu đạt.",
+    "Cho người khác làm thử mà bạn không nhắc."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Từ mô tả tôi nói tự nhiên về việc [TÊN VIỆC]: [DÁN], viết quy trình một trang. Gồm mục đích, khi nào làm, đồ cần có, các bước bắt đầu bằng động từ, dấu hiệu đạt từng bước, lỗi hay gặp, khi nào phải hỏi. Đánh dấu chỗ mô tả còn thiếu và hỏi tôi. Thêm ô ghi phiên bản, ngày, người chịu trách nhiệm.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Người làm thử hỏi 5 câu. Nghĩa là gì?",
+   "options": [
+    {
+     "text": "Quy trình thiếu 5 chỗ cần bổ sung",
+     "ok": true,
+     "why": "Câu hỏi là quà để sửa tài liệu."
+    },
+    {
+     "text": "Người đó kém",
+     "ok": false,
+     "why": "Tài liệu mới là thứ đang được thử."
+    },
+    {
+     "text": "Quy trình quá dễ",
+     "ok": false,
+     "why": "Ngược lại."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết một quy trình và cho người khác làm thử.",
+   "saveTitle": "Viết quy trình để người khác làm được"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Mỗi bước một hành động",
+    "Có dấu hiệu đạt",
+    "Đã sửa sau khi thử"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "sh25",
+ "version": 1,
+ "courseId": "shopee",
+ "order": 25,
+ "title": "Giảm hàng hoàn vì giao không thành công",
+ "goal": "Hạn chế đơn giao không được",
+ "outcome": "Áp dụng cho 30 đơn và so tỷ lệ",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Giảm hàng hoàn vì giao không thành công",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop xác nhận địa chỉ thiếu số nhà của đơn {san_pham} trước khi gửi, bớt hẳn đơn quay về."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Hạn chế đơn giao không được",
+   "bullets": [
+    "Lọc đơn có địa chỉ hoặc số điện thoại bất thường.",
+    "Nhắn xác nhận qua hệ thống.",
+    "Theo dõi đơn giao lỗi lần một."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Thiết kế quy trình giảm giao không thành công cho {san_pham}. Dữ liệu: tỷ lệ [SỐ], lý do thường gặp [DÁN]. Gồm dấu hiệu cần xác nhận, tin nhắn dưới 35 chữ, việc làm khi giao lần đầu không được, thời hạn, cách ghi nguyên nhân. Tính chi phí mỗi đơn hoàn và lợi ích nếu giảm 20%. Bảo mật địa chỉ của khách.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Địa chỉ chỉ ghi “gần chợ”. Làm gì?",
+   "options": [
+    {
+     "text": "Gửi luôn cho nhanh",
+     "ok": false,
+     "why": "Khả năng cao quay về."
+    },
+    {
+     "text": "Tự đoán trên bản đồ",
+     "ok": false,
+     "why": "Có thể sai."
+    },
+    {
+     "text": "Nhắn xin thông tin trước khi gửi",
+     "ok": true,
+     "why": "Tốn một phút thay vì tốn phí hai chiều."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Áp dụng cho 30 đơn và so tỷ lệ.",
+   "saveTitle": "Giảm hàng hoàn vì giao không thành công"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có dấu hiệu lọc",
+    "Xác nhận qua sàn",
+    "Có chi phí đơn hoàn"
+   ]
+  }
+ ]
+}

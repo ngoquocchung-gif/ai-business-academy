@@ -1,0 +1,74 @@
+{
+ "id": "vd28",
+ "version": 1,
+ "courseId": "video",
+ "order": 28,
+ "title": "Làm video cho người mua tặng",
+ "goal": "Giúp người mua hộ chọn đúng mà không ngại",
+ "outcome": "Quay một video cho người mua tặng",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Làm video cho người mua tặng",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Video hướng dẫn chọn {san_pham} làm quà khi chưa biết rõ sở thích người nhận."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Giúp người mua hộ chọn đúng mà không ngại",
+   "bullets": [
+    "Hỏi người mua quà hay sợ điều gì.",
+    "Đưa ba câu hỏi họ có thể tự trả lời.",
+    "Nói cách đổi nếu không hợp."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết video 30 giây cho người mua {san_pham} tặng [NGƯỜI NHẬN]. Mở bằng nỗi lo chọn sai. Đưa 3 câu hỏi giúp họ chọn mà không cần hỏi người nhận, mỗi câu một cảnh. Nêu thời hạn đổi: [GHI], cách gói. Không dùng định kiến về tuổi hoặc giới tính của người nhận.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Thông tin nào người mua tặng cần nhất?",
+   "options": [
+    {
+     "text": "Quy trình sản xuất",
+     "ok": false,
+     "why": "Ít ảnh hưởng quyết định."
+    },
+    {
+     "text": "Lịch sử shop",
+     "ok": false,
+     "why": "Có thể để sau."
+    },
+    {
+     "text": "Có đổi được không nếu không hợp",
+     "ok": true,
+     "why": "Giảm nỗi lo chọn sai."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Quay một video cho người mua tặng.",
+   "saveTitle": "Làm video cho người mua tặng"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Ba câu hỏi dễ trả lời",
+    "Có thông tin đổi",
+    "Không định kiến"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "sh13",
+ "version": 1,
+ "courseId": "shopee",
+ "order": 13,
+ "title": "Xử lý yêu cầu trả hàng hoàn tiền",
+ "goal": "Làm đúng quy trình và học từ mỗi lần trả",
+ "outcome": "Phân loại 20 đơn trả gần nhất và sửa nguyên nhân số một",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Xử lý yêu cầu trả hàng hoàn tiền",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Khách trả {san_pham} vì khác kích thước. Shop xử lý theo sàn rồi thêm ảnh có thước đo."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Làm đúng quy trình và học từ mỗi lần trả",
+   "bullets": [
+    "Đọc lý do và bằng chứng.",
+    "Trả lời trong hạn của sàn.",
+    "Ghi nguyên nhân, sửa trang sản phẩm."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Yêu cầu trả hàng: [LÝ DO, BẰNG CHỨNG ĐÃ CHE TÊN]. Bằng chứng của shop: [GHI]. Quy định sàn tôi chép ngày [NGÀY]: [DÁN]. Tóm tắt điểm khớp và chưa khớp, việc cần làm theo thứ tự, hạn, bằng chứng bổ sung. Viết phản hồi lịch sự dưới 60 chữ. Đề xuất cách ngăn lỗi tương tự. Không khẳng định kết quả sẽ thắng hay thua.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách trả hàng nhiều vì “không giống ảnh”. Sửa gì trước?",
+   "options": [
+    {
+     "text": "Siết đổi trả",
+     "ok": false,
+     "why": "Khách càng mất tin."
+    },
+    {
+     "text": "Hạ giá",
+     "ok": false,
+     "why": "Ảnh vẫn sai."
+    },
+    {
+     "text": "Ảnh và mô tả",
+     "ok": true,
+     "why": "Đây là nguyên nhân chung cho nhiều đơn."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Phân loại 20 đơn trả gần nhất và sửa nguyên nhân số một.",
+   "saveTitle": "Xử lý yêu cầu trả hàng hoàn tiền"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Đúng hạn của sàn",
+    "Có bằng chứng",
+    "Đã sửa nguyên nhân"
+   ]
+  }
+ ]
+}

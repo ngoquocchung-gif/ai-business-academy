@@ -1,0 +1,74 @@
+{
+ "id": "sp14",
+ "version": 1,
+ "courseId": "san_pham",
+ "order": 14,
+ "title": "Cải tiến sản phẩm bằng phản hồi sau mua",
+ "goal": "Hỏi đúng lúc và sửa đúng điều khách gặp",
+ "outcome": "Phân loại phản hồi 30 ngày, sửa một điều và báo lại cho khách",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Cải tiến sản phẩm bằng phản hồi sau mua",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Sau 7 ngày dùng {san_pham}, khách góp ý hướng dẫn khó hiểu. Shop in lại tờ hướng dẫn, chưa cần đổi sản phẩm."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Hỏi đúng lúc và sửa đúng điều khách gặp",
+   "bullets": [
+    "Hỏi sau khi khách đã dùng đủ lâu.",
+    "Phân loại: sản phẩm, đóng gói, hướng dẫn, kỳ vọng.",
+    "Sửa thứ rẻ mà nhiều người gặp trước."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Phân loại phản hồi sau mua của {san_pham}: [DÁN, ĐÃ CHE TÊN]. Bảng gồm: vấn đề, nhóm nguyên nhân, số lần, mức ảnh hưởng, cách sửa rẻ nhất, thời gian. Xếp thứ tự ưu tiên và giải thích. Soạn câu báo cho khách đã góp ý biết shop đã sửa gì. Không gộp lỗi an toàn vào nhóm thường, hãy tách lên đầu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Phản hồi nào phải xử lý trước mọi thứ khác?",
+   "options": [
+    {
+     "text": "Phản hồi của khách mua nhiều nhất",
+     "ok": false,
+     "why": "An toàn không phụ thuộc giá trị đơn hàng."
+    },
+    {
+     "text": "Phản hồi liên quan an toàn",
+     "ok": true,
+     "why": "Một ca cũng cần dừng lại để xem ngay."
+    },
+    {
+     "text": "Góp ý về màu hộp",
+     "ok": false,
+     "why": "Có thể xếp sau."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Phân loại phản hồi 30 ngày, sửa một điều và báo lại cho khách.",
+   "saveTitle": "Cải tiến sản phẩm bằng phản hồi sau mua"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Lỗi an toàn được tách riêng",
+    "Có số lần",
+    "Khách góp ý được báo lại"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "sp24",
+ "version": 1,
+ "courseId": "san_pham",
+ "order": 24,
+ "title": "Đóng gói an toàn mà không tốn quá tay",
+ "goal": "Chọn cách gói vừa chống hỏng vừa giữ được lãi",
+ "outcome": "Gói thử hai cách, thả thử và chọn một cách kèm chi phí mỗi đơn",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Đóng gói an toàn mà không tốn quá tay",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop thả thử gói {san_pham} từ ngang bàn ba lần. Loại hộp rẻ hơn vẫn đạt, chỉ cần thêm giấy chèn hai góc."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Chọn cách gói vừa chống hỏng vừa giữ được lãi",
+   "bullets": [
+    "Ghi các kiểu hỏng từng gặp khi giao.",
+    "Gói thử hai cách rồi tự thả từ ngang bàn.",
+    "Tính tiền và thời gian gói mỗi đơn."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Giúp tôi so hai cách đóng gói {san_pham}. Cách 1: [VẬT LIỆU, GIÁ, PHÚT GÓI]. Cách 2: [VẬT LIỆU, GIÁ, PHÚT GÓI]. Hỏng hóc từng gặp: [GHI]. Lập bảng so sánh, đề xuất phép thử tại nhà và mức đạt. Viết hướng dẫn gói 5 bước cho người mới, kèm danh sách phải có trong hộp. Nhắc tôi xem quy định của đơn vị vận chuyển về hàng dễ vỡ, chất lỏng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Hộp đẹp hơn nhưng làm lãi mỗi đơn giảm mạnh. Nên chọn sao?",
+   "options": [
+    {
+     "text": "Giữ hộp đủ an toàn, thêm một chi tiết nhỏ rẻ tiền",
+     "ok": true,
+     "why": "Khách cần hàng nguyên vẹn trước tiên."
+    },
+    {
+     "text": "Chọn hộp đẹp bằng mọi giá",
+     "ok": false,
+     "why": "Lãi mỏng khiến shop khó bền."
+    },
+    {
+     "text": "Bỏ lớp chống sốc",
+     "ok": false,
+     "why": "Hàng hỏng còn tốn hơn."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Gói thử hai cách, thả thử và chọn một cách kèm chi phí mỗi đơn.",
+   "saveTitle": "Đóng gói an toàn mà không tốn quá tay"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Đã thử va đập",
+    "Có chi phí và số phút gói",
+    "Người mới gói theo hướng dẫn được"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "ha17",
+ "version": 1,
+ "courseId": "hinh_anh",
+ "order": 17,
+ "title": "Làm ảnh có người mà vẫn tự nhiên",
+ "goal": "Dùng người thật đã đồng ý thay cho người AI vẽ",
+ "outcome": "Chụp ba ảnh có người thật và lưu tin nhắn đồng ý",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Làm ảnh có người mà vẫn tự nhiên",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Người quen của shop đồng ý cầm {san_pham} chụp vài tấm. Ảnh nhìn thật hơn người do AI tạo."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Dùng người thật đã đồng ý thay cho người AI vẽ",
+   "bullets": [
+    "Xin đồng ý bằng tin nhắn, ghi rõ dùng ở đâu.",
+    "Cho họ làm một việc thay vì tạo dáng.",
+    "Không dùng AI đổi mặt hay dáng."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lên kế hoạch buổi chụp 30 phút với người thật dùng {san_pham}. Gồm: tin nhắn xin phép sử dụng hình ảnh nêu rõ nơi đăng và thời hạn, 6 hành động tự nhiên để chụp, góc máy cho từng hành động, đồ cần chuẩn bị, cách chụp không lộ mặt nếu người đó muốn. Không đề xuất chỉnh sửa khuôn mặt hoặc cơ thể.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Dùng người mẫu AI mặc sản phẩm có rủi ro gì?",
+   "options": [
+    {
+     "text": "Chỉ tốn thời gian",
+     "ok": false,
+     "why": "Vấn đề lớn hơn là sai lệch."
+    },
+    {
+     "text": "Sản phẩm trên người có thể khác thật và khách bị hiểu nhầm",
+     "ok": true,
+     "why": "Độ rủ, độ dài do AI tự vẽ ra."
+    },
+    {
+     "text": "Không có rủi ro",
+     "ok": false,
+     "why": "Khách mua dựa trên hình ảnh đó."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Chụp ba ảnh có người thật và lưu tin nhắn đồng ý.",
+   "saveTitle": "Làm ảnh có người mà vẫn tự nhiên"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có đồng ý bằng chữ",
+    "Hành động tự nhiên",
+    "Không chỉnh mặt và dáng"
+   ]
+  }
+ ]
+}

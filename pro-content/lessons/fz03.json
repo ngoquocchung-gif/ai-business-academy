@@ -1,0 +1,74 @@
+{
+ "id": "fz03",
+ "version": 1,
+ "courseId": "facebook_zalo",
+ "order": 3,
+ "title": "Lập lịch đăng Facebook hai tuần",
+ "goal": "Có nhịp đăng đều với nội dung cân bằng",
+ "outcome": "Lập lịch và làm sẵn bốn bài đầu",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Lập lịch đăng Facebook hai tuần",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Hai tuần của {san_pham}: 3 hỏi đáp, 2 hậu trường, 2 hướng dẫn, 1 bài bán, còn lại để trả lời khách."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Có nhịp đăng đều với nội dung cân bằng",
+   "bullets": [
+    "Chọn số bài làm được khi bận nhất.",
+    "Gán loại bài cho từng ngày.",
+    "Để trống hai ngày cho việc phát sinh."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lập lịch 14 ngày trên Facebook cho {san_pham}, tối đa [SỐ] bài mỗi tuần. Ý và chất liệu có sẵn: [DÁN]. Bảng gồm ngày, loại bài, câu mở, hình, lời mời, thời gian làm. Không quá 25% là bài bán. Giờ đăng dựa trên số liệu của tôi: [GIỜ KHÁCH HAY NHẮN]; nếu trống thì đề xuất cách thử, không khẳng định giờ vàng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "“Giờ vàng” lấy trên mạng có đáng tin?",
+   "options": [
+    {
+     "text": "Nên thử với khách của mình",
+     "ok": true,
+     "why": "Mỗi nhóm khách có thói quen khác nhau."
+    },
+    {
+     "text": "Có, áp dụng luôn",
+     "ok": false,
+     "why": "Có thể không hợp với khách của bạn."
+    },
+    {
+     "text": "Đăng giờ nào cũng thế",
+     "ok": false,
+     "why": "Giờ đăng vẫn có ảnh hưởng."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Lập lịch và làm sẵn bốn bài đầu.",
+   "saveTitle": "Lập lịch đăng Facebook hai tuần"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Bài bán không quá một phần tư",
+    "Có ngày trống",
+    "Giờ đăng dựa trên số liệu"
+   ]
+  }
+ ]
+}

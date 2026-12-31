@@ -1,0 +1,74 @@
+{
+ "id": "vp04",
+ "version": 1,
+ "courseId": "viet_prompt",
+ "order": 4,
+ "title": "Yêu cầu trình bày bảng, danh sách hay đoạn văn",
+ "goal": "Chọn cách trình bày hợp với việc bạn sẽ làm tiếp theo",
+ "outcome": "Làm ba cách trình bày cho sản phẩm của bạn và dán thử từng cách vào nơi sẽ dùng",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Yêu cầu trình bày bảng, danh sách hay đoạn văn",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "So ba phiên bản {san_pham} bằng bảng thì nhìn một lần là thấy. Còn tin nhắn cho khách thì cần đoạn văn, không cần bảng."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Chọn cách trình bày hợp với việc bạn sẽ làm tiếp theo",
+   "bullets": [
+    "Nghĩ xem kết quả sẽ dán vào đâu.",
+    "Bảng để so sánh, danh sách để làm theo, đoạn văn để đăng.",
+    "Ghi rõ tên cột hoặc số mục."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Trình bày cùng một nội dung theo ba cách để tôi chọn. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}.\nCách 1: bảng 3 cột gồm đặc điểm, lợi ích cho khách, bằng chứng tôi có. Cách 2: danh sách 5 gạch đầu dòng dưới 12 chữ. Cách 3: đoạn văn 60 chữ để nhắn tin. Cuối mỗi cách ghi nên dùng ở đâu.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Cần gửi cho khách qua tin nhắn. Chọn cách nào?",
+   "options": [
+    {
+     "text": "Bảng nhiều cột",
+     "ok": false,
+     "why": "Khó đọc trên điện thoại."
+    },
+    {
+     "text": "Danh sách 20 mục",
+     "ok": false,
+     "why": "Khách sẽ không đọc hết."
+    },
+    {
+     "text": "Đoạn văn ngắn",
+     "ok": true,
+     "why": "Bảng thường vỡ dòng khi dán vào tin nhắn."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Làm ba cách trình bày cho sản phẩm của bạn và dán thử từng cách vào nơi sẽ dùng.",
+   "saveTitle": "Yêu cầu trình bày bảng, danh sách hay đoạn văn"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Bảng có tên cột rõ",
+    "Đoạn văn dán vào tin nhắn không vỡ",
+    "Ba cách cùng một dữ kiện"
+   ]
+  }
+ ]
+}

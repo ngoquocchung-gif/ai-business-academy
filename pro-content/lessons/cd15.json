@@ -1,0 +1,74 @@
+{
+ "id": "cd15",
+ "version": 1,
+ "courseId": "chot_don",
+ "order": 15,
+ "title": "Ghi thông tin khách vừa đủ",
+ "goal": "Nhớ điều giúp phục vụ tốt, không thu thập thừa",
+ "outcome": "Rà lại sổ khách và xóa cột không cần",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Ghi thông tin khách vừa đủ",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop ghi “thích loại nhẹ, hẹn hàng về báo” cho khách hỏi {san_pham}, không ghi chuyện gia đình."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Nhớ điều giúp phục vụ tốt, không thu thập thừa",
+   "bullets": [
+    "Liệt kê điều thật sự dùng tới.",
+    "Bỏ thông tin nhạy cảm.",
+    "Đặt hạn xóa."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Thiết kế sổ khách hàng tối giản cho shop bán {san_pham}. Đề xuất tối đa 8 cột, mỗi cột ghi mục đích, ai được xem, giữ bao lâu. Chỉ ra thông tin không nên lưu. Viết câu xin phép lưu thông tin dưới 30 chữ và cách xử lý khi khách muốn xóa. Nhắc tôi xem quy định bảo vệ dữ liệu cá nhân hiện hành.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách kể đang bệnh. Ghi vào sổ?",
+   "options": [
+    {
+     "text": "Không, trừ khi thật cần và khách đồng ý",
+     "ok": true,
+     "why": "Đây là thông tin nhạy cảm."
+    },
+    {
+     "text": "Có, để hỏi thăm",
+     "ok": false,
+     "why": "Có thể làm khách khó chịu."
+    },
+    {
+     "text": "Có, vì họ tự kể",
+     "ok": false,
+     "why": "Kể không có nghĩa là cho lưu."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Rà lại sổ khách và xóa cột không cần.",
+   "saveTitle": "Ghi thông tin khách vừa đủ"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Mỗi cột có mục đích",
+    "Không lưu điều nhạy cảm",
+    "Biết cách xóa"
+   ]
+  }
+ ]
+}

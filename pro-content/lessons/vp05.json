@@ -1,0 +1,74 @@
+{
+ "id": "vp05",
+ "version": 1,
+ "courseId": "viet_prompt",
+ "order": 5,
+ "title": "Chia việc lớn thành từng bước nhỏ",
+ "goal": "Làm một nội dung dài qua nhiều lượt để giữ chất lượng",
+ "outcome": "Làm một bài qua đủ 4 bước",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Chia việc lớn thành từng bước nhỏ",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Thay vì xin cả bộ bài cho {san_pham}, shop đi từng bước: tìm góc nhìn, chọn góc, viết dàn ý, rồi mới viết bài."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Làm một nội dung dài qua nhiều lượt để giữ chất lượng",
+   "bullets": [
+    "Viết ra các bước bạn vẫn làm bằng tay.",
+    "Mỗi lượt chỉ giao một bước.",
+    "Duyệt kết quả từng bước rồi mới đi tiếp."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Chúng ta sẽ làm một bài bán hàng qua 4 bước, bạn chỉ làm một bước rồi dừng chờ tôi. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}.\nBước 1: đưa 6 góc nhìn khác nhau, mỗi góc một câu. Bước 2: tôi chọn, bạn viết dàn ý 4 dòng. Bước 3: viết bài 120 chữ. Bước 4: tự soát theo giá, thông tin thật và lời mời. Bắt đầu bước 1.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Vì sao nên dừng sau từng bước?",
+   "options": [
+    {
+     "text": "Để cuộc trò chuyện dài hơn",
+     "ok": false,
+     "why": "Dài không phải mục tiêu."
+    },
+    {
+     "text": "Sai ở đầu thì sửa sớm, đỡ làm lại cả bài",
+     "ok": true,
+     "why": "Góc nhìn sai thì viết hay cũng không dùng được."
+    },
+    {
+     "text": "Để AI nghỉ",
+     "ok": false,
+     "why": "AI không cần nghỉ."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Làm một bài qua đủ 4 bước. Ghi bước nào bạn phải sửa nhiều nhất.",
+   "saveTitle": "Chia việc lớn thành từng bước nhỏ"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "AI dừng đúng sau mỗi bước",
+    "Bạn đã chọn góc nhìn",
+    "Bản cuối khớp dàn ý"
+   ]
+  }
+ ]
+}

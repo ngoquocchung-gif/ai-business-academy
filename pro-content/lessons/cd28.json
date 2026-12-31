@@ -1,0 +1,74 @@
+{
+ "id": "cd28",
+ "version": 1,
+ "courseId": "chot_don",
+ "order": 28,
+ "title": "Xử lý khi AI hoặc nhân viên trả lời sai",
+ "goal": "Sửa nhanh và giữ lời hợp lý với khách",
+ "outcome": "Viết nguyên tắc xử lý báo sai giá",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Xử lý khi AI hoặc nhân viên trả lời sai",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Người phụ báo nhầm giá {san_pham}. Shop báo lại ngay, xin lỗi và quyết định theo nguyên tắc đã đặt trước."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Sửa nhanh và giữ lời hợp lý với khách",
+   "bullets": [
+    "Liên hệ khách ngay khi phát hiện.",
+    "Nói thẳng chỗ sai.",
+    "Áp dụng nguyên tắc xử lý thống nhất."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Shop đã trả lời sai: [NỘI DUNG SAI], đúng là [NỘI DUNG ĐÚNG], khách [ĐÃ/CHƯA] đặt cọc. Viết tin đính chính dưới 50 chữ, xin lỗi, đưa lựa chọn. Phân tích được mất của việc giữ giá đã báo so với điều chỉnh. Đề xuất nguyên tắc chung cho các mức sai lệch và cách ngăn lặp lại. Không đổ lỗi cho AI hoặc nhân viên trước mặt khách.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "“Do chatbot trả lời, không phải shop” là câu trả lời thế nào?",
+   "options": [
+    {
+     "text": "Hợp lý",
+     "ok": false,
+     "why": "Khách không quan tâm ai gõ."
+    },
+    {
+     "text": "Nên dùng để né",
+     "ok": false,
+     "why": "Mất niềm tin."
+    },
+    {
+     "text": "Không nên, khách đang nói chuyện với shop",
+     "ok": true,
+     "why": "Shop chịu trách nhiệm về công cụ của mình."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết nguyên tắc xử lý báo sai giá.",
+   "saveTitle": "Xử lý khi AI hoặc nhân viên trả lời sai"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Đính chính ngay",
+    "Có lựa chọn cho khách",
+    "Có cách ngăn lặp lại"
+   ]
+  }
+ ]
+}

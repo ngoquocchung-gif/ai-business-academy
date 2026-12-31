@@ -1,0 +1,74 @@
+{
+ "id": "sh31",
+ "version": 1,
+ "courseId": "shopee",
+ "order": 31,
+ "title": "Lập lịch vận hành gian hàng hằng ngày",
+ "goal": "Không sót đơn, tin nhắn, hàng sắp hết",
+ "outcome": "Chạy lịch ba ngày và sửa chỗ quá tải",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Lập lịch vận hành gian hàng hằng ngày",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Sáng xử lý đơn {san_pham}, trưa trả lời, chiều cập nhật kho, tối xem ba con số."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Không sót đơn, tin nhắn, hàng sắp hết",
+   "bullets": [
+    "Ghi mọi việc lặp lại.",
+    "Xếp theo hạn giao.",
+    "Dành 10 phút cuối ngày kiểm tra."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lập lịch vận hành gian hàng cho [SỐ] người, [SỐ] đơn mỗi ngày, hạn giao cho vận chuyển lúc [GIỜ]. Chia việc sáng, trưa, chiều, tối; mỗi việc ghi phút, người làm, điều gì xảy ra nếu bỏ sót. Thêm việc hằng tuần: đánh giá, số liệu, kho {san_pham}. Có phiên bản ngày đông gấp đôi. Tính tổng giờ và chỉ ra chỗ quá tải.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Hai việc cùng lúc: đơn sắp quá hạn và chỉnh ảnh bìa. Chọn?",
+   "options": [
+    {
+     "text": "Ảnh bìa vì giúp bán lâu dài",
+     "ok": false,
+     "why": "Có thể làm sau."
+    },
+    {
+     "text": "Làm nửa mỗi việc",
+     "ok": false,
+     "why": "Dễ trễ cả hai."
+    },
+    {
+     "text": "Đơn sắp quá hạn",
+     "ok": true,
+     "why": "Trễ hạn ảnh hưởng khách ngay."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Chạy lịch ba ngày và sửa chỗ quá tải.",
+   "saveTitle": "Lập lịch vận hành gian hàng hằng ngày"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Đúng hạn giao",
+    "Có người chịu trách nhiệm",
+    "Có phiên bản ngày đông"
+   ]
+  }
+ ]
+}

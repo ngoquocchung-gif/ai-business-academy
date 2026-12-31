@@ -1,0 +1,74 @@
+{
+ "id": "ha09",
+ "version": 1,
+ "courseId": "hinh_anh",
+ "order": 9,
+ "title": "Tạo bộ ảnh đồng bộ cho cả gian hàng",
+ "goal": "Giữ nền, ánh sáng, bố cục giống nhau giữa các món",
+ "outcome": "Làm bộ 4 ảnh theo một công thức và lưu công thức đó",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tạo bộ ảnh đồng bộ cho cả gian hàng",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop dùng cùng màu nền và góc chụp cho {san_pham} và các món khác. Gian hàng nhìn gọn như một cửa hàng thật."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Giữ nền, ánh sáng, bố cục giống nhau giữa các món",
+   "bullets": [
+    "Chọn một công thức: màu nền, góc, khoảng trống.",
+    "Viết công thức thành prompt cố định.",
+    "Đặt 6 ảnh cạnh nhau để soát."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Đây là ảnh mẫu tôi ưng ý. Tả lại công thức gồm: màu nền, hướng sáng, độ mềm của bóng, góc máy, tỷ lệ sản phẩm trong khung, khoảng trống. Sau đó áp dụng đúng công thức cho ảnh {san_pham} thứ hai đính kèm, giữ nguyên {giu_nguyen}. Viết công thức thành đoạn dưới 80 chữ để tôi dùng cho mọi món.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Bộ ảnh lệch màu nền giữa các món. Sửa hiệu quả nhất bằng cách nào?",
+   "options": [
+    {
+     "text": "Dùng cùng đoạn công thức và ảnh mẫu cho mọi lần",
+     "ok": true,
+     "why": "Đầu vào giống nhau cho kết quả gần nhau."
+    },
+    {
+     "text": "Sửa từng ảnh bằng mắt",
+     "ok": false,
+     "why": "Tốn công và vẫn lệch."
+    },
+    {
+     "text": "Phủ bộ lọc mạnh",
+     "ok": false,
+     "why": "Màu sản phẩm cũng sai theo."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Làm bộ 4 ảnh theo một công thức và lưu công thức đó.",
+   "saveTitle": "Tạo bộ ảnh đồng bộ cho cả gian hàng"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Nền cùng màu",
+    "Sản phẩm cùng tỷ lệ",
+    "Có công thức viết ra"
+   ]
+  }
+ ]
+}

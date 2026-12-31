@@ -1,0 +1,74 @@
+{
+ "id": "fz11",
+ "version": 1,
+ "courseId": "facebook_zalo",
+ "order": 11,
+ "title": "Đọc số liệu trang Facebook",
+ "goal": "Chọn ba con số để theo dõi, bỏ số gây nhiễu",
+ "outcome": "Lập bảng ba số cho bốn tuần gần nhất",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Đọc số liệu trang Facebook",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop chỉ nhìn tiếp cận, tin nhắn, đơn của {san_pham}. Lượt thích trang không còn làm họ lo."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Chọn ba con số để theo dõi, bỏ số gây nhiễu",
+   "bullets": [
+    "Chọn ba số gắn với mục tiêu.",
+    "Ghi mỗi tuần cùng một ngày.",
+    "So với bốn tuần trước, không so từng ngày."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Số liệu trang 4 tuần: [DÁN BẢNG]. Mục tiêu tháng: [GHI]. Chọn 3 số nên theo dõi và giải thích. Tính thay đổi giữa các tuần, chỉ ra tuần khác thường và câu hỏi cần kiểm tra. Đề xuất một việc cho tuần tới. Không kết luận nguyên nhân chỉ từ số liệu này, hãy nêu thêm dữ liệu cần xem.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Tiếp cận giảm nhưng tin nhắn tăng. Có đáng lo?",
+   "options": [
+    {
+     "text": "Không cần xem nữa",
+     "ok": false,
+     "why": "Vẫn nên theo dõi xu hướng."
+    },
+    {
+     "text": "Chưa hẳn, có thể bài đang tới đúng người hơn",
+     "ok": true,
+     "why": "Nhìn số gần đơn hàng hơn."
+    },
+    {
+     "text": "Rất đáng lo",
+     "ok": false,
+     "why": "Tiếp cận không phải mục tiêu cuối."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Lập bảng ba số cho bốn tuần gần nhất.",
+   "saveTitle": "Đọc số liệu trang Facebook"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Ba số gắn với mục tiêu",
+    "So theo tuần",
+    "Có một việc cho tuần tới"
+   ]
+  }
+ ]
+}

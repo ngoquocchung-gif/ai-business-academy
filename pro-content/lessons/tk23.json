@@ -1,0 +1,74 @@
+{
+ "id": "tk23",
+ "version": 1,
+ "courseId": "tiktok",
+ "order": 23,
+ "title": "Trưng bày hàng khi phát trực tiếp",
+ "goal": "Sắp bàn và khung hình để người xem thấy rõ",
+ "outcome": "Sắp bàn, chụp màn hình và sửa hai điểm",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Trưng bày hàng khi phát trực tiếp",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "{san_pham} ở giữa, món phụ hai bên, bảng giá {gia} phía sau. Người xem không phải hỏi lại."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Sắp bàn và khung hình để người xem thấy rõ",
+   "bullets": [
+    "Đặt máy ngang ngực, thấy tay và hàng.",
+    "Tối đa năm món trên bàn.",
+    "Kiểm tra trên điện thoại khác."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Vẽ bằng lời sơ đồ bàn livestream rộng [KÍCH THƯỚC] cho {san_pham} và [SỐ] món phụ. Ghi vị trí máy, đèn, hàng chính, bảng thông tin, nước uống, sổ ghi, người phụ. Có cách đổi món nhanh trong 5 giây. Kèm danh sách kiểm tra 10 phút trước giờ phát gồm tiếng, sáng, pin, mạng, giá.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Bàn có 20 món cùng lúc. Người xem thấy gì?",
+   "options": [
+    {
+     "text": "Không ảnh hưởng",
+     "ok": false,
+     "why": "Khung hình nhỏ nên rất ảnh hưởng."
+    },
+    {
+     "text": "Rối, không biết đang nói về món nào",
+     "ok": true,
+     "why": "Cất bớt, đưa ra từng món."
+    },
+    {
+     "text": "Shop nhiều hàng",
+     "ok": false,
+     "why": "Có thể nhưng khó tập trung."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Sắp bàn, chụp màn hình và sửa hai điểm.",
+   "saveTitle": "Trưng bày hàng khi phát trực tiếp"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Hàng chính ở giữa",
+    "Tối đa năm món",
+    "Bảng giá đọc được"
+   ]
+  }
+ ]
+}

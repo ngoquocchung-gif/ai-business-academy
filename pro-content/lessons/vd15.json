@@ -1,0 +1,74 @@
+{
+ "id": "vd15",
+ "version": 1,
+ "courseId": "video",
+ "order": 15,
+ "title": "Tạo video từ ảnh có sẵn",
+ "goal": "Ghép ảnh thành video có nhịp và có câu chuyện",
+ "outcome": "Làm một video từ ảnh có sẵn trong 15 phút",
+ "minutes": 10,
+ "tool": "capcut",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tạo video từ ảnh có sẵn",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Sáu ảnh {san_pham} thành video 15 giây: câu hỏi, chi tiết, cách dùng, giá."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Ghép ảnh thành video có nhịp và có câu chuyện",
+   "bullets": [
+    "Xếp ảnh theo câu chuyện, không theo ngày chụp.",
+    "Mỗi ảnh 2 đến 3 giây.",
+    "Phóng nhẹ vào chi tiết cần nhìn."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tôi có các ảnh {san_pham}: [ĐÁNH SỐ VÀ TẢ]. Sắp thành video 15 giây có mở đầu, 3 ý, kết. Bảng gồm số ảnh, giây, chuyển động nhẹ, chữ dưới 7 chữ, lời đọc. Chỉ ra ảnh nên bỏ và ảnh còn thiếu. Không dùng AI để tạo chuyển động làm sản phẩm biến dạng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "capcut"
+  },
+  {
+   "type": "choice",
+   "title": "AI làm ảnh chuyển động khiến sản phẩm méo đi. Xử lý?",
+   "options": [
+    {
+     "text": "Dùng phóng to thu nhỏ đơn giản",
+     "ok": true,
+     "why": "Vẫn sinh động mà sản phẩm đúng."
+    },
+    {
+     "text": "Đăng vì trông lạ",
+     "ok": false,
+     "why": "Khách thấy sai hình dáng."
+    },
+    {
+     "text": "Che bằng hiệu ứng",
+     "ok": false,
+     "why": "Che đi thứ khách cần xem."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Làm một video từ ảnh có sẵn trong 15 phút.",
+   "saveTitle": "Tạo video từ ảnh có sẵn"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có thứ tự câu chuyện",
+    "Sản phẩm không biến dạng",
+    "Chữ đọc kịp"
+   ]
+  }
+ ]
+}

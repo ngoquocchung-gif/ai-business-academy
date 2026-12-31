@@ -1,0 +1,74 @@
+{
+ "id": "ha31",
+ "version": 1,
+ "courseId": "hinh_anh",
+ "order": 31,
+ "title": "Tạo bộ ảnh theo quy định của sàn",
+ "goal": "Chuẩn bị ảnh bìa, chi tiết, kích thước, cách dùng đúng yêu cầu",
+ "outcome": "Hoàn thành bộ ảnh cho một sản phẩm và soát theo quy định vừa đọc",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tạo bộ ảnh theo quy định của sàn",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Trước khi đăng {san_pham}, shop mở trang hướng dẫn của sàn để xem kích thước và nội dung bị cấm."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Chuẩn bị ảnh bìa, chi tiết, kích thước, cách dùng đúng yêu cầu",
+   "bullets": [
+    "Tìm trang quy định ảnh hiện hành và ghi ngày.",
+    "Lập danh sách ảnh cần có.",
+    "Kiểm tra chữ, khung, thông tin liên hệ trên ảnh."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Quy định ảnh hiện hành của sàn [TÊN SÀN] mà tôi vừa chép ngày [NGÀY]: [DÁN]. Lập danh sách 7 ảnh cho {san_pham}: ảnh bìa, góc khác, chi tiết, kích thước, cách dùng, trong hộp có gì, câu hỏi thường gặp. Mỗi ảnh ghi yêu cầu phải đạt theo quy định trên và nội dung cần chụp. Chỉ dựa vào phần tôi dán.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Vì sao phải ghi ngày xem quy định?",
+   "options": [
+    {
+     "text": "Để nộp cho sàn",
+     "ok": false,
+     "why": "Không cần nộp."
+    },
+    {
+     "text": "Vì AI yêu cầu",
+     "ok": false,
+     "why": "Đây là thói quen có lợi cho bạn."
+    },
+    {
+     "text": "Quy định có thể thay đổi",
+     "ok": true,
+     "why": "Biết khi nào cần kiểm tra lại."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Hoàn thành bộ ảnh cho một sản phẩm và soát theo quy định vừa đọc.",
+   "saveTitle": "Tạo bộ ảnh theo quy định của sàn"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Đúng quy định hiện hành",
+    "Đủ loại ảnh khách cần",
+    "Không có thông tin bị cấm"
+   ]
+  }
+ ]
+}

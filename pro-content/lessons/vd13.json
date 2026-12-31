@@ -1,0 +1,74 @@
+{
+ "id": "vd13",
+ "version": 1,
+ "courseId": "video",
+ "order": 13,
+ "title": "Quay so sánh hai phiên bản",
+ "goal": "Giúp khách nhìn ra khác biệt bằng cùng một phép thử",
+ "outcome": "Quay một phép so sánh công bằng",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Quay so sánh hai phiên bản",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Hai phiên bản {san_pham} được thử cùng cách, cùng góc, đặt cạnh nhau. Khách tự thấy khác gì."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Giúp khách nhìn ra khác biệt bằng cùng một phép thử",
+   "bullets": [
+    "Chọn một phép thử an toàn, lặp lại được.",
+    "Giữ nguyên ánh sáng, góc, lực tay.",
+    "Nói loại nào hợp với ai."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lên kịch bản video 30 giây so sánh [PHIÊN BẢN A] và [PHIÊN BẢN B] của {san_pham}. Đề xuất 3 phép thử an toàn thấy được bằng mắt, chọn một. Ghi điều kiện phải giữ giống nhau. Lời kết theo dạng “chọn A nếu…, chọn B nếu…”. Không chê loại rẻ hơn, không suy ra độ bền dài hạn từ một lần thử.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Đổ nước lên hai loại vải một lần rồi kết luận “bền hơn”. Sai ở đâu?",
+   "options": [
+    {
+     "text": "Nên đổ nhiều nước hơn",
+     "ok": false,
+     "why": "Vẫn không đo độ bền."
+    },
+    {
+     "text": "Không sai",
+     "ok": false,
+     "why": "Khách sẽ hiểu nhầm."
+    },
+    {
+     "text": "Phép thử nước không nói gì về độ bền",
+     "ok": true,
+     "why": "Chỉ kết luận đúng điều đã thử."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Quay một phép so sánh công bằng.",
+   "saveTitle": "Quay so sánh hai phiên bản"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Cùng điều kiện",
+    "Kết luận đúng phép thử",
+    "Có gợi ý theo nhu cầu"
+   ]
+  }
+ ]
+}

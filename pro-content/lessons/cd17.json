@@ -1,0 +1,74 @@
+{
+ "id": "cd17",
+ "version": 1,
+ "courseId": "chot_don",
+ "order": 17,
+ "title": "Bán cho khách mua số lượng lớn",
+ "goal": "Trả lời yêu cầu báo giá sỉ rõ ràng",
+ "outcome": "Tính ba bậc giá và viết mẫu báo giá",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Bán cho khách mua số lượng lớn",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Có người hỏi 200 {san_pham}. Shop gửi bảng giá theo bậc, thời gian, cọc, điều kiện đổi lỗi."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Trả lời yêu cầu báo giá sỉ rõ ràng",
+   "bullets": [
+    "Hỏi mục đích, số lượng, ngày cần.",
+    "Tính lãi từng bậc.",
+    "Ghi báo giá có hạn hiệu lực."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Soạn báo giá sỉ {san_pham}. Giá vốn [SỐ], chi phí mỗi đơn lớn [SỐ], lãi tối thiểu [SỐ], sức cung cấp [SỐ] mỗi tuần. Đề xuất 3 bậc giá, trình bày phép tính. Viết 5 câu hỏi cần biết trước, tin gửi báo giá dưới 80 chữ, mục điều kiện: cọc, giao, lỗi, hủy, hạn hiệu lực. Chỉ ra dấu hiệu lừa đảo hay gặp ở đơn lớn.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách đặt 200 món, yêu cầu giao trước trả tiền sau. Nên?",
+   "options": [
+    {
+     "text": "Từ chối ngay không giải thích",
+     "ok": false,
+     "why": "Có thể thương lượng."
+    },
+    {
+     "text": "Yêu cầu cọc và thỏa thuận bằng văn bản",
+     "ok": true,
+     "why": "Đơn lớn thì rủi ro lớn."
+    },
+    {
+     "text": "Giao hết để giữ khách",
+     "ok": false,
+     "why": "Có thể mất trắng."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Tính ba bậc giá và viết mẫu báo giá.",
+   "saveTitle": "Bán cho khách mua số lượng lớn"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có lãi ở mọi bậc",
+    "Có cọc và hạn",
+    "Nhận ra dấu hiệu rủi ro"
+   ]
+  }
+ ]
+}

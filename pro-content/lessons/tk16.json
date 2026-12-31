@@ -1,0 +1,74 @@
+{
+ "id": "tk16",
+ "version": 1,
+ "courseId": "tiktok",
+ "order": 16,
+ "title": "Tính lãi thật trên TikTok Shop",
+ "goal": "Biết còn lại bao nhiêu sau mọi khoản trừ",
+ "outcome": "Tính lãi thật cho hai món",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tính lãi thật trên TikTok Shop",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Đơn {san_pham} giá {gia} trừ phí, voucher, hoa hồng, đóng gói và hàng hoàn mới ra lãi thật."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Biết còn lại bao nhiêu sau mọi khoản trừ",
+   "bullets": [
+    "Lấy số từ báo cáo và trang phí chính thức.",
+    "Tính riêng đơn thường và đơn qua người giới thiệu.",
+    "Cộng chi phí hàng hoàn."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tính lãi mỗi đơn {san_pham}: giá khách trả [SỐ], giá vốn [SỐ], các phí tôi tra ngày [NGÀY]: [LIỆT KÊ %], voucher shop chịu [SỐ], hoa hồng [SỐ %], đóng gói [SỐ], tỷ lệ hoàn [SỐ %], chi phí mỗi đơn hoàn [SỐ]. Trình bày từng bước cho đơn thường và đơn liên kết. Tìm mức hoa hồng tối đa để còn lãi [SỐ].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Doanh thu tăng gấp đôi nhưng tiền còn lại như cũ. Xem gì?",
+   "options": [
+    {
+     "text": "Số người theo dõi",
+     "ok": false,
+     "why": "Không giải thích được tiền."
+    },
+    {
+     "text": "Tăng thêm quảng cáo",
+     "ok": false,
+     "why": "Có thể làm lãi giảm tiếp."
+    },
+    {
+     "text": "Voucher, hoa hồng, tỷ lệ hoàn",
+     "ok": true,
+     "why": "Các khoản này hay tăng cùng doanh thu."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Tính lãi thật cho hai món.",
+   "saveTitle": "Tính lãi thật trên TikTok Shop"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Phí lấy từ nguồn chính thức",
+    "Có hàng hoàn",
+    "Biết hoa hồng tối đa"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "td27",
+ "version": 1,
+ "courseId": "tu_dong_hoa",
+ "order": 27,
+ "title": "Phân tích đối tượng chi phí để cắt giảm",
+ "goal": "Cắt khoản ít giá trị mà không hại khách",
+ "outcome": "Cắt một khoản và theo dõi 30 ngày",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Phân tích đối tượng chi phí để cắt giảm",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop bỏ hai phần mềm không dùng, giữ lớp chống sốc cho {san_pham}."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Cắt khoản ít giá trị mà không hại khách",
+   "bullets": [
+    "Xếp chi phí từ lớn tới nhỏ.",
+    "Hỏi: bỏ đi khách có thấy khác không.",
+    "Thử cắt một khoản trong 30 ngày."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Danh sách chi phí 3 tháng: [DÁN]. Phân nhóm: khách cảm nhận được, giữ shop hoạt động, có thể thay, có thể bỏ. Tìm khoản trùng, khoản tự gia hạn, khoản tăng bất thường. Đề xuất 5 việc tiết kiệm, ghi số tiền, rủi ro, cách thử. Không đề xuất cắt an toàn, chất lượng tối thiểu, nghĩa vụ thuế hay lương.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khoản nào không nên cắt đầu tiên?",
+   "options": [
+    {
+     "text": "Khoản bảo đảm an toàn và chất lượng hàng",
+     "ok": true,
+     "why": "Cắt ở đây sẽ trả giá đắt hơn."
+    },
+    {
+     "text": "Phần mềm không ai mở",
+     "ok": false,
+     "why": "Nên xem để bỏ."
+    },
+    {
+     "text": "Đăng ký trùng",
+     "ok": false,
+     "why": "Nên bỏ ngay."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Cắt một khoản và theo dõi 30 ngày.",
+   "saveTitle": "Phân tích đối tượng chi phí để cắt giảm"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Không hại khách",
+    "Có số tiền tiết kiệm",
+    "Có thời hạn thử"
+   ]
+  }
+ ]
+}

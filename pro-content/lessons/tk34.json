@@ -1,0 +1,74 @@
+{
+ "id": "tk34",
+ "version": 1,
+ "courseId": "tiktok",
+ "order": 34,
+ "title": "Phân tích một video tốt của kênh khác để học",
+ "goal": "Học cấu trúc mà không chép nội dung",
+ "outcome": "Phân tích một video và quay phiên bản của riêng bạn",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Phân tích một video tốt của kênh khác để học",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop ghi lại nhịp cảnh của một video hay, rồi làm video {san_pham} với câu chuyện hoàn toàn khác."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Học cấu trúc mà không chép nội dung",
+   "bullets": [
+    "Xem ba lần: hình, lời, nhịp cắt.",
+    "Viết cấu trúc bằng từ chung.",
+    "Thay toàn bộ nội dung bằng chuyện của bạn."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tôi xem một video và ghi lại: [TẢ TỪNG CẢNH THEO GIÂY, KHÔNG CHÉP LỜI NGUYÊN VĂN]. Rút cấu trúc chung: cách mở, cách giữ chú ý, lúc đưa thông tin, cách kết. Đề xuất 3 ý khác hẳn cho {san_pham} dùng nguyên tắc đó với chất liệu của tôi: [GHI]. Chỉ ra điểm nào còn quá giống video gốc và đổi đi.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Đâu là sao chép?",
+   "options": [
+    {
+     "text": "Mở bằng câu hỏi",
+     "ok": false,
+     "why": "Đây là cấu trúc phổ biến."
+    },
+    {
+     "text": "Quay cận sản phẩm",
+     "ok": false,
+     "why": "Kỹ thuật chung."
+    },
+    {
+     "text": "Dùng lại lời thoại, câu chuyện và cách diễn của người khác",
+     "ok": true,
+     "why": "Phải thay bằng nội dung của mình."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Phân tích một video và quay phiên bản của riêng bạn.",
+   "saveTitle": "Phân tích một video tốt của kênh khác để học"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Chỉ học cấu trúc",
+    "Nội dung là của mình",
+    "Đã kiểm tra điểm giống"
+   ]
+  }
+ ]
+}

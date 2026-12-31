@@ -1,0 +1,74 @@
+{
+ "id": "tt06",
+ "version": 1,
+ "courseId": "thi_truong",
+ "order": 6,
+ "title": "Đặt giá thử và đọc phản ứng của khách",
+ "goal": "Kiểm tra mức giá bằng phép thử nhỏ",
+ "outcome": "Thiết kế một phép thử giá và ghi mức giá thấp nhất vẫn có lãi",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Đặt giá thử và đọc phản ứng của khách",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop giữ giá {gia} cho {san_pham}, thử thêm một gói kèm dịch vụ. Họ nhìn số người chọn, không đoán."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Kiểm tra mức giá bằng phép thử nhỏ",
+   "bullets": [
+    "Tính giá thấp nhất vẫn còn lãi.",
+    "Thử hai cách trình bày trong hai tuần.",
+    "Ghi số người hỏi, số người mua, lãi mỗi đơn."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Giúp tôi thiết kế phép thử giá cho {san_pham}. Giá hiện tại {gia}, giá vốn và chi phí mỗi đơn: [SỐ]. Đề xuất 3 phép thử hợp pháp và minh bạch: gói kèm, mua hai món, phiên bản khác. Mỗi phép thử ghi: điều muốn biết, số liệu cần theo dõi, thời gian, khi nào dừng. Không gợi ý nâng giá rồi giảm giả.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Bán nhiều hơn ở giá thấp nhưng lãi giảm. Nên xem số nào?",
+   "options": [
+    {
+     "text": "Tổng lãi sau mọi chi phí",
+     "ok": true,
+     "why": "Đơn nhiều mà lãi ít có thể khiến bạn mệt hơn."
+    },
+    {
+     "text": "Số đơn",
+     "ok": false,
+     "why": "Số đơn không cho biết còn lại bao nhiêu tiền."
+    },
+    {
+     "text": "Số lượt thích bài đăng",
+     "ok": false,
+     "why": "Lượt thích không trả tiền hàng."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Thiết kế một phép thử giá và ghi mức giá thấp nhất vẫn có lãi.",
+   "saveTitle": "Đặt giá thử và đọc phản ứng của khách"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có giá sàn",
+    "Chỉ thử một thay đổi",
+    "Theo dõi tổng lãi"
+   ]
+  }
+ ]
+}

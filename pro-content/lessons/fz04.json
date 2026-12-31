@@ -1,0 +1,74 @@
+{
+ "id": "fz04",
+ "version": 1,
+ "courseId": "facebook_zalo",
+ "order": 4,
+ "title": "Trả lời bình luận để thành cuộc trò chuyện",
+ "goal": "Trả lời công khai có ích cho cả người đọc sau",
+ "outcome": "Trả lời mười bình luận theo cách mới",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Trả lời bình luận để thành cuộc trò chuyện",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Khách bình luận “giá?”. Shop ghi {gia} ngay tại chỗ và hỏi thêm một câu về nhu cầu."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Trả lời công khai có ích cho cả người đọc sau",
+   "bullets": [
+    "Trả lời thông tin chung ngay dưới bình luận.",
+    "Chuyển thông tin riêng sang tin nhắn.",
+    "Hỏi lại một câu dễ."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết câu trả lời cho các bình luận sau về {san_pham}: [DÁN 8 BÌNH LUẬN ĐÃ CHE TÊN]. Mỗi câu dưới 25 chữ, trả lời thông tin công khai trước, kết bằng một câu hỏi khi hợp lý. Đánh dấu bình luận cần chuyển sang tin nhắn vì có thông tin riêng. Không dán cùng một câu cho nhiều người. Dữ kiện: giá {gia}, {uu_diem}.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách hỏi giá công khai, shop chỉ ghi “check ib”. Mất gì?",
+   "options": [
+    {
+     "text": "Không mất gì",
+     "ok": false,
+     "why": "Nhiều khách bỏ đi vì ngại."
+    },
+    {
+     "text": "Giữ được bí mật giá",
+     "ok": false,
+     "why": "Giá không phải bí mật."
+    },
+    {
+     "text": "Người khác cũng muốn biết giá phải hỏi lại",
+     "ok": true,
+     "why": "Trả lời công khai một lần giúp nhiều người."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Trả lời mười bình luận theo cách mới.",
+   "saveTitle": "Trả lời bình luận để thành cuộc trò chuyện"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có thông tin thật",
+    "Không lặp câu mẫu",
+    "Thông tin riêng đưa vào tin nhắn"
+   ]
+  }
+ ]
+}

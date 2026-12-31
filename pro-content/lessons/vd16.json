@@ -1,0 +1,74 @@
+{
+ "id": "vd16",
+ "version": 1,
+ "courseId": "video",
+ "order": 16,
+ "title": "Viết yêu cầu tạo cảnh nền bằng AI",
+ "goal": "Dùng AI cho cảnh phụ, giữ cảnh thật cho sản phẩm",
+ "outcome": "Tạo một cảnh nền và ghép với cảnh sản phẩm thật",
+ "minutes": 10,
+ "tool": "gemini",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết yêu cầu tạo cảnh nền bằng AI",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "AI tạo cảnh mở đầu {boi_canh}. {san_pham} xuất hiện bằng cảnh quay thật ngay sau đó."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Dùng AI cho cảnh phụ, giữ cảnh thật cho sản phẩm",
+   "bullets": [
+    "Tả chủ thể, hành động, góc máy, ánh sáng, độ dài.",
+    "Mỗi cảnh một hành động.",
+    "Ghi rõ không có chữ, logo, người thật."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết 3 yêu cầu tạo cảnh video nền [SỐ] giây, không có sản phẩm của tôi, dùng làm cảnh mở cho {san_pham}. Mỗi yêu cầu gồm: nơi chốn, hành động duy nhất, chuyển động máy chậm, ánh sáng, tông màu, khung dọc 9:16. Loại trừ: chữ, logo, gương mặt người thật, vật trông giống sản phẩm. Ghi điều cần soát sau khi tạo.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "gemini"
+  },
+  {
+   "type": "choice",
+   "title": "Vì sao không để AI tạo cảnh dùng sản phẩm?",
+   "options": [
+    {
+     "text": "Vì AI không tạo được video",
+     "ok": false,
+     "why": "Có công cụ làm được."
+    },
+    {
+     "text": "Vì tốn thời gian",
+     "ok": false,
+     "why": "Lý do chính là độ chính xác."
+    },
+    {
+     "text": "AI tự đoán cách hoạt động nên dễ sai",
+     "ok": true,
+     "why": "Khách sẽ tin điều không có thật."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Tạo một cảnh nền và ghép với cảnh sản phẩm thật.",
+   "saveTitle": "Viết yêu cầu tạo cảnh nền bằng AI"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Cảnh AI không chứa sản phẩm",
+    "Không có chữ, logo lạ",
+    "Ghép tự nhiên"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "sh09",
+ "version": 1,
+ "courseId": "shopee",
+ "order": 9,
+ "title": "Xử lý đánh giá thấp trên sàn",
+ "goal": "Phản hồi công khai bình tĩnh và sửa nguyên nhân",
+ "outcome": "Phản hồi ba đánh giá và sửa một nguyên nhân",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Xử lý đánh giá thấp trên sàn",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Khách cho 2 sao vì {san_pham} giao thiếu. Shop xin lỗi, gửi bù, rồi thêm bước chụp ảnh trước khi dán hộp."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Phản hồi công khai bình tĩnh và sửa nguyên nhân",
+   "bullets": [
+    "Kiểm tra đơn trước khi trả lời.",
+    "Nhận lỗi, nêu cách xử lý.",
+    "Ghi nguyên nhân vào sổ lỗi."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Đánh giá thấp: “[DÁN, CHE TÊN]”. Kết quả kiểm tra: [GHI]. Viết phản hồi công khai dưới 50 chữ gồm lời xin lỗi hoặc giải thích đúng sự thật, việc shop làm, cách liên hệ qua sàn. Viết thêm tin riêng. Phân loại nguyên nhân gốc và đề xuất một thay đổi trong quy trình. Không yêu cầu đổi sao để được hỗ trợ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách chấm thấp vì giao chậm do đơn vị vận chuyển. Trả lời?",
+   "options": [
+    {
+     "text": "Nhận sự bất tiện, nói cách shop hỗ trợ",
+     "ok": true,
+     "why": "Khách cần giải pháp hơn lời phân trần."
+    },
+    {
+     "text": "“Không phải lỗi shop”",
+     "ok": false,
+     "why": "Nghe đẩy trách nhiệm."
+    },
+    {
+     "text": "Đòi khách sửa đánh giá",
+     "ok": false,
+     "why": "Làm khách bực thêm."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Phản hồi ba đánh giá và sửa một nguyên nhân.",
+   "saveTitle": "Xử lý đánh giá thấp trên sàn"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Đã kiểm tra đơn",
+    "Có hành động",
+    "Không ép đổi sao"
+   ]
+  }
+ ]
+}

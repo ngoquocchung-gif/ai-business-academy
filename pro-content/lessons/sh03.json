@@ -1,0 +1,74 @@
+{
+ "id": "sh03",
+ "version": 1,
+ "courseId": "shopee",
+ "order": 3,
+ "title": "Viết mô tả sản phẩm có thứ tự",
+ "goal": "Khách tìm thấy câu trả lời theo đúng thứ tự họ cần",
+ "outcome": "Sắp lại mô tả một món và theo dõi câu hỏi lặp",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết mô tả sản phẩm có thứ tự",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Mô tả {san_pham} mở bằng công dụng chính, tới thông số, cách chọn, trong hộp có gì, đổi trả."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Khách tìm thấy câu trả lời theo đúng thứ tự họ cần",
+   "bullets": [
+    "Xếp câu hỏi theo mức quan trọng.",
+    "Dùng đoạn ngắn và gạch đầu dòng.",
+    "Kiểm tra số liệu với phiếu sản phẩm."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Viết mô tả sản phẩm trên sàn cho {san_pham}. Dữ kiện: [DÁN PHIẾU]. Thứ tự: 2 câu mở đầu nói giúp gì cho ai; thông số; cách chọn; hướng dẫn dùng; không phù hợp với; trong hộp; câu hỏi “{hoi_tu_van}”; đổi trả. Dưới 350 chữ, dòng ngắn. Không kêu gọi giao dịch ngoài sàn. Ô thiếu ghi [CẦN ĐIỀN].\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách hỏi điều đã có ở cuối mô tả. Có nghĩa gì?",
+   "options": [
+    {
+     "text": "Thông tin đó nên đưa lên cao hơn",
+     "ok": true,
+     "why": "Nhiều người không kéo tới cuối."
+    },
+    {
+     "text": "Khách lười",
+     "ok": false,
+     "why": "Đổ lỗi không giúp bán hàng."
+    },
+    {
+     "text": "Mô tả quá đầy đủ",
+     "ok": false,
+     "why": "Vấn đề là thứ tự."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Sắp lại mô tả một món và theo dõi câu hỏi lặp.",
+   "saveTitle": "Viết mô tả sản phẩm có thứ tự"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Điều quan trọng lên đầu",
+    "Đủ thông số",
+    "Không dẫn ra ngoài sàn"
+   ]
+  }
+ ]
+}

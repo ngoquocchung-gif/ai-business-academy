@@ -1,0 +1,74 @@
+{
+ "id": "fz12",
+ "version": 1,
+ "courseId": "facebook_zalo",
+ "order": 12,
+ "title": "Xử lý bình luận tiêu cực",
+ "goal": "Phản hồi bình tĩnh và giải quyết được việc",
+ "outcome": "Soạn sẵn ba câu trả lời và luyện với một bình luận cũ",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Xử lý bình luận tiêu cực",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Khách viết “{san_pham} không như ảnh”. Shop công nhận, hỏi mã đơn qua tin nhắn, rồi quay lại báo kết quả."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Phản hồi bình tĩnh và giải quyết được việc",
+   "bullets": [
+    "Đọc lại sau 5 phút nếu đang bực.",
+    "Xác định đúng sai bằng đơn hàng.",
+    "Trả lời công khai ngắn, xử lý riêng."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Bình luận chê: “[DÁN, CHE TÊN]”. Sự thật tôi đã kiểm tra: [GHI]. Viết 3 câu trả lời công khai dưới 40 chữ cho 3 trường hợp: shop sai, khách hiểu nhầm, chưa rõ. Kèm tin nhắn riêng tiếp theo. Không đổ lỗi, không đòi xóa bình luận, không tiết lộ thông tin đơn hàng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách đã hài lòng sau khi được đổi. Có nên yêu cầu họ xóa bình luận?",
+   "options": [
+    {
+     "text": "Có thể mời cập nhật, không ép",
+     "ok": true,
+     "why": "Phần xử lý công khai cũng có giá trị."
+    },
+    {
+     "text": "Bắt xóa mới hoàn tiền",
+     "ok": false,
+     "why": "Đây là ép buộc."
+    },
+    {
+     "text": "Tự báo cáo bình luận",
+     "ok": false,
+     "why": "Bình luận thật không vi phạm."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Soạn sẵn ba câu trả lời và luyện với một bình luận cũ.",
+   "saveTitle": "Xử lý bình luận tiêu cực"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Bình tĩnh, dưới 40 chữ",
+    "Không lộ thông tin đơn",
+    "Có bước xử lý riêng"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "fz34",
+ "version": 1,
+ "courseId": "facebook_zalo",
+ "order": 34,
+ "title": "Bảo vệ tài khoản bán hàng",
+ "goal": "Giảm nguy cơ mất trang và mất liên lạc với khách",
+ "outcome": "Hoàn thành phần “làm hôm nay” trong danh sách",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Bảo vệ tài khoản bán hàng",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Trang bán {san_pham} có hai người quản trị, xác thực hai lớp và bản sao danh sách khách đã đồng ý lưu."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Giảm nguy cơ mất trang và mất liên lạc với khách",
+   "bullets": [
+    "Bật xác thực hai lớp.",
+    "Rà người có quyền quản trị.",
+    "Sao lưu ảnh, mẫu tin, danh sách khách an toàn."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lập danh sách bảo vệ tài khoản cho shop dùng Facebook và Zalo, có [SỐ] người truy cập. Chia: làm hôm nay, làm mỗi tháng, khi có người nghỉ việc, khi nghi bị xâm nhập. Mỗi việc ghi lý do và cách kiểm tra đã xong. Không yêu cầu tôi nhập mật khẩu hay mã. Nhắc dùng trang hỗ trợ chính thức để khôi phục.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Người phụ bán nghỉ việc. Việc nào làm ngay?",
+   "options": [
+    {
+     "text": "Để vài tháng rồi tính",
+     "ok": false,
+     "why": "Rủi ro kéo dài."
+    },
+    {
+     "text": "Chỉ xóa số điện thoại",
+     "ok": false,
+     "why": "Quyền vẫn còn."
+    },
+    {
+     "text": "Gỡ quyền quản trị và đổi mật khẩu dùng chung",
+     "ok": true,
+     "why": "Quyền cũ còn mở là một lỗ hổng."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Hoàn thành phần “làm hôm nay” trong danh sách.",
+   "saveTitle": "Bảo vệ tài khoản bán hàng"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Đã bật hai lớp",
+    "Không còn quyền thừa",
+    "Có bản sao lưu"
+   ]
+  }
+ ]
+}

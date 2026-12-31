@@ -1,5 +1,5 @@
 {
- "contentVersion": 2,
+ "contentVersion": 3,
  "totalLessons": 400,
  "totalPrompts": 2000,
  "courses": [
@@ -259,6 +259,3806 @@
    "free": false,
    "version": 1,
    "sha256": "449abb5c51cd29bf60d80f63ecb0e6ca050c071e70ebd2ab85d433f50faadd12"
+  },
+  {
+   "id": "vp01",
+   "courseId": "viet_prompt",
+   "order": 1,
+   "title": "Bốn phần của một prompt dùng được ngay",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "ab80474417786ecec9be50804fdfe6db2a27df9ba967f99a114b29c48f7982f8"
+  },
+  {
+   "id": "vp02",
+   "courseId": "viet_prompt",
+   "order": 2,
+   "title": "Đưa ví dụ mẫu để AI bắt chước đúng kiểu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "ec4010e1dc576c067194dd3cf2ee80e1051e432951c065ac697449b682fcfdd9"
+  },
+  {
+   "id": "vp03",
+   "courseId": "viet_prompt",
+   "order": 3,
+   "title": "Đặt giới hạn để bài không lan man",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "843e6d18a806d262cdb326c66e8e5bb4a0a7cc3eb26fc1e730dd175a17e2d420"
+  },
+  {
+   "id": "vp04",
+   "courseId": "viet_prompt",
+   "order": 4,
+   "title": "Yêu cầu trình bày bảng, danh sách hay đoạn văn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "d83ec9f42826a80000d1bd1c0c08261f990194174085ca80bed70987269ffd5d"
+  },
+  {
+   "id": "vp05",
+   "courseId": "viet_prompt",
+   "order": 5,
+   "title": "Chia việc lớn thành từng bước nhỏ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "e288851b62bb661b837e922d7ea3a3dfd95d0ae7a75cfd72e0e35341bf8c8d8a"
+  },
+  {
+   "id": "vp06",
+   "courseId": "viet_prompt",
+   "order": 6,
+   "title": "Để AI hỏi lại trước khi làm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "073ff2574e400b9da774ce7a643590ef82cfc9b393c4fef7095c58f1fd3517b8"
+  },
+  {
+   "id": "vp07",
+   "courseId": "viet_prompt",
+   "order": 7,
+   "title": "Gán vai để có góc nhìn khác",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "63261999926f7c9483fe62dac5a947210d8799764a14ebb96733545601ba7170"
+  },
+  {
+   "id": "vp08",
+   "courseId": "viet_prompt",
+   "order": 8,
+   "title": "Yêu cầu nhiều phương án rồi chấm điểm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "300cf87f508031afbaee80220f3439b45727b9ece9dd7b620b79b386a2933b52"
+  },
+  {
+   "id": "vp09",
+   "courseId": "viet_prompt",
+   "order": 9,
+   "title": "Nhờ AI tự soát lại bài của nó",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "912f25f17066336890efa35680961c052b717b6eaf296d04a3c1a33cc128743b"
+  },
+  {
+   "id": "vp10",
+   "courseId": "viet_prompt",
+   "order": 10,
+   "title": "Viết prompt dùng lại được cho nhiều sản phẩm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "76e25fbb003683ae8020c2aee1d00221e11a607aa12b079a29140deafaaa3e6f"
+  },
+  {
+   "id": "vp11",
+   "courseId": "viet_prompt",
+   "order": 11,
+   "title": "Tả khách hàng để AI viết đúng người",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "bf967dcd955eb93f4b71a808810d010b1d87c2fff3d43b6deace02c3a0220603"
+  },
+  {
+   "id": "vp12",
+   "courseId": "viet_prompt",
+   "order": 12,
+   "title": "Viết prompt cho tin nhắn, bài đăng và kịch bản",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "f367db300a3b38b0b4c9ce29f8f2bae0ac7219ffc7fd44ca7bdf6f67f5080272"
+  },
+  {
+   "id": "vp13",
+   "courseId": "viet_prompt",
+   "order": 13,
+   "title": "Dùng dấu phân cách khi prompt có nhiều dữ liệu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "198ccbb982c99cd1188e6662a67c43314b8f348f09cb49a6cda23fcd237a2b1c"
+  },
+  {
+   "id": "vp14",
+   "courseId": "viet_prompt",
+   "order": 14,
+   "title": "Cho AI thang điểm để chấm giống bạn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "7a4068f75dcec899e82a115502e45a964523197229853c013b36090be0735c55"
+  },
+  {
+   "id": "vp15",
+   "courseId": "viet_prompt",
+   "order": 15,
+   "title": "Sửa prompt khi kết quả lặp đi lặp lại",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "3ede5902cd9c7b2812dd8ed9b341de3f8630556a7b75ebef9ef4e6c839ada23f"
+  },
+  {
+   "id": "vp16",
+   "courseId": "viet_prompt",
+   "order": 16,
+   "title": "Ra lệnh cho AI viết như người Việt nói",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "42535059f04dcb52869ff264ad7b6132f915dc07a0f59783c5ed301f860a8b9e"
+  },
+  {
+   "id": "vp17",
+   "courseId": "viet_prompt",
+   "order": 17,
+   "title": "Tách sự thật, suy đoán và ý kiến",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "6921e169f0b6c7e07964454eb71bbbc0a5806d9adcbbd8ed30721ccbbe8c600c"
+  },
+  {
+   "id": "vp18",
+   "courseId": "viet_prompt",
+   "order": 18,
+   "title": "Tiếp tục cuộc trò chuyện dài mà AI không quên",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "fc879bfe6be6ffa4137706a16bb986ed09c6eed34b3b28da134f3c578f2f556b"
+  },
+  {
+   "id": "vp19",
+   "courseId": "viet_prompt",
+   "order": 19,
+   "title": "Kết hợp ảnh và chữ trong một yêu cầu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "9bcf865348a658c60102d003544847976755a544ff93e7f141f3cbbd118a9a86"
+  },
+  {
+   "id": "vp20",
+   "courseId": "viet_prompt",
+   "order": 20,
+   "title": "Nhờ AI đóng vai khách để luyện trả lời",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "0653962209dc432f7ba40e85ac6b1f5d12b22776acecb5d2f41716361b1590a8"
+  },
+  {
+   "id": "vp21",
+   "courseId": "viet_prompt",
+   "order": 21,
+   "title": "Hỏi ngược: nhờ AI viết prompt cho bạn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "7926590d38b1482015b28c53a89584044a77091746ee76ba2c269cfbab6bce59"
+  },
+  {
+   "id": "vp22",
+   "courseId": "viet_prompt",
+   "order": 22,
+   "title": "Kiểm soát độ dài bằng khung có sẵn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "1c45057199a5bd75a9c4d0692819f539be19b81ae478bfbf298ce17aa50ed4af"
+  },
+  {
+   "id": "vp23",
+   "courseId": "viet_prompt",
+   "order": 23,
+   "title": "Viết prompt để AI từ chối đúng lúc",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "e1f07adbac9ac5be3434b2893bf254e7b11599f3e2af3292ad8bc4207fe862d2"
+  },
+  {
+   "id": "vp24",
+   "courseId": "viet_prompt",
+   "order": 24,
+   "title": "So sánh hai prompt một cách công bằng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "680f90e5c47e1145f695acac0dd6a8ec27381e684349ed4b0bd28de5190af1fa"
+  },
+  {
+   "id": "vp25",
+   "courseId": "viet_prompt",
+   "order": 25,
+   "title": "Viết yêu cầu tính toán để AI ít nhầm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "60c727d08d53b040f1910048162fe3d0a099abf012d4e43f22873d53ae68f420"
+  },
+  {
+   "id": "vp26",
+   "courseId": "viet_prompt",
+   "order": 26,
+   "title": "Chuỗi prompt: đầu ra bước này là đầu vào bước sau",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "d4492a14e4e879557ca9cbac8e9d5e2748f864b35fb3618ffba3773bdc46feec"
+  },
+  {
+   "id": "vp27",
+   "courseId": "viet_prompt",
+   "order": 27,
+   "title": "Dùng AI phản biện kế hoạch của bạn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "94c769c90b1e99df3f9d18229e6fa96f3a3d317c39fba135680be371443e6181"
+  },
+  {
+   "id": "vp28",
+   "courseId": "viet_prompt",
+   "order": 28,
+   "title": "Lập thư viện prompt cho cả shop",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "edee1aff8e102db8082fcd388e14ff59dbfe6aa7d1b1bf8f4bffe9587b12bcda"
+  },
+  {
+   "id": "vp29",
+   "courseId": "viet_prompt",
+   "order": 29,
+   "title": "Nhờ AI rút gọn mà không mất ý chính",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "33b29a452857e891a1e53e54c54b6a01d1e232f48e23f72f10a4723faae96a3d"
+  },
+  {
+   "id": "vp30",
+   "courseId": "viet_prompt",
+   "order": 30,
+   "title": "Tổng kết: soạn prompt chính cho sản phẩm chủ lực",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "d30d5a82178acbc1a9638f6d3ca8a2a597f4f1bd1bbd5480b7dca4dfe27a69e2"
+  },
+  {
+   "id": "tt01",
+   "courseId": "thi_truong",
+   "order": 1,
+   "title": "Vẽ chân dung khách từ tin nhắn có sẵn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "70303e2fb0c1a5259e7d95ab925e8a9192b8087bba488759829f62ef31e403b1"
+  },
+  {
+   "id": "tt02",
+   "courseId": "thi_truong",
+   "order": 2,
+   "title": "Soạn câu hỏi phỏng vấn khách trong 10 phút",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "7b91d3bd2fb1f51627bee50acc3da7abccd494da182a7d585af1f7780a1b7fa7"
+  },
+  {
+   "id": "tt03",
+   "courseId": "thi_truong",
+   "order": 3,
+   "title": "Lập bảng so sánh ba đối thủ gần nhất",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "07308b45c9b545debc01b2c410b15e45c744382a7d4c3d481703c37911519c59"
+  },
+  {
+   "id": "tt04",
+   "courseId": "thi_truong",
+   "order": 4,
+   "title": "Đọc đánh giá công khai để tìm điều khách bực",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "22ba703e95a1a62d6119770df799420788060c9aa1239ee645dae82f40b2924a"
+  },
+  {
+   "id": "tt05",
+   "courseId": "thi_truong",
+   "order": 5,
+   "title": "Tìm mùa và dịp bán của ngành mình",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "12fb4b6f7a56f5e1bd0149c2d842604dc75110d732d8516b952c284e0cb1ff69"
+  },
+  {
+   "id": "tt06",
+   "courseId": "thi_truong",
+   "order": 6,
+   "title": "Đặt giá thử và đọc phản ứng của khách",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "e21f851cce1a0c36f4d81afeca028158582ca8cc149f87d034ad684edff10de2"
+  },
+  {
+   "id": "tt07",
+   "courseId": "thi_truong",
+   "order": 7,
+   "title": "Phân nhóm khách theo lý do mua",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "4184da7851d0a15e8552253db84f3ae6ab83dd48af25f2469bdbe18a455552f1"
+  },
+  {
+   "id": "tt08",
+   "courseId": "thi_truong",
+   "order": 8,
+   "title": "Ước lượng quy mô thị trường quanh bạn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "ddddbcf14a58d3ce9ba47792d3ef99b1f965834cdb0eb85aa86f62ba87a6fc00"
+  },
+  {
+   "id": "tt09",
+   "courseId": "thi_truong",
+   "order": 9,
+   "title": "Nghe khách tìm kiếm bằng từ nào",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "8676858e3f22fcc2fb386152cf09569eb772a1e21257c66cd8dd6e8a98a0ceab"
+  },
+  {
+   "id": "tt10",
+   "courseId": "thi_truong",
+   "order": 10,
+   "title": "Theo dõi đối thủ mà không sao chép",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a672bab71f9ae63d0ada23db1d2daca8daa1fb1dec01530b4f1c1caac9540e54"
+  },
+  {
+   "id": "tt11",
+   "courseId": "thi_truong",
+   "order": 11,
+   "title": "Khảo sát nhanh bằng năm câu hỏi",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "3382afc78ea8350f105951cdfd0eac50be869bfa882f31a5fa1ee2bab4683aa5"
+  },
+  {
+   "id": "tt12",
+   "courseId": "thi_truong",
+   "order": 12,
+   "title": "Đọc báo cáo dài và lấy đúng phần cần dùng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "4cc99375bf675bae89dd579ac636a3d92b9d4a8e6a8cb6f884250ff937c3e1c4"
+  },
+  {
+   "id": "tt13",
+   "courseId": "thi_truong",
+   "order": 13,
+   "title": "Tìm ngách nhỏ bạn phục vụ tốt nhất",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "996365e16c810036489e6c9d472710438f34c0dea23b4f548f10bcaa2c8c4ff4"
+  },
+  {
+   "id": "tt14",
+   "courseId": "thi_truong",
+   "order": 14,
+   "title": "Kiểm tra ý tưởng bằng bài đăng thử",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "102930f0ccd2d367c7928c38b4fc667f0af3c1c8a75aa089a40df9e1da4aea53"
+  },
+  {
+   "id": "tt15",
+   "courseId": "thi_truong",
+   "order": 15,
+   "title": "Hiểu hành trình từ lúc thấy tới lúc mua",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "88552dcecc3ef544b949619d2ef052449c9df16b34519f0e35ec4c658a2ecbec"
+  },
+  {
+   "id": "tt16",
+   "courseId": "thi_truong",
+   "order": 16,
+   "title": "Theo dõi xu hướng mà không chạy theo mọi thứ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b4bf7d6139aa7f595ca20c2f5bbff0052d1f119809d8f0d2e3bdf03d5ac1067f"
+  },
+  {
+   "id": "tt17",
+   "courseId": "thi_truong",
+   "order": 17,
+   "title": "Tìm lý do khách không mua",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "fe9532bc9add31e3735c2406dec9620d283c724c40bf933a6a880ee9c660f3fe"
+  },
+  {
+   "id": "tt18",
+   "courseId": "thi_truong",
+   "order": 18,
+   "title": "So sánh kênh bán trước khi mở thêm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "f2e9cb70b946315e70fd8e1c72697b7636f416d6bd36db7da89123b3f0e5cdbf"
+  },
+  {
+   "id": "tt19",
+   "courseId": "thi_truong",
+   "order": 19,
+   "title": "Đo thương hiệu bằng lời khách nhắc tới bạn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "98ed704466131269a6c4646569a94db3d2226e611d4ea96ac5a30654c8b1b2cd"
+  },
+  {
+   "id": "tt20",
+   "courseId": "thi_truong",
+   "order": 20,
+   "title": "Phân tích điểm mạnh yếu dựa trên chứng cứ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "568c7e60f1d9562855105211b4cee5400c63b717c3ce9ecef9fa6cf18c01d309"
+  },
+  {
+   "id": "tt21",
+   "courseId": "thi_truong",
+   "order": 21,
+   "title": "Quan sát khách ngoài đời để tìm ý",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "0862000929b3c0eb4937285719762108a509907b2bf63def0206db0ad7a0518e"
+  },
+  {
+   "id": "tt22",
+   "courseId": "thi_truong",
+   "order": 22,
+   "title": "Dự đoán nhu cầu bằng số liệu cũ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b4026444d194a0cce5d266cf831f213cbaccc5241dccb1af7b49bd2b4fbe48f3"
+  },
+  {
+   "id": "tt23",
+   "courseId": "thi_truong",
+   "order": 23,
+   "title": "Lập hồ sơ thị trường một trang",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "3e19f2e06368ab9b26e46bffc2c15250cb9c8602b2265f3bff3047d73f997dfc"
+  },
+  {
+   "id": "tt24",
+   "courseId": "thi_truong",
+   "order": 24,
+   "title": "Tìm nhà cung cấp và mối liên kết quanh khu vực",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "2a9fb2af958cf153d270cc76e1f4b581e295f0299bd8bbce771088e110f2959a"
+  },
+  {
+   "id": "tt25",
+   "courseId": "thi_truong",
+   "order": 25,
+   "title": "Tổng kết: ra một quyết định từ nghiên cứu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "5898de16386020c6421dd1f53926a5a788d9fa5359c8fe6dd00c70070388d07c"
+  },
+  {
+   "id": "sp01",
+   "courseId": "san_pham",
+   "order": 1,
+   "title": "Tìm ý tưởng sản phẩm từ chuyện khách than phiền",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "ebb075dc9498df23ee87bda1eacc7e6cef4cb8d13f0fdfe647ca34c94f696b9a"
+  },
+  {
+   "id": "sp02",
+   "courseId": "san_pham",
+   "order": 2,
+   "title": "Chấm điểm sản phẩm trước khi nhập",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "fd9bcc50b7a249ca15dfce4abfaf87518f285405f7a3c62b2698a4df9bff1412"
+  },
+  {
+   "id": "sp03",
+   "courseId": "san_pham",
+   "order": 3,
+   "title": "Tính đủ giá vốn trước khi đặt giá",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "9432f60c319ae030f0f6c9b6376fc538252248f7f38ac69bc2f2b8d0cbbc40d4"
+  },
+  {
+   "id": "sp04",
+   "courseId": "san_pham",
+   "order": 4,
+   "title": "Đặt giá bán theo giá trị và chi phí",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "ed1dbe67c1b29c59f0a476a37884e08dbcdfe5ef85370a51a8e984bc2045566f"
+  },
+  {
+   "id": "sp05",
+   "courseId": "san_pham",
+   "order": 5,
+   "title": "Đặt tên sản phẩm dễ nhớ và dễ tìm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "7d70f0aeb69f6bdd0eb693254c148910734e26492ddd13d416607f62b1594ac9"
+  },
+  {
+   "id": "sp06",
+   "courseId": "san_pham",
+   "order": 6,
+   "title": "Viết phiếu thông tin chuẩn cho mỗi món",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "9a3a5370d2c16da43a893360d5c457a34736e8ae77398dcebb461e5e7b7f1af7"
+  },
+  {
+   "id": "sp07",
+   "courseId": "san_pham",
+   "order": 7,
+   "title": "So sánh nhà cung cấp bằng bảng câu hỏi",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "c9e2ac00408896b43acf8f27f6122aea1b1104bb93cd1ba2584a965b04182634"
+  },
+  {
+   "id": "sp08",
+   "courseId": "san_pham",
+   "order": 8,
+   "title": "Thử mẫu trước khi nhập nhiều",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "0f276342994e187e78300207b7349b78e9798a22618d9041c275714b376cdc3d"
+  },
+  {
+   "id": "sp09",
+   "courseId": "san_pham",
+   "order": 9,
+   "title": "Đọc yêu cầu giấy tờ của ngành hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "3c7619d1e9456783e06d991a7bda877a328f5e1e05e2d9ed06a323cbaf20de04"
+  },
+  {
+   "id": "sp10",
+   "courseId": "san_pham",
+   "order": 10,
+   "title": "Thiết kế gói sản phẩm hợp lý",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "8a84dcf415a8097573e60fce1408dd35eab0710ca24ec24b6405214a72ea09a2"
+  },
+  {
+   "id": "sp11",
+   "courseId": "san_pham",
+   "order": 11,
+   "title": "Chọn phiên bản để không bị loạn hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "2bfba73b4150e36da031432c62c1f26be5f759f5ec133346b6c33f533efca211"
+  },
+  {
+   "id": "sp12",
+   "courseId": "san_pham",
+   "order": 12,
+   "title": "Soạn tin đàm phán với nhà cung cấp",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "0e8e0b3107998d156ecc4620e93c4e86bfad09eb7c732377f9c15853316e30e2"
+  },
+  {
+   "id": "sp13",
+   "courseId": "san_pham",
+   "order": 13,
+   "title": "Kiểm hàng khi nhận và ghi nhận lỗi",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "dd63c525c14c1ad1a93a4fc05ec553f6be4f28229061909ca5c508438f6a8165"
+  },
+  {
+   "id": "sp14",
+   "courseId": "san_pham",
+   "order": 14,
+   "title": "Cải tiến sản phẩm bằng phản hồi sau mua",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "6640b39cd5de007492c19fa21d30ac3dcc2a4c3bcb71b1ddcb705353af793879"
+  },
+  {
+   "id": "sp15",
+   "courseId": "san_pham",
+   "order": 15,
+   "title": "Viết hướng dẫn sử dụng ai cũng làm theo được",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "2dbbb45ac457d01bcf2be8c9741a2a82bcfdb20cf5d12b6ef50b918c1cd705a6"
+  },
+  {
+   "id": "sp16",
+   "courseId": "san_pham",
+   "order": 16,
+   "title": "Chuẩn bị ra mắt món mới trong 10 ngày",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "fb6c8d96bb79b717e3c17466bff65163a36cb76e37027b21195bd1c05450dacb"
+  },
+  {
+   "id": "sp17",
+   "courseId": "san_pham",
+   "order": 17,
+   "title": "Bán hàng đặt trước một cách minh bạch",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "ef56276bccc134e786c95ebb4b3606134c583647d5f71002e602b5c1ee9ad050"
+  },
+  {
+   "id": "sp18",
+   "courseId": "san_pham",
+   "order": 18,
+   "title": "Quyết định dừng bán một món",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "0d0d143fd30f2bc45cc1a8cbbd2296f3cd3a91cdb925c64d064e215fbf0d91eb"
+  },
+  {
+   "id": "sp19",
+   "courseId": "san_pham",
+   "order": 19,
+   "title": "Tìm món bán kèm có ích cho khách",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "18d47cbd6e9283530f395fa96f4112556f8e0f6fdc78ee01ccdd60e752e89aed"
+  },
+  {
+   "id": "sp20",
+   "courseId": "san_pham",
+   "order": 20,
+   "title": "Quản lý hàng theo mùa và hạn dùng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b1f24c0710fa3ca9407581afe4fb9e7daf929cfaa96481028a9daca5c6130cce"
+  },
+  {
+   "id": "sp21",
+   "courseId": "san_pham",
+   "order": 21,
+   "title": "Kiểm tra ý tưởng sản phẩm riêng của shop",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "671493e2c7d60bb002e818fafdebce5e784462cedc03a7f4d49928d1735bb4b6"
+  },
+  {
+   "id": "sp22",
+   "courseId": "san_pham",
+   "order": 22,
+   "title": "Chụp ảnh và mô tả lỗi của hàng giảm giá",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "f996f0eceaf103d0b51f30b68cf9bb4accef7727d059349489ca87fb944365d9"
+  },
+  {
+   "id": "sp23",
+   "courseId": "san_pham",
+   "order": 23,
+   "title": "Ghi nhật ký sản phẩm để học từ mỗi lần nhập",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "e07f551af06071076d9429bbd8f52b75e00b0bf6093cb963de95082c7db01848"
+  },
+  {
+   "id": "sp24",
+   "courseId": "san_pham",
+   "order": 24,
+   "title": "Đóng gói an toàn mà không tốn quá tay",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "e1579fb8681d300eb6cd3152f23bfca5744f9ad8639d9daed462845d45f4a22b"
+  },
+  {
+   "id": "sp25",
+   "courseId": "san_pham",
+   "order": 25,
+   "title": "Tổng kết: hồ sơ quyết định cho một sản phẩm mới",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "2ba339261c6407f14a49f0a4d27b4a6bfcafdbe3175726b2f491b7c6db3be900"
+  },
+  {
+   "id": "nd01",
+   "courseId": "noi_dung",
+   "order": 1,
+   "title": "Viết câu mở đầu từ một tình huống thật",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "30dce7a56e68b094ab5f250da6e1e2a4245f6d5dc2fe5f585e562f9160e90335"
+  },
+  {
+   "id": "nd02",
+   "courseId": "noi_dung",
+   "order": 2,
+   "title": "Đổi đặc điểm thành lợi ích khách cảm nhận được",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "ad6a649f14d1bd0127c12b81620c6d02c23f18ebcdee3a0a3ce313658f900b82"
+  },
+  {
+   "id": "nd03",
+   "courseId": "noi_dung",
+   "order": 3,
+   "title": "Kể chuyện một khách mà không bịa",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "f6f139f192db47286d2381d2ec49d4f8eb2b0c625d23e55b634f10332aac639d"
+  },
+  {
+   "id": "nd04",
+   "courseId": "noi_dung",
+   "order": 4,
+   "title": "Viết tiêu đề nói đúng một điều",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "4414e71a418fe0168cc1dcb98426629ea06d7efcf9781e5248c6b74a2c1df9aa"
+  },
+  {
+   "id": "nd05",
+   "courseId": "noi_dung",
+   "order": 5,
+   "title": "Viết lời mời rõ việc cần làm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "918e2647ec501c432c19d7cbcdf6bd51382c6edf32c648fb5e419afc8e4beb42"
+  },
+  {
+   "id": "nd06",
+   "courseId": "noi_dung",
+   "order": 6,
+   "title": "Viết bài trả lời một câu hỏi của khách",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b3af03fc3412564b2e171d05b8d8d0e689d9e3105efa5174acc593b53835ab69"
+  },
+  {
+   "id": "nd07",
+   "courseId": "noi_dung",
+   "order": 7,
+   "title": "So sánh hai lựa chọn một cách công bằng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "9395537c75bb53ffe92187f271c73cfcfa8949ff3816e488d5f6f1107ecd077f"
+  },
+  {
+   "id": "nd08",
+   "courseId": "noi_dung",
+   "order": 8,
+   "title": "Viết bài hậu trường tạo niềm tin",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "1c3f47036718350c824eda983e50a9f74aac894ae23fc8ee733754a900dba166"
+  },
+  {
+   "id": "nd09",
+   "courseId": "noi_dung",
+   "order": 9,
+   "title": "Viết bài danh sách khách muốn lưu lại",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "e3602022e384e77ba022d434ac96182d347104f58b2cda9852a4b5c1ab9a73b4"
+  },
+  {
+   "id": "nd10",
+   "courseId": "noi_dung",
+   "order": 10,
+   "title": "Sửa bài bị ít người đọc",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "5c73f8a7002aa010d0ffeb68fdcb5673eaad91bc96c8e1cb91f4a25fcd116208"
+  },
+  {
+   "id": "nd11",
+   "courseId": "noi_dung",
+   "order": 11,
+   "title": "Viết cho người đọc lướt trên điện thoại",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "9af5ae15339511e6442f1575942c2ab890056d80e9295ef56520a7d3dc0343a0"
+  },
+  {
+   "id": "nd12",
+   "courseId": "noi_dung",
+   "order": 12,
+   "title": "Dùng con số thật để thuyết phục",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "38c1a3f56096c7bed81c134122fb9f78a0e46e078ab29b514b1bc3ee075960b2"
+  },
+  {
+   "id": "nd13",
+   "courseId": "noi_dung",
+   "order": 13,
+   "title": "Trả lời nỗi lo ngay trong bài",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a60c0b94ba57d7315346d470b077f8a8d9cbd914c835213da5b785629667b606"
+  },
+  {
+   "id": "nd14",
+   "courseId": "noi_dung",
+   "order": 14,
+   "title": "Viết bài giá minh bạch",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "86a7a74599ff6d4de7a890af9aeea947ed521eb3947d4a3f86c6b0b573e8f746"
+  },
+  {
+   "id": "nd15",
+   "courseId": "noi_dung",
+   "order": 15,
+   "title": "Viết bài cho khách lần đầu mua",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "97b1a0b0afa6431cea7cc34ea40d5af77374ae2e5db940623952cb66c6c19427"
+  },
+  {
+   "id": "nd16",
+   "courseId": "noi_dung",
+   "order": 16,
+   "title": "Viết bài nhắc khách cũ quay lại",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a2d35377fc91514a86ebb6bca7ac70eafeffb6b8f947814abe7aadb2c55a5e57"
+  },
+  {
+   "id": "nd17",
+   "courseId": "noi_dung",
+   "order": 17,
+   "title": "Viết bài xin lỗi khi có sự cố",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "c371b212e074596cf00cc0779121ad386818a535c1072ad7fc9672b2bab54664"
+  },
+  {
+   "id": "nd18",
+   "courseId": "noi_dung",
+   "order": 18,
+   "title": "Viết nội dung theo mùa mà không sáo",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "9d603099539bc6e52ec8e719a74ed6de28609b9c4551102a5f90920d21075183"
+  },
+  {
+   "id": "nd19",
+   "courseId": "noi_dung",
+   "order": 19,
+   "title": "Viết lời giới thiệu shop trong ba câu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "f98c175d040ad54e2f22cab059ee8d156be62e3a3e484e9bbe200e8cd941f561"
+  },
+  {
+   "id": "nd20",
+   "courseId": "noi_dung",
+   "order": 20,
+   "title": "Viết bài đính chính hiểu lầm phổ biến",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "1ef1376a758cd1284f2300d45c4f25de9b5600688d63ce67a1eda04f00dedeee"
+  },
+  {
+   "id": "nd21",
+   "courseId": "noi_dung",
+   "order": 21,
+   "title": "Viết chuỗi 5 bài về một sản phẩm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "711c304d91086243751fa732fbff089ea1b000a1ddd3d983e5fc56599f5df957"
+  },
+  {
+   "id": "nd22",
+   "courseId": "noi_dung",
+   "order": 22,
+   "title": "Viết bài mời góp ý thay vì bán",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "997d2cfe9597c1bff56a721729456dfcd6700792b99df36ef271b071d062f94e"
+  },
+  {
+   "id": "nd23",
+   "courseId": "noi_dung",
+   "order": 23,
+   "title": "Tái sử dụng một bài thành năm định dạng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a0331018bfdcb3d606764aa9c63534a827b6788e61bfce2bfb72fe4abafbb292"
+  },
+  {
+   "id": "nd24",
+   "courseId": "noi_dung",
+   "order": 24,
+   "title": "Viết chú thích ảnh không thừa",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "78f492e2c8324198abe339d1bae30a033c060685b15d2a8fcead13ca0942c846"
+  },
+  {
+   "id": "nd25",
+   "courseId": "noi_dung",
+   "order": 25,
+   "title": "Viết bài dài có sức giữ người đọc",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "aaec667d02cbf4db27ad8125ba9c44333ce39b8313d6af03778d7803687b192f"
+  },
+  {
+   "id": "nd26",
+   "courseId": "noi_dung",
+   "order": 26,
+   "title": "Viết bài tuyển cộng tác viên minh bạch",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "78b0356fb0a39d5ffeb85441f8aee42fb94e824e8112b8965a06842016088b21"
+  },
+  {
+   "id": "nd27",
+   "courseId": "noi_dung",
+   "order": 27,
+   "title": "Viết quảng cáo trả tiền ngắn gọn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "d746a190ada10083c97a7cf017a285fd4e32412dc6bb53228be2f89217743ce4"
+  },
+  {
+   "id": "nd28",
+   "courseId": "noi_dung",
+   "order": 28,
+   "title": "Soát lỗi pháp lý và lời hứa quá mức",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "eca28eb66a2099eeb779e4abcd1778d06f480c1c50665342ea980c29fc25c55f"
+  },
+  {
+   "id": "nd29",
+   "courseId": "noi_dung",
+   "order": 29,
+   "title": "Viết bài khi bí ý tưởng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b1306f780385a6555d45a87c928ba0091e6487bb41f3123918fd72f64993e93f"
+  },
+  {
+   "id": "nd30",
+   "courseId": "noi_dung",
+   "order": 30,
+   "title": "Biên tập bài cho đúng giọng thương hiệu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "19211c160cfce118b46858681389efbb6014b96123b4271add5c87c577d6fe85"
+  },
+  {
+   "id": "nd31",
+   "courseId": "noi_dung",
+   "order": 31,
+   "title": "Viết kịch bản nói cho người ngại máy quay",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "09403910e3ac1c5cf3d075ff7031b1d69c55e62fafbf4eaeee15836c7af0132f"
+  },
+  {
+   "id": "nd32",
+   "courseId": "noi_dung",
+   "order": 32,
+   "title": "Đo bài nào thật sự mang về khách",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "5bb2cc6ed057baa90499c54c9daa217d740535f75f12e87430500493e63fc94b"
+  },
+  {
+   "id": "nd33",
+   "courseId": "noi_dung",
+   "order": 33,
+   "title": "Lập ngân hàng ý tưởng cho cả tháng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "da0e41a826001e9f6ce717dd78609ff578c3964004fb9b7e77c79cf1a67a293b"
+  },
+  {
+   "id": "nd34",
+   "courseId": "noi_dung",
+   "order": 34,
+   "title": "Viết trang câu hỏi thường gặp",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "14f0071d6a92a6945fa6a1da6f10754f7b5946d9b412c1ffcd4955e3e8c750d1"
+  },
+  {
+   "id": "nd35",
+   "courseId": "noi_dung",
+   "order": 35,
+   "title": "Viết bài giới thiệu hàng mới có lý do",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "435378d02a2b414f25ba39863aa3a76940ef9f515d14e28ae1cee7b1eb1d33b0"
+  },
+  {
+   "id": "nd36",
+   "courseId": "noi_dung",
+   "order": 36,
+   "title": "Viết tin đăng ngắn cho nhóm mua bán",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "3fecfc77feb2955e24032099785c4f67a20718035d2b5f547359165b7ea87346"
+  },
+  {
+   "id": "nd37",
+   "courseId": "noi_dung",
+   "order": 37,
+   "title": "Viết bài phản hồi trung thực từ khách",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "f73782154ab8b0015dbe7616bf00d76f64629795292fcb22d4249c6c1329d3ff"
+  },
+  {
+   "id": "nd38",
+   "courseId": "noi_dung",
+   "order": 38,
+   "title": "Dùng phép so sánh đời thường để giải thích",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "4bb1e6814d8a4dc97995b788750f0d879a15a6755d05cba5b050eac164721e66"
+  },
+  {
+   "id": "nd39",
+   "courseId": "noi_dung",
+   "order": 39,
+   "title": "Viết phần mở rộng cho bài quá ngắn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "2b21597e622fb509820915aba4e4d27f3515dfd4139f9c6823314b8fdb450d04"
+  },
+  {
+   "id": "nd40",
+   "courseId": "noi_dung",
+   "order": 40,
+   "title": "Tổng kết: bộ bài một tháng cho shop",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "686eef044db38b6b9720f4dee7273a2310c8267f96a221245b1dec73c9ba5db8"
+  },
+  {
+   "id": "ha01",
+   "courseId": "hinh_anh",
+   "order": 1,
+   "title": "Chụp ảnh gốc tốt bằng điện thoại",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "e6cd38ec79c7023671d99e8c4474a38eeba600533d63dd0b7f71483c2f5b89cc"
+  },
+  {
+   "id": "ha02",
+   "courseId": "hinh_anh",
+   "order": 2,
+   "title": "Chọn ánh sáng hợp với chất liệu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "7372d9c250c3704cb1f2528c96f6167c79735e78bfb51fe158a2402319b25b06"
+  },
+  {
+   "id": "ha03",
+   "courseId": "hinh_anh",
+   "order": 3,
+   "title": "Xóa vật thừa mà không đụng vào sản phẩm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "c10e6267a226af3b58b463642a765e31cb917f904c43112c114c56b26aca2577"
+  },
+  {
+   "id": "ha04",
+   "courseId": "hinh_anh",
+   "order": 4,
+   "title": "Tạo nền đơn sắc hợp với màu sản phẩm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "2d7c2099c82ca84f1db5cb004323f83d252be3bdd1c0dc87e8921ea630bbf2dc"
+  },
+  {
+   "id": "ha05",
+   "courseId": "hinh_anh",
+   "order": 5,
+   "title": "Đặt sản phẩm vào bối cảnh sử dụng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "bc1f63cc7395d34c71b72b108cf20779700ddc162c469a9aa1631bf4349ab885"
+  },
+  {
+   "id": "ha06",
+   "courseId": "hinh_anh",
+   "order": 6,
+   "title": "Bố cục để chừa chỗ cho chữ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "78d1cd0fea491c1d571c4558d68475583f9f3482f557388f36ba82e12d670929"
+  },
+  {
+   "id": "ha07",
+   "courseId": "hinh_anh",
+   "order": 7,
+   "title": "Đặt chữ lên ảnh cho dễ đọc",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "cdf49b116cc965cea53556634b5bd06bedd72a0542e353139fd2837782ce837c"
+  },
+  {
+   "id": "ha08",
+   "courseId": "hinh_anh",
+   "order": 8,
+   "title": "Làm ảnh trước và sau trung thực",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "7565270e7555c0d62b0acc20dd4f8409dbb5fac07c111a595341fa603ba8d848"
+  },
+  {
+   "id": "ha09",
+   "courseId": "hinh_anh",
+   "order": 9,
+   "title": "Tạo bộ ảnh đồng bộ cho cả gian hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "9466ce5916b7ad9a51ff78d474d0ba2143a55f6a031cf2bbe1a946dc600c7d07"
+  },
+  {
+   "id": "ha10",
+   "courseId": "hinh_anh",
+   "order": 10,
+   "title": "Thiết kế ảnh bìa cho trang bán hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "66a05509e4e5e2c520c3f927a9f47c61fe0e707d3cb8f1fab10877b770eea17a"
+  },
+  {
+   "id": "ha11",
+   "courseId": "hinh_anh",
+   "order": 11,
+   "title": "Tạo ảnh thể hiện kích thước thật",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "e3529c0aa1db5718a4f9d366ab92d3f963913105afa03f25ffbeef271eff1628"
+  },
+  {
+   "id": "ha12",
+   "courseId": "hinh_anh",
+   "order": 12,
+   "title": "Làm ảnh cận cảnh chi tiết",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "bbbd73cd4d1bf8f979cbe431d3bb03aed9236bf13e0761b828530db162d5ef56"
+  },
+  {
+   "id": "ha13",
+   "courseId": "hinh_anh",
+   "order": 13,
+   "title": "Tạo ảnh cho dịp lễ mà không rối",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "11d54294035d98efae1c66b46a84a20bffb4018c20330afa0ea7911addec9559"
+  },
+  {
+   "id": "ha14",
+   "courseId": "hinh_anh",
+   "order": 14,
+   "title": "Viết prompt tả ánh sáng và góc máy",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "619baf138a9d8b8fd4a9ea7cb0675eb42ea78f41f4057316c90ebbd50123ddce"
+  },
+  {
+   "id": "ha15",
+   "courseId": "hinh_anh",
+   "order": 15,
+   "title": "Sửa màu cho giống hàng thật",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "7a1166adc65ae51fc206468b4c08aa6795769c3145f9347942b07414f19e6c9c"
+  },
+  {
+   "id": "ha16",
+   "courseId": "hinh_anh",
+   "order": 16,
+   "title": "Tạo ảnh ghép nhiều phiên bản",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "259643d7f119bc094e32bb8931dba2f655c5324a0fa0051928fac1c6f7bab585"
+  },
+  {
+   "id": "ha17",
+   "courseId": "hinh_anh",
+   "order": 17,
+   "title": "Làm ảnh có người mà vẫn tự nhiên",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "745a2ac5bab3436623146a8da65e23eb27ffc64f256b161316db0d67fc12d234"
+  },
+  {
+   "id": "ha18",
+   "courseId": "hinh_anh",
+   "order": 18,
+   "title": "Tạo ảnh đồ ăn, đồ uống hấp dẫn mà thật",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "660d4991c66500413ba2d216abdcbc14c95277c6369c1dec78a3293e4ab888f9"
+  },
+  {
+   "id": "ha19",
+   "courseId": "hinh_anh",
+   "order": 19,
+   "title": "Dựng ảnh thực đơn hoặc bảng giá",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "dbcb4518a1bb4d5d14468021ee0d9cc356126701213d666026e680890bedaa32"
+  },
+  {
+   "id": "ha20",
+   "courseId": "hinh_anh",
+   "order": 20,
+   "title": "Tạo hình minh họa thay cho ảnh khó chụp",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "0e4ace38e68853784eabca4e0b5aab20f80a417a8c273e8fd6f02228dd954c29"
+  },
+  {
+   "id": "ha21",
+   "courseId": "hinh_anh",
+   "order": 21,
+   "title": "Làm ảnh quảng cáo theo ba tầng thông tin",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a3f2c62e78fea65e811b4863c8c4ffba0599f7b00d91176c34695e814de901ee"
+  },
+  {
+   "id": "ha22",
+   "courseId": "hinh_anh",
+   "order": 22,
+   "title": "Tạo nhiều phiên bản ảnh để thử nghiệm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "9ba8399b62c112100f7945aad0eecca66816cc7198beac3473e693bde393a410"
+  },
+  {
+   "id": "ha23",
+   "courseId": "hinh_anh",
+   "order": 23,
+   "title": "Kiểm tra ảnh AI trước khi đăng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "6fb4aa5718ef082bd4668ed0594f2277f514a0e9be6ba3e96392a4252611e9c1"
+  },
+  {
+   "id": "ha24",
+   "courseId": "hinh_anh",
+   "order": 24,
+   "title": "Tạo khung hình dùng lại hằng tuần",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "7092e68ccb450e6a769b657ffe7d4a3ac537a0e70733731e910f94b7ee09cecf"
+  },
+  {
+   "id": "ha25",
+   "courseId": "hinh_anh",
+   "order": 25,
+   "title": "Chụp sản phẩm trong suốt hoặc bóng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a4a58bc022c4ef20c75793d8ef48dcd69674b385dc614f39158c109bd3e86c9a"
+  },
+  {
+   "id": "ha26",
+   "courseId": "hinh_anh",
+   "order": 26,
+   "title": "Tạo ảnh đại diện nhận ra ngay",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "60a6f0f1bc2075c1da596ecb2cb146d1552f3710e8eda23ef823e07d031988e3"
+  },
+  {
+   "id": "ha27",
+   "courseId": "hinh_anh",
+   "order": 27,
+   "title": "Ảnh nhiều khung cho bài lướt ngang",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "941a1bfc75a016df7d26e1e25879f49fc665cfc299c1755c1921300594bdeaad"
+  },
+  {
+   "id": "ha28",
+   "courseId": "hinh_anh",
+   "order": 28,
+   "title": "Phục hồi ảnh cũ của shop",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "7ede3c3ffd285e7f613515021e15a7a43769c540ed1f9744ddbad83cfa926f69"
+  },
+  {
+   "id": "ha29",
+   "courseId": "hinh_anh",
+   "order": 29,
+   "title": "Tạo ảnh cho sản phẩm số hoặc dịch vụ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b301006959472ea049c33e92fbd4cb2ba2332b6229306003e8373a3d57792ae8"
+  },
+  {
+   "id": "ha30",
+   "courseId": "hinh_anh",
+   "order": 30,
+   "title": "Viết mô tả ảnh cho người khó nhìn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a9f3199d6570811f8ab6cd4b214127277c2c695fbdb6fee6a139ec219ebb7496"
+  },
+  {
+   "id": "ha31",
+   "courseId": "hinh_anh",
+   "order": 31,
+   "title": "Tạo bộ ảnh theo quy định của sàn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "ce744f6d3c43af45c737d220d52d3e4ad60e7040db7a04721cbd8407344f91d6"
+  },
+  {
+   "id": "ha32",
+   "courseId": "hinh_anh",
+   "order": 32,
+   "title": "Dựng ảnh giải thích chính sách",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "4d3e3112d729540b892961f8924b70b3022046f055029bc8bb0e63f892cff4de"
+  },
+  {
+   "id": "ha33",
+   "courseId": "hinh_anh",
+   "order": 33,
+   "title": "Lưu và đặt tên ảnh khoa học",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a1d5e498cfa58fae7e9ce7986d3f79c43c1500707958ee7a1b54d261e468aa95"
+  },
+  {
+   "id": "ha34",
+   "courseId": "hinh_anh",
+   "order": 34,
+   "title": "Tạo ảnh cùng phong cách bằng ảnh tham chiếu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a7e0abd05d27ca96a56009617c6179afd3510721e27fa73ad7189b905946db36"
+  },
+  {
+   "id": "ha35",
+   "courseId": "hinh_anh",
+   "order": 35,
+   "title": "Xử lý khi AI cứ vẽ sai một chi tiết",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "6e54435257d63f72f197dc10ada8dc25522522d4892882829775a5bd19f90fbe"
+  },
+  {
+   "id": "ha36",
+   "courseId": "hinh_anh",
+   "order": 36,
+   "title": "Chuẩn bị ảnh in tờ rơi hoặc bảng hiệu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "1c75e1849de6cd96da8423bf4ae430ed2db371552a4def8c3c166faadfddd2fc"
+  },
+  {
+   "id": "ha37",
+   "courseId": "hinh_anh",
+   "order": 37,
+   "title": "Tách nền sản phẩm sạch viền",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "ce822bae2d743653d7f6eb858b4e216f9d83511108e02dcddd6bbe5eca785f48"
+  },
+  {
+   "id": "ha38",
+   "courseId": "hinh_anh",
+   "order": 38,
+   "title": "Tạo ảnh cho khách theo từng nhu cầu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "d89d9bf108a626c7d7065d9acf14726599ccdf1d2a077584ea4cca9e9d02e64f"
+  },
+  {
+   "id": "ha39",
+   "courseId": "hinh_anh",
+   "order": 39,
+   "title": "Nhờ AI góp ý ảnh như người mua khó tính",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "46d0b38400f8d9d72b0580340f60df47eeb9de5e2ab5a5cbfa97fd1bfe6caaca"
+  },
+  {
+   "id": "ha40",
+   "courseId": "hinh_anh",
+   "order": 40,
+   "title": "Tổng kết: bộ ảnh hoàn chỉnh cho một sản phẩm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "376d6a1cef37497fc5d1b40f022bba79120c7ca27fce9277fede965ab32b615d"
+  },
+  {
+   "id": "vd01",
+   "courseId": "video",
+   "order": 1,
+   "title": "Lên ý tưởng video từ một câu hỏi của khách",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "0fea1a6e60f60a51d09436ee8e1319c70b5286e869bb7aca3a26fae6393df336"
+  },
+  {
+   "id": "vd02",
+   "courseId": "video",
+   "order": 2,
+   "title": "Viết ba giây đầu bằng hình trước chữ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "26be6a241c6f6cb0dcd91dbc24f1606ac95bab1acbd1c8a6738e14d16a31260d"
+  },
+  {
+   "id": "vd03",
+   "courseId": "video",
+   "order": 3,
+   "title": "Dựng bảng cảnh quay cho người không chuyên",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "cde0d1d2d690da47ab3f85aa1769b1a5e5b9a11f6e1f4b5a66813c1aa079d8a4"
+  },
+  {
+   "id": "vd04",
+   "courseId": "video",
+   "order": 4,
+   "title": "Quay tay không rung bằng điện thoại",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "6bd4048252e8ddb114f94517db2c7b90435b7873c274202f4980faa48b8ebc45"
+  },
+  {
+   "id": "vd05",
+   "courseId": "video",
+   "order": 5,
+   "title": "Thu tiếng rõ trong shop ồn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "5d11203345bb0b6e59585ee2b4b39bbf0b0e76ae6980d5d276b4be6e79dff96b"
+  },
+  {
+   "id": "vd06",
+   "courseId": "video",
+   "order": 6,
+   "title": "Viết lời thoại vừa với số giây",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "9a365428ab1e2cdd21e970503fc84aa7003b9b60ba01615ef71cd6d6c6b51af9"
+  },
+  {
+   "id": "vd07",
+   "courseId": "video",
+   "order": 7,
+   "title": "Thêm phụ đề tiếng Việt đúng dấu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "1f7e008f6e88903f1233c1b8f9507841f25092808d68987592010ba38dd1d6fe"
+  },
+  {
+   "id": "vd08",
+   "courseId": "video",
+   "order": 8,
+   "title": "Chọn nhạc nền được phép dùng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "8b8b41d5279dc6f020481538c220ab6caec8a18ffad89eda6b2e590c0fed8329"
+  },
+  {
+   "id": "vd09",
+   "courseId": "video",
+   "order": 9,
+   "title": "Dựng video ngắn gọn trong 20 phút",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "10004fd10cb1512f462abecc71b217e38d1e324cab226354003da5defe59dc98"
+  },
+  {
+   "id": "vd10",
+   "courseId": "video",
+   "order": 10,
+   "title": "Quay mở hộp cho khách thấy đúng thứ nhận được",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b2d9f6099a5598c5c2ae32ecea7a3f85d7183773d7c0d1f7f55e109994d6a1a0"
+  },
+  {
+   "id": "vd11",
+   "courseId": "video",
+   "order": 11,
+   "title": "Làm video hướng dẫn ba bước",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "296faa383f9102982c6dd5bcccfab58d6ce0fd30c66de36860b1307a73bba8af"
+  },
+  {
+   "id": "vd12",
+   "courseId": "video",
+   "order": 12,
+   "title": "Kể chuyện một ngày ở shop",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "13bb3f76cf862bb69de4f90e68054f262227793657d20b8ba9fe52dd5ca8962f"
+  },
+  {
+   "id": "vd13",
+   "courseId": "video",
+   "order": 13,
+   "title": "Quay so sánh hai phiên bản",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "1a3a58b6be14214269a436953f794555684ad07d233892092f6677f3b6b23661"
+  },
+  {
+   "id": "vd14",
+   "courseId": "video",
+   "order": 14,
+   "title": "Trả lời bình luận bằng video",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b21c4a84b03d66b043563a10c65a4327ca75c63beeaf1212db1162404e513cfb"
+  },
+  {
+   "id": "vd15",
+   "courseId": "video",
+   "order": 15,
+   "title": "Tạo video từ ảnh có sẵn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "f6da00e397b58f90a93244d19d217eb736c61c958adbf58c88df097dc34d6bf7"
+  },
+  {
+   "id": "vd16",
+   "courseId": "video",
+   "order": 16,
+   "title": "Viết yêu cầu tạo cảnh nền bằng AI",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "7a1b1abe50da65ab3ce057e619ddcb0fa722db4bca3bc9d00165b671527e2921"
+  },
+  {
+   "id": "vd17",
+   "courseId": "video",
+   "order": 17,
+   "title": "Gắn nhãn khi dùng hình do AI tạo",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "83d4fe25e32dff98d25304844a57469acc8795d796c815af34bad17eb195ca12"
+  },
+  {
+   "id": "vd18",
+   "courseId": "video",
+   "order": 18,
+   "title": "Làm video không lộ mặt",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "0d276522ec5ee0e8485250b87d0a521e7450b1f2ab3a348278e2439a57eb3f1d"
+  },
+  {
+   "id": "vd19",
+   "courseId": "video",
+   "order": 19,
+   "title": "Lập loạt video nhiều tập",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "e27906277b3d4b2d522e753f7a50863c3c21909944e2e572efd97c9d117a127e"
+  },
+  {
+   "id": "vd20",
+   "courseId": "video",
+   "order": 20,
+   "title": "Viết tiêu đề và mô tả cho video",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "0180155cc75e31129bb0c402d5cceb2604ce25aa3690c3b8eefd3f3c62360094"
+  },
+  {
+   "id": "vd21",
+   "courseId": "video",
+   "order": 21,
+   "title": "Chọn khung hình cho từng nơi đăng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "1c5d42be2384db117cc1ef3e8c44bac913066178ac198584718e1eb18c0abc45"
+  },
+  {
+   "id": "vd22",
+   "courseId": "video",
+   "order": 22,
+   "title": "Quay món ăn, đồ uống cho thật ngon",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "75fb9ab001e4e637f29da96bc97edac9aea7aae94bf75042a8ac9c5af71628ea"
+  },
+  {
+   "id": "vd23",
+   "courseId": "video",
+   "order": 23,
+   "title": "Quay phòng, nhà hoặc không gian",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "afd5d5d50cc0e4a8294c59b07d58ad97b05dbd7791d44d09b6c987d1db7b3d48"
+  },
+  {
+   "id": "vd24",
+   "courseId": "video",
+   "order": 24,
+   "title": "Phỏng vấn khách trước máy quay",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "57ff6f236eabe63003910e721452a8a7f0808925e0f638b0bcab0ec480aeafb5"
+  },
+  {
+   "id": "vd25",
+   "courseId": "video",
+   "order": 25,
+   "title": "Tối ưu video bằng điểm người xem rời đi",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "8fa732155069d919d830d3c8038db488fdb99bf1133cb65dd16bc11a6006b457"
+  },
+  {
+   "id": "vd26",
+   "courseId": "video",
+   "order": 26,
+   "title": "Quay bằng một góc cố định",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "e349a19ec61335f2e722711a8736455de3d4bd95e7f2863265c69a87fc7fc519"
+  },
+  {
+   "id": "vd27",
+   "courseId": "video",
+   "order": 27,
+   "title": "Viết video giải quyết phân vân trước khi mua",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "603391d58a43058ff3bd8e10a3b1cca3472b7b510e7a49a01226280c0b663632"
+  },
+  {
+   "id": "vd28",
+   "courseId": "video",
+   "order": 28,
+   "title": "Làm video cho người mua tặng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "8fc7ecee35c8d9d0d4fde8a4aa3fe172ddfa431144e80d12781b5c0ec5c5ae34"
+  },
+  {
+   "id": "vd29",
+   "courseId": "video",
+   "order": 29,
+   "title": "Dựng bản dài từ nhiều video ngắn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "6639be34c784f262375a1ebc65b8a18551fd090ad9ad83edc46ec73bdd7a2b4c"
+  },
+  {
+   "id": "vd30",
+   "courseId": "video",
+   "order": 30,
+   "title": "Quay thử thách nhỏ có ích",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "5e477f726984b9055278bab6e75ffc07386a172aef3175e45a6d502c514f3af6"
+  },
+  {
+   "id": "vd31",
+   "courseId": "video",
+   "order": 31,
+   "title": "Kiểm tra video trước khi đăng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "71ef99af75062e26913ee1e0a6a68ec1f3434ba5c1ef8d7e4af9564084603b0b"
+  },
+  {
+   "id": "vd32",
+   "courseId": "video",
+   "order": 32,
+   "title": "Lên lịch quay gộp mỗi tuần",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "2dc6dff5347e961d8b50725a6e0239aea6a52b39ee128fe5b8c4dea4fd87fc19"
+  },
+  {
+   "id": "vd33",
+   "courseId": "video",
+   "order": 33,
+   "title": "Tạo lời đọc bằng giọng AI hợp lý",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "e4209d4ebec70fe429874f44b955bb4782f5d81df2a174765b495b95475ef8cb"
+  },
+  {
+   "id": "vd34",
+   "courseId": "video",
+   "order": 34,
+   "title": "Quay sản phẩm có chuyển động đẹp",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "bd393942504295859c55473ceb573f0d753cffba9578429fbf8344e042b31b02"
+  },
+  {
+   "id": "vd35",
+   "courseId": "video",
+   "order": 35,
+   "title": "Đo hiệu quả video tới đơn hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "fd80cd5d540a9d3af76f0868d46e8d8bbf696d9c4a17199fb96623fa9c9289bb"
+  },
+  {
+   "id": "vd36",
+   "courseId": "video",
+   "order": 36,
+   "title": "Quay cảnh bằng đèn trong nhà buổi tối",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "7b7133b0559eda744ed75105763d191ee2427510c3b707a44cbeee4537570131"
+  },
+  {
+   "id": "vd37",
+   "courseId": "video",
+   "order": 37,
+   "title": "Viết lời kết khiến người xem hành động",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "cf3dda25b3f82492f6bacea554f0302d3d565a3047091b0154319cb450fce1cc"
+  },
+  {
+   "id": "vd38",
+   "courseId": "video",
+   "order": 38,
+   "title": "Phát lại nội dung tốt theo góc mới",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "d03b6d5639450660d1f5dda56ef6c1b01aee940d99739feb4956227146df078a"
+  },
+  {
+   "id": "vd39",
+   "courseId": "video",
+   "order": 39,
+   "title": "Lập bảng phân vai khi quay nhiều người",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "11d66f9eb45bd300ce5c97ff75182227e21c70d5a258a51601ab263ad78089db"
+  },
+  {
+   "id": "vd40",
+   "courseId": "video",
+   "order": 40,
+   "title": "Tổng kết: sản xuất một video hoàn chỉnh",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a439c3c355b0d62bea051628a514699fa9a8c2004be53b81bd98533a053fec04"
+  },
+  {
+   "id": "fz01",
+   "courseId": "facebook_zalo",
+   "order": 1,
+   "title": "Hoàn thiện trang Facebook bán hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "34cab9338e07a5340e4425d49743f1b01f92fa17b0e0c5fe83b8b98cbb16a620"
+  },
+  {
+   "id": "fz02",
+   "courseId": "facebook_zalo",
+   "order": 2,
+   "title": "Phân biệt trang cá nhân, trang bán và nhóm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "f4d3f1ac580a03d4756764f5297de899fda3be6ca6e19d8a895a498b890de3f9"
+  },
+  {
+   "id": "fz03",
+   "courseId": "facebook_zalo",
+   "order": 3,
+   "title": "Lập lịch đăng Facebook hai tuần",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "4113345e72c4aa23dd79e820339ef7af57d9336ef6679224179d9d2e87ca5db6"
+  },
+  {
+   "id": "fz04",
+   "courseId": "facebook_zalo",
+   "order": 4,
+   "title": "Trả lời bình luận để thành cuộc trò chuyện",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "d02d4527a4ffbf1ecbc83f2b73cebca5086034f703c9f72e101663264467f459"
+  },
+  {
+   "id": "fz05",
+   "courseId": "facebook_zalo",
+   "order": 5,
+   "title": "Viết bài kéo người xem vào tin nhắn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "8fccb3de8e372c5f48950483a2ce5d977aa4c20baf9e5d3f0e31c3e2ff83d5d5"
+  },
+  {
+   "id": "fz06",
+   "courseId": "facebook_zalo",
+   "order": 6,
+   "title": "Dùng nhóm Facebook có ích, không spam",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "4d40fe78e74068bc0bb0735e75d9addc718fe9056cdf31f768aea748caede6e5"
+  },
+  {
+   "id": "fz07",
+   "courseId": "facebook_zalo",
+   "order": 7,
+   "title": "Tạo nhóm khách hàng thân thiết",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "f868b43dfb9fe2d383b5de188692eb659ef2b5c9bc7a6e444303ad7e7b098539"
+  },
+  {
+   "id": "fz08",
+   "courseId": "facebook_zalo",
+   "order": 8,
+   "title": "Livestream Facebook lần đầu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "5eb9155d7255a8a7a9cad537572dc2166095cca46e083e6bb31527417ed9d738"
+  },
+  {
+   "id": "fz09",
+   "courseId": "facebook_zalo",
+   "order": 9,
+   "title": "Chạy quảng cáo Facebook với ngân sách nhỏ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "24e8773196b67d8887177aa37dc40da76abe3448d52d49b376d09dd801f94bd4"
+  },
+  {
+   "id": "fz10",
+   "courseId": "facebook_zalo",
+   "order": 10,
+   "title": "Viết mẫu tin nhắn chào của trang",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "627d36384f0930bc5f147c9aca255974a3a091ffc76f4368e4ec9098ee86f7e0"
+  },
+  {
+   "id": "fz11",
+   "courseId": "facebook_zalo",
+   "order": 11,
+   "title": "Đọc số liệu trang Facebook",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "c33e75d38a79de716bbf4d1b5a7046a8de7a3746ce20c7f8310287b0247f5681"
+  },
+  {
+   "id": "fz12",
+   "courseId": "facebook_zalo",
+   "order": 12,
+   "title": "Xử lý bình luận tiêu cực",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "520bdb933e6a6a41227874f7abac1c163a9cc0a568898f57832e22579b05cee2"
+  },
+  {
+   "id": "fz13",
+   "courseId": "facebook_zalo",
+   "order": 13,
+   "title": "Viết bài cho người mới biết shop",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "20866008a05c726b34d156aacff08960db8b78faf66c185c7c879c0373bf564f"
+  },
+  {
+   "id": "fz14",
+   "courseId": "facebook_zalo",
+   "order": 14,
+   "title": "Chụp và đăng tin Facebook trong ngày",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a31df48e0e24295822f0b03e8821e6fda029e4bb73c93374a55ed048a7d99591"
+  },
+  {
+   "id": "fz15",
+   "courseId": "facebook_zalo",
+   "order": 15,
+   "title": "Thiết lập Zalo cho việc bán hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "f59991a99b5728d0ba193bf42c70537f444b5d9ffb51851a38029abe5a177553"
+  },
+  {
+   "id": "fz16",
+   "courseId": "facebook_zalo",
+   "order": 16,
+   "title": "Phân nhóm khách trên Zalo bằng nhãn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "5a202f8b89bee810d889f4833ad8505a2f2e2d48e752136006b3b360d2a350c1"
+  },
+  {
+   "id": "fz17",
+   "courseId": "facebook_zalo",
+   "order": 17,
+   "title": "Viết tin nhắn Zalo ngắn mà đủ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "8d95b81034c89ecb7cdac1abba731e616524ca233c27305a068039bf7890c7b1"
+  },
+  {
+   "id": "fz18",
+   "courseId": "facebook_zalo",
+   "order": 18,
+   "title": "Gửi tin cho nhiều khách mà không làm phiền",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "d43bde80a85ff0d4fe3aa3d505f2295ad7ff09f291cb5fd037262bd78ec57c66"
+  },
+  {
+   "id": "fz19",
+   "courseId": "facebook_zalo",
+   "order": 19,
+   "title": "Dùng nhật ký Zalo như một cửa hàng nhỏ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "c7f083d55e380348b9e0d8b7941460f5e5a5cd56c0ae7db59707bcdd929dbbad"
+  },
+  {
+   "id": "fz20",
+   "courseId": "facebook_zalo",
+   "order": 20,
+   "title": "Tạo và quản lý nhóm Zalo khách hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "fb52f0d232111dfe8aff9a6a93ebb12a559f6afc9c9c8fda96ee59ccf13accac"
+  },
+  {
+   "id": "fz21",
+   "courseId": "facebook_zalo",
+   "order": 21,
+   "title": "Nhắc hẹn và xác nhận qua Zalo",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "416ce673632e67a69028e3d57a7db2250bbca7a7da1bebd4b83759f42393c4e2"
+  },
+  {
+   "id": "fz22",
+   "courseId": "facebook_zalo",
+   "order": 22,
+   "title": "Chuyển khách từ Facebook sang Zalo hợp lý",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "6ad69692dbc6f5165dfd87ff0559b4fcf591f97fdf2a04b59b28c0b0b730940d"
+  },
+  {
+   "id": "fz23",
+   "courseId": "facebook_zalo",
+   "order": 23,
+   "title": "Viết bài kể quá trình chọn hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "e54aa88622be8d500038e775b0efb46e34dcd4bd841b6ef0a89e62f94c468238"
+  },
+  {
+   "id": "fz24",
+   "courseId": "facebook_zalo",
+   "order": 24,
+   "title": "Tạo mẫu trả lời nhanh cho câu hỏi lặp lại",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "c3dc200e38ead617b448cb3ff91263b272bd2f42a23cc77dfd3a62558ea075a8"
+  },
+  {
+   "id": "fz25",
+   "courseId": "facebook_zalo",
+   "order": 25,
+   "title": "Đăng bán trên chợ của mạng xã hội",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "315f34cd2c9271227d03b0bc36e96401cf035419c1db03a8ab72147901cba16b"
+  },
+  {
+   "id": "fz26",
+   "courseId": "facebook_zalo",
+   "order": 26,
+   "title": "Hợp tác với người có ảnh hưởng nhỏ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "aba9c008ce4a7c81066dc508791f7c8635667bfec7f5450240624cbd1c1b18fb"
+  },
+  {
+   "id": "fz27",
+   "courseId": "facebook_zalo",
+   "order": 27,
+   "title": "Kể câu chuyện khách bằng album ảnh",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "0ac972daa68d63075cd9e62b91bbef2247261df35ddd8fb6e0fc6fb73ec51031"
+  },
+  {
+   "id": "fz28",
+   "courseId": "facebook_zalo",
+   "order": 28,
+   "title": "Lên chương trình ưu đãi trung thực",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "c21ad54204287148275cc06a01757b708186d4885f5a02ce96d3ced694af2b94"
+  },
+  {
+   "id": "fz29",
+   "courseId": "facebook_zalo",
+   "order": 29,
+   "title": "Gọi thoại, gọi hình tư vấn qua Zalo",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "e5b8d4866c5c7a45e956e1144ee18b1ffcf84d122e43665645647d0e64fbed0c"
+  },
+  {
+   "id": "fz30",
+   "courseId": "facebook_zalo",
+   "order": 30,
+   "title": "Xây thói quen trả lời tin nhắn mỗi ngày",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "86dd3618962fb771776b0bc5bfbca0657f2727695cab25dd66582cb8f6be0839"
+  },
+  {
+   "id": "fz31",
+   "courseId": "facebook_zalo",
+   "order": 31,
+   "title": "Viết bài tin tức ngành theo cách của shop",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "80e0ee4955c267294c94ff0334b549c2ae7e0acd72d69ac6dbf7cfa50dc43006"
+  },
+  {
+   "id": "fz32",
+   "courseId": "facebook_zalo",
+   "order": 32,
+   "title": "Mời khách giới thiệu bạn bè",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a12308519e5067c4af4fa9ef20bb3ea35f6d721da71b28b0fffa209063a189d5"
+  },
+  {
+   "id": "fz33",
+   "courseId": "facebook_zalo",
+   "order": 33,
+   "title": "Kiểm tra dấu hiệu lừa đảo khi bán hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "740052bd60218d31aec59df6841664562a4573d0fa501c68bd1603b086921e4a"
+  },
+  {
+   "id": "fz34",
+   "courseId": "facebook_zalo",
+   "order": 34,
+   "title": "Bảo vệ tài khoản bán hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "1666ac2b79b696f4fbd50bea9ad4df31a9baf9410a764ed04f20268bbf67566a"
+  },
+  {
+   "id": "fz35",
+   "courseId": "facebook_zalo",
+   "order": 35,
+   "title": "Tổng kết: kế hoạch 30 ngày cho Facebook và Zalo",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "05259b06eaf014874126a8a35d477aab93ba2ccc9ef9e9f463e7ca84eef8a05c"
+  },
+  {
+   "id": "tk01",
+   "courseId": "tiktok",
+   "order": 1,
+   "title": "Hiểu TikTok Shop và tiếp thị liên kết khác nhau thế nào",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "814fe017bb3cfc99b9f932fa12545b02a53f8515ba75c83eff8de8a9f7fa462a"
+  },
+  {
+   "id": "tk02",
+   "courseId": "tiktok",
+   "order": 2,
+   "title": "Chọn chủ đề kênh để người xem nhớ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "24c509a512b1ed6391c286e1848929a92beaedf2df17da6551d4a1318441bb1b"
+  },
+  {
+   "id": "tk03",
+   "courseId": "tiktok",
+   "order": 3,
+   "title": "Viết hồ sơ kênh trong một dòng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "60d948fa2b36a5f3c29829dfa49d2d796fea2fb6b7d1ee3c986e9defef5851e2"
+  },
+  {
+   "id": "tk04",
+   "courseId": "tiktok",
+   "order": 4,
+   "title": "Chọn sản phẩm liên kết để giới thiệu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "50c4880ae479d7e1691d30f84e9db088bf97f456650d7603d0d6855ddbcfb0b8"
+  },
+  {
+   "id": "tk05",
+   "courseId": "tiktok",
+   "order": 5,
+   "title": "Nói rõ có hoa hồng một cách tự nhiên",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "c356e9f2492c02ee8c935c21b569fd75afb796412ad7ac4441f29f21cfd7938b"
+  },
+  {
+   "id": "tk06",
+   "courseId": "tiktok",
+   "order": 6,
+   "title": "Quay video đánh giá sản phẩm trung thực",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "558ca4076cce7fdcd9db3935e818a2851695f7e8668aede823f51687910993f9"
+  },
+  {
+   "id": "tk07",
+   "courseId": "tiktok",
+   "order": 7,
+   "title": "Viết kịch bản dẫn tới giỏ hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b6e37b60f4583b7e03ac602ce5480518ff40915cce877a80c3342ee824189dde"
+  },
+  {
+   "id": "tk08",
+   "courseId": "tiktok",
+   "order": 8,
+   "title": "Lên lịch livestream TikTok hằng tuần",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "2908228570d3f1e049ac219524f5a104062cb3e8685c26424ce6dabb83fba90f"
+  },
+  {
+   "id": "tk09",
+   "courseId": "tiktok",
+   "order": 9,
+   "title": "Viết kịch bản livestream 60 phút",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "4abb49dfee7f751e18e94248404944a03e41dfc686a4241f852bb54e53b5742f"
+  },
+  {
+   "id": "tk10",
+   "courseId": "tiktok",
+   "order": 10,
+   "title": "Trả lời câu hỏi khi livestream",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "959636a06959f68edc9a80fcd55d1bfa348f7798cc46aba59e796fcbf5eb19f3"
+  },
+  {
+   "id": "tk11",
+   "courseId": "tiktok",
+   "order": 11,
+   "title": "Xử lý người phá và bình luận xấu khi live",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "2c8b98d793a9103a0a702c20312aa4cfb5f4428b91e120fd88204e4026df561e"
+  },
+  {
+   "id": "tk12",
+   "courseId": "tiktok",
+   "order": 12,
+   "title": "Tìm ý video từ phần bình luận",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "d20783bb1830641a7f749f128af89f392a333c7203cce41995dd41daae6686fe"
+  },
+  {
+   "id": "tk13",
+   "courseId": "tiktok",
+   "order": 13,
+   "title": "Viết chữ trên màn hình cho video TikTok",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "04887cb373e63bf1f1ad666b076f623ad5c53d5deeb25689310ff7e89504097a"
+  },
+  {
+   "id": "tk14",
+   "courseId": "tiktok",
+   "order": 14,
+   "title": "Dùng xu hướng âm thanh hoặc kiểu quay có chọn lọc",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "392183e6b941f2ebd4d3d7125e87abe417915b378fab54838c669c8536fd0fdc"
+  },
+  {
+   "id": "tk15",
+   "courseId": "tiktok",
+   "order": 15,
+   "title": "Tối ưu trang sản phẩm TikTok Shop",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "09a68fcb00207e6d137613d8beb01f6fd062a254931c02a1fc332876380c265c"
+  },
+  {
+   "id": "tk16",
+   "courseId": "tiktok",
+   "order": 16,
+   "title": "Tính lãi thật trên TikTok Shop",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "71b42e7acdfc8d0a616c732812a2875e0f26f34700161d2e694ee4c0d511d343"
+  },
+  {
+   "id": "tk17",
+   "courseId": "tiktok",
+   "order": 17,
+   "title": "Đặt hoa hồng cho người giới thiệu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "e4fed8f2df11531b40b142700cebde7dd90b6173ccfcc443df4920ce06b923c4"
+  },
+  {
+   "id": "tk18",
+   "courseId": "tiktok",
+   "order": 18,
+   "title": "Tìm và mời người sáng tạo phù hợp",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "c992456a7b158992735d93c454b2236c193bd9367ccb33bbbd4f22ee0a7ab195"
+  },
+  {
+   "id": "tk19",
+   "courseId": "tiktok",
+   "order": 19,
+   "title": "Soạn bộ tài liệu cho người giới thiệu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "0e81dba7737a5112ade3624cc3b5a0ad18c192ab8709f1c57dc100ff885fa138"
+  },
+  {
+   "id": "tk20",
+   "courseId": "tiktok",
+   "order": 20,
+   "title": "Gửi hàng mẫu có theo dõi",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "363b1b1c8d97a3e11c7312d0887489d62923be2767c44ca09bbff27d77b5d06e"
+  },
+  {
+   "id": "tk21",
+   "courseId": "tiktok",
+   "order": 21,
+   "title": "Đọc số liệu video TikTok",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "6c2f8888f049a59d337efcf39bb85fd9b51dc297a8b68dc4cf4afa3c7590c08c"
+  },
+  {
+   "id": "tk22",
+   "courseId": "tiktok",
+   "order": 22,
+   "title": "Làm chuỗi video cho người mới bắt đầu mua",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "7ba31ab29bf0a90221977f9e379428f9a7dcc231a55b3cb05e75726d4cbc212c"
+  },
+  {
+   "id": "tk23",
+   "courseId": "tiktok",
+   "order": 23,
+   "title": "Trưng bày hàng khi phát trực tiếp",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "1bd76db22252e437c821d356ef8bdc56aa4acc76cbd070ae7c2e0223591becbb"
+  },
+  {
+   "id": "tk24",
+   "courseId": "tiktok",
+   "order": 24,
+   "title": "Tạo ưu đãi riêng cho buổi live",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "3d76d96b1b067d0adb8ebe408e9d9c76e67b6e2deda71095a8257364b5ab1ea7"
+  },
+  {
+   "id": "tk25",
+   "courseId": "tiktok",
+   "order": 25,
+   "title": "Cắt livestream thành video ngắn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "db3c43a68a93a351c0fe0db14a82bee76c6a6b77a850f5b8464189520e004941"
+  },
+  {
+   "id": "tk26",
+   "courseId": "tiktok",
+   "order": 26,
+   "title": "Chuẩn bị tinh thần và giọng nói khi live",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "2c2a03550c784ca8742d0daa6529e8cd3949d8c4822c14e7f802446cd2db6228"
+  },
+  {
+   "id": "tk27",
+   "courseId": "tiktok",
+   "order": 27,
+   "title": "Tổng kết buổi live trong 15 phút",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "7dba66085f5a10de413d9b8b6521b7e0cbd7753252e07fbd9d7eae4c0d7f7f93"
+  },
+  {
+   "id": "tk28",
+   "courseId": "tiktok",
+   "order": 28,
+   "title": "Xây niềm tin cho kênh mới chưa có đơn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "82c4cafee62869d986f55dfcad520d99f2ddca17ec2a7d4f2e842f8c72c88031"
+  },
+  {
+   "id": "tk29",
+   "courseId": "tiktok",
+   "order": 29,
+   "title": "Viết tiêu đề giỏ hàng và tên ngắn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "030c1e736b8fd2ad2a3047f5f055f75fc295a1325f56800938d528530b354863"
+  },
+  {
+   "id": "tk30",
+   "courseId": "tiktok",
+   "order": 30,
+   "title": "Trả lời khiếu nại đơn TikTok Shop",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a1585d943588a1d1cd90d49d7c46063728bf24346e9772491c0b0606acc5f494"
+  },
+  {
+   "id": "tk31",
+   "courseId": "tiktok",
+   "order": 31,
+   "title": "Tuân thủ quy định nội dung bán hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "2084488f619b2ee52ffa143b6cc07058a0cccaedee1ee26b5e10f4a2692ba296"
+  },
+  {
+   "id": "tk32",
+   "courseId": "tiktok",
+   "order": 32,
+   "title": "Phối hợp video ngắn và livestream",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "3d58d2731dd72a1619b9f6c609c463201f761b279b099946705f6236c198a6af"
+  },
+  {
+   "id": "tk33",
+   "courseId": "tiktok",
+   "order": 33,
+   "title": "Bán hàng theo mùa trên TikTok",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "143a435ac599d118f409aa43ab8732a9e4ba8e5a8093138bba5f6d9fff5f3012"
+  },
+  {
+   "id": "tk34",
+   "courseId": "tiktok",
+   "order": 34,
+   "title": "Phân tích một video tốt của kênh khác để học",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "f4467f4ca6c379b59fc6c647af362fe0799737c91323dfa8b8e9f0a831609b1c"
+  },
+  {
+   "id": "tk35",
+   "courseId": "tiktok",
+   "order": 35,
+   "title": "Quản lý nhiều sản phẩm trên kênh",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "78f0baef30d7a965476b76dd9ce9e21ddb73d5fd6d6536d0c84eaf388ae16987"
+  },
+  {
+   "id": "tk36",
+   "courseId": "tiktok",
+   "order": 36,
+   "title": "Tạo quy trình sản xuất 5 video mỗi tuần",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "d24ebe9c137a887de4e4adbb10d9caf8a3483ebfd36a14434621be49beea41ef"
+  },
+  {
+   "id": "tk37",
+   "courseId": "tiktok",
+   "order": 37,
+   "title": "Hỏi thăm người mua từ giỏ hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "9f53bce0647692f582374c78ddf133bd99e5d2a068d646052cb52359c7fe474b"
+  },
+  {
+   "id": "tk38",
+   "courseId": "tiktok",
+   "order": 38,
+   "title": "Đặt lời hứa đúng mức trong video liên kết",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b58a3e51ad90e7d01bd93b70dae6541130ab64a17f224816f5ef9e567235e9aa"
+  },
+  {
+   "id": "tk39",
+   "courseId": "tiktok",
+   "order": 39,
+   "title": "Chăm sóc người theo dõi thành khách quen",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "17686c6bec99b80f4a9a30082138e40bcc8c1ea87d58c5a4ec1f7cf103396131"
+  },
+  {
+   "id": "tk40",
+   "courseId": "tiktok",
+   "order": 40,
+   "title": "Tổng kết: kế hoạch 30 ngày cho kênh TikTok",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "e851227e0873dcf23a1a1621c188327eaa150a483b17aa163ad7be174b06f963"
+  },
+  {
+   "id": "sh01",
+   "courseId": "shopee",
+   "order": 1,
+   "title": "Chuẩn bị trước khi mở gian hàng trên sàn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "e0d3dc5fbb24774da7a080b1007d545ae3d4974901164a49d603c3dbcfb37911"
+  },
+  {
+   "id": "sh02",
+   "courseId": "shopee",
+   "order": 2,
+   "title": "Viết tên sản phẩm dễ tìm trên sàn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "f0d296bd86658da2af6472a4cd49db43ac104a2b3a6a64e6db7ac33c00e2cf27"
+  },
+  {
+   "id": "sh03",
+   "courseId": "shopee",
+   "order": 3,
+   "title": "Viết mô tả sản phẩm có thứ tự",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "7ac377426731ac0b529a807c1d466a44bc0d42d4725bc571bcf1524db7243385"
+  },
+  {
+   "id": "sh04",
+   "courseId": "shopee",
+   "order": 4,
+   "title": "Đặt phân loại sản phẩm không gây nhầm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "69c8fcaa394db33c54e9be52c13d4b787a55270083ac2f918d15f1609e9e5c19"
+  },
+  {
+   "id": "sh05",
+   "courseId": "shopee",
+   "order": 5,
+   "title": "Dựng bảng chọn để giảm đổi trả",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "25ccc13e04a62868fefd217bc8db9f3bcca6557a4bb467dc89beda02bfb48b43"
+  },
+  {
+   "id": "sh06",
+   "courseId": "shopee",
+   "order": 6,
+   "title": "Tính phí sàn trước khi đặt giá",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "4ae8ae41e15399e2fd8ec754c9ff2d1dbc3315f1bbed6162e7de574d2f982e0d"
+  },
+  {
+   "id": "sh07",
+   "courseId": "shopee",
+   "order": 7,
+   "title": "Chọn từ khóa mà không đoán mò",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b213233b72693e4ce673e0182e7029f666ed39ed751551949ecf82e900fa6f38"
+  },
+  {
+   "id": "sh08",
+   "courseId": "shopee",
+   "order": 8,
+   "title": "Trả lời đánh giá tốt có ích hơn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "85f5414ec6ca017b740cb162303fc63a4a51d004e7abc750ff342900bc0d381c"
+  },
+  {
+   "id": "sh09",
+   "courseId": "shopee",
+   "order": 9,
+   "title": "Xử lý đánh giá thấp trên sàn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "5c3cf5f2309771d0692027ea825d80a6bf71d64f9f170bde750984c60f34e1bb"
+  },
+  {
+   "id": "sh10",
+   "courseId": "shopee",
+   "order": 10,
+   "title": "Xin đánh giá đúng cách",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "735a2e71b447a21885c0a2fced518f34cf96c3158c6684f94534b019288875bc"
+  },
+  {
+   "id": "sh11",
+   "courseId": "shopee",
+   "order": 11,
+   "title": "Quản lý tồn kho để không hủy đơn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "78e831849e1ddeee23cc006f0a1d3d4e6f60ef724788fd204460755940a6b91f"
+  },
+  {
+   "id": "sh12",
+   "courseId": "shopee",
+   "order": 12,
+   "title": "Đóng gói đơn đúng và nhanh",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "54b8e0e7b69d3b38950c22fd942b7e8f3f74cf4bd6d503d283d46dd78ba164db"
+  },
+  {
+   "id": "sh13",
+   "courseId": "shopee",
+   "order": 13,
+   "title": "Xử lý yêu cầu trả hàng hoàn tiền",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "34c491eb850e97a2ac79c4c016a94251cfb6a59df4e550bff60603704d722d2a"
+  },
+  {
+   "id": "sh14",
+   "courseId": "shopee",
+   "order": 14,
+   "title": "Chuẩn bị cho ngày sale lớn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "d31a974d3799a3f05583a770cf611ed93efcee6c93d9cc93b93604207a3f0ae8"
+  },
+  {
+   "id": "sh15",
+   "courseId": "shopee",
+   "order": 15,
+   "title": "Dùng voucher có mục tiêu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a47ef5e1a2d7b974c526c49bdb392b0a49f6f8ca0ed24db574315c70825d5a75"
+  },
+  {
+   "id": "sh16",
+   "courseId": "shopee",
+   "order": 16,
+   "title": "Trả lời chat trên sàn nhanh và đủ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "5cfd0122907b099cb8e8daf12a2f30c855d0ff2ffd0cf0706f3fbaf492507e73"
+  },
+  {
+   "id": "sh17",
+   "courseId": "shopee",
+   "order": 17,
+   "title": "Xem số liệu gian hàng mỗi tuần",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "46b73f8ed10b82ee06e7728763a4c4eae6dbf08c0f5f6fc796dd8bd2a8a8a295"
+  },
+  {
+   "id": "sh18",
+   "courseId": "shopee",
+   "order": 18,
+   "title": "Trang trí gian hàng để dễ tìm món",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "549266b9f50bd09f8b494270f5be59e9acf6ec4fa5d5090af496c25d5c80da95"
+  },
+  {
+   "id": "sh19",
+   "courseId": "shopee",
+   "order": 19,
+   "title": "Tạo combo trên sàn có lãi",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b82cfc6a0dcddad18525f9876621f42e6ac24a2b853f33cb2fb5ffc7f1403ac0"
+  },
+  {
+   "id": "sh20",
+   "courseId": "shopee",
+   "order": 20,
+   "title": "Bán nhiều sàn mà không rối",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "4b2a0656f17167614ff523fb0cc5a95d6edd12fdfe6b8ce9b6ec0cf6cdf231f7"
+  },
+  {
+   "id": "sh21",
+   "courseId": "shopee",
+   "order": 21,
+   "title": "Quảng cáo trong sàn với ngân sách nhỏ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "aeee4226672de73acde8f6569f3e8544a52526699367568aae0ceca6138db34f"
+  },
+  {
+   "id": "sh22",
+   "courseId": "shopee",
+   "order": 22,
+   "title": "Viết chính sách gian hàng dễ hiểu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "c52acd141e128d0a71af78d474f33aaef27fdf98b491ca975cab764d614ba193"
+  },
+  {
+   "id": "sh23",
+   "courseId": "shopee",
+   "order": 23,
+   "title": "Tận dụng câu hỏi trong phần hỏi đáp sản phẩm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "8d9864cff5b92397a3966d33e83e907e77aa492ba67f3d44a462bc3459635472"
+  },
+  {
+   "id": "sh24",
+   "courseId": "shopee",
+   "order": 24,
+   "title": "Giảm tỷ lệ hủy đơn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "c012208c101cc43cc4373f963927a359d83c4bf526b28cf82e089decfee01f2e"
+  },
+  {
+   "id": "sh25",
+   "courseId": "shopee",
+   "order": 25,
+   "title": "Giảm hàng hoàn vì giao không thành công",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "8e29ea65bd39dfef77de43f0b96c4f26a7c14b0e76535e178443d721d0631f2a"
+  },
+  {
+   "id": "sh26",
+   "courseId": "shopee",
+   "order": 26,
+   "title": "Chuẩn bị nội dung cho sản phẩm mới trên sàn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "755b92424b5f2f53790908a8080e7df01275c03915e68d2cb5c0a6d32cea8f01"
+  },
+  {
+   "id": "sh27",
+   "courseId": "shopee",
+   "order": 27,
+   "title": "Theo dõi giá thị trường trên sàn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "79354b346c0a97980cbe6a8a833b92aaecbadde7564b1699d41a1d324bf818db"
+  },
+  {
+   "id": "sh28",
+   "courseId": "shopee",
+   "order": 28,
+   "title": "Dùng AI phân tích hàng trăm đánh giá",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b7be6adc7a29ba93c7a2d591ade13116eb12bbf5d5fa8f7927673f9db028e555"
+  },
+  {
+   "id": "sh29",
+   "courseId": "shopee",
+   "order": 29,
+   "title": "Tạo khách quay lại trên sàn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "104801b8be8c09aaea61e152a71d5d13fb2503d7c17e8a93a24ea022258ba05f"
+  },
+  {
+   "id": "sh30",
+   "courseId": "shopee",
+   "order": 30,
+   "title": "Viết nội dung cho gian hàng quốc tế",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "816df7389385c777914f1547b6fd3bf86b84b66a9dbf50da60cf04131f857849"
+  },
+  {
+   "id": "sh31",
+   "courseId": "shopee",
+   "order": 31,
+   "title": "Lập lịch vận hành gian hàng hằng ngày",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "48c261658bd3de676f5199f831d17735ac44cb704ed19446272e911142ba6622"
+  },
+  {
+   "id": "sh32",
+   "courseId": "shopee",
+   "order": 32,
+   "title": "Đối soát tiền từ sàn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "390725f03a9eacbb6701afbc9d20e345f19fa13a81cc7913e7d3a88bb10fd5d5"
+  },
+  {
+   "id": "sh33",
+   "courseId": "shopee",
+   "order": 33,
+   "title": "Chọn ảnh bìa bằng phép thử nhỏ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "3ad4ee5045ac6c5a2b6f1392076421f389377b61687f7b750ba03094783a4791"
+  },
+  {
+   "id": "sh34",
+   "courseId": "shopee",
+   "order": 34,
+   "title": "Quay video ngắn cho trang sản phẩm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "0430837fef482ef3ce32ded55f052b6316044f76d9ff832b0026d4f235d30a3f"
+  },
+  {
+   "id": "sh35",
+   "courseId": "shopee",
+   "order": 35,
+   "title": "Tổng kết: tối ưu một sản phẩm trong 14 ngày",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "6fa5df5f442129087f18ca7a62d1978be7579ec41a0e38420520bfa8b88482f0"
+  },
+  {
+   "id": "cd01",
+   "courseId": "chot_don",
+   "order": 1,
+   "title": "Hỏi nhu cầu bằng ba câu ngắn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "5152c173aab94a3fdaab48ff7acbc2455a7194debb585513ea0077613d410b12"
+  },
+  {
+   "id": "cd02",
+   "courseId": "chot_don",
+   "order": 2,
+   "title": "Tư vấn hai lựa chọn thay vì mười",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "ed5b1a567e45b65ac3521e3c48d467cb5a538c214878b1b19401aaa9a74bc16d"
+  },
+  {
+   "id": "cd03",
+   "courseId": "chot_don",
+   "order": 3,
+   "title": "Trả lời khi khách chê đắt",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "319d8763268da204235e2d84bf0887ff659a2faedc2ae07e64302874c54129c3"
+  },
+  {
+   "id": "cd04",
+   "courseId": "chot_don",
+   "order": 4,
+   "title": "Xử lý mặc cả lịch sự",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "9920204d54fc588d96abc5b05ce0821039615cd7feca0157b701ad5efd2fc004"
+  },
+  {
+   "id": "cd05",
+   "courseId": "chot_don",
+   "order": 5,
+   "title": "Giúp khách đang phân vân",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "4e4fa137d795d5658ef37ff42058c40f5c03126dba61d711c0962cc0927c7cc5"
+  },
+  {
+   "id": "cd06",
+   "courseId": "chot_don",
+   "order": 6,
+   "title": "Nhắn lại khách đã im lặng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "4035e02993a0705bfe454bc71036c8593353d39b2574a9f4ee97af87312942a3"
+  },
+  {
+   "id": "cd07",
+   "courseId": "chot_don",
+   "order": 7,
+   "title": "Hướng dẫn khách đặt hàng thật dễ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "bfd44334e64c3fa679a2eb03ed3946af1e2349118efca60b1b163b91919fe603"
+  },
+  {
+   "id": "cd08",
+   "courseId": "chot_don",
+   "order": 8,
+   "title": "Xác nhận thanh toán an toàn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "5f3362cbe32531b2d5edde34e3d1402aa533998388a671aac913e2612440d726"
+  },
+  {
+   "id": "cd09",
+   "courseId": "chot_don",
+   "order": 9,
+   "title": "Báo hết hàng mà không mất khách",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b5939c32794cf19247c403856169019ca3afe71773af4925a83a1b0065a1138c"
+  },
+  {
+   "id": "cd10",
+   "courseId": "chot_don",
+   "order": 10,
+   "title": "Giao hàng trễ và cách báo trước",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "ec3e1ff0ba4e739a4d243ef5acb47f5fefce883c3d8f2bbe3f39e82d479deef7"
+  },
+  {
+   "id": "cd11",
+   "courseId": "chot_don",
+   "order": 11,
+   "title": "Xử lý hàng lỗi hoặc thiếu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "dc24281fd5a7c4a4327c55df35f86906c269c8bcf0a672dda6f2a1e5c5821617"
+  },
+  {
+   "id": "cd12",
+   "courseId": "chot_don",
+   "order": 12,
+   "title": "Nói không với yêu cầu ngoài khả năng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "cb63810447e2e3347cfae26b025a7643381f1917b537af1bf0b8bcbd96f050b8"
+  },
+  {
+   "id": "cd13",
+   "courseId": "chot_don",
+   "order": 13,
+   "title": "Giữ bình tĩnh trước khách nóng giận",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "94549b1b13b9607c53b998bbf378ee69de97dad5f6bc0533d4d273661664c5ef"
+  },
+  {
+   "id": "cd14",
+   "courseId": "chot_don",
+   "order": 14,
+   "title": "Chăm sóc sau bán trong 30 ngày",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "dd8f596b03137b94f57ca55b927c467794e8e3ec315864f00d6f8dd9c3456b3c"
+  },
+  {
+   "id": "cd15",
+   "courseId": "chot_don",
+   "order": 15,
+   "title": "Ghi thông tin khách vừa đủ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "3a89ff7ed702a26b948d50d38c8ad366c6433e89cf1c0a7dd0df42874ceba871"
+  },
+  {
+   "id": "cd16",
+   "courseId": "chot_don",
+   "order": 16,
+   "title": "Nhận ra khách phù hợp và chưa phù hợp",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "81f5e1212239884c78067bd09935aaf87675c9542aee73c295d0fe1667b786cb"
+  },
+  {
+   "id": "cd17",
+   "courseId": "chot_don",
+   "order": 17,
+   "title": "Bán cho khách mua số lượng lớn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a28a03ba3b94884aad3eeb8c7a856e88bc70bde164c99fc97c0bda21b25a63da"
+  },
+  {
+   "id": "cd18",
+   "courseId": "chot_don",
+   "order": 18,
+   "title": "Chốt đơn bằng câu hỏi tự nhiên",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "64df4d351a761efbca4cbdba38c82c20e33b9331fa3e799dbe13165434ff082c"
+  },
+  {
+   "id": "cd19",
+   "courseId": "chot_don",
+   "order": 19,
+   "title": "Tạo kịch bản tư vấn cho người phụ bán",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "f45117b4f876ac79630770c2ecf07129441b9420f26de4ed7285aef0dac2be9b"
+  },
+  {
+   "id": "cd20",
+   "courseId": "chot_don",
+   "order": 20,
+   "title": "Dùng AI soạn nháp trả lời an toàn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a240214025f5863bbe6d3766e81ae2f61515f55c6b0ca22e1ae1c42f09c2a590"
+  },
+  {
+   "id": "cd21",
+   "courseId": "chot_don",
+   "order": 21,
+   "title": "Thiết kế chatbot trả lời câu cơ bản",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "8d2c0a5ad71ccaf7c7bb0e12f915750470a2b3631c3b239f0bc6c806771c4d51"
+  },
+  {
+   "id": "cd22",
+   "courseId": "chot_don",
+   "order": 22,
+   "title": "Phân loại tin nhắn theo mức khẩn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a8fda7856f9b99e1a9b5ce155734fb60a97979cff20f8ed4b041eeb2e8e2afa4"
+  },
+  {
+   "id": "cd23",
+   "courseId": "chot_don",
+   "order": 23,
+   "title": "Đo tỷ lệ chốt và tìm lý do",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b761c8b2f30fa8d33293911505230d17e531e70d2dacb98b2f2792fa0fe2490f"
+  },
+  {
+   "id": "cd24",
+   "courseId": "chot_don",
+   "order": 24,
+   "title": "Viết lời cảm ơn khiến khách nhớ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "787c873ec832ada0f940d767e845e3315f84db9f805b3b62495e04984313222f"
+  },
+  {
+   "id": "cd25",
+   "courseId": "chot_don",
+   "order": 25,
+   "title": "Hỏi góp ý để cải thiện dịch vụ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "c3a06890cec34dcf235d121b94f077509b30c61615a265369f393f835ca1080f"
+  },
+  {
+   "id": "cd26",
+   "courseId": "chot_don",
+   "order": 26,
+   "title": "Khôi phục khách từng thất vọng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b2c5a618a75f5465af138deddf9840d9b54ef6a65db207307a0906e9ec78293c"
+  },
+  {
+   "id": "cd27",
+   "courseId": "chot_don",
+   "order": 27,
+   "title": "Chăm khách quen mà không giảm giá mãi",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "d2bb9bbef1d27cee2384b3cdf10cc585c80294f56c0f241682eb4fc2ce9ea55e"
+  },
+  {
+   "id": "cd28",
+   "courseId": "chot_don",
+   "order": 28,
+   "title": "Xử lý khi AI hoặc nhân viên trả lời sai",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "59070844b9af2b816f15d548820c145e0b56b8fafa7485d02e0ae4c790da6994"
+  },
+  {
+   "id": "cd29",
+   "courseId": "chot_don",
+   "order": 29,
+   "title": "Gợi ý mua thêm sau khi khách đã chọn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "0bdbefe0981c832949b899f4b70c02e4cc69d0e249173b4d4312fb9958c5d088"
+  },
+  {
+   "id": "cd30",
+   "courseId": "chot_don",
+   "order": 30,
+   "title": "Tổng kết: sổ tay chăm sóc khách hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "d3171c20e5c9d721d6cc2c543ebf34f18dfb62fbf4d32a4adbe95e51d20a3337"
+  },
+  {
+   "id": "td01",
+   "courseId": "tu_dong_hoa",
+   "order": 1,
+   "title": "Vẽ quy trình trước khi tự động hóa",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b6cd91202b6c586f5b6f2c429ac897f565cda8645a03f8017251fea3b8cd3603"
+  },
+  {
+   "id": "td02",
+   "courseId": "tu_dong_hoa",
+   "order": 2,
+   "title": "Chọn việc nên giao cho AI",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "7996cba8b07efd0cfc467f945971d4c402e4b65c1fb3837c3a39f12e7681173a"
+  },
+  {
+   "id": "td03",
+   "courseId": "tu_dong_hoa",
+   "order": 3,
+   "title": "Lập bảng theo dõi đơn hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "f261bd2f1fea14ba02a3fd349f3c6fbe258f29d6f1d4c37830b60e7cb69ce400"
+  },
+  {
+   "id": "td04",
+   "courseId": "tu_dong_hoa",
+   "order": 4,
+   "title": "Viết công thức bảng tính bằng AI",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "6ef05026a5d1390f9b63bdf6f06c73bff56c4af615565a625f599bf0802543b6"
+  },
+  {
+   "id": "td05",
+   "courseId": "tu_dong_hoa",
+   "order": 5,
+   "title": "Theo dõi thu chi mỗi ngày",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "1c68e54139b969f227aba4d04773ce210367089d9dffee8df898cf3443fe9527"
+  },
+  {
+   "id": "td06",
+   "courseId": "tu_dong_hoa",
+   "order": 6,
+   "title": "Đọc báo cáo lãi lỗ đơn giản",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "820b3c2717675c83a5bbae7bcbe7a0aed27d1afd7d9acbf2e679d26c3c6eb373"
+  },
+  {
+   "id": "td07",
+   "courseId": "tu_dong_hoa",
+   "order": 7,
+   "title": "Tính điểm hòa vốn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "ff8ce5a15591d675e9aa766018b85a03fedefe9310c323e370289a654709df89"
+  },
+  {
+   "id": "td08",
+   "courseId": "tu_dong_hoa",
+   "order": 8,
+   "title": "Dự báo dòng tiền 8 tuần",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b786bcfedb148ccb8aac29068a04f9585760385dcb69bdad116218701809459a"
+  },
+  {
+   "id": "td09",
+   "courseId": "tu_dong_hoa",
+   "order": 9,
+   "title": "Viết quy trình để người khác làm được",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "ace23c0b1569d52051acf405a17a48e9aa12f57216203e979e1063b218c51061"
+  },
+  {
+   "id": "td10",
+   "courseId": "tu_dong_hoa",
+   "order": 10,
+   "title": "Lập danh sách kiểm tra đầu ngày, cuối ngày",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "8cf1381dacc48a8c3568aefc4a8cbb11cf893ec2e1227f7434215b04340747b4"
+  },
+  {
+   "id": "td11",
+   "courseId": "tu_dong_hoa",
+   "order": 11,
+   "title": "Tự động nhắc việc theo lịch",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "ec1462130edbd2f8733531581ac417060520ef568119c69469c39ae512164b72"
+  },
+  {
+   "id": "td12",
+   "courseId": "tu_dong_hoa",
+   "order": 12,
+   "title": "Kết nối biểu mẫu với bảng tính",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "5324ae45c20353a551b51971cf97f2c73fbf63d0c679afc99604ac455009e878"
+  },
+  {
+   "id": "td13",
+   "courseId": "tu_dong_hoa",
+   "order": 13,
+   "title": "Hiểu tự động hóa bằng kích hoạt và hành động",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "916f797ebc731980ce4e83bf7095a41f0ae29e771a822be4c945e58e3909648c"
+  },
+  {
+   "id": "td14",
+   "courseId": "tu_dong_hoa",
+   "order": 14,
+   "title": "Thử luồng tự động an toàn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "268b365b9130da18d861eae60d7886e29c5b93039631fdcb223010d51000c8cd"
+  },
+  {
+   "id": "td15",
+   "courseId": "tu_dong_hoa",
+   "order": 15,
+   "title": "Quản lý hàng tồn bằng ba nhóm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "edb9eb4fe1db58bcb25c5a3cf7a940cfb4cec7ff20bd9dac7cfd5a33fa25c5db"
+  },
+  {
+   "id": "td16",
+   "courseId": "tu_dong_hoa",
+   "order": 16,
+   "title": "Lập lịch nhập hàng hợp lý",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "afc37099bc8998c62c7290dc9e413ef00d44a117ceb905cc36833fd629ad239a"
+  },
+  {
+   "id": "td17",
+   "courseId": "tu_dong_hoa",
+   "order": 17,
+   "title": "Tuyển người phụ bán bằng mô tả rõ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "aec0b313eef015d44c6ebd99dca1ef90e141551ab373a07dd725c0d9ea064233"
+  },
+  {
+   "id": "td18",
+   "courseId": "tu_dong_hoa",
+   "order": 18,
+   "title": "Hướng dẫn nhân viên mới tuần đầu",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "86bd7b65506329f009b3afe3002e17412b70d7f50a2d5547d5fa9ade262c52d5"
+  },
+  {
+   "id": "td19",
+   "courseId": "tu_dong_hoa",
+   "order": 19,
+   "title": "Giao việc và theo dõi không soi mói",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "4a1311c6314c388efef5014467ad4942658d781c98ad2f4816884930a73a91bd"
+  },
+  {
+   "id": "td20",
+   "courseId": "tu_dong_hoa",
+   "order": 20,
+   "title": "Họp ngắn 15 phút hiệu quả",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "90960ae92193522b7ae19b7a288e03b038f31d2b237855a3731aec78a0faed28"
+  },
+  {
+   "id": "td21",
+   "courseId": "tu_dong_hoa",
+   "order": 21,
+   "title": "Dùng AI phân tích dữ liệu bán hàng",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "3294f0c3e979cce390bfdd99d24b295f637f5bed5196980dc42a6202570f62ba"
+  },
+  {
+   "id": "td22",
+   "courseId": "tu_dong_hoa",
+   "order": 22,
+   "title": "Lập bảng số liệu một trang",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "cf8244c296d55914f9dda986097cb259f4be25c7f2818f912c88287a7a8dd49c"
+  },
+  {
+   "id": "td23",
+   "courseId": "tu_dong_hoa",
+   "order": 23,
+   "title": "Quản lý mật khẩu và quyền truy cập",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "197b39ebf83f6698b3c6a3f8b0594c8d1e291ba7148e563b8f5b5d3c209cd05c"
+  },
+  {
+   "id": "td24",
+   "courseId": "tu_dong_hoa",
+   "order": 24,
+   "title": "Sao lưu dữ liệu shop",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "0be2cad15728460ed4c859c0483c06df684e4cc2306c96874952f54c30f6fbaf"
+  },
+  {
+   "id": "td25",
+   "courseId": "tu_dong_hoa",
+   "order": 25,
+   "title": "Viết email và công văn đơn giản",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "ce7771ce3507ac903212c30c288f1ec8ec22439794354214a5e00b68c412220d"
+  },
+  {
+   "id": "td26",
+   "courseId": "tu_dong_hoa",
+   "order": 26,
+   "title": "Soạn thỏa thuận hợp tác cơ bản",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "f8b2f1be5b43335c6955d06492d4b4e235cae05a750a8e7e06efcbf53d58aa38"
+  },
+  {
+   "id": "td27",
+   "courseId": "tu_dong_hoa",
+   "order": 27,
+   "title": "Phân tích đối tượng chi phí để cắt giảm",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a00e9c024f0b097e34e032a45aa4d5757ad2de8ccaff5d43ecbbbd14ac534a4c"
+  },
+  {
+   "id": "td28",
+   "courseId": "tu_dong_hoa",
+   "order": 28,
+   "title": "Lập kế hoạch quý trong một trang",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "032bab3f4d59367c1ffac0d05fe8cfc64b58348db4a69e31bb09d1b2a8e317c1"
+  },
+  {
+   "id": "td29",
+   "courseId": "tu_dong_hoa",
+   "order": 29,
+   "title": "Dùng AI làm trợ lý lập lịch tuần",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "4f2b1af7e05eae7f6fb28e23497c850d953d700a1e85b4d9ddaca60127fb1d5b"
+  },
+  {
+   "id": "td30",
+   "courseId": "tu_dong_hoa",
+   "order": 30,
+   "title": "Tạo mẫu văn bản dùng lại",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "c6e4c34c2fae7ae53501ffffd435a8fec9c7e8291eb420ab32c978bb337d20b9"
+  },
+  {
+   "id": "td31",
+   "courseId": "tu_dong_hoa",
+   "order": 31,
+   "title": "Dịch và trao đổi với đối tác nước ngoài",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "fbd16761bba1760b0be2a421cb4462fc7298e6d4a3319037ecc620fcfd12857b"
+  },
+  {
+   "id": "td32",
+   "courseId": "tu_dong_hoa",
+   "order": 32,
+   "title": "Xử lý tệp hàng loạt với AI hướng dẫn",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "3406f9dbb0f30563bfeac85d47400a694b4f99d0f93efdb2fc880b06591f0e1b"
+  },
+  {
+   "id": "td33",
+   "courseId": "tu_dong_hoa",
+   "order": 33,
+   "title": "Đánh giá công cụ mới trước khi mua",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "01fe896bf4dc3075ad206f2f8ee4c3fd57861af8222705a61de92ecdd977d48c"
+  },
+  {
+   "id": "td34",
+   "courseId": "tu_dong_hoa",
+   "order": 34,
+   "title": "Viết quy định dùng AI trong shop",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "141bd4b8848e17f2d8d7afa5b5f6a9b424e921287fd461f9cfe15eead83d4e6c"
+  },
+  {
+   "id": "td35",
+   "courseId": "tu_dong_hoa",
+   "order": 35,
+   "title": "Phân tích nguyên nhân gốc của lỗi lặp lại",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "91cc11bf5272d1fd93bf2a4518b36d76ea3100b96fadcb57e65f4060eb63f287"
+  },
+  {
+   "id": "td36",
+   "courseId": "tu_dong_hoa",
+   "order": 36,
+   "title": "Chuẩn bị số liệu làm việc với kế toán",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "b57658dff213cec53bd3d0b422f109c79ac2ed2a30914f727421a975816e2f55"
+  },
+  {
+   "id": "td37",
+   "courseId": "tu_dong_hoa",
+   "order": 37,
+   "title": "Chuẩn bị phương án khi có sự cố",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "baa39a27da948fd8da6b94979a382c403b856fd191e1067a1aaa5f1a3956f4cd"
+  },
+  {
+   "id": "td38",
+   "courseId": "tu_dong_hoa",
+   "order": 38,
+   "title": "Đo thời gian tiết kiệm nhờ AI",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "d541f3bd261303eaf594423aa48efc7b7679154d04a4f9ae56b502fc672e87ff"
+  },
+  {
+   "id": "td39",
+   "courseId": "tu_dong_hoa",
+   "order": 39,
+   "title": "Chuyển ghi chú giọng nói thành sổ việc của shop",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "aa402c0b3b8c3bd3bebf5074a9f9310b4326d490061ca53b32d1e5916d9109ce"
+  },
+  {
+   "id": "td40",
+   "courseId": "tu_dong_hoa",
+   "order": 40,
+   "title": "Tổng kết: hệ thống vận hành cho shop nhỏ",
+   "minutes": 10,
+   "free": false,
+   "version": 1,
+   "sha256": "a55199203d3a131e30da64cc2002a4a9f177112ccc6773d6b056dd7358f6b299"
   }
  ]
 }

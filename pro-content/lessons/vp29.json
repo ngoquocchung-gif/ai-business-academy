@@ -1,0 +1,74 @@
+{
+ "id": "vp29",
+ "version": 1,
+ "courseId": "viet_prompt",
+ "order": 29,
+ "title": "Nhờ AI rút gọn mà không mất ý chính",
+ "goal": "Cắt nội dung dài còn một nửa nhưng giữ đủ dữ kiện quan trọng",
+ "outcome": "Rút một bài cũ còn một nửa, nhờ người khác đọc và kể lại ba ý chính",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Nhờ AI rút gọn mà không mất ý chính",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Bài 200 chữ về {san_pham} rút còn 90 chữ. Giá, {uu_diem} và cách liên hệ vẫn còn đủ."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Cắt nội dung dài còn một nửa nhưng giữ đủ dữ kiện quan trọng",
+   "bullets": [
+    "Liệt kê ba điều bắt buộc giữ.",
+    "Yêu cầu cắt theo thứ tự: lời khen, ý lặp, câu dẫn.",
+    "So bản mới với danh sách bắt buộc."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Rút bài sau còn khoảng một nửa: [DÁN BÀI]\nBắt buộc giữ: [Ý 1], [Ý 2], [Ý 3]. Cắt theo thứ tự ưu tiên: lời khen chung, ý lặp lại, câu dẫn dài, tính từ. Không thêm ý mới. Sau bản rút gọn, liệt kê những gì đã bỏ và đánh dấu ý nào bạn phân vân khi bỏ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Bản rút gọn mất điều kiện đổi trả. Bạn nên làm gì?",
+   "options": [
+    {
+     "text": "Quay về dùng bản dài",
+     "ok": false,
+     "why": "Chỉ cần thêm một ý là đủ."
+    },
+    {
+     "text": "Đưa điều kiện đó vào danh sách bắt buộc giữ",
+     "ok": true,
+     "why": "Thông tin khách dựa vào để mua thì không được cắt."
+    },
+    {
+     "text": "Chấp nhận vì bài đã gọn",
+     "ok": false,
+     "why": "Khách có thể hiểu nhầm chính sách."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Rút một bài cũ còn một nửa, nhờ người khác đọc và kể lại ba ý chính.",
+   "saveTitle": "Nhờ AI rút gọn mà không mất ý chính"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Đủ ba điều bắt buộc",
+    "Dài không quá 60% bản gốc",
+    "Người đọc kể lại đúng"
+   ]
+  }
+ ]
+}

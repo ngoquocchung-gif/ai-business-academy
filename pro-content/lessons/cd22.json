@@ -1,0 +1,74 @@
+{
+ "id": "cd22",
+ "version": 1,
+ "courseId": "chot_don",
+ "order": 22,
+ "title": "Phân loại tin nhắn theo mức khẩn",
+ "goal": "Không để khách cần gấp chờ lâu",
+ "outcome": "Xếp 30 tin và đo thời gian chờ từng mức",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Phân loại tin nhắn theo mức khẩn",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Tin “{san_pham} bị vỡ” được xử lý trước tin “có mẫu mới không”."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Không để khách cần gấp chờ lâu",
+   "bullets": [
+    "Đặt ba mức khẩn.",
+    "Gắn thời hạn cho từng mức.",
+    "Ai rảnh cũng biết làm tin nào trước."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Xếp các tin sau theo 3 mức khẩn: [DÁN, CHE TÊN]. Mức 1: an toàn, tiền, đơn hôm nay. Mức 2: khách sẵn sàng mua. Mức 3: hỏi chung. Mỗi tin ghi lý do, hạn trả lời, người phù hợp, câu xác nhận đã nhận dưới 20 chữ. Chỉ ra tin nào có thể hiểu theo hai mức. Viết quy tắc một trang cho cả shop.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách báo dùng sản phẩm bị dị ứng. Mức nào?",
+   "options": [
+    {
+     "text": "Mức 3, để cuối ngày",
+     "ok": false,
+     "why": "Quá chậm."
+    },
+    {
+     "text": "Mức 2, mời đổi loại khác",
+     "ok": false,
+     "why": "Chưa giải quyết an toàn."
+    },
+    {
+     "text": "Mức 1, khuyên ngừng dùng và liên hệ cơ sở y tế",
+     "ok": true,
+     "why": "An toàn luôn trước tiên."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Xếp 30 tin và đo thời gian chờ từng mức.",
+   "saveTitle": "Phân loại tin nhắn theo mức khẩn"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Ba mức rõ ràng",
+    "Có hạn",
+    "An toàn đứng đầu"
+   ]
+  }
+ ]
+}

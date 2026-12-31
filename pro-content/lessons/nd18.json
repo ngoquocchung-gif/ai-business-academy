@@ -1,0 +1,74 @@
+{
+ "id": "nd18",
+ "version": 1,
+ "courseId": "noi_dung",
+ "order": 18,
+ "title": "Viết nội dung theo mùa mà không sáo",
+ "goal": "Gắn sản phẩm với việc khách làm trong dịp đó",
+ "outcome": "Viết ba bài cho dịp gần nhất và chọn một bài tự nhiên nhất",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Viết nội dung theo mùa mà không sáo",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Thay lời chúc chung, shop viết về việc {khach} tất bật dịp lễ và {san_pham} giúp được chỗ nào."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Gắn sản phẩm với việc khách làm trong dịp đó",
+   "bullets": [
+    "Liệt kê việc khách phải làm trong dịp đó.",
+    "Chọn việc liên quan thật tới sản phẩm.",
+    "Nếu không liên quan thì chỉ chúc, không bán."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Dịp [TÊN DỊP] sắp tới. Liệt kê 8 việc {khach} thường làm trong dịp này. Chọn 3 việc liên quan tự nhiên tới {san_pham}, viết mỗi việc một bài 80 chữ mở bằng cảnh cụ thể. Nếu gượng ép, hãy nói thẳng và viết một lời chúc không bán hàng. Tránh “tưng bừng”, “đón chào”, “ngập tràn”.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Dịp lễ không liên quan sản phẩm. Nên làm gì?",
+   "options": [
+    {
+     "text": "Đăng lời chúc ngắn, không bán hàng",
+     "ok": true,
+     "why": "Đỡ gượng và vẫn giữ quan hệ."
+    },
+    {
+     "text": "Gắn đại vào cho có",
+     "ok": false,
+     "why": "Khách thấy vô duyên."
+    },
+    {
+     "text": "Giảm giá cho hợp dịp",
+     "ok": false,
+     "why": "Giảm giá cần lý do kinh doanh, không cần dịp."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết ba bài cho dịp gần nhất và chọn một bài tự nhiên nhất.",
+   "saveTitle": "Viết nội dung theo mùa mà không sáo"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Mở bằng cảnh cụ thể",
+    "Liên quan thật",
+    "Không có từ sáo mùa lễ"
+   ]
+  }
+ ]
+}

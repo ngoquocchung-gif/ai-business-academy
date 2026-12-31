@@ -1,0 +1,74 @@
+{
+ "id": "tt07",
+ "version": 1,
+ "courseId": "thi_truong",
+ "order": 7,
+ "title": "Phân nhóm khách theo lý do mua",
+ "goal": "Chia khách theo việc họ cần làm, không chia theo tuổi",
+ "outcome": "Chia nhóm từ 20 đơn gần nhất và viết câu mở đầu cho hai nhóm lớn nhất",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Phân nhóm khách theo lý do mua",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Khách của {san_pham} chia ba nhóm: mua dùng ngay, mua tặng, mua thử. Mỗi nhóm cần một lời khuyên khác nhau."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Chia khách theo việc họ cần làm, không chia theo tuổi",
+   "bullets": [
+    "Xem 20 đơn gần nhất, ghi lý do mua nếu biết.",
+    "Đặt tên nhóm theo việc khách cần làm.",
+    "Viết một câu mở đầu riêng cho mỗi nhóm."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Từ lý do mua của các đơn gần đây: [DÁN DANH SÁCH], chia khách của {san_pham} thành tối đa 4 nhóm theo việc họ cần hoàn thành. Mỗi nhóm có: tên dễ nhớ, tình huống, tiêu chí chọn, điều sẽ làm họ bỏ đi, câu mở đầu dưới 14 chữ. Chỉ ra nhóm nào có ít dữ liệu nhất.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Tên nhóm nào giúp bạn làm nội dung tốt hơn?",
+   "options": [
+    {
+     "text": "“Nữ, 25 đến 34”",
+     "ok": false,
+     "why": "Trong nhóm này có nhiều lý do mua khác nhau."
+    },
+    {
+     "text": "“Khách tiềm năng”",
+     "ok": false,
+     "why": "Ai cũng có thể nằm trong nhóm."
+    },
+    {
+     "text": "“Mua tặng mà sợ chọn sai”",
+     "ok": true,
+     "why": "Tên nói luôn tình huống và nỗi lo."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Chia nhóm từ 20 đơn gần nhất và viết câu mở đầu cho hai nhóm lớn nhất.",
+   "saveTitle": "Phân nhóm khách theo lý do mua"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Tối đa bốn nhóm",
+    "Tên nhóm là tình huống",
+    "Có câu mở đầu riêng"
+   ]
+  }
+ ]
+}

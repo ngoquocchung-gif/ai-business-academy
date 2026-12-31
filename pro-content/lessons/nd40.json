@@ -1,0 +1,74 @@
+{
+ "id": "nd40",
+ "version": 1,
+ "courseId": "noi_dung",
+ "order": 40,
+ "title": "Tổng kết: bộ bài một tháng cho shop",
+ "goal": "Ghép kỹ năng viết thành lịch 12 bài cân bằng",
+ "outcome": "Hoàn thành lịch và viết xong bốn bài đầu",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tổng kết: bộ bài một tháng cho shop",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Tháng của {san_pham} gồm 3 bài hỏi đáp, 3 hậu trường, 3 hướng dẫn, 3 bài bán. Mỗi bài có người viết và ngày soát."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Ghép kỹ năng viết thành lịch 12 bài cân bằng",
+   "bullets": [
+    "Chọn 12 ý từ ngân hàng ý tưởng.",
+    "Viết trước bốn bài.",
+    "Đặt ngày xem số liệu."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lập lịch 12 bài trong 4 tuần cho {san_pham} trên {kenh}. Ý đã có: [DÁN]. Tỷ lệ: 9 bài có ích, 3 bài bán. Bảng gồm ngày, góc, câu mở, chất liệu cần chuẩn bị, lời mời, số cần theo dõi. Không xếp hai bài cùng góc liền nhau. Viết hoàn chỉnh bài đầu tiên và danh sách soát lỗi 6 điểm cho mọi bài.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Tuần hai bạn bận, lỡ hai bài. Nên làm gì?",
+   "options": [
+    {
+     "text": "Đăng bốn bài trong một ngày",
+     "ok": false,
+     "why": "Khách thấy dồn dập."
+    },
+    {
+     "text": "Bỏ cả tháng",
+     "ok": false,
+     "why": "Mất luôn phần còn lại."
+    },
+    {
+     "text": "Đăng tiếp từ bài sau, không dồn",
+     "ok": true,
+     "why": "Giữ nhịp đều quan trọng hơn đủ số."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Hoàn thành lịch và viết xong bốn bài đầu.",
+   "saveTitle": "Tổng kết: bộ bài một tháng cho shop"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Bài có ích nhiều hơn bài bán",
+    "Có chất liệu chuẩn bị sẵn",
+    "Có ngày xem số liệu"
+   ]
+  }
+ ]
+}

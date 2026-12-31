@@ -1,0 +1,74 @@
+{
+ "id": "vd30",
+ "version": 1,
+ "courseId": "video",
+ "order": 30,
+ "title": "Quay thử thách nhỏ có ích",
+ "goal": "Mời người xem làm theo một việc đơn giản và an toàn",
+ "outcome": "Viết luật thử thách và thử với 5 người quen",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Quay thử thách nhỏ có ích",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop mời khách chụp cách họ dùng {san_pham} trong 3 ngày, không cần mua thêm gì."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Mời người xem làm theo một việc đơn giản và an toàn",
+   "bullets": [
+    "Chọn việc làm xong trong 1 phút.",
+    "Nói luật rõ, không tốn tiền.",
+    "Hỏi phép trước khi đăng lại bài của khách."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Thiết kế một thử thách 3 đến 5 ngày liên quan {san_pham}, an toàn, dưới 2 phút mỗi ngày, người chưa mua cũng tham gia được. Gồm luật 3 dòng, video mở đầu 20 giây, cách tham gia, lời xin phép đăng lại. Nếu có quà: điều kiện, cách chọn, ngày công bố. Nhắc tôi kiểm tra quy định khuyến mại và quy định nền tảng.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Có quà cho người được nhiều lượt thích nhất. Rủi ro?",
+   "options": [
+    {
+     "text": "Dễ có người mua lượt thích",
+     "ok": true,
+     "why": "Nên chọn cách công bằng và minh bạch hơn."
+    },
+    {
+     "text": "Không có rủi ro",
+     "ok": false,
+     "why": "Rất hay xảy ra tranh cãi."
+    },
+    {
+     "text": "Ít người tham gia",
+     "ok": false,
+     "why": "Có thể nhưng không phải vấn đề chính."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Viết luật thử thách và thử với 5 người quen.",
+   "saveTitle": "Quay thử thách nhỏ có ích"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "An toàn và dễ làm",
+    "Luật rõ",
+    "Có xin phép đăng lại"
+   ]
+  }
+ ]
+}

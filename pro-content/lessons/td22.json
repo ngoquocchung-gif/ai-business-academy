@@ -1,0 +1,74 @@
+{
+ "id": "td22",
+ "version": 1,
+ "courseId": "tu_dong_hoa",
+ "order": 22,
+ "title": "Lập bảng số liệu một trang",
+ "goal": "Nhìn một trang là biết việc cần làm",
+ "outcome": "Lập bảng và dùng trong bốn tuần",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Lập bảng số liệu một trang",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Trang của shop có 6 số: đơn {san_pham}, lãi, tin nhắn, thời gian trả lời, tồn, hàng hoàn."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Nhìn một trang là biết việc cần làm",
+   "bullets": [
+    "Chọn số dẫn tới hành động.",
+    "Đặt ngưỡng bình thường.",
+    "Cập nhật cùng thời điểm."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Thiết kế bảng số liệu tuần cho shop bán {san_pham}. Mục tiêu quý: [GHI]. Đề xuất tối đa 7 số, mỗi số có công thức, nguồn, người cập nhật, ngưỡng xanh vàng đỏ do tôi điền, việc làm khi đỏ. Tách số đo kết quả và số đo việc làm. Loại số chỉ để ngắm. Vẽ bố cục bằng chữ cho màn hình điện thoại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Số nào nên bỏ khỏi bảng?",
+   "options": [
+    {
+     "text": "Số khó đạt",
+     "ok": false,
+     "why": "Khó vẫn có thể quan trọng."
+    },
+    {
+     "text": "Số lãi",
+     "ok": false,
+     "why": "Rất cần."
+    },
+    {
+     "text": "Số mà đỏ hay xanh bạn cũng không làm gì",
+     "ok": true,
+     "why": "Nó chỉ gây nhiễu."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Lập bảng và dùng trong bốn tuần.",
+   "saveTitle": "Lập bảng số liệu một trang"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Tối đa bảy số",
+    "Có việc làm khi vượt ngưỡng",
+    "Cập nhật đều"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "ha24",
+ "version": 1,
+ "courseId": "hinh_anh",
+ "order": 24,
+ "title": "Tạo khung hình dùng lại hằng tuần",
+ "goal": "Có mẫu thiết kế chỉ cần thay ảnh và chữ",
+ "outcome": "Tạo một khung và dùng cho ba bài khác nhau",
+ "minutes": 10,
+ "tool": "canva",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tạo khung hình dùng lại hằng tuần",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Mỗi tuần shop chỉ thay ảnh {san_pham} và câu hỏi trong khung “Hỏi nhanh đáp gọn”."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Có mẫu thiết kế chỉ cần thay ảnh và chữ",
+   "bullets": [
+    "Chọn ba loại bài đăng thường xuyên.",
+    "Mỗi loại một khung có vị trí cố định.",
+    "Lưu mẫu, đặt tên theo loại bài."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Thiết kế hệ thống 3 khung hình cho shop bán {san_pham}: hỏi đáp, mẹo dùng, giới thiệu hàng. Với mỗi khung, tả: bố cục, vị trí ảnh, vị trí chữ, số chữ tối đa, phần cố định, phần thay đổi. Dùng chung 2 màu [MÀU] và 1 kiểu chữ có hỗ trợ dấu tiếng Việt. Đảm bảo nhìn ra cùng một shop.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "canva"
+  },
+  {
+   "type": "choice",
+   "title": "Vì sao phải ghi số chữ tối đa?",
+   "options": [
+    {
+     "text": "Người thay chữ sẽ không làm vỡ bố cục",
+     "ok": true,
+     "why": "Khung chỉ đẹp trong giới hạn của nó."
+    },
+    {
+     "text": "Để tiết kiệm mực",
+     "ok": false,
+     "why": "Đây là ảnh số."
+    },
+    {
+     "text": "Để AI dễ đọc",
+     "ok": false,
+     "why": "Mục đích là giữ thiết kế ổn định."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Tạo một khung và dùng cho ba bài khác nhau.",
+   "saveTitle": "Tạo khung hình dùng lại hằng tuần"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Phần cố định rõ ràng",
+    "Có giới hạn chữ",
+    "Ba bài nhìn cùng một bộ"
+   ]
+  }
+ ]
+}

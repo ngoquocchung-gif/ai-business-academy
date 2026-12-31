@@ -1,0 +1,74 @@
+{
+ "id": "tk21",
+ "version": 1,
+ "courseId": "tiktok",
+ "order": 21,
+ "title": "Đọc số liệu video TikTok",
+ "goal": "Biết video yếu ở phần mở, phần giữa hay lời mời",
+ "outcome": "Chẩn đoán mười video và sửa một video",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Đọc số liệu video TikTok",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Video {san_pham} có người xem hết nhiều nhưng ít bấm giỏ hàng. Shop sửa câu chuyển, giữ nguyên phần đầu."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Biết video yếu ở phần mở, phần giữa hay lời mời",
+   "bullets": [
+    "Xem giữ chân, xem hết, bấm sản phẩm, đơn.",
+    "Tìm bước rơi mạnh nhất.",
+    "Chỉ sửa bước đó."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Số liệu 10 video: [XEM, GIỮ 3 GIÂY %, XEM HẾT %, BẤM SẢN PHẨM, ĐƠN]. Chẩn đoán từng video yếu ở phần nào: mở, giữa, lời mời, trang sản phẩm. Ghi lý do dựa trên số. Chọn 2 video để làm lại, chỉ sửa một phần. Nêu trường hợp số quá nhỏ chưa nên kết luận. Trình bày bảng dễ đọc.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Nhiều người bấm sản phẩm nhưng không mua. Sửa đâu?",
+   "options": [
+    {
+     "text": "Trang sản phẩm, giá hoặc thông tin còn thiếu",
+     "ok": true,
+     "why": "Video đã làm xong việc của nó."
+    },
+    {
+     "text": "Ba giây đầu video",
+     "ok": false,
+     "why": "Phần này đang tốt."
+    },
+    {
+     "text": "Nhạc nền",
+     "ok": false,
+     "why": "Không liên quan ở bước này."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Chẩn đoán mười video và sửa một video.",
+   "saveTitle": "Đọc số liệu video TikTok"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Xác định đúng bước rơi",
+    "Sửa một phần",
+    "Biết khi nào dữ liệu quá ít"
+   ]
+  }
+ ]
+}

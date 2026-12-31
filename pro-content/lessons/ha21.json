@@ -1,0 +1,74 @@
+{
+ "id": "ha21",
+ "version": 1,
+ "courseId": "hinh_anh",
+ "order": 21,
+ "title": "Làm ảnh quảng cáo theo ba tầng thông tin",
+ "goal": "Sắp xếp thứ tự mắt khách nhìn vào ảnh",
+ "outcome": "Sửa thứ tự ba tầng cho một ảnh cũ và thử nheo mắt",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Làm ảnh quảng cáo theo ba tầng thông tin",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Mắt nhìn {san_pham} trước, rồi tới câu “{cau_mo_dau}”, cuối cùng là giá và nút nhắn tin."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Sắp xếp thứ tự mắt khách nhìn vào ảnh",
+   "bullets": [
+    "Viết ra ba thông tin theo thứ tự quan trọng.",
+    "Thứ nhất lớn nhất, thứ ba nhỏ nhất.",
+    "Nheo mắt nhìn xem thứ tự có đúng không."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Phân tích ảnh quảng cáo đính kèm. Cho biết mắt người xem sẽ đi theo thứ tự nào và vì sao, dựa trên kích thước, độ tương phản, vị trí. So với thứ tự tôi muốn: 1) {san_pham}, 2) câu “[TIÊU ĐỀ]”, 3) giá {gia}. Đề xuất tối đa 3 chỉnh sửa để đúng thứ tự. Không thêm thông tin mới.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Mọi thứ trong ảnh đều to và đậm. Kết quả?",
+   "options": [
+    {
+     "text": "Không có gì nổi bật",
+     "ok": true,
+     "why": "Mắt không biết bắt đầu từ đâu."
+    },
+    {
+     "text": "Khách nhớ hết",
+     "ok": false,
+     "why": "Thường là không nhớ gì."
+    },
+    {
+     "text": "Ảnh trông mạnh mẽ",
+     "ok": false,
+     "why": "Trông ồn hơn là mạnh."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Sửa thứ tự ba tầng cho một ảnh cũ và thử nheo mắt.",
+   "saveTitle": "Làm ảnh quảng cáo theo ba tầng thông tin"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có một thứ nổi nhất",
+    "Thứ tự đúng ý",
+    "Không quá ba tầng"
+   ]
+  }
+ ]
+}

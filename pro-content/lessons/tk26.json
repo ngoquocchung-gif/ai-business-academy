@@ -1,0 +1,74 @@
+{
+ "id": "tk26",
+ "version": 1,
+ "courseId": "tiktok",
+ "order": 26,
+ "title": "Chuẩn bị tinh thần và giọng nói khi live",
+ "goal": "Giữ năng lượng đều trong một giờ",
+ "outcome": "Thực hiện quy trình cho một buổi phát",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Chuẩn bị tinh thần và giọng nói khi live",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop uống nước, có giấy ghi 5 ý về {san_pham}, nghỉ 30 giây mỗi 15 phút bằng cách cho xem cận hàng."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Giữ năng lượng đều trong một giờ",
+   "bullets": [
+    "Khởi động giọng 3 phút.",
+    "Viết từ khóa thay cho lời đầy đủ.",
+    "Sắp đoạn ít nói xen giữa."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lập quy trình 20 phút trước và sau livestream cho người dễ hồi hộp. Gồm: khởi động giọng, kiểm tra thiết bị, 5 từ khóa về {san_pham}, 3 câu mở đầu dễ nói, cách nghỉ giọng khi đang phát mà hình vẫn có nội dung, việc cần ghi lại ngay sau buổi. Không đưa lời khuyên y tế; đau họng kéo dài thì nên gặp bác sĩ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Quên lời giữa buổi phát. Cách tốt?",
+   "options": [
+    {
+     "text": "Đọc to phần giới thiệu từ đầu",
+     "ok": false,
+     "why": "Người đang xem sẽ chán."
+    },
+    {
+     "text": "Nhìn từ khóa và nói “mình quay lại điểm chính”",
+     "ok": true,
+     "why": "Người xem chấp nhận sự tự nhiên."
+    },
+    {
+     "text": "Tắt sóng",
+     "ok": false,
+     "why": "Mất người đang xem."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Thực hiện quy trình cho một buổi phát.",
+   "saveTitle": "Chuẩn bị tinh thần và giọng nói khi live"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có từ khóa",
+    "Có chỗ nghỉ",
+    "Ghi lại sau buổi"
+   ]
+  }
+ ]
+}

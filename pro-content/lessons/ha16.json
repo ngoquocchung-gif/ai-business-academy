@@ -1,0 +1,74 @@
+{
+ "id": "ha16",
+ "version": 1,
+ "courseId": "hinh_anh",
+ "order": 16,
+ "title": "Tạo ảnh ghép nhiều phiên bản",
+ "goal": "Cho khách thấy đủ lựa chọn trong một ảnh",
+ "outcome": "Làm một ảnh ghép tối đa 6 món và nhờ khách chọn bằng số",
+ "minutes": 10,
+ "tool": "canva",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tạo ảnh ghép nhiều phiên bản",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Bốn phiên bản {san_pham} xếp cùng góc, cùng cỡ, mỗi món có tên. Khách nhắn “cho em số 2” là xong."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Cho khách thấy đủ lựa chọn trong một ảnh",
+   "bullets": [
+    "Chụp từng món cùng vị trí.",
+    "Xếp lưới đều, đánh số.",
+    "Kiểm tra tên và số khớp với hàng."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Tôi có [SỐ] ảnh các phiên bản {san_pham}. Đề xuất cách xếp trong một ảnh vuông: số cột, khoảng cách, vị trí số thứ tự, tên từng phiên bản: [LIỆT KÊ]. Giữ kích thước tương đối đúng. Viết tiêu đề dưới 8 chữ, câu hướng dẫn khách nhắn số. Nêu số lượng tối đa để vẫn nhìn rõ trên điện thoại.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "canva"
+  },
+  {
+   "type": "choice",
+   "title": "Có 15 phiên bản, nên làm gì?",
+   "options": [
+    {
+     "text": "Nhét hết vào một ảnh",
+     "ok": false,
+     "why": "Mỗi món quá nhỏ."
+    },
+    {
+     "text": "Chỉ đăng một món",
+     "ok": false,
+     "why": "Khách không biết còn lựa chọn khác."
+    },
+    {
+     "text": "Chia nhiều ảnh theo nhóm",
+     "ok": true,
+     "why": "Mỗi ảnh ít món thì khách mới nhìn rõ."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Làm một ảnh ghép tối đa 6 món và nhờ khách chọn bằng số.",
+   "saveTitle": "Tạo ảnh ghép nhiều phiên bản"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Cùng góc và cỡ",
+    "Số khớp với hàng",
+    "Nhìn rõ trên điện thoại"
+   ]
+  }
+ ]
+}

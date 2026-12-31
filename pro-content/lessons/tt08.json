@@ -1,0 +1,74 @@
+{
+ "id": "tt08",
+ "version": 1,
+ "courseId": "thi_truong",
+ "order": 8,
+ "title": "Ước lượng quy mô thị trường quanh bạn",
+ "goal": "Có một con số thô để biết kế hoạch lớn hay nhỏ quá",
+ "outcome": "Ước lượng cho khu vực của bạn với ba trường hợp",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Ước lượng quy mô thị trường quanh bạn",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop ước lượng số người phù hợp trong khu vực giao hàng của {san_pham}, ghi rõ từng giả định để sau này sửa lại."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Có một con số thô để biết kế hoạch lớn hay nhỏ quá",
+   "bullets": [
+    "Chọn khu vực bạn thật sự phục vụ được.",
+    "Lấy số dân từ nguồn chính thức, tự kiểm tra.",
+    "Nhân lần lượt từng tỷ lệ và ghi giả định."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Hướng dẫn tôi ước lượng số khách có thể mua {san_pham} trong khu vực [KHU VỰC]. Số liệu tôi đã tra: [SỐ VÀ NGUỒN]. Lập chuỗi phép tính, mỗi dòng gồm con số, nguồn hoặc nhãn “giả định”. Tính 3 trường hợp thấp, vừa, cao. Chỉ ra giả định ảnh hưởng nhiều nhất và cách kiểm tra bằng tiền ít.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Con số ước lượng dùng để làm gì?",
+   "options": [
+    {
+     "text": "Quyết định chính xác số hàng nhập",
+     "ok": false,
+     "why": "Cần số liệu bán thật để quyết định."
+    },
+    {
+     "text": "Loại bỏ kế hoạch quá xa thực tế",
+     "ok": true,
+     "why": "Chỉ cần đúng cỡ hàng trăm hay hàng nghìn."
+    },
+    {
+     "text": "Đưa vào quảng cáo như số thật",
+     "ok": false,
+     "why": "Đây là phép tính có giả định."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Ước lượng cho khu vực của bạn với ba trường hợp. Ghi giả định yếu nhất.",
+   "saveTitle": "Ước lượng quy mô thị trường quanh bạn"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Mỗi số có nguồn hoặc nhãn giả định",
+    "Có ba trường hợp",
+    "Biết giả định nào cần kiểm tra"
+   ]
+  }
+ ]
+}

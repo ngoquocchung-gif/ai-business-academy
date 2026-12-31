@@ -1,0 +1,74 @@
+{
+ "id": "vd24",
+ "version": 1,
+ "courseId": "video",
+ "order": 24,
+ "title": "Phỏng vấn khách trước máy quay",
+ "goal": "Lấy lời chia sẻ thật mà khách thoải mái",
+ "outcome": "Phỏng vấn một khách và gửi họ duyệt bản cắt",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Phỏng vấn khách trước máy quay",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop hỏi khách một câu về lúc phân vân “{lo_ngai}”, không đưa kịch bản để đọc."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Lấy lời chia sẻ thật mà khách thoải mái",
+   "bullets": [
+    "Xin phép, nói rõ dùng ở đâu, cho xem trước khi đăng.",
+    "Hỏi câu mở, không mớm lời.",
+    "Cắt gọn nhưng không đổi ý."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Soạn buổi phỏng vấn 5 phút với khách đã dùng {san_pham}. Gồm tin xin phép có quyền rút lại, 5 câu hỏi mở về trước, trong, sau khi dùng, một câu hỏi về điều chưa hài lòng. Hướng dẫn cách cắt còn 25 giây mà không làm sai ý. Nếu khách được tặng hàng hoặc trả tiền, viết câu công khai điều đó.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Khách nói “ổn, nhưng hơi nặng”. Cắt thành “ổn” được không?",
+   "options": [
+    {
+     "text": "Không, vì làm sai ý khách",
+     "ok": true,
+     "why": "Giữ cả hai vế hoặc hỏi lại họ."
+    },
+    {
+     "text": "Được, vì video ngắn",
+     "ok": false,
+     "why": "Ngắn không cho phép đổi nghĩa."
+    },
+    {
+     "text": "Được, nếu khách không xem",
+     "ok": false,
+     "why": "Vẫn là sai."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Phỏng vấn một khách và gửi họ duyệt bản cắt.",
+   "saveTitle": "Phỏng vấn khách trước máy quay"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Có đồng ý",
+    "Ý không bị đổi",
+    "Công khai nếu có quà hoặc tiền"
+   ]
+  }
+ ]
+}

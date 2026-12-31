@@ -1,0 +1,74 @@
+{
+ "id": "nd02",
+ "version": 1,
+ "courseId": "noi_dung",
+ "order": 2,
+ "title": "Đổi đặc điểm thành lợi ích khách cảm nhận được",
+ "goal": "Trả lời câu “thì sao?” cho từng đặc điểm",
+ "outcome": "Làm bảng 5 đặc điểm và thay 3 câu trong bài đang có",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Đổi đặc điểm thành lợi ích khách cảm nhận được",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Đặc điểm: {uu_diem}. Hỏi “thì sao?” hai lần, shop tìm ra việc khách bớt phải lo khi dùng {san_pham}."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Trả lời câu “thì sao?” cho từng đặc điểm",
+   "bullets": [
+    "Ghi 5 đặc điểm có thật.",
+    "Hỏi “thì sao?” hai lần cho mỗi điểm.",
+    "Bỏ lợi ích không chứng minh được."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Lập bảng cho {san_pham} từ các đặc điểm thật: {uu_diem}, [THÊM ĐẶC ĐIỂM]. Cột: đặc điểm, thì sao lần 1, thì sao lần 2, câu viết cho khách dưới 18 chữ, bằng chứng cần đưa. Nếu lợi ích suy ra quá xa đặc điểm thì ghi “quá đà” thay vì viết tiếp.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "“Nặng 200 gram, nhẹ như không” nên viết tiếp thế nào?",
+   "options": [
+    {
+     "text": "“Trọng lượng tối ưu”",
+     "ok": false,
+     "why": "Vẫn là đặc điểm."
+    },
+    {
+     "text": "“Bỏ túi đi cả ngày không trĩu vai”",
+     "ok": true,
+     "why": "Khách hình dung được khi dùng."
+    },
+    {
+     "text": "“Nhẹ nhất thế giới”",
+     "ok": false,
+     "why": "Không chứng minh được."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Làm bảng 5 đặc điểm và thay 3 câu trong bài đang có.",
+   "saveTitle": "Đổi đặc điểm thành lợi ích khách cảm nhận được"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Lợi ích bắt nguồn từ đặc điểm thật",
+    "Có bằng chứng",
+    "Câu dưới 18 chữ"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "tk31",
+ "version": 1,
+ "courseId": "tiktok",
+ "order": 31,
+ "title": "Tuân thủ quy định nội dung bán hàng",
+ "goal": "Có thói quen kiểm tra trước khi đăng video bán",
+ "outcome": "Soát ba video đang có và sửa một câu rủi ro",
+ "minutes": 10,
+ "tool": "chatgpt",
+ "free": false,
+ "steps": [
+  {
+   "type": "intro",
+   "title": "Tuân thủ quy định nội dung bán hàng",
+   "body": "Ví dụ thực tế trước khi bắt đầu:",
+   "example": "Shop đổi câu nói về công dụng của {san_pham} thành mô tả đúng nhãn vì chưa có giấy tờ chứng minh."
+  },
+  {
+   "type": "guide",
+   "title": "Làm từng bước",
+   "body": "Có thói quen kiểm tra trước khi đăng video bán",
+   "bullets": [
+    "Lưu đường dẫn trang quy định chính thức.",
+    "Soát lời nói, chữ, hình, nhạc.",
+    "Ghi lại lý do khi video bị nhắc."
+   ]
+  },
+  {
+   "type": "prompt",
+   "title": "Prompt cho bài này",
+   "body": "Phần tô vàng là thông tin của bạn. Phần trong ngoặc vuông bạn tự điền trước khi gửi.",
+   "template": "Soát kịch bản video bán {san_pham}: [DÁN]. Quy định tôi chép ngày [NGÀY]: [DÁN PHẦN LIÊN QUAN]. Lập bảng: câu hoặc hình có rủi ro, điều khoản liên quan trong phần tôi dán, cách sửa. Nếu phần tôi dán chưa đủ để kết luận, ghi điều cần tra thêm. Không suy đoán quy định từ trí nhớ.\n\nChỉ dùng thông tin tôi cung cấp, không tự bịa số liệu. Thiếu gì thì hỏi lại tôi trước khi làm.",
+   "tool": "chatgpt"
+  },
+  {
+   "type": "choice",
+   "title": "Video bị gỡ nhưng không rõ lý do. Làm gì trước?",
+   "options": [
+    {
+     "text": "Đăng lại y nguyên",
+     "ok": false,
+     "why": "Có thể bị phạt nặng hơn."
+    },
+    {
+     "text": "Lập tài khoản mới",
+     "ok": false,
+     "why": "Không giải quyết nguyên nhân."
+    },
+    {
+     "text": "Đọc thông báo, đối chiếu quy định, dùng kênh khiếu nại",
+     "ok": true,
+     "why": "Biết lý do mới sửa đúng."
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "title": "Làm bài tập và lưu lại",
+   "body": "Soát ba video đang có và sửa một câu rủi ro.",
+   "saveTitle": "Tuân thủ quy định nội dung bán hàng"
+  },
+  {
+   "type": "checklist",
+   "title": "Tự chấm trước khi dùng",
+   "body": "Thiếu điểm nào, nhờ AI sửa đúng điểm đó.",
+   "bullets": [
+    "Dựa trên quy định đã xem",
+    "Ghi ngày tra",
+    "Có nhật ký vi phạm"
+   ]
+  }
+ ]
+}
