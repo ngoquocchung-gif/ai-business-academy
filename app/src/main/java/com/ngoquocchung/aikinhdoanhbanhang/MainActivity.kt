@@ -67,6 +67,7 @@ import com.ngoquocchung.aikinhdoanhbanhang.ui.SetupScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.ToolScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.ToolsScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.Ui
+import com.ngoquocchung.aikinhdoanhbanhang.ui.clipText
 import com.ngoquocchung.aikinhdoanhbanhang.ui.hue
 import com.ngoquocchung.aikinhdoanhbanhang.ui.type
 import com.ngoquocchung.aikinhdoanhbanhang.work.Reminder
@@ -89,6 +90,11 @@ class MainActivity : ComponentActivity() {
         }
     }
     override fun onResume() { super.onResume(); vm.resumed() }
+    /** Vừa đi lấy key về: đợi cửa sổ được chọn rồi mới đọc, vì Android chặn đọc bộ nhớ tạm sớm hơn. */
+    override fun onWindowFocusChanged(hasFocus: Boolean) {
+        super.onWindowFocusChanged(hasFocus)
+        if (hasFocus && vm.box.vault.waiting) vm.takeCopiedKey(clipText())
+    }
 
     @Composable
     private fun BarIcons(light: Boolean) {

@@ -42,6 +42,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.ngoquocchung.aikinhdoanhbanhang.core.AiError
 import com.ngoquocchung.aikinhdoanhbanhang.core.Gemini
+import kotlinx.coroutines.delay
 
 /** Người dùng tự dán API key Gemini của mình. Chưa có key thì mọi phần khác của app vẫn dùng bình thường. */
 @Composable
@@ -52,16 +53,18 @@ fun KeyScreen(vm: MainViewModel, back: () -> Unit) {
     var text by remember { mutableStateOf("") }
     LaunchedEffect(Unit) { vm.clearKeyState() }
     LaunchedEffect(key) { if (key != null) text = "" }
+    // Nối xong thì tự quay lại chỗ đang làm.
+    LaunchedEffect(state.ok) { if (state.ok) { delay(1_200); back() } }
     Column(Modifier.fillMaxSize().background(hue.bg).imePadding()) {
         TopLine("Nối Gemini", back)
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(14.dp)) {
             if (key != null) Card(color = hue.good) { T("Gemini đã nối", style = type.titleMedium); T("Key ${Gemini.mask(key.orEmpty())} đang lưu trên máy này, đã mã hóa.") }
             else T("Nối một lần, miễn phí. Sau đó AI nhìn được ảnh món hàng và viết ngay trong app.", color = hue.muted)
-            Step("1", "Mở trang lấy key của Google", "Đăng nhập Gmail cá nhân. Google yêu cầu từ 18 tuổi.") { Second("Mở Google AI Studio") { c.openUrl("https://aistudio.google.com/apikey") } }
-            Step("2", "Bấm Create API key rồi sao chép", "Đã có sẵn key thì dùng luôn. Key bắt đầu bằng AIza hoặc AQ.") { }
-            Step("3", "Quay lại đây và dán", "App kiểm tra với Google rồi mới lưu.") {
+            Step("1", "Mở trang lấy key của Google", "Đăng nhập Gmail cá nhân. Google yêu cầu từ 18 tuổi.") { Main("Mở Google AI Studio") { vm.box.vault.waiting = true; c.openUrl("https://aistudio.google.com/apikey") } }
+            Step("2", "Bấm Create API key rồi bấm sao chép", "Đã có sẵn key thì sao chép luôn key đó.") { }
+            Step("3", "Quay lại app là xong", "App tự nhận key vừa sao chép, kiểm tra, lưu và chạy luôn. Chưa thấy thì bấm nút dưới.") {
                 Second("Dán key vừa sao chép") {
-                    val clip = c.getSystemService(ClipboardManager::class.java).primaryClip?.takeIf { it.itemCount > 0 }?.getItemAt(0)?.coerceToText(c)?.toString().orEmpty()
+                    val clip = c.clipText()
                     if (clip.isBlank()) Toast.makeText(c, "Chưa có gì để dán", Toast.LENGTH_SHORT).show() else vm.saveKey(clip)
                 }
                 Field("Hoặc nhập key vào đây", text, "AIza...") { text = it }
@@ -143,6 +146,9 @@ fun GeminiScreen(vm: MainViewModel, go: Go, back: () -> Unit) {
 }
 
 private fun Context.shareText(text: String) = startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text), "Chia sẻ bài"))
+
+/** Chữ đang nằm trong bộ nhớ tạm. Android chỉ cho đọc khi app đang hiện trên màn hình. */
+fun Context.clipText(): String = runCatching { getSystemService(ClipboardManager::class.java).primaryClip?.takeIf { it.itemCount > 0 }?.getItemAt(0)?.coerceToText(this)?.toString() }.getOrNull().orEmpty()
 
 fun Context.reportAi(text: String) {
     val mail = Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:")).putExtra(Intent.EXTRA_EMAIL, arrayOf("tradescope.support@gmail.com"))

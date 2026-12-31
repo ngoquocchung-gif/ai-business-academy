@@ -61,6 +61,8 @@ data class Making(val photo: Photo? = null, val kind: Kind = Kind.IMAGE, val cas
 /** Kết quả đang xem. [request] là việc đã giao cho Gemini; trống nghĩa là [ready] được dựng sẵn trên máy. */
 data class Work(
     val id: Long = 0, val name: String = "", val kind: Kind = Kind.IMAGE, val photo: Photo? = null, val ready: String = "", val request: String = "",
+    /** Việc sẽ giao cho Gemini ngay khi người dùng nối xong key. */
+    val wish: String = "",
     val seconds: Int = 8, val ratio: String = "", val busy: Boolean = false, val error: AiError? = null, val made: Made? = null,
 )
 
@@ -138,7 +140,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         if (!AccessPolicy.canRun(f, u.grant)) return "pro"
         val o = m.options; val key = box.vault.key.value
         if (f.kind == Kind.TEXT && key != null) return chat(f.name, Functions.writeRequest(f, o, u.vars, m.photo != null), m.photo)
-        return start(f.name, f.kind, Functions.ready(f, o, u.vars), if (f.kind == Kind.TEXT) "" else Functions.promptRequest(f, o, u.vars.getValue("san_pham")))
+        return start(f.name, f.kind, Functions.ready(f, o, u.vars), if (f.kind == Kind.TEXT) Functions.writeRequest(f, o, u.vars, m.photo != null) else Functions.promptRequest(f, o, u.vars.getValue("san_pham")))
     }
 
     /** Công cụ lấy từ kho mẫu. [text] là mẫu đã điền xong. */
@@ -148,16 +150,16 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         if (kind == Kind.TEXT) {
             val photo = m.photo.takeIf { AiTools.readsPhoto(p.template) }
             if (key != null && (photo != null || AiTools.runsInApp(p.template))) return chat(p.title, text, photo)
-            return start(p.title, kind, text, "")
+            return start(p.title, kind, text, if (AiTools.runsInApp(p.template)) text else "")
         }
         return start(p.title, kind, text, Functions.promptRequest(kind, p.title, text, m.options, _ui.value.vars.getValue("san_pham")))
     }
 
     private fun start(name: String, kind: Kind, ready: String, request: String): String {
-        val m = _making.value; val smart = request.isNotEmpty() && m.photo != null && box.vault.key.value != null
+        val m = _making.value; val smart = kind != Kind.TEXT && request.isNotEmpty() && m.photo != null && box.vault.key.value != null
         working?.cancel()
         _work.value = Work(
-            System.nanoTime(), name, kind, m.photo, ready, if (smart) request else "", m.options.seconds, if (kind == Kind.VIDEO) m.options.videoRatio else m.options.ratio,
+            System.nanoTime(), name, kind, m.photo, ready, if (smart) request else "", if (smart) "" else request, m.options.seconds, if (kind == Kind.VIDEO) m.options.videoRatio else m.options.ratio,
             made = if (smart) null else Made(ready, "", ""),
         )
         if (smart) again()
@@ -174,6 +176,14 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 else r.fold({ now.copy(busy = false, made = it) }, { now.copy(busy = false, error = (it as? AiException)?.error ?: AiError.OTHER) })
             }
         }
+    }
+    /** Vừa nối key xong thì làm tiếp việc đang dở. Trả về màn hình cần mở, trống là ở lại. */
+    fun carryOn(): String {
+        val w = _work.value
+        if (w.wish.isEmpty() || box.vault.key.value == null) return ""
+        if (w.kind == Kind.TEXT) { _work.update { it.copy(wish = "") }; return chat(w.name, w.wish, w.photo) }
+        if (w.photo != null) { _work.update { it.copy(request = w.wish, wish = "", made = null) }; again() }
+        return ""
     }
     /** Gemini hết lượt hoặc mất mạng thì vẫn có prompt dựng sẵn để dùng ngay. */
     fun useReady() = _work.update { it.copy(error = null, request = "", made = Made(it.ready, "", "")) }
@@ -205,6 +215,14 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     }
     fun hide(text: String) = _chat.update { c -> c.copy(turns = c.turns.map { if (!it.mine && it.text == text) it.copy(text = "Nội dung đã ẩn.") else it }) }
 
+    private var tried = ""
+    /** Gọi khi app hiện lại sau lúc người dùng sang Google lấy key: thấy key vừa sao chép thì tự kiểm tra và lưu. */
+    fun takeCopiedKey(clip: String) {
+        val key = Gemini.findKey(clip) ?: return
+        if (key == tried || key == box.vault.key.value || _keyState.value.busy) return
+        tried = key; saveKey(key)
+    }
+
     fun saveKey(raw: String) {
         val key = Gemini.findKey(raw)
         if (key == null) { _keyState.value = KeyState(message = "Chưa thấy API key trong nội dung vừa dán. Key bắt đầu bằng AIza hoặc AQ., hãy sao chép lại cả chuỗi."); return }
@@ -212,6 +230,9 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         viewModelScope.launch {
             val e = withContext(Dispatchers.IO) { box.gemini.check(key) }
             // Hết lượt hoặc quá tải vẫn là key đúng, chỉ là chưa chạy được ngay.
+            // Mất mạng thì lần quay lại sau được thử lại chính key đó.
+            if (e == AiError.NETWORK) tried = ""
+            if (e == null || e == AiError.QUOTA || e == AiError.BUSY) box.vault.waiting = false
             _keyState.value = when (e) {
                 null, AiError.QUOTA, AiError.BUSY -> if (box.vault.save(key)) KeyState(ok = true, message = if (e == null) "Key dùng được và đã lưu." else "Đã lưu key. ${e.text}") else KeyState(ok = true, message = "Key dùng được, nhưng máy không lưu được. Lần sau mở app bạn cần dán lại.")
                 AiError.NETWORK -> KeyState(message = "Chưa kiểm tra được vì không có mạng. Key chưa được lưu.")

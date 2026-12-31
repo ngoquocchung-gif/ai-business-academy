@@ -32,6 +32,7 @@ import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -158,6 +159,7 @@ fun ResultScreen(vm: MainViewModel, go: Go, back: () -> Unit) {
     val key by vm.box.vault.key.collectAsStateWithLifecycle()
     var saved by remember(w.id) { mutableLongStateOf(0L) }
     val made = w.made
+    LaunchedEffect(key != null, w.id) { if (key != null) vm.carryOn().let { if (it.isNotEmpty()) go(it) } }
     Column(Modifier.fillMaxSize().background(hue.bg)) {
         TopLine(w.name.ifEmpty { "Kết quả" }, back)
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(14.dp)) {

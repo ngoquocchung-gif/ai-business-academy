@@ -18,6 +18,11 @@ class KeyVault(context: Context) {
     private val _key = MutableStateFlow(load())
     val key: StateFlow<String?> = _key
 
+    /** Người dùng vừa sang Google lấy key: trong một giờ tới, app được xem bộ nhớ tạm khi họ quay lại. Ngoài lúc đó app không đọc bộ nhớ tạm. */
+    var waiting: Boolean
+        get() = System.currentTimeMillis() - box.getLong("cho", 0L) in 0..3_600_000L
+        set(on) { box.edit().putLong("cho", if (on) System.currentTimeMillis() else 0L).apply() }
+
     /** false là máy không mã hóa được; khi đó key chỉ dùng tới lúc tắt app. */
     fun save(value: String): Boolean {
         _key.value = value
