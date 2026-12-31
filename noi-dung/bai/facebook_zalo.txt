@@ -358,6 +358,54 @@ H: Tin nào nên trả lời trước?
 T: Áp dụng ba khung giờ trong năm ngày và đo thời gian chờ trung bình.
 C: Có khung giờ cố định // Có thứ tự ưu tiên // Khách biết khi nào được trả lời
 
+# Viết bài tin tức ngành theo cách của shop
+M: Đưa tin có ích và có nguồn cho khách
+V: Có thay đổi ảnh hưởng tới người mua {san_pham}. Shop tóm tắt ba dòng, dẫn nguồn và nói khách cần làm gì.
+B: Đọc bài gốc từ nguồn đáng tin. // Tách sự kiện và ý kiến của bạn. // Viết điều khách nên làm.
+P: Tin gốc tôi đã đọc: [DÁN VÀ GHI NGUỒN, NGÀY]. Viết bài Facebook 110 chữ cho khách mua {san_pham}: chuyện gì xảy ra, ảnh hưởng thế nào, khách nên làm gì, điều chưa rõ. Tách phần ý kiến của shop bằng câu riêng. Không suy đoán, không gây hoang mang. Chép đúng con số từ tin gốc và ghi nguồn.
+H: Tin chỉ thấy trên một trang lạ. Đăng không?
++ Chờ tìm được nguồn đáng tin => Đăng tin sai làm mất uy tín của shop.
+- Đăng kèm “nghe nói” => Vẫn là lan truyền tin chưa kiểm chứng.
+- Đăng rồi xóa nếu sai => Người đọc đã tin mất rồi.
+T: Viết một bài tin có nguồn rõ ràng.
+C: Có nguồn và ngày // Tách sự kiện với ý kiến // Có việc khách nên làm
+
+# Mời khách giới thiệu bạn bè
+M: Có chương trình giới thiệu đơn giản và sòng phẳng
+V: Khách cũ giới thiệu người mua {san_pham}, cả hai nhận cùng một quyền lợi ghi rõ từ đầu.
+B: Chọn quyền lợi bạn trả được lâu dài. // Viết điều kiện trong ba câu. // Ghi sổ ai giới thiệu ai.
+P: Thiết kế chương trình giới thiệu cho shop bán {san_pham}. Lãi mỗi đơn [SỐ]. So 3 dạng quyền lợi và tính chi phí khi có 10, 50 người tham gia. Viết điều kiện dưới 60 chữ, tin mời khách cũ, tin cảm ơn, bảng theo dõi. Không trả thưởng nhiều tầng, không yêu cầu khách nhắn hàng loạt cho bạn bè.
+H: Có nên thưởng cho người giới thiệu của người giới thiệu?
++ Không, chỉ thưởng một tầng cho đơn thật => Nhiều tầng dễ thành mô hình bị cấm.
+- Nên, để lan nhanh => Rủi ro pháp lý lớn.
+- Nên, nếu số tiền nhỏ => Cách vận hành vẫn có vấn đề.
+T: Viết điều kiện và mời năm khách cũ.
+C: Một tầng duy nhất // Điều kiện dưới ba câu // Có sổ ghi
+
+# Kiểm tra dấu hiệu lừa đảo khi bán hàng
+M: Nhận ra tình huống nguy hiểm trước khi mất tiền
+V: Có người đặt nhiều {san_pham}, gửi ảnh chuyển khoản và giục giao ngay. Shop mở ứng dụng ngân hàng thì chưa có tiền.
+B: Chỉ tin số dư trong ứng dụng ngân hàng. // Không bấm đường dẫn lạ, không đưa mã xác nhận. // Dừng lại khi bị giục.
+P: Tình huống tôi đang gặp: [TẢ, ĐÃ CHE THÔNG TIN RIÊNG]. Liệt kê dấu hiệu bất thường, dấu hiệu bình thường, điều cần kiểm tra trước khi giao hàng. Soạn câu trả lời lịch sự để có thêm thời gian. Nếu tôi đã lỡ bấm đường dẫn hoặc đưa mã, ghi các bước khẩn cấp: liên hệ ngân hàng qua số chính thức, đổi mật khẩu, báo cơ quan chức năng.
+H: Khách gửi ảnh chuyển khoản thành công. Giao hàng chưa?
++ Chưa, chờ tiền vào tài khoản => Ảnh có thể bị làm giả.
+- Giao luôn vì có ảnh => Đây là cách nhiều shop bị lừa.
+- Giao một nửa => Vẫn có thể mất hàng.
+T: Viết quy tắc ba dòng về nhận tiền và dán ở chỗ đóng hàng.
+C: Chỉ tin số dư thật // Không chia sẻ mã xác nhận // Có số liên hệ chính thức của ngân hàng
+
+# Bảo vệ tài khoản bán hàng
+M: Giảm nguy cơ mất trang và mất liên lạc với khách
+V: Trang bán {san_pham} có hai người quản trị, xác thực hai lớp và bản sao danh sách khách đã đồng ý lưu.
+B: Bật xác thực hai lớp. // Rà người có quyền quản trị. // Sao lưu ảnh, mẫu tin, danh sách khách an toàn.
+P: Lập danh sách bảo vệ tài khoản cho shop dùng Facebook và Zalo, có [SỐ] người truy cập. Chia: làm hôm nay, làm mỗi tháng, khi có người nghỉ việc, khi nghi bị xâm nhập. Mỗi việc ghi lý do và cách kiểm tra đã xong. Không yêu cầu tôi nhập mật khẩu hay mã. Nhắc dùng trang hỗ trợ chính thức để khôi phục.
+H: Người phụ bán nghỉ việc. Việc nào làm ngay?
++ Gỡ quyền quản trị và đổi mật khẩu dùng chung => Quyền cũ còn mở là một lỗ hổng.
+- Để vài tháng rồi tính => Rủi ro kéo dài.
+- Chỉ xóa số điện thoại => Quyền vẫn còn.
+T: Hoàn thành phần “làm hôm nay” trong danh sách.
+C: Đã bật hai lớp // Không còn quyền thừa // Có bản sao lưu
+
 # Tổng kết: kế hoạch 30 ngày cho Facebook và Zalo
 M: Kết nối hai kênh thành một quy trình bán
 V: Facebook giúp người mới biết {san_pham}, Zalo chăm khách đã hỏi. Mỗi tuần shop xem ba con số.

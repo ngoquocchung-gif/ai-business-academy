@@ -1,0 +1,419 @@
+# Chuẩn bị trước khi mở gian hàng trên sàn
+M: Có đủ thông tin, hàng và quy trình trước ngày bán đầu tiên
+V: Shop chuẩn bị {san_pham}, giấy tờ, cách đóng gói, giờ trả lời rồi mới mở gian.
+B: Đọc điều kiện mở gian trên trang chính thức. // Chọn 5 món có sẵn hàng. // Đóng thử một đơn từ đầu tới cuối.
+P: Lập danh sách chuẩn bị mở gian trên [SÀN] để bán {san_pham}. Chia 5 nhóm: tài khoản và giấy tờ, sản phẩm, đóng gói, chăm khách, tiền và phí. Mỗi việc ghi người làm, thời gian, dấu hiệu hoàn thành. Mục phụ thuộc quy định thì ghi câu hỏi để tôi tra trên trang chính thức. Kết thúc bằng bài chạy thử một đơn giả định.
+H: Nên mở gian với bao nhiêu món?
++ Ít món có sẵn hàng và thông tin đầy đủ => Dễ kiểm soát lỗi lúc đầu.
+- Càng nhiều càng tốt => Dễ hết hàng và sai mô tả.
+- Chỉ mở khi có 100 món => Trì hoãn không cần thiết.
+T: Hoàn thành danh sách và chạy thử một đơn.
+C: Đã đọc điều kiện chính thức // Hàng có sẵn // Biết đóng gói và giao
+
+# Viết tên sản phẩm dễ tìm trên sàn
+M: Tên có loại hàng, đặc điểm, đối tượng, không nhồi chữ
+V: “{san_pham} cho {khach}, xem rõ {tieu_chi_so}” đọc hiểu được ngay cả khi bị cắt bớt.
+B: Gõ thử vào ô tìm kiếm của sàn, ghi gợi ý. // Đặt loại hàng lên đầu. // Đối chiếu độ dài và quy định đặt tên.
+P: Viết 6 tên sản phẩm trên sàn cho {san_pham}. Từ khách hay gõ tôi ghi được: [DÁN]. Đặc điểm thật: {uu_diem}. Giới hạn ký tự hiện hành: [SỐ]. Cấu trúc: loại hàng, đặc điểm, đối tượng hoặc dịp dùng, quy cách. Không lặp từ, không dùng thương hiệu khác. Cho biết 30 ký tự đầu của mỗi tên đã đủ hiểu chưa.
+H: Tên có từ “hàng hiệu” dù không phải. Sao?
++ Sai sự thật và có thể vi phạm => Bỏ ngay.
+- Giúp dễ tìm hơn => Khách sẽ khiếu nại.
+- Không ai để ý => Sàn và khách đều có thể báo cáo.
+T: Viết lại tên cho năm món.
+C: Hiểu ngay từ 30 ký tự đầu // Dùng từ khách tìm // Không lặp từ
+
+# Viết mô tả sản phẩm có thứ tự
+M: Khách tìm thấy câu trả lời theo đúng thứ tự họ cần
+V: Mô tả {san_pham} mở bằng công dụng chính, tới thông số, cách chọn, trong hộp có gì, đổi trả.
+B: Xếp câu hỏi theo mức quan trọng. // Dùng đoạn ngắn và gạch đầu dòng. // Kiểm tra số liệu với phiếu sản phẩm.
+P: Viết mô tả sản phẩm trên sàn cho {san_pham}. Dữ kiện: [DÁN PHIẾU]. Thứ tự: 2 câu mở đầu nói giúp gì cho ai; thông số; cách chọn; hướng dẫn dùng; không phù hợp với; trong hộp; câu hỏi “{hoi_tu_van}”; đổi trả. Dưới 350 chữ, dòng ngắn. Không kêu gọi giao dịch ngoài sàn. Ô thiếu ghi [CẦN ĐIỀN].
+H: Khách hỏi điều đã có ở cuối mô tả. Có nghĩa gì?
++ Thông tin đó nên đưa lên cao hơn => Nhiều người không kéo tới cuối.
+- Khách lười => Đổ lỗi không giúp bán hàng.
+- Mô tả quá đầy đủ => Vấn đề là thứ tự.
+T: Sắp lại mô tả một món và theo dõi câu hỏi lặp.
+C: Điều quan trọng lên đầu // Đủ thông số // Không dẫn ra ngoài sàn
+
+# Đặt phân loại sản phẩm không gây nhầm
+M: Khách chọn đúng phiên bản ngay lần đầu
+V: Phân loại của {san_pham} ghi “Size M, 50 đến 55 kg” thay cho “Mẫu 2”.
+B: Dùng tên khách hiểu. // Gắn ảnh riêng cho từng phân loại. // Tự đặt thử để kiểm tra giá và ảnh.
+P: Đặt lại tên phân loại cho {san_pham}. Dữ liệu hiện tại: [TÊN, GIÁ, ẢNH, TỒN]. Mỗi tên dưới 20 ký tự, phân biệt được bằng đặc điểm khách quan tâm. Không đặt món rất rẻ không liên quan để kéo giá hiển thị thấp. Lập bảng cũ, mới, ảnh cần gắn, rủi ro nhầm. Viết câu hướng dẫn chọn dưới 25 chữ.
+H: Thêm phân loại “túi đựng 5.000đ” để hiện giá thấp nhất?
++ Không nên, khách thấy bị lừa giá => Dễ bị khiếu nại và vi phạm quy định.
+- Nên, có nhiều lượt bấm hơn => Người bấm sẽ bỏ đi.
+- Nên nếu có bán túi thật => Vẫn gây hiểu nhầm giá món chính.
+T: Sửa phân loại của ba món hay bị đặt nhầm.
+C: Tên tự giải thích // Mỗi loại có ảnh // Giá hiển thị trung thực
+
+# Dựng bảng chọn để giảm đổi trả
+M: Biến câu hỏi về cách chọn thành bảng khách tự dùng
+V: Bảng chọn {san_pham} dựa trên {tieu_chi_so}, có dòng “phân vân thì nhắn shop”.
+B: Lấy số đo từ hàng thật. // Kiểm tra bảng với 10 khách cũ. // Đặt thành một ảnh và cả chữ trong mô tả.
+P: Tạo bảng hướng dẫn chọn {san_pham} từ dữ liệu thật: [DÁN SỐ ĐO HOẶC TIÊU CHÍ]. Cột: nhu cầu hoặc số đo khách, lựa chọn đề xuất, lưu ý. Ghi sai số khi đo tay. Thử với 5 trường hợp: [DÁN], nêu trường hợp nằm giữa hai mức và cách hỏi thêm. Không tự suy ra số còn thiếu.
+H: Khách nằm giữa hai mức trong bảng. Nên?
++ Hỏi thêm sở thích rồi đề xuất => Bảng không thay được tư vấn cho trường hợp ranh giới.
+- Luôn chọn mức lớn => Không phù hợp với mọi người.
+- Để khách tự đoán => Dễ đổi trả.
+T: Kiểm tra bảng với mười đơn cũ.
+C: Số đo thật // Có trường hợp ranh giới // Đã thử với đơn cũ
+
+# Tính phí sàn trước khi đặt giá
+M: Đặt giá trên sàn mà vẫn có lãi
+V: Shop tính giá {san_pham} từ khoản tiền thực nhận sau phí, không lấy nguyên giá bán ở cửa hàng.
+B: Tra các loại phí hiện hành. // Tính tiền thực nhận mỗi đơn. // Tính lại khi có voucher.
+P: Tính giá bán trên sàn cho {san_pham}. Giá vốn [SỐ], đóng gói [SỐ], lãi muốn có [SỐ], các phí tôi tra ngày [NGÀY] gồm [TÊN PHÍ, %, MỨC TRẦN], voucher shop [SỐ]. Viết công thức, tính giá hòa vốn, giá đạt lãi, tiền thực nhận. Kiểm tra lại bằng phép tính ngược. Nêu phí nào tính trên giá trước hay sau voucher nếu tôi đã cung cấp.
+H: Vì sao phải tính ngược lại để kiểm tra?
++ Lỗi phần trăm rất dễ xảy ra => Lấy giá trừ hết phí phải ra đúng lãi mong muốn.
+- Để kết quả đẹp => Mục đích là đúng.
+- Vì sàn yêu cầu => Đây là việc của bạn.
+T: Tính giá cho ba món và cập nhật món đang lỗ.
+C: Phí có ngày tra // Tính ngược khớp // Có tính voucher
+
+# Chọn từ khóa mà không đoán mò
+M: Dùng gợi ý tìm kiếm và số liệu của gian hàng
+V: Shop thấy khách vào {san_pham} bằng một cụm từ chưa có trong mô tả nên bổ sung tự nhiên.
+B: Ghi gợi ý từ ô tìm kiếm. // Xem từ khóa trong số liệu gian hàng nếu có. // Thử thay một phần rồi so 14 ngày.
+P: Danh sách từ khóa và nguồn: [DÁN]. Số liệu nếu có: [LƯỢT XEM, BẤM, ĐƠN]. Nhóm theo món, đặc điểm, dịp dùng, vấn đề. Chọn từ phù hợp thật với {san_pham}, đề xuất đặt ở tên, mô tả hay phân loại. Loại từ không đúng sản phẩm. Lập phép thử 14 ngày chỉ đổi một chỗ. Không bịa lượt tìm.
+H: Từ khóa có nhiều lượt xem nhưng không ra đơn. Vì sao?
++ Có thể người tìm muốn món khác => Cần đúng ý định, không chỉ đông người.
+- Từ khóa chưa đủ hot => Đông rồi vẫn không mua.
+- Do tên quá ngắn => Chưa đủ căn cứ.
+T: Thử một từ khóa mới trong 14 ngày.
+C: Có nguồn từ khóa // Đúng sản phẩm // Đổi một chỗ
+
+# Trả lời đánh giá tốt có ích hơn
+M: Dùng câu trả lời để giúp người mua sau
+V: Khách khen {san_pham}. Shop cảm ơn và thêm một mẹo bảo quản cho người đọc khác.
+B: Nhắc đúng điều khách viết. // Thêm một thông tin hữu ích. // Không dán cùng một câu.
+P: Viết câu trả lời cho các đánh giá tốt sau: [DÁN, CHE TÊN]. Mỗi câu dưới 35 chữ, nhắc chi tiết khách nêu, thêm một mẹo hoặc thông tin đúng về {san_pham}: [DỮ KIỆN]. Không xin mua thêm ở mọi câu, không lộ thông tin đơn. Các câu phải khác nhau về cách mở đầu.
+H: Dán “Cảm ơn quý khách” cho 100 đánh giá thì sao?
++ Lịch sự nhưng không giúp ai => Thêm chi tiết sẽ có ích cho người xem sau.
+- Rất chuyên nghiệp => Trông như máy trả lời.
+- Không nên trả lời gì cả => Mất cơ hội nói chuyện.
+T: Trả lời mười đánh giá theo cách mới.
+C: Nhắc chi tiết khách viết // Có thông tin thêm // Không trùng câu
+
+# Xử lý đánh giá thấp trên sàn
+M: Phản hồi công khai bình tĩnh và sửa nguyên nhân
+V: Khách cho 2 sao vì {san_pham} giao thiếu. Shop xin lỗi, gửi bù, rồi thêm bước chụp ảnh trước khi dán hộp.
+B: Kiểm tra đơn trước khi trả lời. // Nhận lỗi, nêu cách xử lý. // Ghi nguyên nhân vào sổ lỗi.
+P: Đánh giá thấp: “[DÁN, CHE TÊN]”. Kết quả kiểm tra: [GHI]. Viết phản hồi công khai dưới 50 chữ gồm lời xin lỗi hoặc giải thích đúng sự thật, việc shop làm, cách liên hệ qua sàn. Viết thêm tin riêng. Phân loại nguyên nhân gốc và đề xuất một thay đổi trong quy trình. Không yêu cầu đổi sao để được hỗ trợ.
+H: Khách chấm thấp vì giao chậm do đơn vị vận chuyển. Trả lời?
++ Nhận sự bất tiện, nói cách shop hỗ trợ => Khách cần giải pháp hơn lời phân trần.
+- “Không phải lỗi shop” => Nghe đẩy trách nhiệm.
+- Đòi khách sửa đánh giá => Làm khách bực thêm.
+T: Phản hồi ba đánh giá và sửa một nguyên nhân.
+C: Đã kiểm tra đơn // Có hành động // Không ép đổi sao
+
+# Xin đánh giá đúng cách
+M: Có thêm phản hồi thật mà không mua lời khen
+V: Trong hộp {san_pham} có tờ giấy: “Có điểm chưa ưng, nhắn shop trước nhé. Đánh giá thật của bạn giúp người mua sau.”
+B: Hỏi thăm sau khi khách đã dùng. // Mời nêu cả điểm chưa tốt. // Xem quy định của sàn về quà và đánh giá.
+P: Viết 3 lời mời đánh giá {san_pham}: tờ giấy trong hộp dưới 35 chữ, tin nhắn qua sàn, lời nhắc sau 7 ngày. Mời chia sẻ thật, không xin 5 sao, không đổi quà lấy lời khen. Gợi ý 3 câu hỏi giúp khách viết có ích: dùng vào việc gì, giống mô tả không, điều cần lưu ý. Nhắc tôi kiểm tra quy định hiện hành.
+H: “Đánh giá 5 sao kèm ảnh được hoàn 10.000đ” có vấn đề?
++ Mua lời khen làm sai lệch đánh giá => Có thể vi phạm quy định của sàn.
+- Không, vì khách tự nguyện => Phần thưởng gắn với 5 sao đã gây lệch.
+- Không, vì số tiền nhỏ => Nhỏ vẫn là đổi lấy đánh giá.
+T: Thay tờ giấy cũ bằng lời mời trung thực.
+C: Mời nói thật // Không gắn quà với số sao // Đã xem quy định
+
+# Quản lý tồn kho để không hủy đơn
+M: Số trên sàn khớp với hàng trên kệ
+V: Shop bán {san_pham} trên hai sàn và ở cửa hàng, giữ lại hai món dự phòng cho sai lệch.
+B: Đếm kho cùng giờ mỗi ngày cho món bán nhanh. // Đặt mức tồn an toàn. // Cập nhật mọi kênh ngay khi gần hết.
+P: Lập cách quản lý tồn cho {san_pham} bán trên [SỐ] kênh, trung bình [SỐ] món mỗi ngày, nhập thêm mất [SỐ] ngày. Tính mức đặt hàng lại và tồn dự phòng, trình bày công thức. Thiết kế bảng theo dõi đơn giản. Viết quy trình khi lệch kho và tin xin lỗi khi lỡ bán quá số. Chỉ ra khi nào cần phần mềm.
+H: Mỗi ngày bán 4 món, nhập mất 5 ngày. Khi còn 15 món thì sao?
++ Cần đặt ngay vì 5 ngày cần khoảng 20 món => Đợi thêm sẽ hết trước khi hàng về.
+- Còn nhiều, chưa cần => Thiếu khoảng 5 món.
+- Dừng bán => Chưa cần, nhưng phải đặt gấp.
+T: Tính mức đặt lại cho năm món.
+C: Có công thức // Có tồn dự phòng // Mọi kênh khớp số
+
+# Đóng gói đơn đúng và nhanh
+M: Giảm nhầm món, thiếu món
+V: Đơn {san_pham} đi qua ba bước: lấy hàng, đọc lại phiếu, chụp ảnh trước khi dán.
+B: Xếp hàng theo mã dễ thấy. // Tách người lấy và người kiểm nếu đông. // Chụp ảnh hoặc quay đơn giá trị cao.
+P: Thiết kế quy trình đóng gói cho [SỐ] đơn mỗi ngày, [SỐ] người, món chính {san_pham}. Từng bước ghi việc, dụng cụ, lỗi hay gặp, cách chặn lỗi, thời gian. Vẽ sơ đồ bàn làm việc bằng chữ. Thêm danh sách kiểm 5 điểm trước khi dán. Tính số đơn tối đa mỗi giờ. Có cách xử lý đơn gấp và hàng dễ vỡ.
+H: Hay gửi nhầm hai phân loại giống nhau. Sửa gốc?
++ Đổi vị trí và dán nhãn khác màu => Khiến lỗi khó xảy ra ngay từ đầu.
+- Nhắc nhân viên cẩn thận hơn => Mệt là lại nhầm.
+- Trừ lương => Không xóa nguyên nhân.
+T: Đo 20 đơn trước và sau khi đổi quy trình.
+C: Có bước đọc lại // Có ảnh bằng chứng // Biết số đơn mỗi giờ
+
+# Xử lý yêu cầu trả hàng hoàn tiền
+M: Làm đúng quy trình và học từ mỗi lần trả
+V: Khách trả {san_pham} vì khác kích thước. Shop xử lý theo sàn rồi thêm ảnh có thước đo.
+B: Đọc lý do và bằng chứng. // Trả lời trong hạn của sàn. // Ghi nguyên nhân, sửa trang sản phẩm.
+P: Yêu cầu trả hàng: [LÝ DO, BẰNG CHỨNG ĐÃ CHE TÊN]. Bằng chứng của shop: [GHI]. Quy định sàn tôi chép ngày [NGÀY]: [DÁN]. Tóm tắt điểm khớp và chưa khớp, việc cần làm theo thứ tự, hạn, bằng chứng bổ sung. Viết phản hồi lịch sự dưới 60 chữ. Đề xuất cách ngăn lỗi tương tự. Không khẳng định kết quả sẽ thắng hay thua.
+H: Khách trả hàng nhiều vì “không giống ảnh”. Sửa gì trước?
++ Ảnh và mô tả => Đây là nguyên nhân chung cho nhiều đơn.
+- Siết đổi trả => Khách càng mất tin.
+- Hạ giá => Ảnh vẫn sai.
+T: Phân loại 20 đơn trả gần nhất và sửa nguyên nhân số một.
+C: Đúng hạn của sàn // Có bằng chứng // Đã sửa nguyên nhân
+
+# Chuẩn bị cho ngày sale lớn
+M: Biết bán món nào, giá nào, bao nhiêu đơn thì đủ sức
+V: Shop chỉ đưa {san_pham} và một món khác vào chương trình vì đã tính lãi và đủ hàng.
+B: Tính lãi sau mọi ưu đãi. // Khóa số lượng tham gia. // Phân công đóng gói, trả lời tin.
+P: Lập kế hoạch ngày sale [NGÀY] trên [SÀN] cho {san_pham}. Dữ liệu: tồn [SỐ], giá thường [SỐ], giá sale [SỐ], phí và voucher [SỐ], sức đóng gói [SỐ] đơn mỗi ngày. Tính lãi mỗi đơn, số đơn tối đa, điểm dừng. Lập lịch trước 7 ngày, trong ngày, sau 3 ngày. Có câu trả lời khi quá tải.
+H: Giá sale làm lỗ 5.000đ mỗi đơn. Có nên tham gia?
++ Chỉ khi có mục tiêu rõ và giới hạn số lượng chịu được => Lỗ không giới hạn rất nguy hiểm.
+- Có, càng nhiều đơn càng tốt => Càng bán càng lỗ.
+- Có, vì ai cũng tham gia => Người khác có chi phí khác.
+T: Tính lãi và số đơn tối đa cho đợt sale tới.
+C: Có số lượng tối đa // Biết lãi lỗ mỗi đơn // Đủ sức giao
+
+# Dùng voucher có mục tiêu
+M: Chọn loại voucher theo việc cần đạt
+V: Muốn khách mua hai món, shop tạo voucher cho đơn từ mức cao hơn giá một {san_pham}.
+B: Chọn mục tiêu: khách mới, đơn lớn hơn, khách quay lại. // Tính lãi ở mức đơn thấp nhất đủ điều kiện. // So với tuần không có voucher.
+P: Thiết kế 3 voucher cho gian hàng bán {san_pham}, giá {gia}, lãi mỗi món [SỐ], giá trị đơn trung bình [SỐ]. Mỗi voucher phục vụ một mục tiêu khác nhau. Tính lãi khi đơn vừa đủ điều kiện, tổng chi tối đa, cách đo có thêm đơn thật hay chỉ giảm giá cho người vốn sẽ mua. Viết điều kiện dưới 25 chữ.
+H: Voucher dùng nhiều nhưng tổng lãi giảm. Nghĩa là gì?
++ Có thể đang giảm giá cho người vốn đã mua => Cần điều kiện chặt hơn.
+- Voucher rất thành công => Số lượt dùng không phải lãi.
+- Cần giảm sâu hơn => Lãi giảm tiếp.
+T: Chạy một voucher có mục tiêu trong 14 ngày.
+C: Một mục tiêu // Lãi vẫn dương ở mức tối thiểu // Có tuần để so
+
+# Trả lời chat trên sàn nhanh và đủ
+M: Giữ khách trong lúc họ đang so sánh
+V: Khách hỏi “còn {san_pham} không?”. Shop trả lời còn, thời gian gửi và hỏi về cách chọn trong một tin.
+B: Trả lời câu hỏi trước. // Thêm một thông tin giúp quyết định. // Không dẫn khách ra ngoài sàn.
+P: Viết mẫu trả lời chat trên sàn cho 10 câu hỏi về {san_pham}: còn hàng, cách chọn, thời gian gửi, đổi trả, chất liệu, giá sỉ, giao gấp, đổi địa chỉ, hủy đơn, bảo hành. Mỗi câu dưới 35 chữ, có chỗ điền. Tuân theo quy định chat của sàn: [DÁN]. Đánh dấu câu phải kiểm tra kho hoặc đơn trước.
+H: Khách rủ mua ngoài sàn cho rẻ. Trả lời?
++ Từ chối lịch sự và hỗ trợ đặt trên sàn => Tránh vi phạm và rủi ro cho cả hai.
+- Đồng ý vì đỡ phí => Mất bảo vệ của sàn.
+- Gửi số tài khoản => Dễ tranh chấp.
+T: Lưu mười mẫu và đo thời gian trả lời.
+C: Trả lời câu hỏi trước // Có chỗ điền // Trong hệ thống của sàn
+
+# Xem số liệu gian hàng mỗi tuần
+M: Nhìn ra món cần sửa ảnh, giá hay mô tả
+V: {san_pham} nhiều lượt xem nhưng ít thêm vào giỏ. Shop xem lại giá và ba ảnh đầu.
+B: Lấy lượt hiển thị, xem, thêm giỏ, mua. // Tính tỷ lệ giữa các bước. // Chọn hai món để sửa.
+P: Số liệu 7 ngày theo sản phẩm: [TÊN, HIỂN THỊ, XEM, THÊM GIỎ, ĐƠN]. Tính tỷ lệ từng bước, so với trung bình gian hàng. Với mỗi món yếu, chỉ ra bước có vấn đề và chỗ cần xem: ảnh bìa, tên, giá, mô tả, đánh giá, phí gửi. Chọn 2 món đáng sửa nhất dựa trên số đơn có thể ảnh hưởng. Ghi khi dữ liệu quá ít.
+H: Hiển thị nhiều, ít người bấm vào. Xem gì?
++ Ảnh bìa, tên và giá hiển thị => Khách mới thấy ba thứ này.
+- Phần cuối mô tả => Họ chưa vào tới.
+- Tờ giấy trong hộp => Chưa có đơn.
+T: Sửa hai món và so sau hai tuần.
+C: Có tỷ lệ từng bước // Sửa đúng bước // Chọn tối đa hai món
+
+# Trang trí gian hàng để dễ tìm món
+M: Sắp gian theo nhu cầu khách
+V: Mục đầu tiên là “Chọn {san_pham} theo nhu cầu”, tiếp theo là hàng mới và phụ kiện.
+B: Đặt tên mục bằng lời khách. // Mỗi mục đủ món còn hàng. // Kiểm tra trên điện thoại.
+P: Sắp xếp gian hàng có [SỐ] món: [DÁN TÊN]. Khách chính: {khach}. Đề xuất tối đa 6 mục theo nhu cầu, thứ tự hiển thị, 4 món đầu mỗi mục, ảnh đầu trang gồm chữ dưới 8 chữ. Chỉ ra món nằm nhiều mục và món không hợp mục nào. Lên lịch soát hàng hết và ảnh hết hạn mỗi tuần.
+H: Mục “Khác” chứa nửa số hàng. Nên?
++ Chia lại theo nhu cầu khách => Không ai bấm vào mục không rõ nghĩa.
+- Đổi tên thành “Sản phẩm hay” => Vẫn không rõ.
+- Để vậy => Nhiều món không được nhìn thấy.
+T: Sắp lại gian và nhờ người khác tìm một món trong 15 giây.
+C: Tối đa sáu mục // Tên mục dễ hiểu // Tìm món nhanh
+
+# Tạo combo trên sàn có lãi
+M: Tăng giá trị đơn bằng món thật sự đi cùng nhau
+V: Combo {san_pham} kèm món phụ tiết kiệm phí đóng gói. Khách được giảm mà shop vẫn đủ lãi.
+B: Tìm món hay mua chung. // Tính phần phí tiết kiệm được. // Ghi rõ giá lẻ từng món.
+P: Đề xuất 3 combo trên sàn cho {san_pham} từ dữ liệu đơn: [DÁN]. Chi phí từng món, phí sàn, đóng gói: [DÁN]. Tính lãi khi bán lẻ và bán combo, phần tiết kiệm do đi chung đơn. Đặt tên combo theo nhu cầu, mô tả dưới 40 chữ, ảnh cần chụp. Không đưa món tồn vô dụng. Chỉ ra combo không nên làm.
+H: Phần giảm cho combo nên lấy từ đâu?
++ Từ chi phí tiết kiệm được khi gộp đơn => Khách có lợi mà lãi vẫn giữ.
+- Từ việc tăng giá lẻ trước đó => Là giảm giá giả.
+- Từ chất lượng món phụ => Khách sẽ nhận ra.
+T: Mở một combo và so lãi mỗi đơn sau hai tuần.
+C: Món liên quan // Lãi đã tính // Giá lẻ rõ ràng
+
+# Bán nhiều sàn mà không rối
+M: Chọn việc giống và khác giữa các sàn
+V: Thông tin gốc của {san_pham} nằm ở một bảng. Tên và ảnh được chỉnh theo quy định từng sàn.
+B: Lập một bảng sản phẩm gốc. // Ghi khác biệt về phí, ảnh, tên. // Chỉ mở sàn mới khi sàn cũ chạy ổn.
+P: Tôi bán {san_pham} trên [SÀN 1] và định thêm [SÀN 2]. Lập bảng so sánh các mục tôi phải tra: phí, thời hạn giao, đổi trả, quy định ảnh, cách rút tiền. Thiết kế bảng dữ liệu gốc dùng chung và cột riêng từng sàn. Lập quy trình đồng bộ giá, tồn, ảnh. Tính giờ làm thêm mỗi tuần. Đưa điều kiện chưa nên mở.
+H: Sửa giá ở một sàn, quên sàn kia. Ngăn bằng cách nào?
++ Sửa từ bảng gốc và có danh sách đánh dấu từng nơi => Không dựa vào trí nhớ.
+- Cố nhớ => Sẽ quên khi đông đơn.
+- Để giá khác nhau cho vui => Khách sẽ thắc mắc.
+T: Lập bảng gốc cho mười món.
+C: Một nguồn dữ liệu // Có danh sách đồng bộ // Biết giờ làm thêm
+
+# Quảng cáo trong sàn với ngân sách nhỏ
+M: Chạy cho món đã có trang tốt và biết điểm hòa vốn
+V: Shop chọn {san_pham} vì đang có đơn tự nhiên, đánh giá thật và lãi đủ trả tiền quảng cáo.
+B: Sửa trang trước khi trả tiền. // Tính tỷ lệ chi quảng cáo tối đa. // Đặt giới hạn mỗi ngày.
+P: Tính điểm hòa vốn quảng cáo trên sàn cho {san_pham}: giá [SỐ], lãi trước quảng cáo [SỐ], phí khác [SỐ]. Giải thích doanh thu tối thiểu trên mỗi đồng quảng cáo để không lỗ. Lập phép thử 10 ngày với ngân sách [SỐ], số cần ghi, khi nào giảm, dừng, giữ. Phân tích số liệu này nếu có: [DÁN]. Không hứa kết quả.
+H: Trang chưa có mô tả đầy đủ. Chạy quảng cáo luôn?
++ Hoàn thiện trang trước => Khách vào rồi bỏ đi thì mất tiền.
+- Chạy để biết => Bạn đã biết trang thiếu.
+- Tăng ngân sách bù lại => Mất tiền nhanh hơn.
+T: Tính điểm hòa vốn và chạy thử một món.
+C: Trang đã tốt // Có giới hạn mỗi ngày // Biết điểm hòa vốn
+
+# Viết chính sách gian hàng dễ hiểu
+M: Khách biết trước khi nào được đổi, ai trả phí
+V: Chính sách {san_pham} viết thành 5 câu hỏi, khớp với quy định của sàn.
+B: Đọc chính sách chung của sàn. // Ghi thêm cam kết riêng làm được. // Dùng ví dụ thay cho từ pháp lý.
+P: Viết chính sách gian hàng bán {san_pham} dạng hỏi đáp: đổi trả, hàng lỗi, giao trễ, kiểm hàng, bảo hành. Quy định sàn: [DÁN]. Cam kết của shop: [GHI]. Mỗi câu dưới 45 chữ kèm ví dụ. Không viết điều trái với sàn. Đánh dấu chỗ mâu thuẫn để tôi sửa. Giữ đầy đủ điều kiện.
+H: Shop ghi “không đổi trả dưới mọi hình thức” dù sàn cho phép. Sao?
++ Trái quy định và làm khách e ngại => Phải sửa cho khớp.
+- Bảo vệ được shop => Quy định của sàn vẫn áp dụng.
+- Không ai đọc => Khách đọc khi có vấn đề.
+T: Viết chính sách và nhờ một khách đọc rồi giải thích lại.
+C: Khớp quy định sàn // Có ví dụ // Đủ điều kiện
+
+# Tận dụng câu hỏi trong phần hỏi đáp sản phẩm
+M: Biến câu hỏi công khai thành cải tiến trang
+V: Ba người hỏi về {tieu_chi_so}. Shop đưa thông tin này lên ảnh thứ ba.
+B: Mỗi tuần chép câu hỏi mới. // Trả lời đầy đủ, dễ hiểu. // Câu hỏi lặp từ ba lần thì sửa trang.
+P: Các câu hỏi công khai về {san_pham} tháng này: [DÁN]. Nhóm, đếm số lần. Viết câu trả lời dưới 40 chữ dựa trên dữ kiện [DÁN]. Với câu lặp từ 3 lần, đề xuất sửa ở đâu: tên, ảnh số mấy, dòng mô tả, bảng chọn; viết nội dung thay thế. Đánh dấu câu hỏi cho thấy khách đang hiểu sai.
+H: Câu hỏi giống nhau vẫn xuất hiện sau khi sửa mô tả. Nên?
++ Đưa thông tin lên ảnh hoặc vị trí cao hơn => Nhiều khách chỉ xem ảnh.
+- Trách khách không đọc => Không giải quyết được.
+- Xóa phần hỏi đáp => Mất nguồn thông tin.
+T: Sửa trang theo ba câu hỏi lặp nhiều nhất.
+C: Có số lần // Sửa đúng vị trí // Câu hỏi giảm sau đó
+
+# Giảm tỷ lệ hủy đơn
+M: Tìm lý do hủy và sửa ở bước sớm nhất
+V: Nhiều khách hủy {san_pham} vì chờ gửi lâu. Shop chuyển giờ đóng gói sang buổi sáng.
+B: Phân loại lý do hủy trong 30 ngày. // Đo thời gian từ đặt đến giao cho bên vận chuyển. // Sửa một nguyên nhân.
+P: Phân tích đơn hủy 30 ngày: [LÝ DO, GIỜ ĐẶT, GIỜ XỬ LÝ, PHÂN LOẠI]. Chia: khách đổi ý, chờ lâu, đặt nhầm, hết hàng, giá hoặc phí. Tính tỷ lệ từng loại. Với lý do shop kiểm soát được, đề xuất việc làm trong 7 ngày và số đo. Viết tin xác nhận đơn dưới 35 chữ giúp phát hiện đặt nhầm sớm.
+H: Khách hủy vì đặt nhầm phân loại nhiều. Sửa đâu?
++ Tên và ảnh phân loại => Ngăn nhầm từ lúc chọn.
+- Từ chối hủy => Đơn sẽ thành hàng hoàn.
+- Nhắn trách khách => Mất thiện cảm.
+T: Phân loại đơn hủy và sửa một nguyên nhân.
+C: Có tỷ lệ từng lý do // Sửa điều kiểm soát được // Đo lại sau bảy ngày
+
+# Giảm hàng hoàn vì giao không thành công
+M: Hạn chế đơn giao không được
+V: Shop xác nhận địa chỉ thiếu số nhà của đơn {san_pham} trước khi gửi, bớt hẳn đơn quay về.
+B: Lọc đơn có địa chỉ hoặc số điện thoại bất thường. // Nhắn xác nhận qua hệ thống. // Theo dõi đơn giao lỗi lần một.
+P: Thiết kế quy trình giảm giao không thành công cho {san_pham}. Dữ liệu: tỷ lệ [SỐ], lý do thường gặp [DÁN]. Gồm dấu hiệu cần xác nhận, tin nhắn dưới 35 chữ, việc làm khi giao lần đầu không được, thời hạn, cách ghi nguyên nhân. Tính chi phí mỗi đơn hoàn và lợi ích nếu giảm 20%. Bảo mật địa chỉ của khách.
+H: Địa chỉ chỉ ghi “gần chợ”. Làm gì?
++ Nhắn xin thông tin trước khi gửi => Tốn một phút thay vì tốn phí hai chiều.
+- Gửi luôn cho nhanh => Khả năng cao quay về.
+- Tự đoán trên bản đồ => Có thể sai.
+T: Áp dụng cho 30 đơn và so tỷ lệ.
+C: Có dấu hiệu lọc // Xác nhận qua sàn // Có chi phí đơn hoàn
+
+# Chuẩn bị nội dung cho sản phẩm mới trên sàn
+M: Đăng món mới có đủ mọi thứ khách cần
+V: Trước khi đăng {san_pham}, shop soát tên, 7 ảnh, video, bảng chọn, giá, tồn, chính sách.
+B: Dùng danh sách soát cố định. // Tự mua thử một đơn. // Xem lại sau 7 ngày.
+P: Tạo danh sách soát đăng sản phẩm mới trên sàn gồm 20 điểm cho {san_pham}, chia: thông tin, ảnh và video, giá và phí, kho, giao hàng, pháp lý. Mỗi điểm có cách kiểm tra đạt hoặc chưa. Đánh dấu 6 điểm bắt buộc trước khi mở bán. Viết lịch xem lại sau 1, 7, 30 ngày với số cần nhìn.
+H: Quên đặt tồn kho đúng khi mở bán. Rủi ro?
++ Bán quá số hàng có => Phải hủy đơn và ảnh hưởng gian hàng.
+- Không sao, nhập thêm => Khách phải chờ.
+- Chỉ ảnh hưởng báo cáo => Ảnh hưởng trực tiếp tới đơn.
+T: Dùng danh sách để đăng hoặc soát lại một món.
+C: Sáu điểm bắt buộc đạt // Đã đặt thử // Có lịch xem lại
+
+# Theo dõi giá thị trường trên sàn
+M: Biết khi nào cần phản ứng, khi nào không
+V: Một nơi hạ giá {san_pham} trong hai ngày. Shop theo dõi thêm thay vì giảm theo ngay.
+B: Chọn năm nơi cùng loại hàng. // Ghi giá sau voucher mỗi tuần. // Chỉ đổi giá khi có lý do và còn lãi.
+P: Bảng giá tôi ghi hằng tuần của {san_pham}: [NƠI BÁN, GIÁ, VOUCHER, PHÍ GỬI, NGÀY]. Tính giá khách thật sự trả, xu hướng, khoảng giá phổ biến. So với giá sàn của tôi [SỐ]. Đưa 3 lựa chọn: giữ giá và giải thích, đổi gói, giảm có thời hạn; tính lãi từng lựa chọn. Không đề xuất thỏa thuận giá với nơi bán khác.
+H: Nơi khác bán dưới giá vốn của bạn. Làm sao?
++ Không chạy theo, tìm điểm khác hoặc xem lại nguồn nhập => Bán lỗ để theo giá rất khó bền.
+- Giảm thấp hơn nữa => Lỗ nặng hơn.
+- Báo cáo họ vì rẻ => Giá rẻ không tự là vi phạm.
+T: Theo dõi năm nơi trong ba tuần.
+C: So giá thật sự trả // Biết giá sàn // Quyết định có lý do
+
+# Dùng AI phân tích hàng trăm đánh giá
+M: Rút ra điều cần sửa từ nhiều đánh giá của chính shop
+V: 200 đánh giá {san_pham} cho thấy khách thích {uu_diem} nhưng hay phàn nàn hướng dẫn.
+B: Xuất hoặc chép đánh giá, bỏ tên khách. // Chia lô, giữ nguyên câu. // Kiểm tra tay 20 dòng AI phân loại.
+P: Phân loại các đánh giá sau của {san_pham}, mỗi dòng một đánh giá, đã bỏ tên: [DÁN]. Nhóm: chất lượng, đúng mô tả, kích thước, đóng gói, giao hàng, tư vấn, hướng dẫn. Một đánh giá có thể thuộc nhiều nhóm. Trả bảng gồm số lượng khen, chê, câu tiêu biểu. Tổng số dòng phải bằng [SỐ]. Nêu 3 việc nên làm và mức chắc chắn.
+H: AI phân loại 200 dòng nhưng tổng chỉ có 187. Nên?
++ Yêu cầu tìm dòng bị sót và kiểm tra lại => Tổng số là cách bắt lỗi nhanh.
+- Bỏ qua vì gần đủ => Có thể sót đúng lỗi nghiêm trọng.
+- Nhân tỷ lệ cho đủ => Tạo ra số liệu giả.
+T: Phân tích ít nhất 50 đánh giá và sửa một việc.
+C: Tổng số khớp // Đã kiểm tra tay // Không có tên khách
+
+# Tạo khách quay lại trên sàn
+M: Khiến khách nhớ gian hàng ở lần mua sau
+V: Khách mua {san_pham} nhận tờ hướng dẫn hữu ích và lời mời theo dõi gian để nhận nhắc thay mới.
+B: Làm tốt đơn đầu tiên. // Thêm một thứ có ích trong hộp. // Nhắc lại đúng chu kỳ qua công cụ của sàn.
+P: Lên kế hoạch tăng khách mua lại cho {san_pham} trên sàn, tỷ lệ hiện tại [SỐ %], chu kỳ dùng [SỐ] ngày. Gồm nội dung trong hộp, tin nhắn hợp quy định sàn, voucher cho lần hai có tính lãi, món gợi ý tiếp theo. Mỗi việc ghi chi phí mỗi khách, cách đo. Không xin thông tin để kéo khách ra ngoài sàn nếu quy định cấm.
+H: Món dùng bền 3 năm. Nên mời mua lại sau 30 ngày?
++ Gợi ý phụ kiện hoặc cách bảo quản => Đúng với nhu cầu thật.
+- Mời mua thêm cái nữa => Khách chưa cần.
+- Không liên lạc bao giờ => Mất cơ hội giúp khách.
+T: Chuẩn bị thứ có ích trong hộp cho 30 đơn.
+C: Hợp chu kỳ dùng // Đúng quy định sàn // Có chi phí mỗi khách
+
+# Viết nội dung cho gian hàng quốc tế
+M: Chuẩn bị mô tả tiếng nước ngoài chính xác
+V: Tên và số đo của {san_pham} được dịch, đổi đơn vị, nhờ người bản ngữ đọc lại phần cảnh báo.
+B: Chọn một thị trường. // Đổi đơn vị, cỡ, ổ cắm, cách gọi. // Nhờ người biết tiếng kiểm tra phần an toàn.
+P: Dịch trang sản phẩm {san_pham} sang [NGÔN NGỮ] cho người mua ở [THỊ TRƯỜNG]: [DÁN]. Giữ nguyên thông số, đổi đơn vị và ghi cả hai. Dùng cách gọi phổ biến ở đó, đánh dấu từ bạn không chắc. Dịch ngược lại phần chính sách và cảnh báo sang tiếng Việt để tôi so. Liệt kê quy định nhập khẩu, nhãn mác cần hỏi nơi có thẩm quyền.
+H: Vì sao cần dịch ngược?
++ Để người bán thấy nghĩa có bị đổi không => Hữu ích khi bạn không biết ngôn ngữ đó.
+- Để bản dịch dài hơn => Không phải mục đích.
+- Vì sàn yêu cầu => Đây là cách tự kiểm tra.
+T: Dịch một trang và nhờ một người biết tiếng góp ý.
+C: Thông số đúng // Đã dịch ngược phần quan trọng // Có danh sách điều cần hỏi
+
+# Lập lịch vận hành gian hàng hằng ngày
+M: Không sót đơn, tin nhắn, hàng sắp hết
+V: Sáng xử lý đơn {san_pham}, trưa trả lời, chiều cập nhật kho, tối xem ba con số.
+B: Ghi mọi việc lặp lại. // Xếp theo hạn giao. // Dành 10 phút cuối ngày kiểm tra.
+P: Lập lịch vận hành gian hàng cho [SỐ] người, [SỐ] đơn mỗi ngày, hạn giao cho vận chuyển lúc [GIỜ]. Chia việc sáng, trưa, chiều, tối; mỗi việc ghi phút, người làm, điều gì xảy ra nếu bỏ sót. Thêm việc hằng tuần: đánh giá, số liệu, kho {san_pham}. Có phiên bản ngày đông gấp đôi. Tính tổng giờ và chỉ ra chỗ quá tải.
+H: Hai việc cùng lúc: đơn sắp quá hạn và chỉnh ảnh bìa. Chọn?
++ Đơn sắp quá hạn => Trễ hạn ảnh hưởng khách ngay.
+- Ảnh bìa vì giúp bán lâu dài => Có thể làm sau.
+- Làm nửa mỗi việc => Dễ trễ cả hai.
+T: Chạy lịch ba ngày và sửa chỗ quá tải.
+C: Đúng hạn giao // Có người chịu trách nhiệm // Có phiên bản ngày đông
+
+# Đối soát tiền từ sàn
+M: Kiểm tra tiền về đủ và hiểu từng khoản trừ
+V: Shop đối chiếu 40 đơn {san_pham}, tìm ra hai đơn hoàn chưa được cập nhật.
+B: Tải báo cáo đơn và báo cáo thanh toán cùng kỳ. // Nối theo mã đơn. // Đánh dấu chênh lệch và hỏi sàn.
+P: Hướng dẫn tôi đối soát hai bảng cùng kỳ: đơn hàng [CỘT] và thanh toán [CỘT], đã bỏ thông tin khách. Viết cách nối theo mã đơn, công thức tính tiền phải nhận, cách tìm đơn thiếu, đơn trùng, phí lạ. Áp dụng cho dữ liệu mẫu: [DÁN 10 DÒNG]. Tổng phải khớp, nếu lệch thì chỉ rõ dòng. Soạn câu hỏi gửi hỗ trợ của sàn.
+H: Tổng khớp nhưng có hai đơn sai bù trừ nhau. Phát hiện bằng cách nào?
++ Đối chiếu từng mã đơn => Chỉ nhìn tổng sẽ bỏ sót.
+- Tổng khớp là đủ => Lỗi vẫn nằm bên trong.
+- Hỏi AI xem có lỗi không => Cần dữ liệu từng dòng.
+T: Đối soát một tuần và ghi mọi khoản chưa hiểu.
+C: Cùng khoảng thời gian // Khớp từng mã đơn // Khoản lạ đã hỏi
+
+# Chọn ảnh bìa bằng phép thử nhỏ
+M: Biết ảnh nào khiến khách bấm vào nhiều hơn
+V: Hai ảnh bìa {san_pham}: một trên nền trơn, một trong cảnh dùng. Mỗi ảnh chạy một tuần rồi so tỷ lệ bấm.
+B: Giữ nguyên tên, giá, voucher. // Chạy mỗi ảnh đủ bảy ngày. // So tỷ lệ bấm, không so tổng lượt.
+P: Lập phép thử ảnh bìa cho {san_pham} trên sàn. Ảnh A: [TẢ], ảnh B: [TẢ]. Số liệu tuần A: hiển thị [SỐ], bấm [SỐ], đơn [SỐ]; tuần B: [SỐ]. Tính tỷ lệ bấm và tỷ lệ mua, cho biết chênh lệch có đáng tin không dựa trên cỡ mẫu. Nêu yếu tố khác có thể ảnh hưởng: ngày lễ, giá, quảng cáo. Đề xuất bước tiếp theo.
+H: Ảnh B được bấm nhiều hơn nhưng ít người mua hơn. Hiểu sao?
++ Ảnh có thể gây kỳ vọng sai => Xem ảnh có khớp sản phẩm không.
+- Ảnh B thắng tuyệt đối => Mục tiêu cuối là đơn đúng.
+- Khách không có tiền => Không có căn cứ.
+T: Thử hai ảnh bìa trong hai tuần.
+C: Chỉ đổi ảnh // Đủ bảy ngày mỗi ảnh // Xem cả tỷ lệ mua
+
+# Quay video ngắn cho trang sản phẩm
+M: Dùng video trả lời điều ảnh không nói được
+V: Video {san_pham} dài 20 giây: {quay_can} Sau đó là cảnh đang sử dụng.
+B: Chọn ba điều khó thấy qua ảnh. // Quay nền gọn, không lời cũng hiểu. // Kiểm tra thời lượng, dung lượng theo sàn.
+P: Lên video 20 giây cho trang sản phẩm {san_pham}, người xem thường tắt tiếng. Chọn 4 điều ảnh khó thể hiện: chuyển động, kích thước khi cầm, cách mở hoặc dùng, chất liệu. Bảng gồm giây, cảnh, chữ dưới 5 chữ. Tuân theo yêu cầu video của sàn: [DÁN]. Không có thông tin liên hệ, logo khác, nhạc chưa rõ quyền.
+H: Video trang sản phẩm khác video mạng xã hội ở đâu?
++ Người xem đã quan tâm, cần thông tin hơn là câu kéo => Vào thẳng chi tiết.
+- Phải dài hơn => Thường nên ngắn.
+- Phải có người dẫn => Không bắt buộc.
+T: Quay và gắn một video cho món bán chạy.
+C: Hiểu khi tắt tiếng // Trả lời điều ảnh thiếu // Đúng yêu cầu của sàn
+
+# Tổng kết: tối ưu một sản phẩm trong 14 ngày
+M: Áp dụng trọn quy trình cho một món
+V: Shop chọn {san_pham}, sửa tên, ảnh, mô tả, bảng chọn theo thứ tự và ghi số trước sau.
+B: Ghi số liệu 14 ngày trước. // Sửa theo bước yếu nhất trước. // So lại sau 14 ngày.
+P: Lập kế hoạch 14 ngày tối ưu {san_pham} trên sàn. Số liệu trước: [HIỂN THỊ, XEM, GIỎ, ĐƠN, HOÀN]. Trang hiện tại: [DÁN]. Chẩn đoán bước yếu nhất, xếp 5 việc theo tác động và công sức, chia theo ngày. Mỗi lần chỉ đổi một nhóm yếu tố. Viết nội dung mới cho phần đầu tiên. Kèm bảng ghi kết quả và cách kết luận thận trọng.
+H: Sửa ảnh, giá, tên trong cùng một ngày rồi đơn tăng. Biết nhờ đâu?
++ Không biết chắc => Lần sau đổi từng nhóm để học được.
+- Chắc chắn nhờ ảnh => Chưa có căn cứ.
+- Không quan trọng => Bạn sẽ không lặp lại được cho món khác.
+T: Hoàn thành 14 ngày và viết ba điều áp dụng cho món tiếp theo.
+C: Có số trước và sau // Sửa bước yếu nhất trước // Có bài học dùng lại

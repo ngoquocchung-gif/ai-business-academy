@@ -1,0 +1,481 @@
+# Hiểu TikTok Shop và tiếp thị liên kết khác nhau thế nào
+M: Chọn đúng cách tham gia với vốn và sức của mình
+V: Người có hàng mở gian bán {san_pham}. Người chưa có hàng giới thiệu sản phẩm của người khác và nhận hoa hồng.
+B: Ghi bạn có hàng, vốn, giấy tờ gì. // So việc phải làm mỗi ngày. // Xem điều kiện hiện hành ở trang chính thức.
+P: So sánh cho người mới: tự bán trên TikTok Shop và làm tiếp thị liên kết. Tình hình của tôi: [VỐN, GIỜ RẢNH, CÓ HÀNG HAY KHÔNG]. Bảng gồm việc phải làm, chi phí, rủi ro, ai chịu trách nhiệm giao hàng, khi nào nhận tiền. Mục phụ thuộc quy định thì ghi “xem trang chính thức”. Đề xuất phép thử 14 ngày, không ước lượng thu nhập.
+H: Làm tiếp thị liên kết có phải chịu trách nhiệm về lời giới thiệu?
++ Có, bạn chịu trách nhiệm về điều mình nói => Không được nói sai dù hàng của người khác.
+- Không, vì không giao hàng => Người xem tin lời bạn.
+- Chỉ khi bán được => Trách nhiệm có từ lúc đăng.
+T: Chọn một cách và viết phép thử 14 ngày.
+C: Hợp với giờ rảnh // Đã xem điều kiện chính thức // Không kỳ vọng thu nhập cố định
+
+# Chọn chủ đề kênh để người xem nhớ
+M: Có một câu nói rõ kênh dành cho ai và về việc gì
+V: “Giúp {khach} chọn {san_pham} không lo nhầm” dễ nhớ hơn “Kênh tổng hợp đủ thứ”.
+B: Viết người xem, việc cần giúp, cách bạn giúp. // Nghĩ thử 20 video xem có cạn ý không. // Quay 6 video rồi mới chốt.
+P: Giúp tôi chọn chủ đề kênh TikTok. Tôi bán hoặc giới thiệu {san_pham}, hiểu rõ về [KINH NGHIỆM], quay được [ĐIỀU KIỆN]. Đề xuất 4 câu mô tả kênh theo mẫu “giúp ai làm gì bằng cách nào”. Mỗi câu kèm 10 tên video để kiểm tra độ bền ý tưởng, điểm mạnh, điểm khó. Chỉ ra chủ đề dễ cạn ý nhất.
+H: Mới nghĩ được 5 video thì hết ý. Nên?
++ Mở rộng hoặc đổi chủ đề trước khi làm kênh => Chủ đề cần đủ chất liệu để đi lâu.
+- Cứ làm rồi tính => Dễ bỏ giữa chừng.
+- Chép ý kênh khác => Không tạo được dấu ấn riêng.
+T: Viết câu mô tả kênh và danh sách 20 video.
+C: Rõ người xem // Có 20 ý // Quay được với đồ sẵn có
+
+# Viết hồ sơ kênh trong một dòng
+M: Người vừa ghé kênh hiểu ngay lý do theo dõi
+V: “Mỗi ngày một mẹo chọn {san_pham} cho {khach}”, bên dưới là cách liên hệ.
+B: Nói kênh giúp ai. // Thêm nhịp đăng nếu giữ được. // Ghim ba video đại diện.
+P: Viết 8 dòng giới thiệu kênh TikTok dưới 80 ký tự cho chủ đề: [CHỦ ĐỀ]. Mỗi dòng nói người xem nhận được gì, không dùng “uy tín”, “chất lượng”. Đề xuất tên hiển thị dễ đọc. Chọn 3 loại video nên ghim: giới thiệu, hữu ích nhất, trả lời câu hỏi {hoi_tu_van}. Kiểm tra dòng nào hứa nhịp đăng khó giữ.
+H: Tên kênh khó đọc, nhiều số. Có sao không?
++ Khách khó tìm lại và giới thiệu cho người khác => Tên nên nói miệng được.
+- Không sao vì có ảnh => Người ta tìm bằng tên.
+- Càng lạ càng tốt => Lạ mà không nhớ thì vô ích.
+T: Sửa hồ sơ và nhờ người lạ nói kênh về chuyện gì.
+C: Dưới 80 ký tự // Có lý do theo dõi // Ba video ghim khác vai trò
+
+# Chọn sản phẩm liên kết để giới thiệu
+M: Chọn món bạn có thể nói thật về nó
+V: Người làm kênh chỉ nhận giới thiệu món đã dùng thử, có người bán trả lời nhanh và đánh giá rõ ràng.
+B: Lọc theo chủ đề kênh. // Đọc đánh giá thấp, xem chính sách đổi trả. // Mua hoặc xin mẫu dùng thử.
+P: Chấm điểm các sản phẩm liên kết tôi đang xem: [TÊN, GIÁ, HOA HỒNG, SỐ ĐÁNH GIÁ, Ý CHÍNH ĐÁNH GIÁ THẤP]. Tiêu chí: hợp kênh, tôi có dùng thật, dễ chứng minh trên video, ít khiếu nại, người bán hỗ trợ tốt. Loại món có công dụng khó chứng minh. Ghi điều cần hỏi người bán. Hoa hồng chỉ được chiếm tối đa 20% điểm.
+H: Món hoa hồng rất cao nhưng nhiều đánh giá xấu. Nhận không?
++ Không, uy tín kênh đáng giá hơn => Người xem sẽ nhớ bạn đã giới thiệu.
+- Nhận vì tiền nhiều => Mất người theo dõi còn đắt hơn.
+- Nhận nhưng tắt bình luận => Che đi vấn đề.
+T: Chấm năm món và chọn một món để dùng thử.
+C: Đã đọc đánh giá thấp // Có kế hoạch dùng thử // Hợp chủ đề kênh
+
+# Nói rõ có hoa hồng một cách tự nhiên
+M: Minh bạch với người xem mà không gượng
+V: “Mình nhận hoa hồng nếu bạn mua qua giỏ này, còn đây là điều mình chưa thích ở nó.”
+B: Đọc quy định gắn nhãn hiện hành. // Nói bằng một câu, đặt ở chỗ dễ thấy. // Kèm nhận xét thật.
+P: Viết 6 câu công khai việc nhận hoa hồng khi giới thiệu {san_pham}, mỗi câu dưới 18 chữ, giọng tự nhiên. Chia: nói miệng, chữ trên màn hình, mô tả video. Kèm vị trí nên đặt. Không dùng câu né tránh như “link ở dưới nha”. Nhắc tôi bật tính năng khai báo nội dung quảng cáo theo quy định đang áp dụng.
+H: Để câu công khai ở cuối phần mô tả dài có ổn?
++ Không, người xem khó thấy => Phải đặt ở nơi dễ nhận ra.
+- Ổn, có ghi là được => Mục đích là để người xem biết.
+- Ổn nếu chữ hoa => Vẫn bị ẩn.
+T: Thêm câu công khai vào ba video đang có.
+C: Dễ thấy // Câu tự nhiên // Đúng quy định nền tảng
+
+# Quay video đánh giá sản phẩm trung thực
+M: Có bố cục đánh giá gồm cả điểm chưa tốt
+V: Video {san_pham}: dùng bao lâu, điều thích, điều chưa thích, ai nên mua, ai nên bỏ qua.
+B: Dùng thật và ghi chép ít nhất vài ngày. // Quay lúc đang dùng. // Nói điều chưa thích trước phần kết.
+P: Viết kịch bản đánh giá 40 giây {san_pham} từ ghi chép của tôi: dùng [SỐ NGÀY], thích [GHI], chưa thích [GHI], tình huống dùng [GHI]. Bảng gồm giây, cảnh, lời. Nêu ai hợp, ai không hợp. Không thêm trải nghiệm tôi không ghi. Có câu công khai được tặng hàng hoặc nhận hoa hồng nếu có: [GHI].
+H: Mới mở hộp, chưa dùng. Gọi là đánh giá được không?
++ Gọi là mở hộp hoặc cảm nhận ban đầu => Tên gọi phải đúng với trải nghiệm.
+- Được, cứ gọi đánh giá => Người xem tưởng bạn đã dùng.
+- Được, nếu nói nhanh => Vẫn gây hiểu nhầm.
+T: Ghi chép ba ngày dùng một món rồi quay đánh giá.
+C: Có số ngày dùng // Có điểm chưa thích // Có người không nên mua
+
+# Viết kịch bản dẫn tới giỏ hàng
+M: Chuyển từ nội dung sang lời mời mua mà không đột ngột
+V: Sau khi chỉ cách chọn {san_pham}, câu chuyển là: “Loại mình vừa thử nằm ở giỏ hàng, xem kỹ {tieu_chi_so} trước nhé.”
+B: Giải quyết xong câu hỏi của video. // Nối bằng thứ vừa cho xem. // Nhắc khách kiểm tra một điều trước khi mua.
+P: Viết 6 câu chuyển từ nội dung sang giỏ hàng cho {san_pham}, dưới 20 chữ. Mỗi câu nối với một dạng video: hướng dẫn, so sánh, đánh giá, hậu trường, trả lời câu hỏi, sửa hiểu lầm. Mỗi câu nhắc khách kiểm tra một thông tin trước khi đặt. Không giục, không nói sắp hết nếu tôi không cung cấp số thật.
+H: Nhắc khách kiểm tra trước khi mua có làm giảm đơn?
++ Có thể giảm đơn sai, bớt hoàn hàng => Đơn đúng nhu cầu có lợi hơn.
+- Có, không nên nhắc => Đổi trả cũng tốn tiền.
+- Không ai nghe => Nhiều người cần lời nhắc đó.
+T: Dùng ba câu chuyển trong ba video.
+C: Nối với nội dung // Có lời nhắc kiểm tra // Không giục
+
+# Lên lịch livestream TikTok hằng tuần
+M: Chọn nhịp phát trực tiếp giữ được lâu
+V: Shop phát hai buổi mỗi tuần, mỗi buổi 60 phút, một buổi hướng dẫn chọn {san_pham}, một buổi giải đáp.
+B: Chọn khung giờ bạn rảnh cố định. // Đặt chủ đề từng buổi. // Thử bốn tuần rồi xem số.
+P: Lập lịch livestream 4 tuần cho {san_pham}, mỗi tuần [SỐ] buổi, mỗi buổi [SỐ] phút. Mỗi buổi có chủ đề, món chính, 3 nội dung có ích, việc chuẩn bị. Xoay vòng để không lặp. Có buổi dự phòng khi thiếu người xem. Đề xuất cách thử hai khung giờ và số cần ghi. Không khẳng định giờ nào chắc chắn đông.
+H: Phát mỗi ngày 4 tiếng nhưng kiệt sức sau một tuần. Nên?
++ Giảm còn nhịp giữ được => Đều đặn lâu dài tốt hơn bùng lên rồi tắt.
+- Cố thêm => Giọng và chất lượng giảm dần.
+- Bỏ hẳn => Chỉ cần đổi nhịp.
+T: Lập lịch bốn tuần và phát buổi đầu tiên.
+C: Vừa sức // Mỗi buổi một chủ đề // Có số để so
+
+# Viết kịch bản livestream 60 phút
+M: Chia một giờ thành các vòng để người vào sau vẫn hiểu
+V: Mỗi vòng 15 phút: giới thiệu {san_pham}, cho xem kỹ, trả lời câu hỏi, nhắc cách mua.
+B: Viết vòng 15 phút. // Đổi ví dụ ở mỗi vòng. // Chuẩn bị 10 câu hỏi để hỏi người xem.
+P: Viết kịch bản livestream 60 phút gồm 4 vòng cho {san_pham}, giá {gia}. Mỗi vòng có mở lại cho người mới, cho xem hàng, hỏi đáp, nhắc cách mua, một nội dung có ích khác nhau. Viết lời gợi ý dạng gạch đầu dòng, không viết nguyên văn. Kèm 10 câu hỏi tương tác, 5 câu nói khi vắng người, xử lý khi báo sai giá.
+H: Vì sao cần nhắc lại sau mỗi vòng?
++ Người xem vào liên tục, không ai xem từ đầu => Vòng ngắn giúp họ bắt kịp.
+- Để kéo dài thời gian => Mục đích là cho người mới.
+- Vì bạn dễ quên => Có giấy ghi chú.
+T: Phát theo kịch bản và ghi vòng nào có nhiều câu hỏi.
+C: Mỗi vòng tự đủ // Có câu hỏi tương tác // Có cách sửa khi nói sai
+
+# Trả lời câu hỏi khi livestream
+M: Trả lời ngắn, đủ cho cả người khác nghe
+V: Có người hỏi “{hoi_tu_van}”. Shop nhắc lại câu hỏi, trả lời, rồi chỉ vào {san_pham}.
+B: Đọc lại câu hỏi. // Trả lời trong 20 giây. // Câu cần thông tin riêng thì mời nhắn tin.
+P: Chuẩn bị câu trả lời livestream cho 12 câu hỏi về {san_pham}: [DÁN]. Mỗi câu gồm: nhắc lại câu hỏi, trả lời dưới 35 chữ, hành động cho xem trên hình, câu chuyển. Đánh dấu câu cần thông tin riêng và câu tôi chưa có dữ kiện. Với câu chưa biết, viết cách nói thẳng và hẹn trả lời.
+H: Không biết câu trả lời khi đang phát. Nói gì?
++ “Mình chưa chắc, để kiểm tra rồi trả lời ở bình luận” => Thành thật và có hẹn.
+- Đoán đại một câu => Sai trước nhiều người.
+- Lờ đi => Người hỏi thấy bị bỏ qua.
+T: In 12 câu trả lời và dùng trong buổi phát tới.
+C: Nhắc lại câu hỏi // Dưới 35 chữ // Có cách nói khi chưa biết
+
+# Xử lý người phá và bình luận xấu khi live
+M: Giữ buổi phát an toàn mà không cãi nhau
+V: Có người viết “{san_pham} hàng dỏm”. Shop mời họ nêu cụ thể, cho xem cận cảnh rồi đi tiếp.
+B: Phân biệt góp ý, hiểu nhầm, quấy phá. // Có người phụ lọc bình luận. // Đặt giới hạn cho mỗi lần đáp lại.
+P: Soạn cách xử lý 6 tình huống khi livestream {san_pham}: chê hàng, chê giá, khoe nơi khác rẻ hơn, hỏi lạc đề, xúc phạm, tung tin sai. Mỗi tình huống có câu nói dưới 20 chữ, hành động, khi nào ẩn hoặc chặn. Giữ giọng bình tĩnh. Kèm hướng dẫn cho người phụ kiểm duyệt.
+H: Có người xúc phạm liên tục. Nên?
++ Nhắc một lần rồi chặn, tiếp tục buổi phát => Đừng để một người chiếm hết thời gian.
+- Cãi tay đôi => Người xem khác bỏ đi.
+- Tắt buổi phát => Thiệt cho những người đang quan tâm.
+T: Đưa hướng dẫn cho người phụ và tập thử hai tình huống.
+C: Phân biệt góp ý và quấy phá // Câu đáp ngắn // Có ngưỡng chặn
+
+# Tìm ý video từ phần bình luận
+M: Biến câu hỏi dưới video thành danh sách video tiếp theo
+V: Ba người cùng hỏi về {tieu_chi_so}. Shop làm hẳn một video cho câu này.
+B: Chép 30 bình luận có câu hỏi. // Nhóm và đếm. // Chọn câu trả lời được bằng hình.
+P: Từ các bình luận dưới video {san_pham}: [DÁN, ĐÃ CHE TÊN], hãy lọc câu hỏi thật, nhóm theo chủ đề, đếm số lần. Chọn 5 câu làm video, xếp theo số lần hỏi và độ dễ quay. Mỗi video có câu mở đầu, cảnh chứng minh, nội dung trả lời cần tôi xác nhận. Tách riêng lời chê có ý đúng để cải thiện sản phẩm.
+H: Video được hỏi nhiều câu giống nhau nghĩa là gì?
++ Video cũ chưa trả lời rõ điều đó => Đây là gợi ý cho video tiếp theo.
+- Người xem không chú ý => Có thể nội dung chưa rõ.
+- Nên tắt bình luận => Mất nguồn ý tưởng.
+T: Làm hai video từ bình luận thật.
+C: Có số lần hỏi // Trả lời bằng hình // Đã xác nhận nội dung
+
+# Viết chữ trên màn hình cho video TikTok
+M: Dùng chữ để dẫn mắt, không lặp nguyên lời nói
+V: Lời nói giải thích {san_pham}, chữ chỉ ghi “Xem đường may”, “{gia}”, “Đổi trong [SỐ] ngày”.
+B: Mỗi cảnh tối đa một cụm chữ. // Đặt chữ tránh vùng nút. // Để đủ lâu cho người đọc chậm.
+K: capcut
+P: Từ kịch bản: [DÁN], viết chữ trên màn hình cho từng cảnh, mỗi cụm dưới 6 chữ, bổ sung thay vì chép lời nói. Ghi giây hiện, giây tắt, vị trí trên, giữa hoặc dưới, từ cần làm nổi. Tính xem người đọc chậm có kịp không với tốc độ 3 chữ mỗi giây. Nhắc chỗ dễ bị giao diện che.
+H: Chữ hiện 1 giây cho 9 chữ. Vấn đề?
++ Không đọc kịp => Cần ít chữ hơn hoặc để lâu hơn.
+- Người xem sẽ xem lại => Phần lớn lướt đi.
+- Chữ quá to => Kích thước không liên quan.
+T: Sửa chữ cho hai video và nhờ người khác đọc.
+C: Dưới 6 chữ // Đủ thời gian đọc // Không bị nút che
+
+# Dùng xu hướng âm thanh hoặc kiểu quay có chọn lọc
+M: Mượn hình thức, giữ nội dung của mình
+V: Một kiểu quay đang phổ biến được dùng để cho xem trước và sau khi sắp xếp {san_pham}.
+B: Xem nguồn gốc và nghĩa của xu hướng. // Kiểm tra quyền dùng âm thanh cho tài khoản bán hàng. // Bỏ nếu phải gượng ép.
+P: Xu hướng đang thấy ngày [NGÀY]: [TẢ HÌNH THỨC]. Đánh giá có hợp với kênh {san_pham} không theo: người xem có hiểu nếu chưa biết xu hướng, có truyền được một ý hữu ích, có phản cảm, có vướng quyền âm thanh hoặc hình ảnh. Nếu hợp, viết kịch bản dưới 15 giây. Nếu không, nói thẳng và đề xuất ý khác.
+H: Không hiểu lời bài hát tiếng nước ngoài đang nổi. Dùng không?
++ Tìm hiểu nghĩa trước => Lời có thể không phù hợp với shop.
+- Dùng vì ai cũng dùng => Rủi ro thuộc về bạn.
+- Tắt tiếng rồi ghi tên bài => Không giải quyết được gì.
+T: Chọn một xu hướng, làm thử hoặc ghi lý do bỏ.
+C: Hiểu nghĩa // Có quyền dùng // Có ý hữu ích
+
+# Tối ưu trang sản phẩm TikTok Shop
+M: Trang sản phẩm trả lời đủ câu hỏi trước khi đặt
+V: Trang {san_pham} có tên rõ, 7 ảnh, bảng {tieu_chi_so}, câu trả lời cho “{lo_ngai}”.
+B: Viết tên gồm loại hàng, đặc điểm, đối tượng. // Đưa câu hỏi hay gặp vào mô tả. // Đối chiếu với quy định hiện hành.
+P: Viết trang sản phẩm TikTok Shop cho {san_pham}: 3 tên sản phẩm dễ hiểu, 5 điểm chính dưới 18 chữ, bảng thông số [DÁN], phần trả lời “{lo_ngai}”, trong hộp có gì, chính sách. Không nhồi từ khóa, không dùng tên thương hiệu khác. Liệt kê ảnh còn thiếu. Đánh dấu câu cần giấy tờ chứng minh.
+H: Tên sản phẩm chép 15 từ khóa liền nhau. Vấn đề?
++ Khó đọc và có thể vi phạm quy định => Tên cần nói rõ món gì trước.
+- Dễ tìm hơn hẳn => Không có gì bảo đảm.
+- Trông chuyên nghiệp => Khách thấy rối.
+T: Viết lại một trang sản phẩm đang bán.
+C: Hiểu món hàng từ tên // Trả lời nỗi lo chính // Không nhồi từ khóa
+
+# Tính lãi thật trên TikTok Shop
+M: Biết còn lại bao nhiêu sau mọi khoản trừ
+V: Đơn {san_pham} giá {gia} trừ phí, voucher, hoa hồng, đóng gói và hàng hoàn mới ra lãi thật.
+B: Lấy số từ báo cáo và trang phí chính thức. // Tính riêng đơn thường và đơn qua người giới thiệu. // Cộng chi phí hàng hoàn.
+P: Tính lãi mỗi đơn {san_pham}: giá khách trả [SỐ], giá vốn [SỐ], các phí tôi tra ngày [NGÀY]: [LIỆT KÊ %], voucher shop chịu [SỐ], hoa hồng [SỐ %], đóng gói [SỐ], tỷ lệ hoàn [SỐ %], chi phí mỗi đơn hoàn [SỐ]. Trình bày từng bước cho đơn thường và đơn liên kết. Tìm mức hoa hồng tối đa để còn lãi [SỐ].
+H: Doanh thu tăng gấp đôi nhưng tiền còn lại như cũ. Xem gì?
++ Voucher, hoa hồng, tỷ lệ hoàn => Các khoản này hay tăng cùng doanh thu.
+- Số người theo dõi => Không giải thích được tiền.
+- Tăng thêm quảng cáo => Có thể làm lãi giảm tiếp.
+T: Tính lãi thật cho hai món.
+C: Phí lấy từ nguồn chính thức // Có hàng hoàn // Biết hoa hồng tối đa
+
+# Đặt hoa hồng cho người giới thiệu
+M: Chọn mức hấp dẫn mà shop vẫn có lãi
+V: Shop tính lãi {san_pham} trước, để lại phần dự phòng hoàn hàng rồi mới công bố hoa hồng.
+B: Tính mức tối đa chịu được. // Thử với năm người trước. // Hỗ trợ mẫu và thông tin đúng.
+P: Lập phương án hoa hồng cho {san_pham}. Giá {gia}, lãi trước hoa hồng [SỐ], tỷ lệ hoàn [SỐ %]. So 3 mức: thấp, vừa, cao; tính lãi còn lại ở 20, 100, 500 đơn. Viết thư mời người sáng tạo dưới 90 chữ, bộ thông tin sản phẩm đúng để họ dùng, điều không được nói. Có điều kiện xem lại sau 30 ngày.
+H: Người giới thiệu nói sai công dụng. Shop làm gì?
++ Yêu cầu sửa hoặc gỡ ngay => Khách sẽ trách cả shop.
+- Kệ vì bán được hàng => Rủi ro khiếu nại và vi phạm.
+- Tăng hoa hồng => Khuyến khích điều sai.
+T: Tính ba mức và mời năm người.
+C: Vẫn có lãi khi có hoàn hàng // Có bộ thông tin đúng // Có hạn xem lại
+
+# Tìm và mời người sáng tạo phù hợp
+M: Chọn theo nội dung và người xem, không theo số theo dõi
+V: Người có video hỏi đáp về đồ giống {san_pham} hợp hơn người nhảy theo nhạc với triệu theo dõi.
+B: Xem 10 video gần nhất và bình luận. // Ghi lý do phù hợp cụ thể. // Mời bằng tin riêng, không dán hàng loạt.
+P: Tôi ghi thông tin công khai của 8 người sáng tạo: [CHỦ ĐỀ, KIỂU BÌNH LUẬN, VÍ DỤ VIDEO]. Chấm theo: hợp với {khach}, cách nói trung thực, tương tác có câu hỏi thật, từng giới thiệu món tương tự. Chọn 3 người, viết tin mời riêng dưới 80 chữ nhắc tới một video cụ thể. Ghi dấu hiệu tương tác ảo cần kiểm tra thêm.
+H: Bình luận toàn biểu tượng và “hay quá”. Nghĩ gì?
++ Cần kiểm tra thêm chất lượng tương tác => Câu hỏi thật là dấu hiệu tốt hơn.
+- Rất nhiều người yêu thích => Có thể nhưng không chắc.
+- Chắc chắn là giả => Chưa đủ cơ sở kết luận.
+T: Lập danh sách tám người và mời ba người.
+C: Có lý do phù hợp // Tin nhắn riêng // Đã đọc bình luận
+
+# Soạn bộ tài liệu cho người giới thiệu
+M: Giúp người khác nói đúng về sản phẩm của bạn
+V: Tài liệu {san_pham} một trang gồm dữ kiện, 5 ý video, điều không được nói, cách hỏi thêm.
+B: Lấy số liệu từ phiếu sản phẩm. // Đưa gợi ý, không bắt đọc theo lời. // Ghi rõ câu bị cấm.
+P: Viết tài liệu một trang cho người giới thiệu {san_pham}. Gồm: mô tả 2 câu, dữ kiện được dùng: @SP, 5 góc video khác nhau, cách cho xem hàng, câu hỏi hay gặp và câu trả lời, 6 điều không được nói, yêu cầu công khai hoa hồng, đầu mối hỗ trợ. Khuyến khích họ nêu trải nghiệm thật kể cả điểm chưa thích.
+H: Có nên bắt mọi người đọc y hệt kịch bản?
++ Không, chỉ cần đúng dữ kiện => Giọng thật của từng người mới thuyết phục.
+- Có, để đồng bộ => Người xem thấy như quảng cáo đọc thuộc.
+- Có, để khỏi sai => Dùng danh sách điều cấm là đủ.
+T: Hoàn thành tài liệu và gửi cho hai người góp ý.
+C: Một trang // Có điều không được nói // Có đầu mối hỗ trợ
+
+# Gửi hàng mẫu có theo dõi
+M: Biết mẫu nào đi đâu và mang lại gì
+V: Shop gửi 8 mẫu {san_pham}, ghi ngày nhận, ngày hẹn đăng, kết quả từng người.
+B: Đặt số mẫu tối đa mỗi tháng. // Thống nhất hạn đăng bằng tin nhắn. // Ghi chi phí mẫu vào giá vốn quảng bá.
+P: Lập bảng theo dõi hàng mẫu {san_pham} gồm người nhận, lý do chọn, ngày gửi, ngày nhận, hạn đăng, đường dẫn, đơn, chi phí. Tính chi phí tối đa cho [SỐ] mẫu, mỗi mẫu [SỐ]. Viết tin hỏi thăm sau khi nhận, tin nhắc nhẹ gần hạn, tin cảm ơn, cách xử lý khi không đăng. Không ép nội dung khen.
+H: Người nhận mẫu không đăng sau hạn. Phản ứng hợp lý?
++ Nhắc lịch sự một lần, ghi nhận cho lần sau => Mẫu là chi phí thử, không phải món nợ.
+- Đăng bài bêu tên => Gây hại cho chính shop.
+- Đòi tiền ngay => Trừ khi thỏa thuận có ghi rõ.
+T: Lập bảng cho các mẫu đã gửi hoặc sắp gửi.
+C: Có hạn đăng // Có chi phí // Không ép lời khen
+
+# Đọc số liệu video TikTok
+M: Biết video yếu ở phần mở, phần giữa hay lời mời
+V: Video {san_pham} có người xem hết nhiều nhưng ít bấm giỏ hàng. Shop sửa câu chuyển, giữ nguyên phần đầu.
+B: Xem giữ chân, xem hết, bấm sản phẩm, đơn. // Tìm bước rơi mạnh nhất. // Chỉ sửa bước đó.
+P: Số liệu 10 video: [XEM, GIỮ 3 GIÂY %, XEM HẾT %, BẤM SẢN PHẨM, ĐƠN]. Chẩn đoán từng video yếu ở phần nào: mở, giữa, lời mời, trang sản phẩm. Ghi lý do dựa trên số. Chọn 2 video để làm lại, chỉ sửa một phần. Nêu trường hợp số quá nhỏ chưa nên kết luận. Trình bày bảng dễ đọc.
+H: Nhiều người bấm sản phẩm nhưng không mua. Sửa đâu?
++ Trang sản phẩm, giá hoặc thông tin còn thiếu => Video đã làm xong việc của nó.
+- Ba giây đầu video => Phần này đang tốt.
+- Nhạc nền => Không liên quan ở bước này.
+T: Chẩn đoán mười video và sửa một video.
+C: Xác định đúng bước rơi // Sửa một phần // Biết khi nào dữ liệu quá ít
+
+# Làm chuỗi video cho người mới bắt đầu mua
+M: Dẫn người xem từ chưa biết tới đủ tự tin chọn
+V: Chuỗi {san_pham}: nhận biết nhu cầu, cách chọn, lỗi hay gặp, cách dùng, khi nào nên đổi.
+B: Sắp thứ tự như người mới học. // Mỗi video một điều. // Gom vào danh sách phát nếu có.
+P: Thiết kế 5 video cho người lần đầu mua {san_pham}. Mỗi video dưới 30 giây gồm: điều người xem chưa biết, câu mở, cảnh chứng minh, việc họ làm được ngay, câu dẫn sang video sau. Chỉ video 5 nhắc tới giỏ hàng. Dùng lời thường, giải thích từ khó. Kiểm tra xem có video nào chỉ là quảng cáo trá hình.
+H: Vì sao chỉ video cuối nhắc mua?
++ Người mới cần hiểu trước khi quyết định => Bốn video đầu tạo niềm tin.
+- Vì TikTok cấm => Không phải lý do.
+- Để video cuối dài hơn => Độ dài không liên quan.
+T: Quay ba video đầu trong chuỗi.
+C: Đúng thứ tự người mới // Mỗi video một điều // Bốn video đầu không bán
+
+# Trưng bày hàng khi phát trực tiếp
+M: Sắp bàn và khung hình để người xem thấy rõ
+V: {san_pham} ở giữa, món phụ hai bên, bảng giá {gia} phía sau. Người xem không phải hỏi lại.
+B: Đặt máy ngang ngực, thấy tay và hàng. // Tối đa năm món trên bàn. // Kiểm tra trên điện thoại khác.
+P: Vẽ bằng lời sơ đồ bàn livestream rộng [KÍCH THƯỚC] cho {san_pham} và [SỐ] món phụ. Ghi vị trí máy, đèn, hàng chính, bảng thông tin, nước uống, sổ ghi, người phụ. Có cách đổi món nhanh trong 5 giây. Kèm danh sách kiểm tra 10 phút trước giờ phát gồm tiếng, sáng, pin, mạng, giá.
+H: Bàn có 20 món cùng lúc. Người xem thấy gì?
++ Rối, không biết đang nói về món nào => Cất bớt, đưa ra từng món.
+- Shop nhiều hàng => Có thể nhưng khó tập trung.
+- Không ảnh hưởng => Khung hình nhỏ nên rất ảnh hưởng.
+T: Sắp bàn, chụp màn hình và sửa hai điểm.
+C: Hàng chính ở giữa // Tối đa năm món // Bảng giá đọc được
+
+# Tạo ưu đãi riêng cho buổi live
+M: Có lý do để mua trong buổi phát mà vẫn trung thực
+V: Người đặt {san_pham} trong buổi được tặng tư vấn cách chọn, shop ghi rõ thời gian và số lượng thật.
+B: Chọn ưu đãi tính được chi phí. // Đặt trên hệ thống đúng thời gian. // Hết thì dừng thật.
+P: Đề xuất 5 ưu đãi cho buổi livestream {san_pham}, chi phí tối đa mỗi đơn [SỐ]. Mỗi ưu đãi ghi chi phí, điều kiện, cách kiểm tra khách đã nhận, câu công bố dưới 25 chữ. Tính khi có 10 và 50 đơn. Không tăng giá trước rồi giảm, không nói số lượng còn lại nếu không khớp kho.
+H: Nói “còn 5 suất” khi kho còn 100?
++ Không được, đó là khan hiếm giả => Chỉ nói đúng số suất ưu đãi đã đặt.
+- Được, ai cũng nói vậy => Vẫn là nói sai.
+- Được nếu là giá sốc => Càng dễ bị khiếu nại.
+T: Tính chi phí và công bố một ưu đãi có giới hạn thật.
+C: Biết chi phí // Khớp hệ thống // Dừng đúng hẹn
+
+# Cắt livestream thành video ngắn
+M: Dùng lại đoạn hay nhất từ buổi phát
+V: Đoạn trả lời “{hoi_tu_van}” trong buổi live được cắt thành video 25 giây.
+B: Ghi mốc thời gian khi có câu hỏi hay. // Chọn đoạn tự hiểu được. // Thêm chữ dẫn và phụ đề.
+K: capcut
+P: Đây là bản chép lời livestream về {san_pham} kèm thời gian: [DÁN]. Chọn 5 đoạn 15 đến 35 giây có thể xem riêng. Mỗi đoạn ghi mốc bắt đầu, kết thúc, câu dẫn cần thêm, phần cần cắt, tiêu đề. Loại đoạn có thông tin riêng của khách, giá hết hiệu lực, lời nói chưa kiểm chứng.
+H: Đoạn hay nhưng nhắc giá ưu đãi đã hết. Làm gì?
++ Cắt phần giá hoặc ghi rõ đã kết thúc => Tránh khách đòi giá cũ.
+- Đăng nguyên => Gây tranh cãi về giá.
+- Lồng tiếng giá khác => Hình và lời không khớp.
+T: Cắt ba video từ một buổi phát.
+C: Xem riêng vẫn hiểu // Không có giá cũ // Không lộ tên khách
+
+# Chuẩn bị tinh thần và giọng nói khi live
+M: Giữ năng lượng đều trong một giờ
+V: Shop uống nước, có giấy ghi 5 ý về {san_pham}, nghỉ 30 giây mỗi 15 phút bằng cách cho xem cận hàng.
+B: Khởi động giọng 3 phút. // Viết từ khóa thay cho lời đầy đủ. // Sắp đoạn ít nói xen giữa.
+P: Lập quy trình 20 phút trước và sau livestream cho người dễ hồi hộp. Gồm: khởi động giọng, kiểm tra thiết bị, 5 từ khóa về {san_pham}, 3 câu mở đầu dễ nói, cách nghỉ giọng khi đang phát mà hình vẫn có nội dung, việc cần ghi lại ngay sau buổi. Không đưa lời khuyên y tế; đau họng kéo dài thì nên gặp bác sĩ.
+H: Quên lời giữa buổi phát. Cách tốt?
++ Nhìn từ khóa và nói “mình quay lại điểm chính” => Người xem chấp nhận sự tự nhiên.
+- Tắt sóng => Mất người đang xem.
+- Đọc to phần giới thiệu từ đầu => Người đang xem sẽ chán.
+T: Thực hiện quy trình cho một buổi phát.
+C: Có từ khóa // Có chỗ nghỉ // Ghi lại sau buổi
+
+# Tổng kết buổi live trong 15 phút
+M: Rút ra điều cần giữ và cần sửa khi còn nhớ rõ
+V: Buổi bán {san_pham} có nhiều người vào phút 20, lúc đang so hai loại. Buổi sau đưa phần này lên sớm.
+B: Chép số liệu ngay sau buổi. // Ghi ba khoảnh khắc có phản ứng. // Chọn một thay đổi cho buổi sau.
+P: Phân tích buổi live {san_pham}: thời lượng [SỐ], người xem theo từng mốc [DÁN], bình luận [SỐ], bấm sản phẩm [SỐ], đơn [SỐ], ghi chú [DÁN]. Tìm mốc tăng, mốc giảm và việc đang diễn ra lúc đó. Tính đơn trên giờ phát. Chọn 1 điều giữ, 1 điều bỏ, 1 điều thử. Không kết luận chắc từ một buổi.
+H: Buổi này ít đơn hơn buổi trước. Kết luận nội dung dở?
++ Chưa, xem thêm giờ phát, số người vào, loại hàng => Nhiều yếu tố cùng thay đổi.
+- Đúng, bỏ nội dung đó => Quá vội.
+- Không cần xem lại => Mất cơ hội học.
+T: Tổng kết một buổi bằng mẫu trên.
+C: Có mốc thời gian // Có đơn trên giờ // Một thay đổi cho buổi sau
+
+# Xây niềm tin cho kênh mới chưa có đơn
+M: Tạo bằng chứng thật khi chưa có đánh giá
+V: Shop mới cho xem {quay_can}, chính sách đổi, và nói thẳng mình mới mở.
+B: Cho thấy hàng thật và người thật đứng sau. // Công khai chính sách. // Nhờ khách đầu tiên góp ý thật.
+P: Shop bán {san_pham} mới mở, chưa có đánh giá. Đề xuất 8 cách tạo tin cậy không dùng đánh giá giả: nội dung, chính sách, cách trả lời, hình ảnh. Mỗi cách ghi việc làm trong 1 ngày, bằng chứng khách thấy được. Viết video 20 giây nói thẳng là shop mới và cam kết cụ thể làm được. Soạn tin xin góp ý khách đầu tiên.
+H: Nhờ người quen đặt đơn và viết 5 sao cho nhanh?
++ Không, đó là đánh giá giả => Vi phạm quy định và đánh lừa khách.
+- Được vì shop mới => Không có ngoại lệ.
+- Được nếu họ có mua thật mà chưa dùng => Đánh giá phải từ trải nghiệm thật.
+T: Làm ba việc trong danh sách tuần này.
+C: Bằng chứng là thật // Chính sách rõ // Không có đánh giá sắp đặt
+
+# Viết tiêu đề giỏ hàng và tên ngắn
+M: Khách nhận ra món trong danh sách nhỏ
+V: Tên ngắn “{san_pham}, xem {tieu_chi_so}” rõ hơn “Sản phẩm số 1”.
+B: Để loại hàng ở đầu. // Thêm một đặc điểm phân biệt. // Xem thử trên màn hình nhỏ.
+P: Viết 6 tên ngắn cho {san_pham} hiển thị trong giỏ hàng, mỗi tên dưới 30 ký tự. Loại hàng ở đầu, thêm một đặc điểm thật. Nếu có nhiều phiên bản: [LIỆT KÊ], đặt tên để khách không nhầm. Không ghi “hot”, “sale sốc”. Kiểm tra tên nào bị cắt mất ý khi chỉ hiện 20 ký tự đầu.
+H: 20 ký tự đầu nên chứa gì?
++ Loại hàng và đặc điểm phân biệt => Phần sau có thể bị ẩn.
+- Tên shop => Khách đang ở kênh của bạn rồi.
+- Lời khen => Không giúp nhận ra món.
+T: Đổi tên ngắn cho mọi món trong giỏ.
+C: Hiểu từ 20 ký tự đầu // Không nhầm phiên bản // Không từ thừa
+
+# Trả lời khiếu nại đơn TikTok Shop
+M: Giải quyết theo thứ tự và có bằng chứng
+V: Khách báo {san_pham} thiếu phụ kiện. Shop xin ảnh, xem video đóng gói, gửi bù trong ngày.
+B: Phản hồi sớm, xác nhận đã nhận thông tin. // Đối chiếu đơn và video đóng gói. // Đưa phương án kèm thời hạn.
+P: Khách khiếu nại đơn {san_pham}: [NỘI DUNG ĐÃ CHE TÊN]. Bằng chứng tôi có: [GHI]. Chính sách sàn tôi xem ngày [NGÀY]: [DÁN]. Lập trình tự xử lý, viết 3 tin: xác nhận, đề nghị cách giải quyết, báo hoàn tất. Mỗi tin dưới 50 chữ. Chỉ ra điều gì cần làm trong hệ thống của sàn thay vì thỏa thuận riêng.
+H: Khách đề nghị hoàn tiền ngoài sàn. Nên?
++ Xử lý trong hệ thống của sàn => Có ghi nhận và bảo vệ cả hai bên.
+- Chuyển khoản riêng cho nhanh => Dễ tranh chấp và khó chứng minh.
+- Từ chối nói chuyện => Khiếu nại sẽ nặng hơn.
+T: Lập mẫu ba tin và trình tự cho lỗi hay gặp nhất.
+C: Phản hồi trong ngày // Có bằng chứng // Theo hệ thống của sàn
+
+# Tuân thủ quy định nội dung bán hàng
+M: Có thói quen kiểm tra trước khi đăng video bán
+V: Shop đổi câu nói về công dụng của {san_pham} thành mô tả đúng nhãn vì chưa có giấy tờ chứng minh.
+B: Lưu đường dẫn trang quy định chính thức. // Soát lời nói, chữ, hình, nhạc. // Ghi lại lý do khi video bị nhắc.
+P: Soát kịch bản video bán {san_pham}: [DÁN]. Quy định tôi chép ngày [NGÀY]: [DÁN PHẦN LIÊN QUAN]. Lập bảng: câu hoặc hình có rủi ro, điều khoản liên quan trong phần tôi dán, cách sửa. Nếu phần tôi dán chưa đủ để kết luận, ghi điều cần tra thêm. Không suy đoán quy định từ trí nhớ.
+H: Video bị gỡ nhưng không rõ lý do. Làm gì trước?
++ Đọc thông báo, đối chiếu quy định, dùng kênh khiếu nại => Biết lý do mới sửa đúng.
+- Đăng lại y nguyên => Có thể bị phạt nặng hơn.
+- Lập tài khoản mới => Không giải quyết nguyên nhân.
+T: Soát ba video đang có và sửa một câu rủi ro.
+C: Dựa trên quy định đã xem // Ghi ngày tra // Có nhật ký vi phạm
+
+# Phối hợp video ngắn và livestream
+M: Dùng video kéo người đúng nhu cầu vào buổi phát
+V: Hai ngày trước buổi live, shop đăng video hỏi “{hoi_tu_van}” và hẹn trả lời kỹ trong buổi.
+B: Chọn một câu hỏi làm chủ đề buổi live. // Đăng hai video nêu câu hỏi. // Mở buổi phát bằng câu trả lời đã hẹn.
+P: Lập kế hoạch 5 ngày phối hợp video ngắn và một buổi live về {san_pham}. Chủ đề: [CÂU HỎI]. Mỗi ngày gồm nội dung, câu mở, lời hẹn. Buổi live phải trả lời đúng điều đã hứa trong 5 phút đầu. Sau live: 2 video cắt lại. Kèm cách biết người xem đến từ video nào.
+H: Video hẹn “bật mí” nhưng live không nói tới. Hậu quả?
++ Người xem thấy bị câu kéo => Lần sau họ không vào.
+- Họ sẽ xem tới cuối để chờ => Phần lớn bỏ đi.
+- Không sao => Lòng tin giảm dần.
+T: Thực hiện kế hoạch cho buổi phát tới.
+C: Giữ đúng lời hẹn // Trả lời sớm // Có video cắt lại
+
+# Bán hàng theo mùa trên TikTok
+M: Chuẩn bị nội dung và hàng trước đợt cao điểm
+V: Shop quay sẵn 10 video {san_pham} trước mùa hai tuần, kiểm kho và thống nhất giờ đóng gói.
+B: Xem số bán cùng kỳ. // Quay trước, đăng dần. // Đặt giới hạn đơn mỗi ngày theo sức đóng gói.
+P: Lập kế hoạch mùa cao điểm [TÊN MÙA] cho {san_pham}: còn [SỐ] tuần, tồn [SỐ], đóng gói tối đa [SỐ] đơn mỗi ngày. Lịch gồm quay, đăng, live, nhập thêm, hạn chót nhận đơn. Tính số đơn tối đa giao kịp. Viết thông báo khi quá tải, thông báo hạn chót. Có phương án khi hàng về trễ.
+H: Đơn vượt sức đóng gói. Nên làm gì?
++ Báo thời gian thật hoặc tạm ngừng nhận đơn => Giao trễ hàng loạt gây hại lâu dài.
+- Nhận hết rồi tính => Khách hủy và khiếu nại.
+- Đóng gói sơ sài cho nhanh => Hàng hỏng nhiều hơn.
+T: Tính sức đóng gói và viết thông báo hạn chót.
+C: Có giới hạn đơn mỗi ngày // Video quay trước // Có thông báo quá tải
+
+# Phân tích một video tốt của kênh khác để học
+M: Học cấu trúc mà không chép nội dung
+V: Shop ghi lại nhịp cảnh của một video hay, rồi làm video {san_pham} với câu chuyện hoàn toàn khác.
+B: Xem ba lần: hình, lời, nhịp cắt. // Viết cấu trúc bằng từ chung. // Thay toàn bộ nội dung bằng chuyện của bạn.
+P: Tôi xem một video và ghi lại: [TẢ TỪNG CẢNH THEO GIÂY, KHÔNG CHÉP LỜI NGUYÊN VĂN]. Rút cấu trúc chung: cách mở, cách giữ chú ý, lúc đưa thông tin, cách kết. Đề xuất 3 ý khác hẳn cho {san_pham} dùng nguyên tắc đó với chất liệu của tôi: [GHI]. Chỉ ra điểm nào còn quá giống video gốc và đổi đi.
+H: Đâu là sao chép?
++ Dùng lại lời thoại, câu chuyện và cách diễn của người khác => Phải thay bằng nội dung của mình.
+- Mở bằng câu hỏi => Đây là cấu trúc phổ biến.
+- Quay cận sản phẩm => Kỹ thuật chung.
+T: Phân tích một video và quay phiên bản của riêng bạn.
+C: Chỉ học cấu trúc // Nội dung là của mình // Đã kiểm tra điểm giống
+
+# Quản lý nhiều sản phẩm trên kênh
+M: Chọn món chủ lực, tránh giới thiệu lan man
+V: Kênh có 15 món nhưng tháng này chỉ tập trung {san_pham} và hai món liên quan.
+B: Xếp món theo lãi, tỷ lệ hoàn, độ dễ làm nội dung. // Chọn một chủ lực, hai hỗ trợ. // Ẩn món hết hàng.
+P: Danh sách món trên kênh: [TÊN, ĐƠN 30 NGÀY, LÃI, HOÀN %, SỐ VIDEO]. Chọn 1 món chủ lực, 2 món hỗ trợ cho 30 ngày tới, giải thích bằng số. Phân bổ 20 video cho 3 món. Chỉ ra món nên tạm ẩn và lý do. Nếu {san_pham} không phải lựa chọn tốt nhất thì nói thẳng.
+H: Món bán chạy nhất có tỷ lệ hoàn rất cao. Làm chủ lực?
++ Xử lý nguyên nhân hoàn trước => Bán thêm sẽ thêm hàng hoàn.
+- Có, vì bán chạy => Lãi có thể âm.
+- Bỏ luôn => Có thể sửa được mô tả hoặc đóng gói.
+T: Chọn chủ lực và phân bổ video tháng tới.
+C: Dựa trên lãi và hoàn // Một chủ lực // Món hết hàng đã ẩn
+
+# Tạo quy trình sản xuất 5 video mỗi tuần
+M: Có nhịp làm việc giữ được nhiều tháng
+V: Thứ Hai chọn ý, thứ Ba quay năm video {san_pham}, thứ Tư dựng, các ngày còn lại đăng và trả lời.
+B: Đo thời gian từng khâu trong hai tuần. // Gom việc giống nhau. // Có hai video dự phòng.
+P: Thiết kế quy trình 5 video mỗi tuần cho kênh {san_pham}, tôi có [SỐ] giờ, [SỐ] người. Chia: chọn ý, viết, quay, dựng, soát, đăng, trả lời, xem số. Ghi phút mỗi việc, việc làm gộp, việc nhờ AI, việc phải tự làm. Có mức tối thiểu khi bận. Nếu tổng giờ vượt quá, giảm số video thay vì giấu đi.
+H: Tuần bận chỉ còn 2 giờ. Nên?
++ Làm mức tối thiểu và dùng video dự phòng => Giữ nhịp mà không kiệt sức.
+- Thức đêm làm đủ => Không bền.
+- Nghỉ một tháng => Mất nhịp lâu.
+T: Chạy quy trình một tuần và ghi giờ thật.
+C: Tổng giờ thực tế // Có mức tối thiểu // Có video dự phòng
+
+# Hỏi thăm người mua từ giỏ hàng
+M: Biết khách nghĩ gì sau khi nhận hàng qua TikTok Shop
+V: Shop hỏi: “{san_pham} có giống video không ạ?”. Câu trả lời giúp sửa một cảnh quay gây hiểu nhầm.
+B: Hỏi sau khi hàng giao vài ngày, qua kênh nhắn tin của sàn. // Hỏi về độ giống video. // Sửa video nếu nhiều người thấy khác.
+P: Viết 3 tin hỏi thăm người mua {san_pham} qua hệ thống nhắn tin của sàn, dưới 35 chữ, không đổi quà lấy 5 sao. Câu hỏi chính: sản phẩm có giống video không, điểm nào khác. Lập bảng phân loại câu trả lời: hình ảnh, kích thước, màu, cách dùng, giao hàng. Mỗi loại ghi video hoặc trang nào cần sửa.
+H: Nhiều người nói màu khác video. Làm gì trước?
++ Quay lại cảnh màu và ghi chú rõ => Sửa nguyên nhân cho người mua sau.
+- Bảo khách chỉnh màn hình => Đẩy lỗi sang khách.
+- Tắt phần nhận xét => Vấn đề vẫn còn.
+T: Hỏi 15 người mua và sửa một nội dung.
+C: Không xin 5 sao // Có phân loại // Có nội dung được sửa
+
+# Đặt lời hứa đúng mức trong video liên kết
+M: Nói kết quả thực tế thay vì hứa thay người bán
+V: “Mình dùng {san_pham} 10 ngày, thấy hợp việc này, chưa thử việc kia” đáng tin hơn “ai mua cũng mê”.
+B: Tách điều bạn trải nghiệm với điều người bán nói. // Ghi rõ điều chưa thử. // Chỉ người xem tới chính sách chính thức.
+P: Đây là lời quảng cáo người bán gửi cho {san_pham}: [DÁN]. Trải nghiệm thật của tôi: [GHI]. Phân loại từng câu: tôi xác nhận được, chỉ là lời người bán, không nên nói. Viết lại thành lời thoại 25 giây chỉ dùng phần xác nhận được, có câu nói điều tôi chưa thử. Không hứa về bảo hành hay giao hàng thay người bán.
+H: Người xem hỏi về bảo hành của người bán. Trả lời?
++ Dẫn tới trang chính sách và nói mình không quyết định việc này => Đúng vai trò người giới thiệu.
+- “Yên tâm bảo hành trọn đời” => Bạn không có quyền hứa.
+- Lờ đi => Người xem mất tin.
+T: Phân loại lời quảng cáo của một món và quay lại lời thoại.
+C: Tách hai nguồn thông tin // Có điều chưa thử // Không hứa thay
+
+# Chăm sóc người theo dõi thành khách quen
+M: Giữ quan hệ sau lần xem hoặc lần mua đầu
+V: Shop nhớ câu hỏi cũ về {san_pham} và làm video cập nhật cho đúng nhóm người đã hỏi.
+B: Ghi người hay hỏi và chủ đề họ quan tâm. // Trả lời tên câu hỏi trong video mới. // Cho họ góp ý chủ đề sau.
+P: Thiết kế 4 tuần chăm sóc người theo dõi kênh {san_pham} mà không giảm giá liên tục. Mỗi tuần gồm một nội dung theo yêu cầu, một câu hỏi xin ý kiến, một lần báo lại kết quả, một cách cảm ơn không tốn tiền. Viết lời mẫu ngắn. Kèm số cần theo dõi: người xem quay lại, bình luận có câu hỏi, đơn mua lại.
+H: Cách cảm ơn nào vừa ý nghĩa vừa bền?
++ Làm nội dung theo câu hỏi của họ => Người theo dõi thấy mình được lắng nghe.
+- Tặng quà mỗi ngày => Shop khó kham nổi.
+- Nhắn riêng hàng loạt => Dễ thành làm phiền.
+T: Thực hiện tuần đầu và báo lại một góp ý.
+C: Không dựa vào giảm giá // Có báo lại // Có số người quay lại
+
+# Tổng kết: kế hoạch 30 ngày cho kênh TikTok
+M: Có mục tiêu, nội dung, live và số liệu trong một trang
+V: Kênh {san_pham} đặt mục tiêu 20 video, 4 buổi live, và học được ba câu hỏi khách hay hỏi nhất.
+B: Chọn mục tiêu bạn kiểm soát được. // Lên 20 ý theo bốn nhóm. // Đặt ngày xem lại mỗi tuần.
+P: Lập kế hoạch 30 ngày cho kênh TikTok về {san_pham}. Hiện trạng: [SỐ LIỆU], thời gian [SỐ] giờ mỗi tuần. Gồm mục tiêu về việc làm, 20 ý video chia 4 nhóm, 4 buổi live có chủ đề, lịch xem số, 3 phép thử, điều kiện đổi hướng. Không đặt mục tiêu doanh thu chắc chắn. Viết việc ngày 1 đến ngày 3 thật cụ thể.
+H: Mục tiêu nào bạn kiểm soát được?
++ Đăng 20 video, trả lời mọi câu hỏi => Phụ thuộc vào việc bạn làm.
+- Có một video triệu xem => Không ai chắc được.
+- Lọt xu hướng mỗi tuần => Phụ thuộc nền tảng.
+T: Hoàn thành kế hoạch và làm xong việc ba ngày đầu.
+C: Mục tiêu về việc làm // Có phép thử // Có ngày xem lại

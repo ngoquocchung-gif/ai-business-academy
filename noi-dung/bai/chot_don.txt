@@ -1,0 +1,347 @@
+# Hỏi nhu cầu bằng ba câu ngắn
+M: Hiểu khách trước khi giới thiệu hàng
+V: Trước khi nói về {san_pham}, shop hỏi dùng vào việc gì, khi nào cần, đã từng dùng loại nào.
+B: Chọn ba câu giúp đưa ra lựa chọn. // Mỗi tin chỉ hỏi một câu. // Nhắc lại điều khách nói trước khi khuyên.
+P: Soạn 3 câu hỏi nhu cầu cho khách mới hỏi {san_pham}. Mỗi câu dưới 15 chữ, dễ trả lời, câu sau tùy câu trước. Với mỗi câu ghi 3 kiểu trả lời hay gặp và cách tư vấn tiếp dựa trên: {uu_diem}. Viết câu tóm tắt lại nhu cầu để khách xác nhận. Không hỏi thu nhập hay thông tin riêng không cần thiết.
+H: Khách vừa nhắn “tư vấn em với”. Câu nào nên hỏi trước?
++ “Anh chị định dùng vào việc gì ạ?” => Dễ trả lời và mở ra cả cuộc tư vấn.
+- “Anh chị có bao nhiêu tiền?” => Dễ gây khó chịu.
+- “Anh chị chốt luôn không?” => Chưa hiểu nhu cầu.
+T: Dùng ba câu với năm khách và ghi câu nào hữu ích nhất.
+C: Mỗi tin một câu // Có tóm tắt lại // Không hỏi chuyện riêng
+
+# Tư vấn hai lựa chọn thay vì mười
+M: Giúp khách quyết định dễ hơn
+V: Shop đưa hai phiên bản {san_pham}, nói khác nhau ở {tieu_chi_so} và hợp với ai.
+B: Loại các món không hợp nhu cầu. // Đưa hai lựa chọn, một khuyến nghị. // Giải thích bằng nhu cầu khách đã nói.
+P: Khách nói: “[NHU CẦU, CHE TÊN]”. Hàng tôi có: [DANH SÁCH KÈM GIÁ, ĐẶC ĐIỂM]. Chọn 2 lựa chọn, viết tin tư vấn dưới 60 chữ: mỗi lựa chọn một dòng, khác nhau ở đâu, em khuyên loại nào và vì sao. Nếu không có món hợp thì nói thẳng. Kèm câu hỏi giúp khách chọn. Không đẩy món đắt hơn khi không cần.
+H: Món rẻ hơn đã đủ nhu cầu khách. Nên khuyên?
++ Khuyên món rẻ và nói vì sao đủ => Khách tin và quay lại.
+- Khuyên món đắt để lãi hơn => Dễ mất khách lâu dài.
+- Không khuyên gì => Khách đang cần bạn giúp.
+T: Tư vấn năm khách bằng hai lựa chọn.
+C: Tối đa hai lựa chọn // Có lý do theo nhu cầu // Trung thực về món rẻ hơn
+
+# Trả lời khi khách chê đắt
+M: Đáp lại mà không giảm giá ngay hoặc tự ái
+V: “Dạ em hiểu ạ. Giá {gia} gồm {uu_diem}. Mình đang so với loại nào để em nói rõ khác nhau?”
+B: Công nhận cảm nhận của khách. // Hỏi đang so với gì. // Đưa lý do hoặc lựa chọn khác.
+P: Khách nhắn “đắt quá” về {san_pham} giá {gia}. Viết 5 câu trả lời dưới 40 chữ cho 5 nguyên nhân: vượt ngân sách, so với nơi khác, chưa thấy giá trị, thử mặc cả, chưa cần. Kèm câu hỏi để nhận ra nguyên nhân. Mỗi câu có hướng tiếp theo khi khách vẫn thấy đắt. Không chê hàng khác, không dùng “tiền nào của nấy”.
+H: Vì sao nên hỏi khách đang so với gì?
++ Có thể họ đang so hai món khác nhau => Biết mốc so sánh mới giải thích đúng.
+- Để bắt bẻ => Khách sẽ khó chịu.
+- Để kéo dài thời gian => Mục đích là hiểu.
+T: Luyện năm câu và dùng với khách kế tiếp.
+C: Có công nhận // Có câu hỏi // Không giảm giá phản xạ
+
+# Xử lý mặc cả lịch sự
+M: Giữ giá hoặc nhượng bộ có điều kiện
+V: Khách xin bớt giá {san_pham}. Shop giữ giá nhưng đề nghị giao cùng đơn hàng xóm để đỡ phí gửi.
+B: Biết giá sàn của mình. // Đổi nhượng bộ lấy điều gì đó. // Từ chối nhẹ nhàng khi hết khả năng.
+P: Soạn 6 câu trả lời khi khách mặc cả {san_pham}, giá {gia}, giá sàn [SỐ], thứ tôi có thể linh hoạt [GHI]. Gồm: giữ giá, đổi số lượng, đổi thời gian giao, tặng hỗ trợ, đề nghị loại khác, dừng lịch sự. Mỗi câu dưới 35 chữ. Tính lãi còn lại của phương án giảm. Không nói “giá vốn rồi” nếu không đúng.
+H: Khách xin giảm lần thứ ba. Nên?
++ Nhắc lại đề nghị cuối một cách vui vẻ rồi để khách quyết => Có giới hạn rõ ràng.
+- Giảm tiếp => Khách sẽ mặc cả mãi.
+- Nổi nóng => Mất thiện cảm.
+T: Ghi giá sàn cho năm món và luyện sáu câu.
+C: Biết giá sàn // Nhượng bộ có điều kiện // Không nói sai về giá vốn
+
+# Giúp khách đang phân vân
+M: Tìm đúng điều ngăn khách quyết định
+V: Khách nói “để suy nghĩ thêm”. Shop hỏi: “Mình còn lăn tăn về giá, cách chọn hay thời gian ạ?”
+B: Hỏi bằng hai đến ba lựa chọn. // Giải quyết đúng điều đó. // Tôn trọng nếu khách cần thời gian.
+P: Khách nhắn “{lo_ngai}” khi xem {san_pham}. Viết cuộc trò chuyện 6 lượt giúp tìm ra điều vướng, không gây áp lực. Đưa 3 nhánh: vướng thông tin, vướng giá, chưa cần. Mỗi nhánh có câu trả lời và câu kết để khách thoải mái quay lại. Không dùng “chốt nhé”, “còn suất cuối”. Dữ kiện: [CHÍNH SÁCH].
+H: Khách nói cần hỏi người nhà. Bạn trả lời?
++ Gửi tóm tắt để họ dễ hỏi => Giúp khách làm bước tiếp theo.
+- “Mua có tí mà phải hỏi” => Thiếu tôn trọng.
+- Nhắn lại mỗi giờ => Gây áp lực.
+T: Thử câu hỏi ba lựa chọn với khách đang phân vân.
+C: Tìm ra điều vướng // Không gây áp lực // Có lối quay lại
+
+# Nhắn lại khách đã im lặng
+M: Theo dõi một đến hai lần với thông tin mới
+V: Sau hai ngày, shop gửi ảnh thật {san_pham} mà khách từng hỏi, kèm câu “chưa cần thì mình bỏ qua giúp em nhé”.
+B: Xem lại điều khách hỏi lần cuối. // Gửi một thông tin có ích. // Dừng sau hai lần không trả lời.
+P: Khách hỏi [NỘI DUNG] về {san_pham}, im lặng [SỐ] ngày. Viết 3 tin theo dõi khác nhau dưới 40 chữ, mỗi tin có một thông tin mới hoặc hữu ích, dễ từ chối. Đề xuất thời điểm và số lần tối đa, giải thích. Viết tin cuối khép lại nhẹ nhàng. Không hỏi “sao không trả lời”, không làm khách thấy có lỗi.
+H: Đã nhắn hai lần, khách vẫn im. Nên?
++ Dừng và để khách tự quay lại => Tôn trọng cũng là chăm sóc.
+- Nhắn mỗi ngày => Bị chặn.
+- Gọi điện liên tục => Còn phiền hơn.
+T: Nhắn lại năm khách bằng thông tin mới.
+C: Có thông tin mới // Tối đa hai lần // Dễ từ chối
+
+# Hướng dẫn khách đặt hàng thật dễ
+M: Bớt bước và bớt nhầm khi khách đã quyết định
+V: Shop gửi một mẫu ngắn cho đơn {san_pham}: món, số lượng, địa chỉ, giờ nhận.
+B: Chỉ hỏi thông tin cần để giao. // Gom vào một tin. // Xác nhận lại tổng tiền.
+P: Thiết kế các bước đặt {san_pham} qua tin nhắn, ít lượt nhất. Viết mẫu thu thông tin dưới 40 chữ, tin xác nhận đầy đủ món, số lượng, giá {gia}, phí gửi, tổng, ngày nhận, cách sửa. Đếm số lượt nhắn trước và sau. Nhắc khách không gửi mã xác nhận ngân hàng. Có cách xử lý khi thiếu số nhà.
+H: Thông tin nào không cần hỏi để giao hàng?
++ Ngày sinh => Chỉ hỏi điều cần cho đơn.
+- Số điện thoại nhận hàng => Người giao cần để gọi.
+- Địa chỉ => Bắt buộc phải có.
+T: Dùng mẫu cho mười đơn và đếm số lượt nhắn.
+C: Ít thông tin nhất có thể // Có tổng tiền // Khách xác nhận lại
+
+# Xác nhận thanh toán an toàn
+M: Tránh nhầm số tiền và lừa đảo
+V: Khách gửi ảnh chuyển khoản mua {san_pham}. Shop báo “em kiểm tra tài khoản rồi xác nhận ngay ạ”.
+B: Gửi thông tin nhận tiền từ một mẫu cố định. // Kiểm tra trong ứng dụng ngân hàng. // Xác nhận bằng tin ghi số tiền và mã đơn.
+P: Viết bộ tin thanh toán cho shop: hướng dẫn chuyển khoản với chỗ điền, đang kiểm tra, đã nhận, thiếu tiền, thừa tiền, chưa thấy tiền. Mỗi tin dưới 40 chữ, lịch sự, không nghi ngờ khách. Kèm quy tắc nội bộ: chỉ tin số dư thật, không đọc mã, không bấm đường dẫn. Không điền số tài khoản thật vào câu trả lời.
+H: Khách chuyển thừa 200 nghìn và xin trả về tài khoản khác. Nên?
++ Liên hệ ngân hàng, hoàn về đúng nơi gửi => Tránh rơi vào bẫy lừa đảo.
+- Chuyển ngay tới tài khoản họ đưa => Rủi ro cao.
+- Giữ luôn => Không đúng.
+T: Lưu bộ tin và viết quy tắc cho người phụ bán.
+C: Kiểm tra số dư thật // Không chia sẻ mã // Hoàn về nơi gửi
+
+# Báo hết hàng mà không mất khách
+M: Đưa lựa chọn khi món khách muốn không còn
+V: {san_pham} khách chọn đã hết. Shop nói ngày dự kiến có lại và một lựa chọn gần giống.
+B: Báo ngay khi biết. // Cho ba lựa chọn: chờ, đổi, hoàn tiền. // Không đẩy món khác xa nhu cầu.
+P: Viết tin báo hết {san_pham} cho 3 tình huống: khách mới hỏi, đã đặt chưa trả tiền, đã trả tiền. Mỗi tin dưới 55 chữ gồm xin lỗi ngắn, tình trạng thật, lựa chọn, hạn phản hồi. Ngày có lại: [GHI HOẶC CHƯA RÕ]. Món thay thế: [GHI], nêu điểm khác. Với khách đã trả tiền, hoàn tiền phải là lựa chọn rõ ràng.
+H: Chưa biết ngày hàng về. Nói gì?
++ “Em chưa có ngày chắc chắn, có tin sẽ báo” => Trung thực và có hẹn.
+- “Mai có ạ” => Dễ thất hứa.
+- “Sắp có” => Khách không biết nên chờ hay không.
+T: Soạn ba tin và lưu thành mẫu.
+C: Nói thật tình trạng // Có lựa chọn hoàn tiền // Món thay thế liên quan
+
+# Giao hàng trễ và cách báo trước
+M: Chủ động báo trước khi khách phải hỏi
+V: Đơn {san_pham} chậm một ngày. Shop nhắn từ sáng, cho ngày mới và quyền hủy.
+B: Theo dõi đơn có nguy cơ mỗi sáng. // Báo lý do ngắn, ngày mới. // Cập nhật lại đúng hẹn.
+P: Viết chuỗi 3 tin cho đơn {san_pham} giao trễ: báo trước, cập nhật, đã giao. Lý do đã xác minh [GHI], ngày mới [GHI], cách hỗ trợ [GHI]. Mỗi tin dưới 45 chữ. Tin đầu nhận trách nhiệm, không đổ lỗi, cho khách chọn chờ hay hủy. Thêm bản cho khách cần gấp trước một sự kiện. Không hứa giờ chính xác nếu chưa chắc.
+H: Nên báo trễ lúc nào?
++ Ngay khi biết có khả năng trễ => Khách còn thời gian sắp xếp.
+- Khi khách hỏi => Khách đã chờ và lo.
+- Khi hàng đã tới => Không còn ích gì.
+T: Lập danh sách đơn có nguy cơ mỗi sáng trong một tuần.
+C: Báo trước // Có ngày mới // Có quyền lựa chọn
+
+# Xử lý hàng lỗi hoặc thiếu
+M: Giải quyết nhanh, công bằng, có ghi nhận
+V: Khách nhận {san_pham} bị lỗi. Shop xin một ảnh, đưa hai cách giải quyết và hẹn thời gian.
+B: Xin lỗi và chỉ xin bằng chứng cần thiết. // Cho khách chọn cách xử lý. // Ghi lỗi vào sổ để sửa gốc.
+P: Soạn quy trình xử lý {san_pham} lỗi hoặc thiếu. Chính sách: [DÁN]. Gồm câu mở đầu dưới 30 chữ, thông tin cần xin, bảng quyết định theo loại lỗi: đổi, gửi bù, hoàn tiền; thời hạn, ai trả phí. Viết tin cho từng bước. Trường hợp liên quan an toàn thì yêu cầu ngừng dùng và chuyển ngay cho người chịu trách nhiệm.
+H: Khách gửi ảnh lỗi rõ ràng. Có nên yêu cầu thêm video, hóa đơn, ảnh hộp?
++ Chỉ xin thêm khi thật cần => Bắt khách chứng minh quá nhiều làm họ bực.
+- Càng nhiều càng tốt => Kéo dài khó chịu.
+- Không ghi lại gì => Mất dữ liệu để sửa gốc.
+T: Viết bảng quyết định và áp dụng cho ba ca cũ.
+C: Xin lỗi trước // Có lựa chọn // Có ghi nguyên nhân
+
+# Nói không với yêu cầu ngoài khả năng
+M: Từ chối rõ ràng mà vẫn giúp được phần nào
+V: Khách muốn {san_pham} giao trong 30 phút. Shop nói thẳng không kịp và chỉ cách tự đến lấy.
+B: Nói không ngay câu đầu, kèm lý do ngắn. // Đưa điều có thể làm. // Không xin lỗi quá nhiều.
+P: Viết câu từ chối cho 8 yêu cầu: giao quá gấp, giảm dưới giá sàn, đổi hàng đã hỏng do dùng sai, bán thiếu, viết hóa đơn sai, xin thông tin khách khác, tư vấn ngoài chuyên môn, làm hàng nhái. Mỗi câu dưới 35 chữ, có phần làm được nếu hợp lý. Với yêu cầu trái quy định, từ chối dứt khoát.
+H: Khách nhờ ghi hóa đơn cao hơn số tiền thật. Trả lời?
++ Từ chối và chỉ xuất đúng số tiền => Làm sai gây hậu quả pháp lý.
+- Làm một lần cho vui lòng => Rủi ro vẫn thuộc về bạn.
+- Lấy thêm phí => Càng sai.
+T: Soạn câu từ chối cho ba yêu cầu shop hay gặp.
+C: Nói không rõ ràng // Có phương án thay thế // Dứt khoát với việc trái quy định
+
+# Giữ bình tĩnh trước khách nóng giận
+M: Hạ nhiệt và đi tới giải pháp
+V: Khách viết hoa cả câu vì {san_pham} chưa tới. Shop nhắc lại vấn đề, xin 10 phút kiểm tra và quay lại đúng hẹn.
+B: Đọc hết, chưa trả lời ngay khi đang bực. // Nhắc lại vấn đề bằng lời trung tính. // Hẹn giờ và giữ hẹn.
+P: Tin nhắn của khách, đã che tên: “[DÁN]”. Tách riêng: sự việc, cảm xúc, yêu cầu. Viết 3 câu trả lời dưới 45 chữ theo mức độ nóng giận. Đề xuất việc kiểm tra trước khi hứa. Kèm câu đặt giới hạn khi bị xúc phạm, khi bị đe dọa. Không dùng “anh chị bình tĩnh lại”. Tình hình đơn: [GHI].
+H: Câu nào dễ làm khách nóng hơn?
++ “Anh chị bình tĩnh đi ạ” => Nghe như đang phê phán cảm xúc của họ.
+- “Em kiểm tra và báo lại lúc 10 giờ” => Có việc và có hẹn.
+- “Đơn chưa tới, em hiểu mình đang gấp” => Cho thấy đã nghe.
+T: Luyện với AI hai tình huống nóng giận.
+C: Nhắc lại vấn đề // Có hẹn giờ // Có giới hạn khi bị xúc phạm
+
+# Chăm sóc sau bán trong 30 ngày
+M: Hỏi thăm đúng lúc để khách dùng tốt
+V: Ngày 2 shop hỏi {san_pham} tới nguyên vẹn chưa, ngày 10 gửi mẹo dùng, ngày 30 hỏi góp ý.
+B: Chọn ba mốc theo cách khách dùng. // Mỗi mốc một mục đích. // Ghi vấn đề và xử lý ngay.
+P: Thiết kế lịch chăm sóc 30 ngày cho khách mua {san_pham}. Ba mốc phù hợp cách dùng [GHI]. Mỗi mốc có mục đích, tin dưới 40 chữ, câu trả lời khi khách ổn hoặc gặp vấn đề, việc cần ghi. Không chào bán ở hai mốc đầu. Có cách ngừng gửi. Tính thời gian mỗi tuần nếu có [SỐ] khách.
+H: Vì sao chưa chào bán ở hai lần đầu?
++ Khách cần thấy bạn quan tâm thật => Niềm tin có trước lần mua sau.
+- Vì hết hàng => Không liên quan.
+- Vì khách chưa có tiền => Không có căn cứ.
+T: Chạy lịch cho mười khách mới.
+C: Ba mốc có mục đích // Có xử lý vấn đề // Có thể từ chối nhận tin
+
+# Ghi thông tin khách vừa đủ
+M: Nhớ điều giúp phục vụ tốt, không thu thập thừa
+V: Shop ghi “thích loại nhẹ, hẹn hàng về báo” cho khách hỏi {san_pham}, không ghi chuyện gia đình.
+B: Liệt kê điều thật sự dùng tới. // Bỏ thông tin nhạy cảm. // Đặt hạn xóa.
+P: Thiết kế sổ khách hàng tối giản cho shop bán {san_pham}. Đề xuất tối đa 8 cột, mỗi cột ghi mục đích, ai được xem, giữ bao lâu. Chỉ ra thông tin không nên lưu. Viết câu xin phép lưu thông tin dưới 30 chữ và cách xử lý khi khách muốn xóa. Nhắc tôi xem quy định bảo vệ dữ liệu cá nhân hiện hành.
+H: Khách kể đang bệnh. Ghi vào sổ?
++ Không, trừ khi thật cần và khách đồng ý => Đây là thông tin nhạy cảm.
+- Có, để hỏi thăm => Có thể làm khách khó chịu.
+- Có, vì họ tự kể => Kể không có nghĩa là cho lưu.
+T: Rà lại sổ khách và xóa cột không cần.
+C: Mỗi cột có mục đích // Không lưu điều nhạy cảm // Biết cách xóa
+
+# Nhận ra khách phù hợp và chưa phù hợp
+M: Dành thời gian cho người bạn giúp được
+V: Khách cần món khác hẳn {san_pham}. Shop chỉ nơi phù hợp hơn thay vì cố bán.
+B: Viết ba dấu hiệu phù hợp. // Hỏi sớm điều kiện quan trọng. // Kết thúc lịch sự khi không hợp.
+P: Từ 20 khách gần nhất: [NHU CẦU, KẾT QUẢ, LÝ DO KHÔNG MUA], tìm dấu hiệu cho thấy khách phù hợp với {san_pham}. Dựa trên nhu cầu, thời gian, ngân sách họ tự nêu; không dựa trên ngoại hình, vùng miền, nghề nghiệp. Viết 2 câu hỏi sàng lọc nhẹ nhàng và câu giới thiệu nơi khác khi không hợp.
+H: Dựa vào ảnh đại diện để đoán khách có tiền không?
++ Không nên, dễ sai và thiếu tôn trọng => Hãy hỏi nhu cầu.
+- Nên, tiết kiệm thời gian => Mất khách vì định kiến.
+- Nên, nếu kín đáo => Cách phục vụ sẽ lộ ra.
+T: Viết ba dấu hiệu phù hợp và thử với năm khách.
+C: Dựa trên nhu cầu // Không định kiến // Có cách từ chối đẹp
+
+# Bán cho khách mua số lượng lớn
+M: Trả lời yêu cầu báo giá sỉ rõ ràng
+V: Có người hỏi 200 {san_pham}. Shop gửi bảng giá theo bậc, thời gian, cọc, điều kiện đổi lỗi.
+B: Hỏi mục đích, số lượng, ngày cần. // Tính lãi từng bậc. // Ghi báo giá có hạn hiệu lực.
+P: Soạn báo giá sỉ {san_pham}. Giá vốn [SỐ], chi phí mỗi đơn lớn [SỐ], lãi tối thiểu [SỐ], sức cung cấp [SỐ] mỗi tuần. Đề xuất 3 bậc giá, trình bày phép tính. Viết 5 câu hỏi cần biết trước, tin gửi báo giá dưới 80 chữ, mục điều kiện: cọc, giao, lỗi, hủy, hạn hiệu lực. Chỉ ra dấu hiệu lừa đảo hay gặp ở đơn lớn.
+H: Khách đặt 200 món, yêu cầu giao trước trả tiền sau. Nên?
++ Yêu cầu cọc và thỏa thuận bằng văn bản => Đơn lớn thì rủi ro lớn.
+- Giao hết để giữ khách => Có thể mất trắng.
+- Từ chối ngay không giải thích => Có thể thương lượng.
+T: Tính ba bậc giá và viết mẫu báo giá.
+C: Có lãi ở mọi bậc // Có cọc và hạn // Nhận ra dấu hiệu rủi ro
+
+# Chốt đơn bằng câu hỏi tự nhiên
+M: Mời khách quyết định khi đã đủ thông tin
+V: “Mình thấy loại này hợp chưa ạ? Nếu được em giữ {san_pham} và gửi chiều nay.”
+B: Kiểm tra khách còn câu hỏi không. // Đề nghị một bước cụ thể. // Im lặng chờ, không nhắn dồn.
+P: Viết 8 câu mời quyết định cho khách đã tư vấn xong về {san_pham}. Chia theo tín hiệu: hỏi cách đặt, hỏi giao hàng, khen, hỏi lại giá, im sau khi đủ thông tin. Mỗi câu dưới 25 chữ, đề nghị một bước, để ngỏ quyền chưa mua. Chỉ ra tín hiệu nào cho thấy chưa nên mời. Không tạo khan hiếm.
+H: Khách hỏi “giao tới quận 7 mấy ngày?”. Đây là gì?
++ Tín hiệu đang nghĩ tới việc nhận hàng => Trả lời rồi mời bước tiếp theo.
+- Câu hỏi vu vơ => Thường có ý định rõ hơn.
+- Lời từ chối => Không có dấu hiệu đó.
+T: Dùng ba câu mời với khách thật và ghi kết quả.
+C: Đúng thời điểm // Một bước cụ thể // Khách vẫn được quyền từ chối
+
+# Tạo kịch bản tư vấn cho người phụ bán
+M: Người mới trả lời đúng mà không máy móc
+V: Kịch bản {san_pham} gồm mục tiêu từng bước, câu gợi ý, điều không được hứa.
+B: Ghi lại ba cuộc tư vấn tốt nhất của bạn. // Rút thành năm bước. // Cho người mới luyện với AI.
+P: Từ 3 cuộc tư vấn tốt, đã che tên: [DÁN], rút thành hướng dẫn 5 bước cho người phụ bán {san_pham}. Mỗi bước gồm mục tiêu, 2 câu gợi ý, dấu hiệu chuyển bước, lỗi hay gặp. Thêm bảng: tự quyết được, phải hỏi chủ shop. Viết 3 tình huống luyện tập kèm tiêu chí chấm. Không bắt đọc nguyên văn.
+H: Người mới gặp câu không có trong hướng dẫn. Nên dặn?
++ Nói “em hỏi lại rồi báo ngay” và chuyển cho bạn => Tốt hơn trả lời sai.
+- Tự nghĩ ra câu trả lời => Dễ hứa điều không có.
+- Không trả lời => Khách bị bỏ rơi.
+T: Viết hướng dẫn và cho một người luyện ba tình huống.
+C: Năm bước rõ ràng // Có giới hạn quyền // Đã luyện tập
+
+# Dùng AI soạn nháp trả lời an toàn
+M: Nhanh hơn mà vẫn kiểm soát nội dung
+V: AI soạn câu trả lời về {san_pham}, người bán soát giá, kho, chính sách trong 10 giây rồi gửi.
+B: Đưa AI tờ thông tin shop. // Che tên, số, địa chỉ khách. // Soát ba điều trước khi gửi.
+P: Bạn soạn nháp trả lời khách cho shop. Thông tin được dùng: @SP Chính sách: [DÁN]. Quy tắc: dưới 45 chữ, xưng em, một câu hỏi cuối, thiếu thông tin thì ghi [CẦN KIỂM TRA], không tự giảm giá, không hứa giờ giao. Với mỗi tin khách dưới đây, viết một câu trả lời và một dòng ghi chú điều tôi phải kiểm tra: [DÁN 5 TIN].
+H: AI tự thêm “miễn phí gửi hàng”. Nguyên nhân có thể?
++ Chưa ghi rõ chính sách phí và điều cấm => Bổ sung quy tắc rồi thử lại.
+- AI muốn giúp shop => AI không biết chi phí của bạn.
+- Khách yêu cầu => Shop mới là bên quyết định.
+T: Soạn 20 câu trả lời bằng AI, ghi lại lỗi phải sửa.
+C: Đã che thông tin khách // Soát giá, kho, chính sách // Có danh sách lỗi
+
+# Thiết kế chatbot trả lời câu cơ bản
+M: Để máy làm phần đơn giản, người làm phần khó
+V: Chatbot trả lời giờ mở cửa và giá {san_pham}, chuyển người thật khi có khiếu nại.
+B: Chọn 10 câu có đáp án cố định. // Viết điều kiện chuyển người thật. // Thử bằng câu viết sai chính tả.
+P: Thiết kế kịch bản chatbot cho shop bán {san_pham}: 10 câu cơ bản kèm câu trả lời dưới 35 chữ, 5 cách khách có thể hỏi mỗi câu, điều kiện chuyển người thật (khiếu nại, hoàn tiền, hỏi hai lần chưa hiểu, thông tin nhạy cảm). Tin mở đầu nói rõ là trợ lý tự động. Viết 15 câu thử gồm câu sai chính tả, câu ngoài phạm vi.
+H: Chatbot không hiểu sau hai lần. Nên?
++ Chuyển cho người thật, kèm nội dung đã trao đổi => Khách không phải lặp lại.
+- Hỏi tiếp tới khi hiểu => Khách bỏ đi.
+- Trả lời đại => Dễ sai.
+T: Viết 10 câu và thử 15 tình huống.
+C: Nói rõ là tự động // Có lối gặp người // Đã thử câu khó
+
+# Phân loại tin nhắn theo mức khẩn
+M: Không để khách cần gấp chờ lâu
+V: Tin “{san_pham} bị vỡ” được xử lý trước tin “có mẫu mới không”.
+B: Đặt ba mức khẩn. // Gắn thời hạn cho từng mức. // Ai rảnh cũng biết làm tin nào trước.
+P: Xếp các tin sau theo 3 mức khẩn: [DÁN, CHE TÊN]. Mức 1: an toàn, tiền, đơn hôm nay. Mức 2: khách sẵn sàng mua. Mức 3: hỏi chung. Mỗi tin ghi lý do, hạn trả lời, người phù hợp, câu xác nhận đã nhận dưới 20 chữ. Chỉ ra tin nào có thể hiểu theo hai mức. Viết quy tắc một trang cho cả shop.
+H: Khách báo dùng sản phẩm bị dị ứng. Mức nào?
++ Mức 1, khuyên ngừng dùng và liên hệ cơ sở y tế => An toàn luôn trước tiên.
+- Mức 3, để cuối ngày => Quá chậm.
+- Mức 2, mời đổi loại khác => Chưa giải quyết an toàn.
+T: Xếp 30 tin và đo thời gian chờ từng mức.
+C: Ba mức rõ ràng // Có hạn // An toàn đứng đầu
+
+# Đo tỷ lệ chốt và tìm lý do
+M: Biết vì sao khách mua và không mua
+V: 40 người hỏi {san_pham}, 14 người mua, lý do không mua nhiều nhất là chưa hiểu cách chọn.
+B: Ghi mỗi khách một dòng. // Chọn một lý do chính từ danh sách. // Sửa lý do nhiều nhất.
+P: Phân tích bảng tư vấn 30 ngày: [NGUỒN, NHU CẦU, THỜI GIAN TRẢ LỜI, KẾT QUẢ, LÝ DO]. Tính tỷ lệ mua chung, theo nguồn, theo thời gian trả lời. Xếp lý do không mua. Tìm khác biệt giữa nhóm mua và không mua, nói rõ cỡ mẫu. Đề xuất một thay đổi cho 2 tuần và cách đo. Không kết luận quan hệ nhân quả chỉ từ bảng.
+H: Khách được trả lời nhanh mua nhiều hơn. Chắc chắn do nhanh?
++ Có thể, nhưng cần thử thêm => Khách nhắn giờ đó có thể vốn sẵn sàng mua.
+- Chắc chắn => Chưa loại các lý do khác.
+- Không liên quan => Vẫn đáng thử.
+T: Ghi 30 khách và chọn một thay đổi.
+C: Có lý do cho từng khách // Có tỷ lệ theo nguồn // Một thay đổi để thử
+
+# Viết lời cảm ơn khiến khách nhớ
+M: Cảm ơn cụ thể, có ích
+V: “Cảm ơn chị đã chọn {san_pham}. Lần đầu dùng chị nhớ xem {tieu_chi_so} trước nhé.”
+B: Nhắc điều riêng của đơn đó. // Thêm một mẹo ngắn. // Ký tên người gói hàng.
+P: Viết 8 lời cảm ơn cho khách mua {san_pham}: 4 lời viết tay trong hộp dưới 25 chữ, 4 tin nhắn dưới 35 chữ. Mỗi lời có chỗ điền một chi tiết riêng, một mẹo đúng theo hướng dẫn [DÁN]. Không kèm mã giảm giá ở mọi lời, không xin 5 sao. Giọng ấm áp, không sến. Đánh dấu lời hợp cho khách quay lại.
+H: Lời nào đáng nhớ hơn?
++ “Hộp này Hà gói, chị gửi quà sinh nhật nên em buộc thêm nơ” => Có người thật và chi tiết riêng.
+- “Trân trọng cảm ơn quý khách” => Khách đọc rất nhiều lần rồi.
+- “Mua nữa nhé!” => Giống mời chào hơn cảm ơn.
+T: Viết tay lời cảm ơn cho mười đơn.
+C: Có chi tiết riêng // Có mẹo ích lợi // Không xin đánh giá tốt
+
+# Hỏi góp ý để cải thiện dịch vụ
+M: Có góp ý cụ thể thay vì “ok shop”
+V: Shop hỏi: “Từ lúc nhắn tới lúc nhận {san_pham}, bước nào làm mình thấy mất công nhất?”
+B: Hỏi về một bước cụ thể. // Chỉ một câu mỗi lần. // Báo lại điều đã sửa.
+P: Viết 6 câu xin góp ý sau khi mua {san_pham}, mỗi câu về một khâu: tìm thông tin, tư vấn, đặt hàng, thanh toán, nhận hàng, sử dụng. Mỗi câu dưới 25 chữ, không gợi sẵn lời khen. Kèm câu đào sâu khi khách trả lời “ổn”. Thiết kế bảng ghi góp ý và mẫu tin báo “shop đã sửa theo góp ý của mình”.
+H: Câu hỏi nào cho góp ý cụ thể?
++ “Bước nào làm mình phải chờ lâu nhất?” => Khách nhớ lại một việc rõ ràng.
+- “Shop phục vụ tốt không ạ?” => Hầu hết sẽ trả lời “tốt”.
+- “Cho shop 5 sao nhé?” => Không phải xin góp ý.
+T: Hỏi mười khách và sửa một khâu.
+C: Hỏi về bước cụ thể // Có câu đào sâu // Đã báo lại khách
+
+# Khôi phục khách từng thất vọng
+M: Liên hệ lại sau sự cố một cách chân thành
+V: Khách từng nhận {san_pham} lỗi. Sau khi đổi quy trình, shop nhắn kể đã sửa gì, không mời mua ngay.
+B: Chỉ liên hệ khi đã sửa thật. // Nhắc đúng sự việc, nhận trách nhiệm. // Tôn trọng nếu họ không trả lời.
+P: Viết tin cho khách từng gặp sự cố [GHI] với {san_pham} vào [THỜI GIAN], đã giải quyết bằng [GHI]. Điều shop đã thay đổi: [GHI]. Tin dưới 60 chữ, không biện minh, không mời mua trong tin đầu, có cách từ chối liên lạc. Viết câu trả lời cho 3 phản ứng: vui vẻ, vẫn giận, im lặng.
+H: Chưa sửa được nguyên nhân. Có nên nhắn mời quay lại?
++ Chưa, sửa xong rồi hãy nhắn => Mời quay lại để gặp lỗi cũ thì mất hẳn.
+- Nhắn kèm giảm giá => Giảm giá không sửa được lỗi.
+- Nhắn cho có => Khách sẽ hỏi đã sửa gì.
+T: Chọn ba khách và gửi tin sau khi đã sửa.
+C: Đã sửa thật // Không biện minh // Không mời mua ngay
+
+# Chăm khách quen mà không giảm giá mãi
+M: Tạo quyền lợi có ý nghĩa và tính được chi phí
+V: Khách quen của {san_pham} được xem hàng trước, được nhắc lịch, được ưu tiên hỗ trợ.
+B: Hỏi khách quen thích gì ở shop. // Chọn quyền lợi tốn ít, có ích nhiều. // Viết điều kiện rõ.
+P: Thiết kế chương trình khách quen cho shop bán {san_pham}, có [SỐ] khách mua từ 2 lần. Đề xuất 6 quyền lợi không phải giảm giá, ghi chi phí mỗi khách, công vận hành, vì sao có ích. Chọn 3, viết điều kiện dưới 50 chữ, tin mời. Tính chi phí khi có 50 và 200 khách. Nêu cách kết thúc chương trình công bằng.
+H: Khách quen chỉ mua khi có giảm giá. Vì sao?
++ Có thể shop đã tập cho họ chờ giảm => Cần quyền lợi khác ngoài giá.
+- Khách nào cũng vậy => Không hẳn.
+- Giảm chưa đủ sâu => Làm vấn đề nặng thêm.
+T: Hỏi năm khách quen và chọn ba quyền lợi.
+C: Biết chi phí mỗi khách // Không chỉ là giảm giá // Điều kiện rõ
+
+# Xử lý khi AI hoặc nhân viên trả lời sai
+M: Sửa nhanh và giữ lời hợp lý với khách
+V: Người phụ báo nhầm giá {san_pham}. Shop báo lại ngay, xin lỗi và quyết định theo nguyên tắc đã đặt trước.
+B: Liên hệ khách ngay khi phát hiện. // Nói thẳng chỗ sai. // Áp dụng nguyên tắc xử lý thống nhất.
+P: Shop đã trả lời sai: [NỘI DUNG SAI], đúng là [NỘI DUNG ĐÚNG], khách [ĐÃ/CHƯA] đặt cọc. Viết tin đính chính dưới 50 chữ, xin lỗi, đưa lựa chọn. Phân tích được mất của việc giữ giá đã báo so với điều chỉnh. Đề xuất nguyên tắc chung cho các mức sai lệch và cách ngăn lặp lại. Không đổ lỗi cho AI hoặc nhân viên trước mặt khách.
+H: “Do chatbot trả lời, không phải shop” là câu trả lời thế nào?
++ Không nên, khách đang nói chuyện với shop => Shop chịu trách nhiệm về công cụ của mình.
+- Hợp lý => Khách không quan tâm ai gõ.
+- Nên dùng để né => Mất niềm tin.
+T: Viết nguyên tắc xử lý báo sai giá.
+C: Đính chính ngay // Có lựa chọn cho khách // Có cách ngăn lặp lại
+
+# Tổng kết: sổ tay chăm sóc khách hàng
+M: Gom kịch bản, chính sách, quyền quyết định vào một nơi
+V: Sổ tay {san_pham} dài sáu trang, người mới đọc một buổi là trả lời được phần lớn câu hỏi.
+B: Lấy mẫu tin đã dùng tốt. // Ghi điều được tự quyết. // Đặt lịch cập nhật mỗi tháng.
+P: Biên soạn sổ tay chăm sóc khách cho shop bán {san_pham} từ các ghi chú: [DÁN]. Mục: giọng nói chuyện, 5 bước tư vấn, 10 câu hay gặp, 5 tình huống khó, chính sách, bảng quyền quyết định, an toàn thông tin, cách ghi nhận. Mỗi mục ngắn, có ví dụ. Chỉ ra mâu thuẫn giữa các ghi chú và câu còn thiếu. Dưới 1.200 chữ.
+H: Dấu hiệu nào cho thấy sổ tay cần cập nhật?
++ Nhân viên phải hỏi lại cùng một câu nhiều lần => Sổ tay đang thiếu câu đó.
+- Sổ tay đã in đẹp => Không liên quan.
+- Đã qua đúng một năm => Nên cập nhật khi có thay đổi.
+T: Hoàn thành sổ tay và cho một người dùng trong ba ngày.
+C: Dễ tìm // Có quyền quyết định // Có ngày cập nhật
