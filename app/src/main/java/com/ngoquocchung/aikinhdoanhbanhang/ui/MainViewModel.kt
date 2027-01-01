@@ -37,7 +37,7 @@ import kotlinx.coroutines.launch
 data class Ui(
     val ready: Boolean = false, val profile: Profile = Profile(), val industries: List<Industry> = emptyList(), val catalog: Catalog? = null,
     val free: PromptPack = PromptPack(emptyList()), val pro: PromptPack? = null, val progress: Map<String, ProgressRow> = emptyMap(),
-    val journal: List<JournalRow> = emptyList(), val schedule: List<ScheduleRow> = emptyList(), val favorites: Set<String> = emptySet(),
+    val journal: List<JournalRow> = emptyList(), val journalReady: Boolean = false, val schedule: List<ScheduleRow> = emptyList(), val favorites: Set<String> = emptySet(),
     val days: List<DayRow> = emptyList(), val tasks: List<TaskRow> = emptyList(), val settings: Settings = Settings(),
     val grant: Grant? = null, val today: Long = LocalDate.now().toEpochDay(),
 ) {
@@ -80,7 +80,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             keep(box.prefs.settings) { copy(settings = it) }
         }
         keep(box.dao.progress()) { rows -> copy(progress = rows.associateBy { it.lessonId }) }
-        keep(box.dao.journal()) { copy(journal = it) }
+        keep(box.dao.journal()) { copy(journal = it, journalReady = true) }
         keep(box.dao.schedule()) { copy(schedule = it) }
         keep(box.dao.favorites()) { copy(favorites = it.toSet()) }
         keep(box.dao.days()) { copy(days = it) }
@@ -104,13 +104,16 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         if (old.reminder != s.reminder) Reminder.set(getApplication(), s.reminder)
     }
 
-    fun openLesson(id: String) {
+    /** [at] là bước đang xem dở trước khi máy xoay hoặc app bị dựng lại; -1 là vừa vào bài. */
+    fun openLesson(id: String, at: Int = -1) {
+        // Bài vẫn đang mở thì giữ nguyên: tải lại sẽ làm mất chữ đang gõ.
+        if (at >= 0 && (_lesson.value as? LessonLoad.Ready)?.lesson?.id == id && AccessPolicy.canOpen(id, box.billing.grant.value)) return
         _lesson.value = LessonLoad.Loading
         viewModelScope.launch {
             _lesson.value = try {
                 val l = box.content.lesson(id, box.billing.grant.value)
                 val old = box.dao.progressOf(id)
-                LessonLoad.Ready(l, if (old == null || old.done) 0 else old.step.coerceIn(0, l.steps.lastIndex))
+                LessonLoad.Ready(l, (if (at >= 0) at else if (old == null || old.done) 0 else old.step).coerceIn(0, l.steps.lastIndex))
             } catch (e: LockedException) { LessonLoad.Locked } catch (e: Exception) { LessonLoad.Failed }
         }
     }

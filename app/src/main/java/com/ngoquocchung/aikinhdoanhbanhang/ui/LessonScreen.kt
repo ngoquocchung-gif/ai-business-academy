@@ -64,10 +64,14 @@ import kotlinx.coroutines.delay
 
 @Composable
 fun LessonScreen(u: Ui, vm: MainViewModel, id: String, load: LessonLoad, go: Go, close: () -> Unit, onDone: (Lesson) -> Unit) {
-    LaunchedEffect(id, u.grant != null) { vm.openLesson(id) }
+    // Bước đang xem, nhớ riêng cho lần mở bài này. Xoay máy hay app bị tắt nền thì quay lại đúng bước, kể cả khi ôn bài đã xong.
+    var opened by rememberSaveable(id) { mutableStateOf(false) }
+    var at by rememberSaveable(id) { mutableIntStateOf(0) }
+    LaunchedEffect(id, u.grant != null) { vm.openLesson(id, if (opened) at else -1); opened = true }
     val owner = LocalLifecycleOwner.current
     // Chỉ tính giờ khi bài đã mở. Rời app ở bước prompt để làm với AI cũng là học, tính tối đa 5 phút mỗi lần.
     val lesson = (load as? LessonLoad.Ready)?.takeIf { it.lesson.id == id }
+    LaunchedEffect(opened, lesson?.step) { if (opened && lesson != null) at = lesson.step }
     val atPrompt by rememberUpdatedState(lesson?.let { it.lesson.steps[it.step].type == "prompt" } == true)
     val left = remember(id) { longArrayOf(0L) }
     if (lesson != null) LaunchedEffect(owner, id) {

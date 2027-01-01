@@ -24,6 +24,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Switch
@@ -285,11 +286,12 @@ fun PromptScreen(u: Ui, vm: MainViewModel, go: Go) {
 }
 
 @Composable
-fun PromptDetail(u: Ui, id: String, go: Go, back: () -> Unit) {
+fun PromptDetail(u: Ui, vm: MainViewModel, id: String, go: Go, back: () -> Unit) {
+    LaunchedEffect(u.grant) { vm.loadProPrompts() }
     val p = (u.free.prompts + u.pro?.prompts.orEmpty()).firstOrNull { it.id == id }
     Column(Modifier.fillMaxSize().background(hue.bg)) {
         TopLine(p?.title ?: "Mẫu prompt", back)
-        if (p == null) { T("Mẫu này cần gói PRO.", Modifier.padding(20.dp)); return@Column }
+        if (p == null) { T(if (u.grant == null) "Mẫu này cần gói PRO." else "Đang mở mẫu...", Modifier.padding(20.dp)); return@Column }
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(12.dp)) {
             PromptPaper(PromptEngine.pieces(p.template, u.vars))
             if ("{gia}" in p.template && u.profile.product.isNotBlank() && u.profile.price.isBlank() || "{uu_diem}" in p.template && u.profile.product.isNotBlank() && u.profile.advantage.isBlank()) Second("Điền giá và ưu điểm của bạn") { go("builder") }
@@ -455,7 +457,9 @@ private fun ScheduleDialog(row: ScheduleRow, close: () -> Unit, save: (ScheduleR
 
 @Composable
 fun JournalScreen(u: Ui, id: Long, vm: MainViewModel, back: () -> Unit) {
-    val old = remember(id, u.ready) { u.journal.firstOrNull { it.id == id } }
+    // Android vừa dựng lại app thì nhật ký đọc xong sau màn hình này một chút. Chưa đọc xong mà mở thì sẽ thấy ô trống.
+    if (id != 0L && !u.journalReady) { Box(Modifier.fillMaxSize().background(hue.bg), contentAlignment = Alignment.Center) { CircularProgressIndicator() }; return }
+    val old = remember(id) { u.journal.firstOrNull { it.id == id } }
     var title by rememberSaveable(old?.id) { mutableStateOf(old?.title.orEmpty()) }
     var sure by remember { mutableStateOf(false) }
     var text by rememberSaveable(old?.id) { mutableStateOf(old?.content.orEmpty()) }
