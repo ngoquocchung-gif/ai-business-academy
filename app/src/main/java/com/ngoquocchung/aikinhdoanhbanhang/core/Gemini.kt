@@ -24,8 +24,13 @@ enum class AiError(val text: String) {
     BUSY("Gemini đang quá tải. Chờ một phút rồi thử lại."),
     NETWORK("Không kết nối được tới Gemini. Kiểm tra mạng rồi thử lại."),
     BLOCKED("Gemini không trả lời nội dung này. Thử viết lại yêu cầu cho rõ và nhẹ hơn."),
+    VERIFY("Google cần xác minh tài khoản trước khi cho dùng miễn phí. Mở Google AI Studio bằng đúng Gmail đã tạo key, làm theo chỗ ghi Verification needed (xác minh bằng điện thoại), rồi quay lại thử."),
+    NOFREE("Dự án Google của key này không có lượt miễn phí. Mở Google AI Studio, tạo key mới trong một dự án mới (Create API key in new project), rồi sao chép sang đây."),
     REGION("Gemini chưa hỗ trợ khu vực bạn đang ở."),
-    OTHER("Gemini chưa trả lời được. Thử lại sau."),
+    OTHER("Gemini chưa trả lời được. Thử lại sau.");
+
+    /** Lỗi phải sửa ở màn hình nối key. */
+    val needsKey get() = this == KEY || this == VERIFY || this == NOFREE
 }
 class AiException(val error: AiError) : Exception(error.text)
 data class Reply(val text: String, val cut: Boolean)
@@ -35,10 +40,10 @@ class Gemini(private val root: String = "https://generativelanguage.googleapis.c
     private val base = "$root/models"
     companion object {
         /**
-         * Các bản có lượt miễn phí, mới nhất đứng trước (đối chiếu 31/12/2026). Bản nào hết lượt miễn phí, quá tải hoặc bị Google gỡ thì lùi xuống bản kế.
+         * Các bản có lượt miễn phí, mới nhất đứng trước (đối chiếu trang giá của Google 01/01/2027). Bản nào hết lượt miễn phí, quá tải hoặc bị Google gỡ thì lùi xuống bản kế.
          * Không thêm bản chỉ có trả phí (Argon, Neon, Carbon, Pro): key đã bật thanh toán sẽ bị tính tiền cao mà người dùng không biết.
          */
-        val models = listOf("gemini-helium", "gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite")
+        val models = listOf("gemini-helium", "gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3-flash-preview")
         private val flash = Regex("gemini-(\\d+)(?:\\.(\\d+))?-flash(-lite)?")
         private fun rank(id: String) = flash.matchEntire(id)?.destructured?.let { (a, b, lite) -> a.toInt() * 1000 + (b.toIntOrNull() ?: 0) * 10 + if (lite.isEmpty()) 1 else 0 }
 
@@ -120,17 +125,23 @@ class Gemini(private val root: String = "https://generativelanguage.googleapis.c
         fun clean(s: String) = s.replace(Regex("(?m)^#{1,6} +"), "").replace(Regex("\\*\\*(.+?)\\*\\*"), "$1").replace(Regex("(?m)^(\\s*)\\* +"), "$1- ")
 
         fun errorOf(code: Int, text: String): AiError = when {
-            "API_KEY_INVALID" in text || "API key not valid" in text || "API key expired" in text || code == 401 -> AiError.KEY
+            listOf("API_KEY_INVALID", "API key not valid", "API key expired", "API key not found", "reported as leaked", "API_KEY_SERVICE_BLOCKED", "unregistered callers").any { it in text } || code == 401 -> AiError.KEY
             "location is not supported" in text -> AiError.REGION
-            code == 403 -> AiError.KEY
+            "VERIFICATION_REQUIRED" in text -> AiError.VERIFY
+            code == 403 || Regex("limit: 0\\b").containsMatchIn(text) || "FAILED_PRECONDITION" in text -> AiError.NOFREE
             code == 429 -> AiError.QUOTA
             code >= 500 -> AiError.BUSY
             else -> AiError.OTHER
         }
+        /** Nhiều bản cùng từ chối thì báo lý do người dùng xử lý được nhất. */
+        private val weight = listOf(AiError.OTHER, AiError.NETWORK, AiError.NOFREE, AiError.BUSY, AiError.QUOTA, AiError.VERIFY)
+        private val status = Regex("\"(?:status|reason)\"\\s*:\\s*\"([A-Z_]+)\"")
     }
 
     /** Bản vừa trả lời gần nhất, để cho người dùng biết. */
     @Volatile var used: String = ""; private set
+    /** Mã lỗi Google trả về ở lần hỏng gần nhất, để người dùng đọc lại khi cần hỗ trợ. Không chứa key hay nội dung. */
+    @Volatile var trace: String = ""; private set
     private val rest = java.util.concurrent.ConcurrentHashMap<String, Long>()
     @Volatile private var list = models
     @Volatile private var listAt = 0L
@@ -151,38 +162,44 @@ class Gemini(private val root: String = "https://generativelanguage.googleapis.c
     }
 
     /** Gọi trên luồng nền. Ném [AiException] khi mọi bản Gemini đều không trả lời. */
-    fun ask(apiKey: String, turns: List<Turn>, photo: ByteArray? = null): Reply = run(apiKey, body(turns, photo), true)
+    fun ask(apiKey: String, turns: List<Turn>, photo: ByteArray? = null): Reply = run(apiKey, body(turns, photo)) { read(it) }
 
     /** Gemini nhìn ảnh rồi viết ra một prompt làm ảnh hoặc làm video. */
     fun make(apiKey: String, photo: ByteArray, request: String): Made =
-        try { readMade(run(apiKey, madeBody(photo, request), false).text) } catch (e: IllegalArgumentException) { throw AiException(AiError.OTHER) }
+        run(apiKey, madeBody(photo, request)) { readMade(read(it, false).text) }
 
-    private fun run(apiKey: String, body: String, tidy: Boolean): Reply {
-        var last = AiError.OTHER
-        for (m in candidates(apiKey)) {
-            val (code, text) = call("$base/$m:generateContent", apiKey, body)
-            if (code == 200) { val r = try { read(text, tidy) } catch (e: IllegalArgumentException) { throw AiException(AiError.OTHER) }; used = m; rest.remove(m); return r }
-            val e = errorOf(code, text)
+    /** Thử lần lượt từng bản miễn phí. Một bản từ chối thì sang bản kế; chỉ dừng ngay khi lỗi nằm ở chính key, khu vực hoặc mạng. */
+    private fun <R> run(apiKey: String, body: String, order: (List<String>) -> List<String> = { it }, parse: (String) -> R): R {
+        var last = AiError.OTHER; val log = mutableListOf<String>()
+        for (m in order(candidates(apiKey))) {
+            var code = 0; var text = ""
+            val e = try {
+                call("$base/$m:generateContent", apiKey, body).let { code = it.first; text = it.second }
+                if (code == 200) { val r = parse(text); used = m; rest.remove(m); trace = ""; return r }
+                errorOf(code, text)
+            } catch (x: AiException) { x.error } catch (x: IllegalArgumentException) { AiError.OTHER }
+            log += "$m $code " + status.findAll(text).map { it.groupValues[1] }.distinct().joinToString(" ")
+            trace = log.joinToString("\n") { it.trim() }
+            if (e in listOf(AiError.KEY, AiError.REGION, AiError.NETWORK, AiError.BLOCKED)) throw AiException(e)
             // Bản không tồn tại (404) không che mất lý do thật của bản khác.
-            if (code != 404) last = e
-            if (e == AiError.KEY || e == AiError.REGION || code == 400) throw AiException(e)
-            rest[m] = System.currentTimeMillis().let { it + restFor(code, text, it) }
+            if (code != 404 && weight.indexOf(e) > weight.indexOf(last)) last = e
+            // Yêu cầu sai dạng với riêng bản này thì lần sau vẫn thử lại, vì nội dung mỗi lần một khác.
+            if (code != 200 && code != 400) rest[m] = System.currentTimeMillis().let { it + restFor(code, text, it) }
         }
         throw AiException(last)
     }
 
     private fun obj(text: String) = runCatching { json.parseToJsonElement(text) as? JsonObject }.getOrNull()
 
-    /** null là key dùng được. */
+    /** null là key dùng được. Hỏi thử một câu thật, vì xem được danh sách chưa chắc đã được dùng. Thử bản nhẹ trước để dành lượt của bản mới. */
     fun check(apiKey: String): AiError? = try {
-        val (code, text) = call("$base?pageSize=1", apiKey, null)
-        if (code == 200) null else errorOf(code, text).let { if (it == AiError.OTHER) AiError.KEY else it }
+        run(apiKey, body(listOf(Turn(true, "Trả lời đúng một chữ: chào"))), { it.reversed() }) { }; null
     } catch (e: AiException) { e.error }
 
     private fun call(url: String, apiKey: String, body: String?): Pair<Int, String> {
         val c = try { URL(url).openConnection() as HttpURLConnection } catch (e: IOException) { throw AiException(AiError.NETWORK) }
         try {
-            c.connectTimeout = 15_000; c.readTimeout = 120_000
+            c.connectTimeout = 15_000; c.readTimeout = 60_000
             c.setRequestProperty("x-goog-api-key", apiKey)
             if (body != null) {
                 c.requestMethod = "POST"; c.doOutput = true; c.setRequestProperty("Content-Type", "application/json; charset=utf-8")
@@ -191,6 +208,6 @@ class Gemini(private val root: String = "https://generativelanguage.googleapis.c
             val code = c.responseCode
             val stream = if (code in 200..299) c.inputStream else c.errorStream
             return code to stream?.bufferedReader()?.use { it.readText() }.orEmpty()
-        } catch (e: IOException) { throw AiException(AiError.NETWORK) } finally { c.disconnect() }
+        } catch (e: java.net.SocketTimeoutException) { throw AiException(AiError.BUSY) } catch (e: IOException) { throw AiException(AiError.NETWORK) } finally { c.disconnect() }
     }
 }

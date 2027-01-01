@@ -166,8 +166,8 @@ fun ResultScreen(vm: MainViewModel, go: Go, back: () -> Unit) {
             w.photo?.let { Image(it.bitmap.asImageBitmap(), "Ảnh món hàng", Modifier.fillMaxWidth().height(190.dp).clip(R20).background(Color.White), contentScale = ContentScale.Fit) }
             if (w.busy) Card { Wait("Đang phân tích ảnh và viết prompt...") }
             w.error?.let { e ->
-                Card(color = hue.bad) { T(e.text) }
-                if (e == AiError.KEY) Second("Mở phần API key") { go("key") }
+                Card(color = hue.bad) { T(e.text); Trace(vm) }
+                if (e.needsKey) Second("Mở phần API key") { go("key") }
                 Second("Thử lại") { vm.again() }; Second("Dùng prompt dựng sẵn") { vm.useReady() }
             }
             if (made != null && !w.busy && w.error == null) {

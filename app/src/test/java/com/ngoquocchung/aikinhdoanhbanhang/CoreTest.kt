@@ -123,10 +123,26 @@ class CoreTest {
     }
     @Test fun `gemini bao dung loai loi`() {
         fake(400 to "API_KEY_INVALID") { g, _ -> fails(AiError.KEY) { g.ask("k", listOf(Turn(true, "a"))) } }
-        fake(429 to "", 503 to "", 429 to "", 404 to "", 429 to "", 429 to "") { g, _ -> fails(AiError.QUOTA) { g.ask("k", listOf(Turn(true, "a"))) } }
+        fake(429 to "", 503 to "", 429 to "", 404 to "", 429 to "", 429 to "", 404 to "") { g, _ -> fails(AiError.QUOTA) { g.ask("k", listOf(Turn(true, "a"))) } }
         fake(200 to """{"promptFeedback":{"blockReason":"SAFETY"}}""") { g, _ -> fails(AiError.BLOCKED) { g.ask("k", listOf(Turn(true, "a"))) } }
-        fake(200 to "hỏng") { g, _ -> fails(AiError.OTHER) { g.ask("k", listOf(Turn(true, "a"))) } }
-        fake(200 to "{}") { g, _ -> assertNull(g.check("k")) }; fake(403 to "") { g, _ -> assertEquals(AiError.KEY, g.check("k")) }
+        fake(*Array(Gemini.models.size) { 200 to "hỏng" }) { g, _ -> fails(AiError.OTHER) { g.ask("k", listOf(Turn(true, "a"))) } }
+        fake(400 to "API_KEY_INVALID") { g, _ -> assertEquals(AiError.KEY, g.check("k")) }
+    }
+    @Test fun `mot ban bi tu choi thi van chay ban mien phi khac`() {
+        val paid = """{"error":{"code":400,"message":"billing","status":"FAILED_PRECONDITION"}}"""
+        fake(403 to """{"error":{"status":"PERMISSION_DENIED"}}""", 400 to paid, 200 to "hỏng", ok("Được")) { g, _ ->
+            assertEquals("Được", g.ask("k", listOf(Turn(true, "a"))).text); assertEquals(Gemini.models[3], g.used); assertEquals("", g.trace)
+        }
+        // Kiểm tra key bằng câu hỏi thật, từ bản nhẹ trước.
+        fake(429 to "", ok("chào")) { g, seen -> assertNull(g.check("k")); assertTrue(seen[0], "${Gemini.models.last()}:generateContent" in seen[0]) }
+        val n = Gemini.models.size
+        fake(*Array(n) { 403 to """{"error":{"status":"PERMISSION_DENIED","details":[{"reason":"FREE_TIER_VERIFICATION_REQUIRED"}]}}""" }) { g, _ ->
+            assertEquals(AiError.VERIFY, g.check("k")); assertTrue(g.trace, "403 PERMISSION_DENIED FREE_TIER_VERIFICATION_REQUIRED" in g.trace)
+        }
+        fake(*Array(n) { 429 to "Quota exceeded, limit: 0, model" }) { g, _ -> assertEquals(AiError.NOFREE, g.check("k")) }
+    }
+    @Test fun `chi dung ban mien phi`() {
+        for (m in listOf("gemini-4-carbon", "gemini-4-neon", "gemini-4-argon", "gemini-3.1-pro-preview", "gemini-omni-1.2-flash")) { assertFalse(m, m in Gemini.models); assertFalse(m, m in Gemini.order(setOf(m, "gemini-3.8-flash"))) }
     }
     @Test fun `gemini nhin anh roi viet prompt`() = fake(ok("{\\\"prompt\\\":\\\"Tạo một ảnh **mũ len**\\\",\\\"meaning\\\":\\\"Mũ trên bàn\\\",\\\"tip\\\":\\\"\\\"}"), ok("Bài")) { g, seen ->
         assertEquals(Made("Tạo một ảnh **mũ len**", "Mũ trên bàn", ""), g.make("k", byteArrayOf(1, 2, 3), "việc"))

@@ -230,8 +230,8 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         viewModelScope.launch {
             val e = withContext(Dispatchers.IO) { box.gemini.check(key) }
             // Hết lượt hoặc quá tải vẫn là key đúng, chỉ là chưa chạy được ngay.
-            // Mất mạng thì lần quay lại sau được thử lại chính key đó.
-            if (e == AiError.NETWORK) tried = ""
+            // Mất mạng hoặc chờ xác minh thì lần quay lại sau được thử lại chính key đó.
+            if (e == AiError.NETWORK || e == AiError.VERIFY) tried = ""
             if (e == null || e == AiError.QUOTA || e == AiError.BUSY) { box.vault.waiting = false; Toast.makeText(getApplication(), "Đã nối Gemini", Toast.LENGTH_SHORT).show() }
             _keyState.value = when (e) {
                 null, AiError.QUOTA, AiError.BUSY -> if (box.vault.save(key)) KeyState(ok = true, message = if (e == null) "Key dùng được và đã lưu." else "Đã lưu key. ${e.text}") else KeyState(ok = true, message = "Key dùng được, nhưng máy không lưu được. Lần sau mở app bạn cần dán lại.")

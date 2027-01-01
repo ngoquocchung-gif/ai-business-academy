@@ -63,7 +63,7 @@ fun KeyScreen(vm: MainViewModel, back: () -> Unit) {
         TopLine("Nối Gemini", back)
         Column(Modifier.weight(1f).verticalScroll(scroll).padding(20.dp), Arrangement.spacedBy(14.dp)) {
             if (state.busy) Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) { CircularProgressIndicator(Modifier.size(22.dp)); T("Đang kiểm tra key với Google...") }
-            if (state.message.isNotEmpty()) Card(color = if (state.ok) hue.good else hue.bad) { T(state.message) }
+            if (state.message.isNotEmpty()) Card(color = if (state.ok) hue.good else hue.bad) { T(state.message); if (!state.ok) Trace(vm) }
             if (key != null) Card(color = hue.good) { T("Gemini đã nối", style = type.titleMedium); T("Key ${Gemini.mask(key.orEmpty())} đang lưu trên máy này, đã mã hóa.") }
             else T("Nối một lần, miễn phí. Sau đó AI nhìn được ảnh món hàng và viết ngay trong app.", color = hue.muted)
             Step("1", "Mở trang lấy key của Google", "Đăng nhập Gmail cá nhân. Google yêu cầu từ 18 tuổi.") { Main("Mở Google AI Studio") { focus.clearFocus(); vm.box.vault.waiting = true; c.openUrl("https://aistudio.google.com/apikey") } }
@@ -86,6 +86,10 @@ fun KeyScreen(vm: MainViewModel, back: () -> Unit) {
         Foot { if (key != null) Main("Xong", onClick = back) else Quiet("Để sau", onClick = back) }
     }
 }
+
+/** Mã lỗi của Google cho từng bản, để người dùng chụp lại khi cần hỗ trợ. */
+@Composable
+fun Trace(vm: MainViewModel) { val t = vm.box.gemini.trace; if (t.isNotEmpty()) SelectionContainer { T("Google trả về:\n$t", style = type.bodySmall, color = hue.muted) } }
 
 @Composable
 private fun Step(n: String, title: String, body: String, more: @Composable () -> Unit) = Card {
@@ -126,8 +130,8 @@ fun GeminiScreen(vm: MainViewModel, go: Go, back: () -> Unit) {
                     if (chat.turns.isEmpty()) T("Kết quả này đã đóng. Quay lại và bấm một kiểu để làm mới.", color = hue.muted)
                     if (chat.busy) Card { Wait(if (chat.photo != null) "Đang nhìn ảnh và viết..." else "Đang viết...") }
                     chat.error?.let { e ->
-                        Card(color = hue.bad) { T(e.text) }
-                        if (e == AiError.KEY) Second("Mở phần API key") { go("key") }
+                        Card(color = hue.bad) { T(e.text); Trace(vm) }
+                        if (e.needsKey) Second("Mở phần API key") { go("key") }
                         Second("Thử lại") { if (key == null) go("key") else vm.retry() }
                     }
                     if (!chat.busy && chat.error == null && chat.turns.isNotEmpty()) T("${if (chat.model.isEmpty()) "" else "Bản ${chat.model}. "}AI có thể sai. Kiểm tra giá, thông tin sản phẩm trước khi đăng.", style = type.bodySmall, color = hue.muted)
