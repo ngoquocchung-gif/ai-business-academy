@@ -1,5 +1,7 @@
 package com.ngoquocchung.aikinhdoanhbanhang.core
 
+import kotlinx.serialization.Serializable
+
 enum class Kind(val label: String) { IMAGE("Làm ảnh"), VIDEO("Làm video"), TEXT("Viết bài") }
 
 /** Ai xuất hiện trong ảnh hoặc video. */
@@ -13,9 +15,11 @@ enum class Cast(val label: String, val rule: String) {
 data class Fn(val id: String, val name: String, val kind: Kind, val cast: Cast?, val idea: String, val free: Boolean = false)
 
 /** Lựa chọn đi kèm. Để trống [backdrop] thì AI tự chọn bối cảnh hợp với món hàng. */
+@Serializable
 data class Options(val ratio: String = "4:5", val seconds: Int = 8, val videoRatio: String = "9:16", val backdrop: String = "", val tone: String = "Gần gũi", val note: String = "")
 
 /** Kết quả của chức năng làm ảnh, làm video: prompt đem dán vào công cụ tạo ảnh, video. */
+@Serializable
 data class Made(val prompt: String, val meaning: String, val tip: String)
 
 object Functions {

@@ -3,6 +3,7 @@ package com.ngoquocchung.aikinhdoanhbanhang.core
 import java.io.IOException
 import java.net.HttpURLConnection
 import java.net.URL
+import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonObject
@@ -16,6 +17,7 @@ import kotlinx.serialization.json.putJsonObject
 import kotlinx.serialization.json.addJsonObject
 
 /** Một lượt trò chuyện. [mine] là của người dùng, còn lại là Gemini. */
+@Serializable
 data class Turn(val mine: Boolean, val text: String)
 
 enum class AiError(val text: String) {

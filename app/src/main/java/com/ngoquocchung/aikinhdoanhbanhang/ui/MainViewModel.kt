@@ -2,8 +2,11 @@ package com.ngoquocchung.aikinhdoanhbanhang.ui
 
 import android.app.Application
 import android.net.Uri
+import android.os.Bundle
 import android.widget.Toast
+import androidx.core.os.bundleOf
 import androidx.lifecycle.AndroidViewModel
+import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.viewModelScope
 import com.ngoquocchung.aikinhdoanhbanhang.AcademyApp
 import com.ngoquocchung.aikinhdoanhbanhang.core.AccessPolicy
@@ -11,6 +14,8 @@ import com.ngoquocchung.aikinhdoanhbanhang.core.AiError
 import com.ngoquocchung.aikinhdoanhbanhang.core.AiException
 import com.ngoquocchung.aikinhdoanhbanhang.core.AiTools
 import com.ngoquocchung.aikinhdoanhbanhang.core.Cast
+import com.ngoquocchung.aikinhdoanhbanhang.core.ChatDraft
+import com.ngoquocchung.aikinhdoanhbanhang.core.Draft
 import com.ngoquocchung.aikinhdoanhbanhang.core.Fn
 import com.ngoquocchung.aikinhdoanhbanhang.core.Functions
 import com.ngoquocchung.aikinhdoanhbanhang.core.Gemini
@@ -24,6 +29,7 @@ import com.ngoquocchung.aikinhdoanhbanhang.core.PromptEngine
 import com.ngoquocchung.aikinhdoanhbanhang.core.PromptItem
 import com.ngoquocchung.aikinhdoanhbanhang.core.PromptPack
 import com.ngoquocchung.aikinhdoanhbanhang.core.Turn
+import com.ngoquocchung.aikinhdoanhbanhang.core.WorkDraft
 import com.ngoquocchung.aikinhdoanhbanhang.data.FavoriteRow
 import com.ngoquocchung.aikinhdoanhbanhang.data.JournalRow
 import com.ngoquocchung.aikinhdoanhbanhang.data.Media
@@ -46,7 +52,7 @@ import kotlinx.coroutines.withContext
 data class Ui(
     val ready: Boolean = false, val profile: Profile = Profile(), val industries: List<Industry> = emptyList(),
     val free: PromptPack = PromptPack(emptyList()), val pro: PromptPack? = null,
-    val journal: List<JournalRow> = emptyList(), val schedule: List<ScheduleRow> = emptyList(), val favorites: Set<String> = emptySet(),
+    val journal: List<JournalRow> = emptyList(), val journalReady: Boolean = false, val schedule: List<ScheduleRow> = emptyList(), val favorites: Set<String> = emptySet(),
     val settings: Settings = Settings(), val grant: Grant? = null, val today: Long = LocalDate.now().toEpochDay(),
 ) {
     val industry: Industry get() = industries.firstOrNull { it.id == profile.industry } ?: industries.last()
@@ -73,7 +79,7 @@ data class GeminiChat(
 )
 data class KeyState(val busy: Boolean = false, val ok: Boolean = false, val message: String = "")
 
-class MainViewModel(app: Application) : AndroidViewModel(app) {
+class MainViewModel(app: Application, private val saved: SavedStateHandle) : AndroidViewModel(app) {
     val box = (app as AcademyApp).box
     private val _ui = MutableStateFlow(Ui())
     val ui: StateFlow<Ui> = _ui
@@ -86,7 +92,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             keep(box.prefs.profile) { copy(profile = it, ready = true) }
             keep(box.prefs.settings) { copy(settings = it) }
         }
-        keep(box.dao.journal()) { copy(journal = it) }
+        keep(box.dao.journal()) { copy(journal = it, journalReady = true) }
         keep(box.dao.schedule()) { copy(schedule = it) }
         keep(box.dao.favorites()) { copy(favorites = it.toSet()) }
         keep(box.billing.grant) { copy(grant = it, pro = if (it == null) null else pro) }
@@ -130,7 +136,9 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
 
     fun choose(change: Making.() -> Making) = _making.update { it.change() }
     fun setPhoto(uri: Uri) = viewModelScope.launch {
-        val p = withContext(Dispatchers.IO) { runCatching { Media.photo(getApplication(), uri) }.getOrNull() }
+        restoring?.join()
+        val used = draft().photos
+        val p = withContext(Dispatchers.IO) { box.photos.clean(used); runCatching { box.photos.keep(Media.photo(getApplication(), uri)) }.getOrNull() }
         if (p == null) Toast.makeText(getApplication(), "Không mở được ảnh này, hãy chọn ảnh khác", Toast.LENGTH_LONG).show() else _making.update { it.copy(photo = p) }
     }
 
@@ -242,4 +250,40 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     }
     fun clearKey() { box.vault.clear(); _keyState.value = KeyState() }
     fun clearKeyState() { _keyState.value = KeyState() }
+
+    // ---- Giữ việc đang làm khi Android tắt app chạy nền (hay gặp lúc đang chụp ảnh hoặc sang ChatGPT) ----
+    private var restoring: Job? = null
+
+    private fun draft(): Draft {
+        val m = _making.value; val w = _work.value; val c = _chat.value
+        return Draft(
+            m.photo?.name.orEmpty(), m.kind, m.cast, m.options,
+            WorkDraft(w.id, w.name, w.kind, w.photo?.name.orEmpty(), w.ready, w.request, w.wish, w.seconds, w.ratio, w.busy, w.error, w.made),
+            ChatDraft(c.id, c.title, c.photo?.name.orEmpty(), c.turns, c.busy, c.error, c.cut, c.model),
+        )
+    }
+
+    private fun restore(old: Draft) {
+        val w = old.work; val c = old.chat
+        // Chữ hiện lại ngay; ảnh đọc từ tệp nên vào sau một chút.
+        _making.value = Making(null, old.kind, old.cast, old.options)
+        _work.value = Work(w.id, w.name, w.kind, null, w.ready, w.request, w.wish, w.seconds, w.ratio, w.busy, w.error, w.made)
+        _chat.value = GeminiChat(c.id, c.title, null, c.turns, c.busy, c.error, c.cut, c.model)
+        restoring = viewModelScope.launch {
+            val got = withContext(Dispatchers.IO) { old.photos.associateWith { box.photos.load(it) } }
+            _making.update { it.copy(photo = got[old.photo]) }
+            // Đang chờ Gemini mà app bị tắt thì hỏi lại từ đầu.
+            _work.update { if (it.id != w.id) it else it.copy(photo = got[w.photo], busy = false, error = if (w.busy && got[w.photo] == null) AiError.OTHER else it.error) }
+            _chat.update { if (it.id != c.id) it else it.copy(photo = got[c.photo], busy = false) }
+            if (w.busy && _work.value.id == w.id) again()
+            if (c.busy && _chat.value.id == c.id) retry()
+        }
+    }
+
+    // Nằm cuối lớp vì cần các biến ở trên đã có sẵn.
+    init {
+        val old = Draft.unpack(saved.get<Bundle>("dang_lam")?.getString("viec"))
+        if (old != null) restore(old) else restoring = viewModelScope.launch(Dispatchers.IO) { box.photos.clean(emptySet()) }
+        saved.setSavedStateProvider("dang_lam") { bundleOf("viec" to draft().pack()) }
+    }
 }

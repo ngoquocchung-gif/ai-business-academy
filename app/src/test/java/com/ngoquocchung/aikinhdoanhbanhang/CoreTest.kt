@@ -160,6 +160,17 @@ class CoreTest {
         assertTrue(all.values.count { AiTools.runsInApp(it.template) } > 1900)
         for (id in listOf("b_nm13", "b_ha08", "b_ha09", "b_ha39", "chung_4_047")) assertTrue(id, AiTools.readsPhoto(all.getValue(id).template)); assertFalse(AiTools.readsPhoto(all.getValue("b_td25").template))
     }
+    @Test fun `viec dang lam do duoc giu nguyen khi app bi tat nen`() {
+        val d = Draft(
+            "a.jpg", Kind.VIDEO, Cast.entries.last(), Options(ratio = "1:1", note = "màu be"),
+            WorkDraft(7, "Nắng sớm", Kind.VIDEO, "b.jpg", "sẵn", "việc", "", 10, "9:16", true, AiError.QUOTA, Made("câu \"lệnh\"\nhai dòng", "nghĩa", "mẹo")),
+            ChatDraft(9, "Viết bài", "a.jpg", listOf(Turn(true, "hỏi"), Turn(false, "đáp")), false, null, true, "gemini"),
+        )
+        assertEquals(d, Draft.unpack(d.pack())); assertEquals(setOf("a.jpg", "b.jpg"), d.photos)
+        val long = d.copy(chat = d.chat.copy(turns = listOf(Turn(false, "x".repeat(Draft.LIMIT)))))
+        assertEquals(d.work, Draft.unpack(long.pack())!!.work); assertTrue(long.pack().length < Draft.LIMIT)
+        assertNull(Draft.unpack(null)); assertNull(Draft.unpack("hỏng"))
+    }
     @Test fun `mat mang thi PRO con giu 7 ngay`() {
         val day = 86_400_000L; val g = Grant(100 * day, true)
         assertEquals(g, AccessPolicy.remembered(g, 106 * day)); assertNull(AccessPolicy.remembered(g, 107 * day))

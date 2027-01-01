@@ -29,6 +29,7 @@ import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -200,7 +201,9 @@ private fun ScheduleDialog(row: ScheduleRow, close: () -> Unit, save: (ScheduleR
 
 @Composable
 fun JournalScreen(u: Ui, id: Long, vm: MainViewModel, back: () -> Unit) {
-    val old = remember(id, u.ready) { u.journal.firstOrNull { it.id == id } }
+    // Android vừa dựng lại app thì nhật ký đọc xong sau màn hình này một chút. Chưa đọc xong mà mở thì sẽ thấy ô trống.
+    if (id != 0L && !u.journalReady) { Box(Modifier.fillMaxSize().background(hue.bg), contentAlignment = Alignment.Center) { CircularProgressIndicator() }; return }
+    val old = remember(id) { u.journal.firstOrNull { it.id == id } }
     var title by rememberSaveable(old?.id) { mutableStateOf(old?.title.orEmpty()) }
     var sure by remember { mutableStateOf(false) }
     var text by rememberSaveable(old?.id) { mutableStateOf(old?.content.orEmpty()) }

@@ -36,7 +36,6 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -127,8 +126,8 @@ private fun FnCard(f: Fn, open: Boolean, modifier: Modifier, onClick: () -> Unit
 fun PhotoBox(vm: MainViewModel, photo: Photo?, product: String, industry: String) {
     val c = LocalContext.current
     val pick = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { if (it != null) vm.setPhoto(it) }
-    // Mỗi lần chụp ghi vào một tệp mới, tránh lấy nhầm ảnh cũ.
-    var shot by remember { mutableLongStateOf(0L) }
+    // Mỗi lần chụp ghi vào một tệp mới, tránh lấy nhầm ảnh cũ. Tên tệp phải còn khi máy xoay hoặc app bị tắt nền lúc đang chụp.
+    var shot by rememberSaveable { mutableLongStateOf(0L) }
     val camera = rememberLauncherForActivityResult(ActivityResultContracts.TakePicture()) { ok -> if (ok) vm.setPhoto(c.shareable("chup-$shot.jpg")) }
     fun snap() {
         File(c.cacheDir, "anh").listFiles()?.filter { it.name.startsWith("chup-") }?.forEach { it.delete() }
@@ -157,13 +156,14 @@ fun ResultScreen(vm: MainViewModel, go: Go, back: () -> Unit) {
     val c = LocalContext.current
     val w by vm.work.collectAsStateWithLifecycle()
     val key by vm.box.vault.key.collectAsStateWithLifecycle()
-    var saved by remember(w.id) { mutableLongStateOf(0L) }
+    var saved by rememberSaveable(w.id) { mutableLongStateOf(0L) }
     val made = w.made
     LaunchedEffect(key != null, w.id) { if (key != null) vm.carryOn().let { if (it.isNotEmpty()) go(it) } }
     Column(Modifier.fillMaxSize().background(hue.bg)) {
         TopLine(w.name.ifEmpty { "Kết quả" }, back)
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(14.dp)) {
             w.photo?.let { Image(it.bitmap.asImageBitmap(), "Ảnh món hàng", Modifier.fillMaxWidth().height(190.dp).clip(R20).background(Color.White), contentScale = ContentScale.Fit) }
+            if (w.id == 0L) T("Kết quả này đã đóng. Quay lại và bấm một kiểu để làm mới.", color = hue.muted)
             if (w.busy) Card { Wait("Đang phân tích ảnh và viết prompt...") }
             w.error?.let { e ->
                 Card(color = hue.bad) { T(e.text); Trace(vm) }

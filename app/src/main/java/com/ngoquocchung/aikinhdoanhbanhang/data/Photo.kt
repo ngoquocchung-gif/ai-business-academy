@@ -9,9 +9,25 @@ import android.graphics.ImageDecoder
 import android.net.Uri
 import android.os.Build
 import java.io.ByteArrayOutputStream
+import java.io.File
 
-/** Ảnh người dùng chọn, đã thu nhỏ để gửi nhanh. */
-class Photo(val bitmap: Bitmap, val jpeg: ByteArray)
+/** Ảnh người dùng chọn, đã thu nhỏ để gửi nhanh. [name] là tệp giữ tạm để dựng lại khi app bị tắt nền; trống là không giữ được. */
+class Photo(val bitmap: Bitmap, val jpeg: ByteArray, val name: String = "")
+
+/** Ảnh của việc đang làm dở, nằm trong vùng riêng của app và không vào bản sao lưu. */
+class PhotoStore(context: Context) {
+    private val dir = File(context.noBackupFilesDir, "dang-lam")
+
+    fun keep(p: Photo): Photo = runCatching {
+        dir.mkdirs(); val name = "${System.nanoTime()}.jpg"
+        File(dir, name).writeBytes(p.jpeg); Photo(p.bitmap, p.jpeg, name)
+    }.getOrDefault(p)
+    fun load(name: String): Photo? = runCatching {
+        val b = File(dir, name).readBytes(); Photo(BitmapFactory.decodeByteArray(b, 0, b.size)!!, b, name)
+    }.getOrNull()
+    /** Xóa mọi ảnh không còn dùng. */
+    fun clean(used: Set<String>) { dir.listFiles()?.filter { it.name !in used }?.forEach { it.delete() } }
+}
 
 object Media {
     private const val EDGE = 1280

@@ -8,6 +8,7 @@ import com.ngoquocchung.aikinhdoanhbanhang.core.PurchaseCheck
 import com.ngoquocchung.aikinhdoanhbanhang.data.AcademyDb
 import com.ngoquocchung.aikinhdoanhbanhang.data.ContentRepository
 import com.ngoquocchung.aikinhdoanhbanhang.data.KeyVault
+import com.ngoquocchung.aikinhdoanhbanhang.data.PhotoStore
 import com.ngoquocchung.aikinhdoanhbanhang.data.Prefs
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -20,6 +21,7 @@ class Box(app: Application) {
     val content = ContentRepository(app)
     val vault = KeyVault(app)
     val gemini = Gemini()
+    val photos = PhotoStore(app)
     val billing = BillingManager(app, prefs, PurchaseCheck(BuildConfig.PLAY_LICENSE_KEY), BuildConfig.OPEN_PRO, scope)
     val ads by lazy { AdsManager(app, BuildConfig.AD_INTERSTITIAL_ID) }
 }
