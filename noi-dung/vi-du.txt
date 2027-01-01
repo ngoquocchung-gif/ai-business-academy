@@ -1,0 +1,21 @@
+# mã | ví dụ kết quả ngắn, của một shop giả định. \n là xuống dòng.
+tl_che_dat|Dạ em hiểu ạ, giá này cao hơn vài nơi thật. Bên em dùng vải dày, giặt nhiều lần không nhão cổ. Chị định mặc đi làm hay đi chơi để em gợi ý mẫu hợp hơn ạ?
+tl_im_lang|Chị ơi, mẫu chị hỏi hôm trước còn size M và L ạ. Chị cần em gửi thêm ảnh mặc thật không?
+khach_cu|Chị Hoa ơi, lần trước chị lấy áo linen màu be. Shop vừa về màu xanh rêu cùng kiểu, em gửi ảnh chị xem thử nhé?
+chung_3_007|Dạ chị cứ xem kỹ ạ. Em gửi chị bảng số đo để chị ướm thử, cần gì chị nhắn em nhé.
+chung_3_023|Chị dùng thấy sao ạ? Chị cho shop vài dòng thật lòng, tốt hay chưa tốt đều giúp bên em làm kỹ hơn.
+fb_ban_hang|Sáng vội mà vẫn muốn gọn gàng? Áo linen này chỉ cần rũ nhẹ là mặc được, không cần ủi kỹ. Có 3 màu, size S đến L, giá 245.000đ. Chị cao bao nhiêu, nhắn em tư vấn size nhé!
+quang_cao|Trời nóng, mặc gì cho thoáng? Áo linen mỏng nhẹ, thấm mồ hôi, đi làm hay đi chơi đều hợp. Giá 245.000đ, đổi size trong 7 ngày. Nhắn shop chiều cao, cân nặng để được tư vấn.
+chung_8_001|1. Mỏng mà không lộ.\n2. Rũ một cái là mặc được.\n3. Màu này lên ảnh sao, ngoài đời vậy.
+chung_1_040|1. Gói quà miễn phí.\n2. Tặng thẻ hướng dẫn giặt.\n3. Đổi size trong 7 ngày.
+tiktok_30s|0-3 giây: vò áo trong tay, nói "Áo này vò vậy mà không nhăn?"\n3-10 giây: rũ ra, mặc lên người.\n10-25 giây: quay cận vải, nói giá và size.\n25-30 giây: "Nhắn size em tư vấn nha!"
+video|Cảnh 1, 0-3 giây: cận tay vò áo. Chữ: "Không nhăn?"\nCảnh 2, 3-9 giây: rũ áo, mặc thử. Lời: "Sáng vội, rũ cái là đi."
+livestream|Chào cả nhà! Ai vừa vào cho em xin một tim nha. Hôm nay em mặc thử 5 mẫu áo linen, ai hay bị nóng thì ở lại nghe em nói chỗ này.
+chi_phi|Giá nhập 120.000đ, hộp 5.000đ, phí sàn 20.000đ, quảng cáo 25.000đ. Tổng 170.000đ. Bán 245.000đ thì còn 75.000đ.
+chung_5_028|Bán 245.000đ, chi phí 170.000đ, muốn lãi ít nhất 40.000đ. Giảm nhiều nhất là 35.000đ, khoảng 14%.
+chung_5_033|Ship đi 22.000đ, ship về 15.000đ, hộp 5.000đ, công gói 3.000đ. Một đơn hoàn mất khoảng 45.000đ.
+ke_hoach_7|Thứ Hai: đăng ảnh mặc thật.\nThứ Ba: video 20 giây vò áo.\nThứ Tư: trả lời 3 câu khách hay hỏi.\nThứ Năm: nhắn khách cũ.
+chung_2_030|1. Áo này giặt máy được không?\n2. Cao 1m55 mặc size nào?\n3. Vì sao linen hay nhăn?
+mo_ta|Áo Linen Nữ Tay Lỡ Mỏng Mát, 3 Màu, Size S-L\nVải linen mỏng, thấm mồ hôi. Form suông, che bụng. Xem bảng size ở ảnh số 4.
+chung_3_044|Từ chính: áo linen nữ.\nTừ phụ: áo đi làm mùa hè, áo suông che bụng, áo mỏng mát.
+chung_6_046|Chị ơi, bên giao gọi chị chưa được ạ. Chiều nay chị nghe máy giúp em, hoặc chị hẹn giờ để em báo lại nhé?

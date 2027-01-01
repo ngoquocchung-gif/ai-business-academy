@@ -8,3 +8,4 @@ local.properties
 .dev.vars
 node_modules/
 .wrangler/
+__pycache__/

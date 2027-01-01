@@ -12,6 +12,8 @@ data class Industry(
 data class PromptItem(
     val id: String, val title: String, val channel: String, val group: String, val template: String,
     val tool: String = "chatgpt", val industry: String = "",
+    /** [need] là nhóm việc, [gives] là một dòng "bạn nhận được gì", [top] là thứ hạng hay dùng trong nhóm (0 là không), [sample] là ví dụ kết quả. */
+    val need: String = "", val gives: String = "", val top: Int = 0, val sample: String = "",
 )
 @Serializable data class PromptPack(val prompts: List<PromptItem>)
 

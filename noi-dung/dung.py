@@ -126,6 +126,15 @@ for x in bai + mau:
     if la: loi.append(f'{x["id"]}: chỗ điền lạ {la}')
 
 if loi: print('\n'.join(loi)); sys.exit(f'{len(loi)} lỗi')
+from phan_loai import VIEC, HAY_DUNG, TAY, VI_DU, gan
+mien = json.load(open(R + 'prompts_free.json'))
+for x in mau + mien['prompts']: gan(x)
+moi = mau + mien['prompts']; co = {x['id'] for x in moi}
+for x in moi:
+    if x['need'] not in VIEC or not 20 <= len(x['gives']) <= 110 or re.search(r'[\[\]{}]', x['gives']): loi.append(f"{x['id']} {x['title']}: mô tả chưa ổn: {x['gives']}")
+loi += [f'mã không có thật: {i}' for i in list(TAY) + list(VI_DU) + sum(HAY_DUNG.values(), []) if i not in co] + [f'{k}: {sum(x["need"] == k and x["top"] > 0 for x in moi)} việc hay dùng' for k, v in HAY_DUNG.items() if sum(x['need'] == k and x['top'] > 0 for x in moi) != len(v)]
+if loi: print('\n'.join(loi)); sys.exit(f'{len(loi)} lỗi')
 ghi(R + 'prompts_pro.json', dict(prompts=mau))
+open(R + 'prompts_free.json', 'w').write(json.dumps(mien, ensure_ascii=False, indent=1) + '\n')
 if len(bai) != 405 or len(mau) != 2010: sys.exit(f'Cần đủ 405 mẫu theo bài và 2010 mẫu, đang có {len(bai)} và {len(mau)}')
 print(f'{len(mau)} mẫu prompt, không trùng')

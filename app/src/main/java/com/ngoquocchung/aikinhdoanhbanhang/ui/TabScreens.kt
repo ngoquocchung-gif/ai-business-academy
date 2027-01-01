@@ -1,6 +1,11 @@
 package com.ngoquocchung.aikinhdoanhbanhang.ui
 
 import androidx.compose.foundation.Canvas
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.lazy.rememberLazyListState
+import com.ngoquocchung.aikinhdoanhbanhang.core.Need
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -69,32 +74,56 @@ fun ProPill(go: Go) = Row(Modifier.padding(start = 10.dp).heightIn(min = 48.dp).
     Ico("star", Night, box = 16.dp, filled = true); T("Mua PRO", style = type.labelMedium, color = Night)
 }
 
-/** Kho công cụ: mỗi mẫu là một việc, bấm vào điền vài ô rồi ra kết quả. */
+/** Kho công cụ. Mở ra chỉ thấy các nhóm việc; chọn nhóm rồi mới thấy từng việc, việc nào cũng ghi rõ nhận được gì. */
 @Composable
 fun ToolsScreen(u: Ui, vm: MainViewModel, go: Go) {
     LaunchedEffect(u.grant) { vm.loadProPrompts() }
     val all = u.tools
-    val groups = remember(all.size, u.industry.id) { PromptLibrary.groups(all, u.industry.id) }
-    var group by rememberSaveable { mutableStateOf(PromptLibrary.ALL) }
+    var open by rememberSaveable { mutableStateOf("") }
+    var tab by rememberSaveable { mutableStateOf("") }
     var find by rememberSaveable { mutableStateOf("") }
-    val g = group.takeIf { it in groups } ?: groups[0]
-    val shown = remember(all.size, u.industry.id, u.favorites, g, find) { PromptLibrary.pick(all, g, u.industry.id, u.favorites, find) }
-    LazyColumn(Modifier.fillMaxSize()) {
-        item { Head("Công cụ", "${"%,d".format(java.util.Locale.GERMANY, all.size)} công cụ, mỗi công cụ làm một việc") { if (u.grant == null) ProPill(go) } }
-        item { Column(Modifier.padding(20.dp, 0.dp, 20.dp, 8.dp), Arrangement.spacedBy(12.dp)) { Field("Bạn cần làm gì?", find, "ví dụ: khách chê đắt, đổi nền, livestream", icon = "search") { find = it }; Chips(groups, groups.indexOf(g)) { group = groups[it] } } }
-        if (shown.isEmpty()) item { T(if (g == PromptLibrary.FAVORITE) "Chạm hình trái tim ở một công cụ để ghim vào đây." else "Chưa có công cụ nào khớp. Thử từ ngắn hơn.", Modifier.padding(20.dp), color = hue.muted) }
+    val need = Need.entries.firstOrNull { it.id == open }
+    val tabs = remember(all.size, open, u.industry.id) { need?.let { PromptLibrary.tabs(all, it, u.industry.id) }.orEmpty() }
+    val t = tab.takeIf { it in tabs } ?: tabs.firstOrNull().orEmpty()
+    val shown = remember(all.size, u.industry.id, u.favorites, open, t, find) {
+        when { find.isNotBlank() -> PromptLibrary.pick(all, PromptLibrary.ALL, u.industry.id, u.favorites, find); need != null -> PromptLibrary.ofNeed(all, need, t, u.industry.id); else -> PromptLibrary.pick(all, PromptLibrary.FAVORITE, u.industry.id, u.favorites, "") }
+    }
+    val list = rememberLazyListState()
+    LaunchedEffect(open, t) { list.scrollToItem(0) }
+    BackHandler(need != null || find.isNotEmpty()) { if (find.isNotEmpty()) find = "" else open = "" }
+    LazyColumn(Modifier.fillMaxSize(), list) {
+        item {
+            if (need == null || find.isNotBlank()) Head(if (find.isBlank()) "Bạn đang cần gì?" else "Kết quả tìm", if (find.isBlank()) "Chọn một việc, app làm phần còn lại" else "${shown.size} việc khớp") { if (u.grant == null) ProPill(go) }
+            else Row(Modifier.statusBarsPadding().padding(8.dp, 16.dp, 20.dp, 12.dp), verticalAlignment = Alignment.CenterVertically) { IconBtn("back", "Về các nhóm việc") { open = "" }; Column(Modifier.weight(1f)) { H1(need.label); T(need.hint, color = hue.muted) } }
+        }
+        item { Box(Modifier.padding(20.dp, 0.dp, 20.dp, 12.dp)) { Field("Tìm việc cần làm", find, "ví dụ: khách chê đắt, đổi nền", icon = "search") { find = it } } }
+        if (need == null && find.isBlank()) {
+            items(Need.entries.chunked(2), key = { it.first().id }) { pair ->
+                Row(Modifier.padding(horizontal = 20.dp, vertical = 5.dp).height(IntrinsicSize.Min), Arrangement.spacedBy(10.dp)) {
+                    pair.forEach { n ->
+                        Column(Modifier.weight(1f).fillMaxHeight().heightIn(min = 124.dp).clip(R20).background(hue.card).border(1.dp, hue.line, R20).clickable(role = Role.Button) { tab = ""; open = n.id }.padding(16.dp), Arrangement.spacedBy(6.dp)) {
+                            Tile(n.icon, hue.tones[n.ordinal % hue.tones.size], 42.dp); T(n.label, style = type.titleMedium); T(n.hint, style = type.bodySmall, color = hue.muted)
+                        }
+                    }
+                    if (pair.size == 1) Box(Modifier.weight(1f))
+                }
+            }
+            if (shown.isNotEmpty()) item { H2("Việc bạn đã ghim", Modifier.padding(20.dp, 18.dp, 20.dp, 6.dp)) }
+        } else if (find.isBlank() && tabs.size > 1) item { Box(Modifier.padding(20.dp, 0.dp, 20.dp, 8.dp)) { Chips(tabs, tabs.indexOf(t)) { tab = tabs[it] } } }
+        if (shown.isEmpty() && (need != null || find.isNotBlank())) item { T("Chưa có việc nào khớp. Thử từ ngắn hơn.", Modifier.padding(20.dp), color = hue.muted) }
         items(shown, key = { it.id }) { p ->
             val on = p.id in u.favorites
-            Row(Modifier.padding(horizontal = 20.dp, vertical = 5.dp).fillMaxWidth().clip(R20).background(hue.card).border(1.dp, hue.line, R20).clickable(role = Role.Button) { go("tool/${p.id}") }.padding(16.dp, 12.dp, 6.dp, 12.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-                Ico(when (AiTools.kindOf(p.template)) { Kind.IMAGE -> "camera"; Kind.VIDEO -> "video"; Kind.TEXT -> "pen" }, hue.accent, box = 22.dp)
-                Column(Modifier.weight(1f)) {
-                    T(p.title, style = type.titleMedium)
-                    T(if (p.industry.isEmpty()) "${p.channel}, ${p.group.lowercase()}" else "${u.industries.firstOrNull { it.id == p.industry }?.name ?: "Ngành khác"}, ${p.group.lowercase()}", style = type.bodySmall, color = hue.muted)
+            Row(Modifier.padding(horizontal = 20.dp, vertical = 5.dp).fillMaxWidth().clip(R20).background(hue.card).border(1.dp, hue.line, R20).clickable(role = Role.Button) { go("tool/${p.id}") }.padding(16.dp, 14.dp, 6.dp, 14.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+                Ico(Need.entries.firstOrNull { it.id == p.need }?.icon ?: "pen", hue.accent, box = 22.dp)
+                Column(Modifier.weight(1f), Arrangement.spacedBy(3.dp)) {
+                    T(p.title, style = type.titleMedium); T(u.fill(p.gives), style = type.bodySmall, color = hue.muted)
+                    if (p.industry.isNotEmpty() && p.industry != u.industry.id) T("Ngành ${u.industries.firstOrNull { it.id == p.industry }?.name?.lowercase() ?: "khác"}", style = type.labelSmall, color = hue.accent)
                 }
-                IconBtn("heart", if (on) "Bỏ ghim" else "Ghim công cụ", if (on) Pink else hue.muted, on) { vm.toggleFavorite(p.id) }
+                IconBtn("heart", if (on) "Bỏ ghim" else "Ghim việc này", if (on) Pink else hue.muted, on) { vm.toggleFavorite(p.id) }
             }
         }
         if (u.grant == null) item { Box(Modifier.padding(20.dp)) { Second("Mở PRO để có hơn 2.000 công cụ") { go("pro") } } }
+        item { Box(Modifier.height(20.dp)) }
     }
 }
 
@@ -112,6 +141,11 @@ fun ToolScreen(u: Ui, vm: MainViewModel, id: String, go: Go, back: () -> Unit) {
         var peek by rememberSaveable(id) { mutableStateOf(false) }
         val wantsPhoto = kind != Kind.TEXT || AiTools.readsPhoto(p.template)
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(12.dp)) {
+            if (p.gives.isNotEmpty()) Card(color = hue.good) {
+                T("Bạn sẽ nhận được", style = type.titleMedium); T(p.gives)
+                if (kind == Kind.IMAGE || kind == Kind.VIDEO) T("App soạn sẵn lời yêu cầu, rồi bạn gửi sang ${if (kind == Kind.VIDEO) "Google Flow để ra video" else "ChatGPT hoặc Gemini để ra ảnh"}.", style = type.bodySmall, color = hue.muted)
+            }
+            if (p.sample.isNotEmpty()) Card { T("Ví dụ kết quả của một shop áo", style = type.titleMedium); T(p.sample); T("Số liệu chỉ để minh họa.", style = type.bodySmall, color = hue.muted) }
             if (wantsPhoto) PhotoBox(vm, m.photo, u.fill("{san_pham}"), u.industry.id)
             if ("{san_pham}" in p.template) Row(Modifier.fillMaxWidth().clip(R14).background(hue.good).clickable(role = Role.Button) { go("setup") }.padding(16.dp, 12.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
                 Ico("shop", hue.accent, box = 20.dp); Column(Modifier.weight(1f)) { T(u.fill("{san_pham}"), style = type.labelMedium); T("Bấm để đổi món, giá, ưu điểm", style = type.bodySmall, color = hue.muted) }; Ico("pen", hue.muted, box = 18.dp)

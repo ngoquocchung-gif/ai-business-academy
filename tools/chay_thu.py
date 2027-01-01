@@ -82,6 +82,9 @@ def pro():
     top(); tap('Làm video', True); tap('Chỉ bàn tay', True); tap('10 giây', True); tap('Vuốt chất liệu', True); find('Chép và mở Google Flow', True, 0); find('dài 10 giây'); shot('pro_video'); back()
     top(); tap('Viết bài', True); tap('Khách chê đắt', True); find('Gửi sang ChatGPT', True, 0); shot('pro_viet_bai'); tap('Lưu lại', True); back()
     tap('Công cụ', True, 0); time.sleep(3); shot('pro_cong_cu')
+    for nhom, viec in (('Trả lời khách', 'Khách nghi lừa đảo'), ('Giá bán, lời lỗ', 'Mức giảm giá tối đa'), ('Quản lý shop', 'Hàng dễ vỡ lên đường')):
+        tap(nhom, True); find('Hay dùng', True, 0); find(viec, True); shot('pro_nhom'); back(); top()
+    tap('Làm ảnh', True); tap('Tất cả', True, 0); find('Đổi phông nền ảnh sản phẩm', True); shot('pro_nhom_tat_ca'); back(); top()
     box = [x for x in nodes() if 'EditText' in x[2]][0][1]; adb('shell', 'input', 'tap', str(sum(box[::2]) // 2), str(sum(box[1::2]) // 2)); time.sleep(1)
     adb('shell', 'input', 'text', 'giao%shang%sbao%struoc'); back(); time.sleep(2); tap('Giao hàng trễ và cách báo trước', True); shot('pro_o_dien'); find('Lý do đã xác minh'); tap('Tạo câu lệnh', True, 0); find('Gửi sang ChatGPT', True, 0); shot('pro_cong_cu_xong'); back(2)
     tap('Lịch đăng', True, 0); shot('pro_lich'); tap('Khách chê đắt', scroll=12); find('Bài đã lưu', scroll=0); revive(); find('Bài đã lưu', scroll=0); find('Khách chê đắt', scroll=0); shot('pro_bai_con'); back(); tap('Cá nhân', True, 0); find('bản dùng thử mở sẵn PRO'); shot('pro_ca_nhan')
@@ -102,7 +105,7 @@ find('Quảng cáo nền màu', True); tap('Quảng cáo nền màu', True); fin
 adb('shell', 'am', 'force-stop', PKG); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(4); alive(); find('Chụp món hàng của bạn', scroll=0)
 tap('Chọn từ máy', True, 0); time.sleep(3); alive(); shot('chon_anh'); back()
 if not [x for x in nodes() if x[0] == 'Công cụ']: back()
-tap('Công cụ', True, 0); shot('cong_cu'); tap('Trả lời khách chê đắt', True); shot('cong_cu_mo'); back()
+tap('Công cụ', True, 0); find('Bạn đang cần gì?', scroll=0); shot('cong_cu'); tap('Trả lời khách', True); shot('nhom_khach'); find('Câu trả lời khi khách chê đắt', scroll=0); tap('Trả lời khách chê đắt', True); find('Bạn sẽ nhận được', scroll=0); find('Ví dụ kết quả', scroll=0); shot('cong_cu_mo'); back(2); find('Bạn đang cần gì?', scroll=0)
 tap('Lịch đăng', True, 0); tap('Tuần sau', True); shot('lich'); tap('Cá nhân', True, 0); shot('ca_nhan')
 tap('Phiên bản'); [tap('Phiên bản') for _ in range(4)]; find('Mã xét duyệt', True, 0); tap('OK', True, 0); find('Mã xét duyệt', True, 0); tap('Đóng', True, 0); top()
 tap('Giao diện', True); tap('Giao diện', True, 0); shot('ca_nhan_toi'); tap('Tạo', True, 0); shot('tao_toi')

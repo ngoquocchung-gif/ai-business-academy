@@ -1,0 +1,148 @@
+# mã | nhóm việc (trống là giữ nguyên) | bạn nhận được gì
+fb_ban_hang||Một bài đăng Facebook khoảng 100 chữ cho món của bạn, chép đăng luôn
+quang_cao||Một bài quảng cáo khoảng 120 chữ, có câu mở đầu và lời mời nhắn tin
+anh_doi_nen||Ảnh món của bạn trên phông nền mới, món hàng giữ nguyên
+tiktok_30s||Kịch bản TikTok 30 giây: quay gì, nói gì ở từng đoạn
+video||Kịch bản video dọc 30 giây chia 5 cảnh, có mốc giây, lời nói và chữ trên hình
+tl_che_dat||Câu trả lời khi khách chê đắt, lịch sự, kết bằng một câu hỏi để khách nói tiếp
+tl_im_lang||Tin nhắn lại cho khách hỏi rồi im, không gây khó chịu
+khach_cu||Một tin ngắn mời khách cũ quay lại
+ke_hoach_7||Lịch 7 ngày: mỗi ngày đăng gì, làm gì để bán món của bạn
+mo_ta||Tên và mô tả sản phẩm để dán lên Shopee, TikTok Shop
+livestream||Lời nói 3 phút đầu buổi live để giữ người xem
+doi_thu||Bảng câu hỏi để bạn tự so món của mình với 3 nơi bán khác
+chi_phi||Bảng các khoản chi phí của một đơn, để biết bán giá nào thì có lãi
+b_nm06||Bài viết lại theo đúng chỗ bạn muốn giữ và chỗ muốn sửa
+b_nm07||Danh sách thông tin cần kiểm lại trong một đoạn AI viết, kèm mức rủi ro nếu sai
+b_nm08||Ba việc mẫu để bạn thử và chọn AI hợp với shop
+b_nm09||AI đọc bảng giá của bạn, chỉ ra món thiếu thông tin rồi trả lời theo bảng
+b_nm17||Ghi chú lộn xộn thành danh sách việc, có số phút cho từng việc
+b_vp01||Một bài viết từ câu yêu cầu đủ bốn phần: vai trò, bối cảnh, việc, cách trình bày
+b_vp02||Bài mới viết đúng kiểu hai bài mẫu của shop
+b_vp05||Một bài bán hàng làm từng bước, bạn duyệt xong mới sang bước sau
+b_vp07||Góp ý bài đăng từ ba kiểu người đọc: đang bận, từng mua hàng kém, mua tặng
+b_vp12||Một thông điệp thành ba bản: tin nhắn, bài đăng và lời nói trong video
+b_vp15||6 câu mở đầu mới, không lặp kiểu cũ của bạn
+b_vp19||Nhận xét từng ảnh: điều thấy đầu tiên, chỗ rối, chi tiết bị khuất, đủ sáng chưa
+b_vp28||Bảng gom các câu yêu cầu shop hay dùng, đặt tên dễ tìm
+b_tt09||Các từ khách hay tìm, chia theo đang tìm hiểu, đang so sánh hay sắp mua
+b_tt10||Điều các nơi bán khác đang bỏ sót, để shop bạn làm
+b_ha35||Ảnh được sửa đúng chi tiết sai, phần khác giữ nguyên
+b_vd17||Bảng phần nào trong video cần ghi là do AI tạo
+b_tk18||Bảng chấm người sáng tạo nội dung hợp với shop để mời hợp tác
+b_sh09|khach|Phản hồi dưới 50 chữ cho đánh giá thấp trên sàn
+b_sh23||Câu trả lời ngắn cho các câu khách hay hỏi, và chỗ nên sửa trên trang bán
+b_cd13||3 câu trả lời dưới 45 chữ cho khách đang nóng giận
+b_cd20||Bản nháp trả lời khách đúng chính sách của shop, để bạn duyệt trước khi gửi
+b_td09||Quy trình một trang để người khác làm thay được
+b_td21||Nhận xét từ bảng bán hàng: món nào lên, món nào xuống, chỗ nào bất thường
+b_td27||Chi phí 3 tháng chia nhóm, chỉ ra khoản trùng và khoản nên cắt
+b_td29||Lịch tuần theo giờ rảnh và lúc bạn tỉnh táo nhất, có chừa khoảng trống
+b_td39||Ghi chú giọng nói thành danh sách việc, ý tưởng và điều cần hỏi
+b_td40||Chỗ shop còn thiếu trong 6 mảng: bán, giao, chăm khách, kho, tiền, dữ liệu
+chung_10_026||Lỗi quan trọng nhất trong bài của bạn và một câu sửa
+chung_10_029||Ghi chú thành danh sách việc: làm gì, ai làm, hạn nào
+chung_3_024||Phản hồi cho đánh giá ba sao, nêu việc shop sẽ làm
+chung_8_009|khach|Phản hồi 50 chữ cho đánh giá một sao, nhận vấn đề và nêu cách xử lý
+chung_6_080||Hồ sơ shop viết sẵn, dán một lần để AI hiểu shop của bạn
+chung_3_016||Cách trả lời khách nói nặng lời mà vẫn bình tĩnh
+chung_2_052||8 câu chốt đơn trên live, không hối thúc
+chung_1_029|khach|
+chung_1_030|khach|
+chung_1_031|khach|
+chung_1_032|khach|
+chung_1_033|khach|
+chung_1_034|khach|
+chung_1_035|khach|
+chung_1_036|khach|
+chung_1_037|khach|
+chung_1_038|khach|
+chung_7_014|khach|
+chung_8_007|khach|
+chung_8_008|khach|
+chung_2_069|khach|
+chung_10_038|shop|
+chung_10_039|shop|
+chung_10_041|shop|
+chung_10_040|shop|
+chung_10_037|shop|
+chung_7_012|shop|
+chung_7_013|tien|
+chung_7_016|shop|
+chung_4_057|bai|
+chung_4_058|bai|
+chung_10_005|bai|
+chung_10_002|bai|
+chung_2_063|video|
+chung_2_065|khach|
+chung_6_011|tien|
+chung_6_016|tien|
+chung_6_009|tien|
+chung_5_049|tien|
+chung_4_063|video|
+chung_4_066|video|
+chung_4_068|video|
+chung_4_071|video|
+chung_4_064|video|
+chung_4_065|video|
+chung_6_046|shop|
+chung_4_060|anh|
+chung_4_018||10 bài shop nên viết, dựa trên câu khách hỏi mà các kênh khác chưa trả lời kỹ
+my_pham_1_043||5 bài shop nên viết về thành phần, cách dùng mà nơi khác chưa trả lời rõ
+nghe_1_024||Tỷ lệ hoa phải bỏ theo từng loại, và nên nhập lại bao nhiêu
+# Việc hay dùng: viết lại cho dễ hiểu
+chung_3_007||3 câu nhắn khi khách nói "để suy nghĩ đã", không hối thúc
+chung_3_015||Tin giúp khách yên tâm khi sợ lừa đảo: cách tự kiểm shop, cách trả tiền khi nhận
+chung_3_018||5 kiểu ảnh thật nên gửi khi khách xin, kèm câu nhắn cho từng ảnh
+chung_3_012||Tin trả lời khi khách gửi ảnh hàng hỏng: cảm ơn, xin mã đơn, nêu hai cách xử lý
+chung_3_023||Tin xin khách đánh giá thật lòng, không đổi quà lấy năm sao
+chung_1_020||Một bài đăng trả lời 3 câu khách hay hỏi nhất về món của bạn
+chung_1_012||Một bài 100 chữ trả lời "món này có đáng tiền không"
+chung_8_001||10 câu chú thích ngắn để đăng kèm ảnh món của bạn
+chung_1_040||8 cách làm khách thấy lời hơn mà không phải giảm giá
+chung_1_048||Một bài kể chuyện thật về một đơn hàng đáng nhớ của shop
+chung_1_069||Bài dài của bạn được rút còn khoảng 80 chữ, giữ ý khách cần
+chung_1_068||Bài của bạn viết lại như người thật nói chuyện, bớt giọng quảng cáo
+chung_4_043||Ảnh món của bạn đã xóa đồ thừa phía sau
+chung_4_040||Ảnh dọc chừa nửa trên trống để bạn tự thêm chữ, đăng story hoặc TikTok
+chung_4_041||Ảnh ngang làm bìa trang, chừa chỗ trống bên trái để đặt chữ
+chung_4_042||4 ảnh món của bạn cùng ánh sáng, cùng tông màu, đăng lên nhìn đồng bộ
+chung_4_062||Ảnh một câu khách hay hỏi kèm câu trả lời ngắn
+chung_4_055||Nội dung cho bộ 6 ảnh lướt ngang, mỗi ảnh một ý ngắn
+chung_4_061||Ảnh báo lịch nghỉ: nghỉ ngày nào, gửi hàng lại khi nào, liên hệ đâu
+chung_2_001||Kịch bản video 30 giây mở hộp và kiểm hàng
+chung_2_007||Kịch bản video xem không cần bật tiếng vẫn hiểu
+chung_2_006||7 cảnh quay giới thiệu món của bạn mà không cần lộ mặt
+chung_2_015||Cách làm video 20 giây chỉ từ một tấm ảnh: lời nói, chữ, nhạc nền
+chung_2_045||Kịch bản buổi live 30 phút, chia từng 5 phút nói gì
+chung_5_029||Khoảng giá nên bán, tính theo chi phí, theo thị trường và theo giá trị món hàng
+chung_5_028||Mức giảm giá nhiều nhất mà bạn vẫn còn lãi
+chung_5_045||Giá nên bán khi gộp nhiều món thành một bộ, và lãi được bao nhiêu
+chung_5_033||Một đơn bị hoàn làm bạn mất bao nhiêu tiền
+chung_5_032||Số tiền quảng cáo nên chi, và lúc nào nên dừng
+chung_5_036||Bảng phí sàn và phí thanh toán bị trừ trên mỗi đơn
+chung_5_037||Số vốn cần để bắt đầu bán, chia khoản bắt buộc và khoản để sau
+chung_2_030||30 ý để đăng bài, lấy từ câu khách hay hỏi
+chung_2_031||15 ý đăng bài khi shop không có hàng mới
+chung_5_006||Danh sách việc cần làm trong 21 ngày trước khi mở shop
+chung_5_007||Cách tìm vì sao bán chậm lại, và việc nên làm trong 7 ngày đầu
+chung_5_013||Lịch 10 tuần bán hàng cuối năm: nhập hàng, đăng bài, ưu đãi, dọn tồn
+chung_10_043||Lịch đăng bài 30 ngày, có ngày nghỉ và cách bù khi lỡ
+chung_3_042||6 cách viết hai dòng đầu mô tả để khách đọc tiếp
+chung_3_048||Nội dung cho 9 ảnh trên trang bán: ảnh nào chụp gì, ghi gì
+chung_3_044||Từ khóa nên đặt trong tên và mô tả để khách dễ tìm thấy
+chung_3_046||8 câu hỏi đáp đặt trong mô tả để khách khỏi hiểu nhầm
+chung_3_058||6 câu trả lời ngắn để ghim dưới giỏ hàng TikTok
+chung_3_062||Trang câu hỏi thường gặp của shop, chia 5 mục dễ tìm
+chung_3_055||8 tên món thật ngắn, đọc là hiểu ngay trên giỏ hàng TikTok
+chung_6_010||Công thức báo sắp hết hàng để nhập kịp
+chung_6_034||7 bước lấy hàng để không gửi nhầm, không thiếu món
+chung_6_044||Cách gói hàng dễ vỡ để đi xa không hỏng
+chung_6_046||3 tin nhắn khi shipper không giao được hàng
+chung_5_060||Bảng so 4 nơi nhập hàng theo giá, chất lượng, đổi lỗi
+chung_5_061||8 điều nên thương lượng với nơi nhập hàng, ngoài chuyện giá
+chung_6_013||Cách chuyển sổ tay sang bảng tính mà không bị sai
+chung_6_014||Mẫu bảng theo dõi bài đăng: ngày nào, ở đâu, ai làm, kết quả ra sao
+chung_6_079||AI hỏi lại bạn vài câu quan trọng trước khi làm, để ra đúng ý hơn
+chung_6_081||Câu yêu cầu của bạn được viết lại cho AI hiểu đúng hơn
+chung_10_023||Một việc nên làm đầu tiên sáng nay, và 10 phút đầu làm gì

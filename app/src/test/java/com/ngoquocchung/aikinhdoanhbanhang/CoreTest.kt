@@ -28,6 +28,16 @@ class CoreTest {
         assertEquals(PromptLibrary.pick(all, PromptLibrary.ALL, "khac", emptySet(), "đổi nền"), PromptLibrary.pick(all, PromptLibrary.ALL, "khac", emptySet(), "doi nen"))
         for (i in industries) for (p in all) assertFalse(p.id, Regex("\\{[a-z_]+\\}").containsMatchIn(PromptEngine.fill(p.template, PromptEngine.vars(Profile(industry = i.id), i))))
     }
+    @Test fun `cong cu nao cung co nhom viec va noi ro nhan duoc gi`() {
+        val all = pack.prompts + pro; val ids = Need.entries.map { it.id }.toSet()
+        for (p in all) { assertTrue(p.id, p.need in ids); assertTrue(p.id, p.gives.length in 20..110); assertFalse(p.id, Regex("[\\[\\]{}]").containsMatchIn(p.gives)) }
+        for (n in Need.entries) {
+            val top = PromptLibrary.ofNeed(all, n, PromptLibrary.TOP, "khac"); assertTrue(n.label, top.size in 6..9); assertEquals((1..top.size).toList(), top.map { it.top })
+            assertEquals(PromptLibrary.TOP, PromptLibrary.tabs(all, n, "khac").first())
+            // Mọi công cụ của nhóm đều tới được từ một trong các nhãn.
+            assertEquals(all.count { it.need == n.id }, (PromptLibrary.ofNeed(all, n, PromptLibrary.ALL, "ca_phe") + PromptLibrary.ofNeed(all, n, PromptLibrary.OTHER, "ca_phe")).size)
+        }
+    }
     @Test fun `moi kieu bam mot cai la ra ket qua`() {
         assertEquals(Functions.all.size, Functions.all.map { it.id }.toSet().size)
         val i = industries.first(); val v = PromptEngine.vars(Profile(product = "Mũ len"), i)

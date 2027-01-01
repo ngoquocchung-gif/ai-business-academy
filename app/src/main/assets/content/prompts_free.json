@@ -6,7 +6,11 @@
    "channel": "Facebook",
    "group": "Viết quảng cáo",
    "template": "Bạn là người viết bài bán hàng Facebook cho shop nhỏ ở Việt Nam. Viết một bài khoảng 100 chữ cho {san_pham}, giá {gia}. Người đọc là {khach}. Ưu điểm có thật: {uu_diem}.\n\nHãy đưa tôi:\n1. Ba câu mở đầu khác nhau, mỗi câu dưới 15 chữ, nói đúng một tình huống khách hay gặp.\n2. Thân bài nói lợi ích cho người dùng, không liệt kê khô khan.\n3. Một lời mời khách nhắn tin, kèm thông tin khách cần gửi.\n\nChỉ dùng thông tin tôi đã cung cấp. Thiếu gì thì hỏi lại tôi.",
-   "tool": "chatgpt"
+   "tool": "chatgpt",
+   "need": "bai",
+   "gives": "Một bài đăng Facebook khoảng 100 chữ cho món của bạn, chép đăng luôn",
+   "top": 1,
+   "sample": "Sáng vội mà vẫn muốn gọn gàng? Áo linen này chỉ cần rũ nhẹ là mặc được, không cần ủi kỹ. Có 3 màu, size S đến L, giá 245.000đ. Chị cao bao nhiêu, nhắn em tư vấn size nhé!"
   },
   {
    "id": "anh_doi_nen",
@@ -14,7 +18,11 @@
    "channel": "Mọi kênh",
    "group": "Ảnh và video",
    "template": "Dùng ảnh {san_pham} tôi đính kèm. Chỉ thay phông nền thành {boi_canh}. Đặt sản phẩm ở giữa, chừa khoảng trống phía trên để tôi tự thêm chữ. Ánh sáng tự nhiên, bóng đổ đúng hướng.\n\nGiữ nguyên hoàn toàn: {giu_nguyen}. Không thêm chữ, không thêm vật làm khách hiểu sai về sản phẩm.",
-   "tool": "chatgpt"
+   "tool": "chatgpt",
+   "need": "anh",
+   "gives": "Ảnh món của bạn trên phông nền mới, món hàng giữ nguyên",
+   "top": 1,
+   "sample": ""
   },
   {
    "id": "tiktok_30s",
@@ -22,7 +30,11 @@
    "channel": "TikTok",
    "group": "Kịch bản video",
    "template": "Viết kịch bản TikTok 30 giây cho {san_pham}, giá {gia}. Khách là {khach}. Ưu điểm có thật: {uu_diem}.\n\nChia 5 cảnh có mốc giây: mở đầu 0-3, giới thiệu 3-10, quay cận 10-18, cách dùng 18-25, mời mua 25-30. Mỗi cảnh ghi: hình cần quay bằng điện thoại, lời thoại đọc vừa thời gian, chữ trên màn hình.\n\nCuối cùng viết một caption dưới 150 ký tự và 3 hashtag. Không dùng thông tin tôi chưa cung cấp.",
-   "tool": "claude"
+   "tool": "claude",
+   "need": "video",
+   "gives": "Kịch bản TikTok 30 giây: quay gì, nói gì ở từng đoạn",
+   "top": 1,
+   "sample": "0-3 giây: vò áo trong tay, nói \"Áo này vò vậy mà không nhăn?\"\n3-10 giây: rũ ra, mặc lên người.\n10-25 giây: quay cận vải, nói giá và size.\n25-30 giây: \"Nhắn size em tư vấn nha!\""
   },
   {
    "id": "tl_che_dat",
@@ -30,7 +42,11 @@
    "channel": "Tin nhắn",
    "group": "Chăm sóc khách",
    "template": "Bạn là nhân viên tư vấn của một shop nhỏ bán {san_pham}, giá {gia}. Thông tin có thật: {uu_diem}.\n\nKhách nhắn: “Sao giá {gia} lận, đắt thế shop?”\n\nViết 3 câu trả lời, mỗi câu tối đa 3 dòng. Ghi nhận ý khách trước rồi mới tư vấn, kết thúc bằng một câu hỏi dễ trả lời. Không nói xấu shop khác, không tạo khan hiếm giả, không hứa điều tôi chưa cung cấp.",
-   "tool": "chatgpt"
+   "tool": "chatgpt",
+   "need": "khach",
+   "gives": "Câu trả lời khi khách chê đắt, lịch sự, kết bằng một câu hỏi để khách nói tiếp",
+   "top": 1,
+   "sample": "Dạ em hiểu ạ, giá này cao hơn vài nơi thật. Bên em dùng vải dày, giặt nhiều lần không nhão cổ. Chị định mặc đi làm hay đi chơi để em gợi ý mẫu hợp hơn ạ?"
   },
   {
    "id": "tl_im_lang",
@@ -38,7 +54,11 @@
    "channel": "Tin nhắn",
    "group": "Chăm sóc khách",
    "template": "Bạn là nhân viên tư vấn của một shop nhỏ bán {san_pham}, giá {gia}. Thông tin có thật: {uu_diem}.\n\nKhách nhắn: “Còn hàng không shop? (khách đã xem trả lời, 2 ngày chưa nhắn lại)”\n\nViết 3 câu trả lời, mỗi câu tối đa 3 dòng. Ghi nhận ý khách trước rồi mới tư vấn, kết thúc bằng một câu hỏi dễ trả lời. Không nói xấu shop khác, không tạo khan hiếm giả, không hứa điều tôi chưa cung cấp.",
-   "tool": "chatgpt"
+   "tool": "chatgpt",
+   "need": "khach",
+   "gives": "Tin nhắn lại cho khách hỏi rồi im, không gây khó chịu",
+   "top": 2,
+   "sample": "Chị ơi, mẫu chị hỏi hôm trước còn size M và L ạ. Chị cần em gửi thêm ảnh mặc thật không?"
   },
   {
    "id": "ke_hoach_7",
@@ -46,56 +66,88 @@
    "channel": "Mọi kênh",
    "group": "Kế hoạch",
    "template": "Lập kế hoạch bán hàng 7 ngày cho {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Kênh bán: {kenh}. Tôi có 30 phút mỗi ngày và làm một mình.\n\nMỗi ngày ghi: một việc chính, kênh đăng, nội dung cụ thể, cách đo kết quả. Xen kẽ bài bán hàng với bài hữu ích. Ngày 7 để xem lại số tin nhắn và số đơn. Không dự đoán doanh thu.",
-   "tool": "chatgpt"
+   "tool": "chatgpt",
+   "need": "kehoach",
+   "gives": "Lịch 7 ngày: mỗi ngày đăng gì, làm gì để bán món của bạn",
+   "top": 1,
+   "sample": "Thứ Hai: đăng ảnh mặc thật.\nThứ Ba: video 20 giây vò áo.\nThứ Tư: trả lời 3 câu khách hay hỏi.\nThứ Năm: nhắn khách cũ."
   },
   {
    "id": "quang_cao",
    "title": "Bài quảng cáo 120 chữ",
    "channel": "Facebook",
    "group": "Viết quảng cáo",
-   "template": "Viết một bài quảng cáo khoảng 120 chữ cho {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Mở đầu bằng một tình huống khách hay gặp, kết thúc bằng lời mời nhắn tin.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi."
+   "template": "Viết một bài quảng cáo khoảng 120 chữ cho {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Mở đầu bằng một tình huống khách hay gặp, kết thúc bằng lời mời nhắn tin.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi.",
+   "need": "bai",
+   "gives": "Một bài quảng cáo khoảng 120 chữ, có câu mở đầu và lời mời nhắn tin",
+   "top": 2,
+   "sample": "Trời nóng, mặc gì cho thoáng? Áo linen mỏng nhẹ, thấm mồ hôi, đi làm hay đi chơi đều hợp. Giá 245.000đ, đổi size trong 7 ngày. Nhắn shop chiều cao, cân nặng để được tư vấn."
   },
   {
    "id": "video",
    "title": "Kịch bản video 30 giây",
    "channel": "TikTok",
    "group": "Kịch bản video",
-   "template": "Viết kịch bản video dọc 30 giây, chia 5 cảnh có mốc giây, cho {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Mỗi cảnh ghi hình quay và lời thoại.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi."
+   "template": "Viết kịch bản video dọc 30 giây, chia 5 cảnh có mốc giây, cho {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Mỗi cảnh ghi hình quay và lời thoại.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi.",
+   "need": "video",
+   "gives": "Kịch bản video dọc 30 giây chia 5 cảnh, có mốc giây, lời nói và chữ trên hình",
+   "top": 2,
+   "sample": "Cảnh 1, 0-3 giây: cận tay vò áo. Chữ: \"Không nhăn?\"\nCảnh 2, 3-9 giây: rũ áo, mặc thử. Lời: \"Sáng vội, rũ cái là đi.\""
   },
   {
    "id": "mo_ta",
    "title": "Tên và mô tả trên sàn",
    "channel": "Shopee",
    "group": "Sàn và tìm kiếm",
-   "template": "Viết tên và mô tả sản phẩm trên sàn thương mại điện tử cho {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Tên có từ khóa khách hay tìm, không nhồi chữ. Mô tả gồm điểm chính, thông số, cách dùng, chính sách. Thông số nào thiếu thì để [CẦN ĐIỀN].\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi."
+   "template": "Viết tên và mô tả sản phẩm trên sàn thương mại điện tử cho {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Tên có từ khóa khách hay tìm, không nhồi chữ. Mô tả gồm điểm chính, thông số, cách dùng, chính sách. Thông số nào thiếu thì để [CẦN ĐIỀN].\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi.",
+   "need": "san",
+   "gives": "Tên và mô tả sản phẩm để dán lên Shopee, TikTok Shop",
+   "top": 1,
+   "sample": "Áo Linen Nữ Tay Lỡ Mỏng Mát, 3 Màu, Size S-L\nVải linen mỏng, thấm mồ hôi. Form suông, che bụng. Xem bảng size ở ảnh số 4."
   },
   {
    "id": "khach_cu",
    "title": "Nhắn khách cũ",
    "channel": "Zalo",
    "group": "Chăm sóc khách",
-   "template": "Viết một tin nhắn ngắn gửi khách đã từng mua, giới thiệu {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Giọng thân thiện, có câu để khách từ chối nhận tin.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi."
+   "template": "Viết một tin nhắn ngắn gửi khách đã từng mua, giới thiệu {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Giọng thân thiện, có câu để khách từ chối nhận tin.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi.",
+   "need": "khach",
+   "gives": "Một tin ngắn mời khách cũ quay lại",
+   "top": 3,
+   "sample": "Chị Hoa ơi, lần trước chị lấy áo linen màu be. Shop vừa về màu xanh rêu cùng kiểu, em gửi ảnh chị xem thử nhé?"
   },
   {
    "id": "livestream",
    "title": "Lời mở đầu livestream",
    "channel": "TikTok, Facebook",
    "group": "Livestream",
-   "template": "Viết lời dẫn 3 phút đầu livestream bán {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Gồm câu chào ngắn, điều người xem sẽ được xem, một câu hỏi để bình luận.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi."
+   "template": "Viết lời dẫn 3 phút đầu livestream bán {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Gồm câu chào ngắn, điều người xem sẽ được xem, một câu hỏi để bình luận.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi.",
+   "need": "video",
+   "gives": "Lời nói 3 phút đầu buổi live để giữ người xem",
+   "top": 3,
+   "sample": "Chào cả nhà! Ai vừa vào cho em xin một tim nha. Hôm nay em mặc thử 5 mẫu áo linen, ai hay bị nóng thì ở lại nghe em nói chỗ này."
   },
   {
    "id": "doi_thu",
    "title": "So sánh với đối thủ",
    "channel": "Mọi kênh",
    "group": "Nghiên cứu",
-   "template": "Lập bảng câu hỏi để tôi tự so sánh sản phẩm của mình với 3 đối thủ. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Chỉ rõ tôi cần tìm số liệu ở đâu, không tự đoán số liệu.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi."
+   "template": "Lập bảng câu hỏi để tôi tự so sánh sản phẩm của mình với 3 đối thủ. Sản phẩm: {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Chỉ rõ tôi cần tìm số liệu ở đâu, không tự đoán số liệu.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi.",
+   "need": "kehoach",
+   "gives": "Bảng câu hỏi để bạn tự so món của mình với 3 nơi bán khác",
+   "top": 3,
+   "sample": ""
   },
   {
    "id": "chi_phi",
    "title": "Bảng chi phí mỗi đơn",
    "channel": "Mọi kênh",
    "group": "Chi phí",
-   "template": "Lập bảng các khoản chi phí cần tính khi bán {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Gồm vốn, phí sàn, đóng gói, giao hàng, quảng cáo, hàng hoàn. Để trống số cho tôi điền và ghi công thức tính lãi mỗi đơn.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi."
+   "template": "Lập bảng các khoản chi phí cần tính khi bán {san_pham}, giá {gia}. Khách hàng: {khach}. Ưu điểm có thật: {uu_diem}. Gồm vốn, phí sàn, đóng gói, giao hàng, quảng cáo, hàng hoàn. Để trống số cho tôi điền và ghi công thức tính lãi mỗi đơn.\n\nDùng tiếng Việt tự nhiên. Chỉ nói những gì tôi đã cung cấp, thiếu thông tin thì hỏi lại tôi.",
+   "need": "tien",
+   "gives": "Bảng các khoản chi phí của một đơn, để biết bán giá nào thì có lãi",
+   "top": 1,
+   "sample": "Giá nhập 120.000đ, hộp 5.000đ, phí sàn 20.000đ, quảng cáo 25.000đ. Tổng 170.000đ. Bán 245.000đ thì còn 75.000đ."
   }
  ]
 }
