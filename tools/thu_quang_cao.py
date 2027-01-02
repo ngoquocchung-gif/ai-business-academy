@@ -3,7 +3,9 @@ import os, pathlib; os.environ['DUOI'] = '.debug'
 # Dùng chung các hàm bấm, tìm, chụp của chay_thu.py; chỉ lấy phần khai báo, không chạy kịch bản của nó.
 exec(pathlib.Path(__file__).with_name('chay_thu.py').read_text().split("adb('logcat', '-c', '-b', 'all')")[0])
 
-def ad_on(): return 'AdActivity' in adb('shell', 'dumpsys', 'activity', 'activities').split('mResumedActivity')[-1][:300] or 'com.google.android.gms.ads.AdActivity' in adb('shell', 'dumpsys', 'window', 'windows').split('mCurrentFocus')[-1][:200]
+def ad_on():
+    focus = re.findall(r'mCurrentFocus=.*|topResumedActivity=.*|mFocusedApp=.*', adb('shell', 'dumpsys', 'window') + adb('shell', 'dumpsys', 'activity', 'activities'))
+    return any('gms.ads.AdActivity' in f for f in focus)
 def wait_ad(sec):
     for _ in range(sec):
         if ad_on(): return True
