@@ -75,6 +75,7 @@ fun ProductArt(id: String, label: String, modifier: Modifier = Modifier, back: C
 }
 
 private val icons = mapOf(
+    "mic" to "M9 6a3 3 0 0 1 6 0V12a3 3 0 0 1 -6 0ZM5 11a7 7 0 0 0 14 0M12 18V21M9 21H15", "micoff" to "M9 6a3 3 0 0 1 6 0V12a3 3 0 0 1 -6 0ZM5 11a7 7 0 0 0 14 0M12 18V21M9 21H15M4 4L20 20",
     "home" to "M4 11L12 4L20 11V20H15V14H9V20H4Z", "book" to "M12 6C10 4 7 4 4 4V18C7 18 10 18 12 20C14 18 17 18 20 18V4C17 4 14 4 12 6ZM12 6V20",
     "receipt" to "M5 3H19V21L15.5 19L12 21L8.500 19L5 21ZM9 8H15M9 12H15", "pen" to "M4 20L5 15L16 4L20 8L9 19ZM14 6L18 10", "person" to "M8 8a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M4 21C4 16.500 7.500 14 12 14S20 16.500 20 21",
     "lock" to "M5 11H19V20H5ZM8 11V8a4 4 0 0 1 8 0V11", "next" to "M9 5L16 12L9 19", "back" to "M15 5L8 12L15 19", "close" to "M6 6L18 18M18 6L6 18", "tick" to "M4 12L10 18L20 6",

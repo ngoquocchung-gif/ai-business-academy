@@ -66,7 +66,7 @@ fun KeyScreen(vm: MainViewModel, back: () -> Unit) {
             if (state.message.isNotEmpty()) Card(color = if (state.ok) hue.good else hue.bad) { T(state.message); if (!state.ok) Trace(vm) }
             if (key != null) Card(color = hue.good) { T("Gemini đã nối", style = type.titleMedium); T("Key ${Gemini.mask(key.orEmpty())} đang lưu trên máy này, đã mã hóa.") }
             else T("Nối một lần, miễn phí. Sau đó AI nhìn được ảnh món hàng và viết ngay trong app.", color = hue.muted)
-            Step("1", "Mở trang lấy key của Google", "Đăng nhập Gmail cá nhân. Google yêu cầu từ 18 tuổi.") { Main("Mở Google AI Studio") { focus.clearFocus(); vm.box.vault.waiting = true; c.openUrl("https://aistudio.google.com/apikey") } }
+            Step("1", "Mở trang lấy key của Google", "Đăng nhập Gmail cá nhân. Google yêu cầu từ 18 tuổi.") { Main("Lấy khóa mở app") { focus.clearFocus(); vm.box.vault.waiting = true; c.openUrl("https://aistudio.google.com/apikey") } }
             Step("2", "Bấm Create API key rồi bấm sao chép", "Đã có sẵn key thì sao chép luôn key đó.") { }
             Step("3", "Quay lại app là xong", "App tự nhận key vừa sao chép, kiểm tra, lưu và chạy luôn. Chưa thấy thì bấm nút dưới.") {
                 Second("Dán key vừa sao chép") {

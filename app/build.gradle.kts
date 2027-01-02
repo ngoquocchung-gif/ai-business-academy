@@ -25,6 +25,7 @@ android {
         versionName = "1.0.0"
         buildConfigField("String", "PLAY_LICENSE_KEY", "\"${conf("playLicenseKey")}\"")
         buildConfigField("boolean", "OPEN_PRO", "false")
+        buildConfigField("String", "GEMINI_ROOT", "\"https://generativelanguage.googleapis.com\"")
     }
 
     signingConfigs {
@@ -58,6 +59,8 @@ android {
             initWith(getByName("release"))
             matchingFallbacks += "release"
             applicationIdSuffix = ".thu"
+            // Gọi tới máy chủ giả tools/may_chu_gia.py để thử trợ lý giọng nói mà không cần key thật.
+            buildConfigField("String", "GEMINI_ROOT", "\"http://10.0.2.2:8765\"")
             buildConfigField("boolean", "OPEN_PRO", "true")
         }
     }
@@ -87,5 +90,7 @@ dependencies {
     implementation("com.android.billingclient:billing:8.0.0")
     implementation("com.google.android.gms:play-services-ads:24.7.0")
     implementation("com.google.android.ump:user-messaging-platform:4.0.0")
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
     testImplementation("junit:junit:4.13.2")
+    testImplementation("com.squareup.okhttp3:mockwebserver:4.12.0")
 }

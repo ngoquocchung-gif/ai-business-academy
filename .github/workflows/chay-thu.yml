@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['app/**', 'tools/chay_thu.py', '.github/workflows/chay-thu.yml', '*.kts', 'gradle.properties']
+    paths: ['app/**', 'tools/**', '.github/workflows/chay-thu.yml', '*.kts', 'gradle.properties']
 permissions:
   contents: read
 jobs:

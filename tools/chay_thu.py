@@ -64,6 +64,34 @@ def type_in(text):
     box = [x for x in nodes() if 'EditText' in x[2]][0][1]; adb('shell', 'input', 'tap', str(sum(box[::2]) // 2), str(sum(box[1::2]) // 2)); time.sleep(1)
     adb('shell', 'input', 'text', text); adb('shell', 'input', 'keyevent', '4'); time.sleep(1.5)
 
+def cho(text, giay=40):
+    for _ in range(giay // 2):
+        if [x for x in nodes() if text in x[0]]: return
+        time.sleep(2)
+    alive(); shot('khong_thay'); print([x[0] for x in nodes() if x[0]]); print(open('may_chu_gia.log').read()); sys.exit(f'CHỜ KHÔNG THẤY: {text}')
+def tro_ly():
+    """Trợ lý giọng nói với máy chủ Gemini giả: Live 1 hết lượt thì lùi bản, nghe micro, nói, tự mở công cụ."""
+    may = subprocess.Popen([sys.executable, 'tools/may_chu_gia.py'], stdout=open('may_chu_gia.log', 'w'), stderr=subprocess.STDOUT); time.sleep(2)
+    try:
+        tap('Tạo', True, 0); top(); tap('Trợ lý', True, 0); time.sleep(3); find('Lấy khóa mở app', True, 0); shot('noi_khoa')
+        type_in('AIza' + 'KeyGia123' * 4); tap('Kiểm tra và lưu', True); time.sleep(6); alive()
+        tap('Tạo', True, 0); tap('Trợ lý', True, 0); find('bằng key của bạn', scroll=0); shot('tro_ly_hoi_quyen'); tap('Đồng ý, bật micro', True, 0); time.sleep(2)
+        b = [x for x in nodes() if x[0].upper() == 'WHILE USING THE APP'][0][1]; adb('shell', 'input', 'tap', str(sum(b[::2]) // 2), str(sum(b[1::2]) // 2))
+        cho('Chào anh chị'); shot('tro_ly_chao')
+        # Máy chủ giả nghe đủ tiếng từ micro thì nhờ app tìm và mở một công cụ.
+        cho('Đã mở công cụ'); find('Bạn sẽ nhận được', True, 0); shot('tro_ly_mo_cong_cu')
+        tap('Tắt micro', True, 0); find('Bật micro', True, 0); tap('Bật micro', True, 0)
+        # Người dùng tự chuyển màn hình thì trợ lý được báo.
+        back(); tap('Lịch đăng', True, 0); cho('Em thấy màn hình Lịch đăng'); shot('tro_ly_lich')
+        adb('shell', 'input', 'keyevent', '3'); time.sleep(3); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(4); alive(); find('Tắt trợ lý', True, 0)
+        rotate(); find('Tắt trợ lý', True, 0)
+        tap('Tắt trợ lý', True, 0); time.sleep(1); find('Trợ lý', True, 0)
+        if [x for x in nodes() if x[0] == 'Tắt trợ lý']: sys.exit('TRỢ LÝ KHÔNG TẮT')
+        log = open('may_chu_gia.log').read(); print(log)
+        for can in ('HẾT LƯỢT gemini-live-1', 'NỐI gemini-4-live', 'NGHE ĐỦ', 'KẾT QUẢ tim_cong_cu', 'KẾT QUẢ mo_cong_cu'):
+            if can not in log: sys.exit(f'MÁY CHỦ GIẢ THIẾU: {can}')
+    finally: may.terminate()
+
 def pro():
     # Bản .thu mở sẵn PRO như APK dùng thử.
     start()
@@ -88,6 +116,7 @@ def pro():
     box = [x for x in nodes() if 'EditText' in x[2]][0][1]; adb('shell', 'input', 'tap', str(sum(box[::2]) // 2), str(sum(box[1::2]) // 2)); time.sleep(1)
     adb('shell', 'input', 'text', 'giao%shang%sbao%struoc'); back(); time.sleep(2); tap('Giao hàng trễ và cách báo trước', True); shot('pro_o_dien'); find('Lý do đã xác minh'); tap('Tạo câu lệnh', True, 0); find('Gửi sang ChatGPT', True, 0); shot('pro_cong_cu_xong'); back(2)
     tap('Lịch đăng', True, 0); shot('pro_lich'); tap('Khách chê đắt', scroll=12); find('Bài đã lưu', scroll=0); revive(); find('Bài đã lưu', scroll=0); find('Khách chê đắt', scroll=0); shot('pro_bai_con'); back(); tap('Cá nhân', True, 0); find('bản dùng thử mở sẵn PRO'); shot('pro_ca_nhan')
+    tro_ly()
     print('ĐẠT PRO', n, 'ảnh')
 
 adb('logcat', '-c', '-b', 'all')
@@ -95,11 +124,11 @@ adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.slee
 find('Bạn kinh doanh ngành nào?', scroll=0)
 if os.environ.get('DUOI'): pro(); sys.exit()
 shot('chao_mung'); start()
-tap('Nền trắng đăng sàn', True); find('Gửi sang ChatGPT', True, 0); find('Nối Gemini', True); shot('ket_qua'); tap('Nối Gemini', True); find('Mở Google AI Studio', True); shot('noi_gemini')
+tap('Nền trắng đăng sàn', True); find('Gửi sang ChatGPT', True, 0); find('Nối Gemini', True); shot('ket_qua'); tap('Nối Gemini', True); find('Lấy khóa mở app', True); shot('noi_gemini')
 # Sao chép một key giả, sang Google rồi quay lại: app phải tự nhận key và báo key không dùng được.
 swipe(); box = [x for x in nodes() if 'EditText' in x[2]][-1][1]; adb('shell', 'input', 'tap', str(sum(box[::2]) // 2), str(sum(box[1::2]) // 2)); time.sleep(1)
 adb('shell', 'input', 'text', 'AIza' + 'KeyGia123' * 4); adb('shell', 'input', 'keycombination', '113', '29'); adb('shell', 'input', 'keycombination', '113', '31'); time.sleep(1); back()
-[swipe(False) for _ in range(3)]; tap('Mở Google AI Studio', True, 0); time.sleep(6); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(8); alive()
+[swipe(False) for _ in range(3)]; tap('Lấy khóa mở app', True, 0); time.sleep(6); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(8); alive()
 find('API key không dùng được', scroll=0); shot('tu_nhan_key'); back(2)
 find('Quảng cáo nền màu', True); tap('Quảng cáo nền màu', True); find('Mở hết công cụ', scroll=0); find('199.000đ', scroll=0); find('1.990.000đ', scroll=0); shot('khoa_pro'); back()
 adb('shell', 'am', 'force-stop', PKG); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(4); alive(); find('Chụp món hàng của bạn', scroll=0)

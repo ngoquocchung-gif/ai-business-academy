@@ -20,8 +20,10 @@ import com.ngoquocchung.aikinhdoanhbanhang.core.Fn
 import com.ngoquocchung.aikinhdoanhbanhang.core.Functions
 import com.ngoquocchung.aikinhdoanhbanhang.core.Gemini
 import com.ngoquocchung.aikinhdoanhbanhang.core.Grant
+import com.ngoquocchung.aikinhdoanhbanhang.core.Guide
 import com.ngoquocchung.aikinhdoanhbanhang.core.Industry
 import com.ngoquocchung.aikinhdoanhbanhang.core.Kind
+import com.ngoquocchung.aikinhdoanhbanhang.core.LiveCall
 import com.ngoquocchung.aikinhdoanhbanhang.core.Made
 import com.ngoquocchung.aikinhdoanhbanhang.core.Options
 import com.ngoquocchung.aikinhdoanhbanhang.core.Profile
@@ -41,9 +43,14 @@ import java.time.LocalDate
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.drop
 import kotlinx.coroutines.flow.launchIn
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
@@ -279,6 +286,68 @@ class MainViewModel(app: Application, private val saved: SavedStateHandle) : And
             if (c.busy && _chat.value.id == c.id) retry()
         }
     }
+
+    // ---- Trợ lý giọng nói ----
+    val guide = box.guide
+    private val _open = MutableSharedFlow<String>(extraBufferCapacity = 4)
+    /** Màn hình trợ lý muốn mở cho người dùng. */
+    val open: SharedFlow<String> = _open
+    private var place = "home"; private var toolId = ""
+    /** Màn hình vừa được trợ lý mở: trợ lý đã biết rồi, không cần báo lại. */
+    private var byGuide = ""
+
+    fun startGuide() {
+        val key = box.vault.key.value ?: return
+        val u = _ui.value
+        loadProPrompts()
+        guide.start(key, Guide.system(u.vars, u.industry.name, u.grant != null), Guide.hello(Guide.place(place)), ::answer)
+    }
+    /** Người dùng chuyển màn hình. [id] là mã công cụ nếu đang mở một công cụ. */
+    fun seen(route: String, id: String) {
+        val now = route.substringBefore('/')
+        if (now == place && id == toolId) return
+        place = now; toolId = id
+        val mine = byGuide == "$now/$id"; byGuide = ""
+        if (mine) guide.forgetNote() else guide.note(Guide.moved(Guide.place(now), toolName()))
+    }
+    private fun toolName() = if (place == "tool") _ui.value.tools.firstOrNull { it.id == toolId }?.title.orEmpty() else ""
+    private fun go(route: String, now: String, id: String = ""): String {
+        if (place != now || toolId != id) { byGuide = "$now/$id"; _open.tryEmit(route) }
+        return "Đã mở màn hình ${Guide.place(now).name}. ${Guide.place(now).about}"
+    }
+
+    private fun answer(c: LiveCall): String {
+        val u = _ui.value; val m = _making.value
+        return when (c.name) {
+            "xem_man_hinh" -> {
+                val p = Guide.place(place); val w = _work.value
+                "Đang ở màn hình ${p.name}${toolName().let { if (it.isEmpty()) "" else ": $it" }}. ${p.about} " +
+                    (if (m.photo == null) "Chưa có ảnh món hàng. " else "Đã có ảnh món hàng. ") + (if (place == "home") "Đang chọn ${m.kind.label}. " else "") +
+                    (if (place == "result") (if (w.busy) "Kết quả ${w.name} đang chờ Gemini viết." else if (w.error != null) "Bị lỗi: ${w.error.text}" else "Kết quả ${w.name} đã xong.") else "") +
+                    (if (place == "gemini") _chat.value.let { if (it.busy) "Bài đang được viết." else if (it.error != null) "Bị lỗi: ${it.error.text}" else "Bài đã viết xong." } else "")
+            }
+            "mo_man_hinh" -> c.args["man_hinh"]?.takeIf { it in Guide.open }?.let { go(it, it) } ?: "Không có màn hình này."
+            "tim_cong_cu" -> {
+                val found = Guide.search(u.tools, u.industry.id, c.args["viec"].orEmpty())
+                (if (found.isEmpty()) "Không thấy công cụ nào hợp." else found.joinToString("\n") { "mã ${it.id}: ${it.title}. ${u.fill(it.gives)}" }) +
+                    if (u.grant == null) "\nGói miễn phí chỉ có vài công cụ mẫu, kho đầy đủ nằm trong gói PRO." else ""
+            }
+            "mo_cong_cu" -> u.tools.firstOrNull { it.id == c.args["ma"] }?.let { "Công cụ ${it.title}. " + go("tool/${it.id}", "tool", it.id) } ?: "Không có mã này, hãy tìm lại bằng tim_cong_cu."
+            "chon_viec" -> {
+                val kind = Guide.kinds[c.args["loai"]] ?: return "Chưa rõ loại nội dung."
+                choose { copy(kind = kind, cast = Guide.casts[c.args["trong_hinh"]] ?: cast) }
+                val now = _making.value
+                "Đã chọn ${kind.label}. " + go("home", "home") + " Các kiểu có sẵn: " + Functions.of(kind, now.cast).joinToString(", ") { it.name + if (AccessPolicy.canRun(it, u.grant)) "" else " (PRO)" } + (if (now.photo == null) ". Chưa có ảnh món hàng." else ". Đã có ảnh món hàng.")
+            }
+            else -> "App không làm được việc này."
+        }
+    }
+    init {
+        _making.map { it.photo != null }.distinctUntilChanged().drop(1).onEach { if (it) guide.note("[APP] Người dùng vừa đưa ảnh món hàng vào app xong.") }.launchIn(viewModelScope)
+        _work.map { it.id to it.busy }.distinctUntilChanged().drop(1).onEach { (id, busy) -> if (id != 0L && !busy && place == "result") guide.note("[APP] Kết quả ${_work.value.name} ${if (_work.value.error == null) "đã xong" else "bị lỗi: ${_work.value.error?.text}"}.") }.launchIn(viewModelScope)
+        _chat.map { it.id to it.busy }.distinctUntilChanged().drop(1).onEach { (id, busy) -> if (id != 0L && !busy && place == "gemini") guide.note("[APP] Gemini ${if (_chat.value.error == null) "đã viết xong bài" else "bị lỗi: ${_chat.value.error?.text}"}.") }.launchIn(viewModelScope)
+    }
+    override fun onCleared() { guide.stop() }
 
     // Nằm cuối lớp vì cần các biến ở trên đã có sẵn.
     init {

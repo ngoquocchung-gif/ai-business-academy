@@ -31,5 +31,10 @@ Trước khi phát hành bản có Gemini: sửa trang chính sách quyền riê
 
 Danh sách bản Gemini nằm ở `core/Gemini.kt`, mục `models`: chỉ gồm bản có lượt miễn phí, mới nhất đứng trước. Hết lượt thì app lùi xuống bản kế, hết lượt trong ngày thì hôm sau tự quay lại bản mới. Bản Flash mới Google ra sau này app tự thấy; dòng tên khác (như Helium) thì cần thêm vào danh sách.
 
+### Trợ lý giọng nói
+Nút Trợ lý ở giữa thanh dưới mở cuộc nói chuyện trực tiếp với Gemini Live, cũng bằng key của người dùng. Danh sách bản nằm ở `core/Live.kt`, mục `models`; Live 1 miễn phí 20 lượt mỗi ngày, hết thì lùi sang 4 Live. Lời dặn, màn hình và việc trợ lý được làm nằm ở `core/Guide.kt`: thêm màn hình mới thì thêm vào `places`. Trợ lý không tự chụp ảnh, gửi bài hay mua gói.
+
+Trước khi phát hành: thêm mục trợ lý giọng nói vào trang quyền riêng tư trên web, và khai **dữ liệu âm thanh** gửi tới Google trong phần An toàn dữ liệu.
+
 ### Làm ảnh và video
 App viết prompt rồi gửi kèm ảnh sang ChatGPT hoặc Gemini, hoặc chép prompt và mở Google Flow. Flow không có API chính thức nên người dùng tự dán và tải xuống trong Flow.

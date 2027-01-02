@@ -1,6 +1,7 @@
 package com.ngoquocchung.aikinhdoanhbanhang
 
 import android.Manifest
+import android.content.pm.PackageManager
 import android.os.Build
 import android.os.Bundle
 import android.widget.Toast
@@ -18,6 +19,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.statusBars
@@ -34,6 +36,7 @@ import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -52,6 +55,8 @@ import com.ngoquocchung.aikinhdoanhbanhang.core.AccessPolicy
 import com.ngoquocchung.aikinhdoanhbanhang.ui.AcademyTheme
 import com.ngoquocchung.aikinhdoanhbanhang.ui.GeminiScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.KeyScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.GuideAsk
+import com.ngoquocchung.aikinhdoanhbanhang.ui.GuideBar
 import com.ngoquocchung.aikinhdoanhbanhang.ui.Ico
 import com.ngoquocchung.aikinhdoanhbanhang.ui.JournalScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.LegalScreen
@@ -89,6 +94,8 @@ class MainActivity : ComponentActivity() {
             }
         }
     }
+    override fun onStart() { super.onStart(); vm.guide.away(false) }
+    override fun onStop() { vm.guide.away(true); super.onStop() }
     override fun onResume() { super.onResume(); vm.resumed() }
     /** Vừa đi lấy key về: đợi cửa sổ được chọn rồi mới đọc, vì Android chặn đọc bộ nhớ tạm sớm hơn. */
     override fun onWindowFocusChanged(hasFocus: Boolean) {
@@ -126,11 +133,30 @@ class MainActivity : ComponentActivity() {
         val ask = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { ok ->
             if (ok) afterAsk?.invoke() else Toast.makeText(this, "Bật thông báo cho app trong Cài đặt máy để nhận nhắc học", Toast.LENGTH_LONG).show()
         }
-        val route = nav.currentBackStackEntryAsState().value?.destination?.route
+        val entry = nav.currentBackStackEntryAsState().value
+        val route = entry?.destination?.route
+        val guide by vm.guide.ui.collectAsStateWithLifecycle()
+        val bar = guide.on || guide.notice.isNotEmpty()
+        var askMic by rememberSaveable { mutableStateOf(false) }
+        val mic = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { ok ->
+            if (ok) vm.startGuide() else Toast.makeText(this, "Trợ lý cần micro để nghe bạn nói. Bật micro cho app trong Cài đặt máy.", Toast.LENGTH_LONG).show()
+        }
+        LaunchedEffect(nav) { vm.open.collect { go(it) } }
+        LaunchedEffect(entry) { if (route != null) vm.seen(route, entry.arguments?.getString("id").orEmpty().takeIf { route.startsWith("tool/") }.orEmpty()) }
+        val talk: () -> Unit = {
+            when {
+                guide.on -> vm.guide.stop()
+                box.vault.key.value == null -> { Toast.makeText(this, "Nối Gemini miễn phí trước, rồi bấm Trợ lý để nói chuyện", Toast.LENGTH_LONG).show(); go("key") }
+                checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED -> vm.startGuide()
+                else -> askMic = true
+            }
+        }
+        if (askMic) GuideAsk({ askMic = false }) { askMic = false; mic.launch(Manifest.permission.RECORD_AUDIO) }
         // Đầu trang màu đậm thì biểu tượng giờ, pin phải sáng.
-        BarIcons(light = hue.dark || (route == "pro" && u.grant == null))
+        BarIcons(light = hue.dark || (route == "pro" && u.grant == null && !bar))
         Column(Modifier.fillMaxSize().background(hue.bg)) {
-            Box(Modifier.weight(1f)) {
+            if (bar) GuideBar(guide, { vm.guide.mute(it) }, { if (guide.on) vm.guide.stop() else vm.guide.dismiss() }) { vm.guide.dismiss(); go("key") }
+            Box(Modifier.weight(1f).then(if (bar) Modifier.consumeWindowInsets(WindowInsets.statusBars) else Modifier)) {
             NavHost(nav, "home", Modifier.fillMaxSize(), enterTransition = { fadeIn(tween(180)) }, exitTransition = { fadeOut(tween(120)) }) {
                 composable("home") { MakeScreen(u, vm, go) }
                 composable("tools") { ToolsScreen(u, vm, go) }
@@ -153,11 +179,11 @@ class MainActivity : ComponentActivity() {
                 composable("legal/{kind}") { LegalScreen(it.arguments?.getString("kind").orEmpty(), back) }
             }
             // Nội dung cuộn không chui xuống dưới giờ và pin.
-            if (route in tabs.map { it.first }) Box(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(hue.bg))
+            if (!bar && route in tabs.map { it.first }) Box(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(hue.bg))
             }
             if (route == null || route in tabs.map { it.first }) {
                 val d = LocalDensity.current
-                CompositionLocalProvider(LocalDensity provides Density(d.density, minOf(d.fontScale, 1f))) { Tabs(route ?: "home", go) }
+                CompositionLocalProvider(LocalDensity provides Density(d.density, minOf(d.fontScale, 1f))) { Tabs(route ?: "home", guide.on, talk, go) }
             }
         }
     }
@@ -171,9 +197,11 @@ private fun NavHostController.open(route: String) = navigate(route) {
 }
 
 @Composable
-private fun Tabs(now: String, go: (String) -> Unit) = Column { Rule(); NavigationBar(containerColor = hue.card, tonalElevation = 0.dp) {
+private fun Tabs(now: String, talking: Boolean, talk: () -> Unit, go: (String) -> Unit) = Column { Rule(); NavigationBar(containerColor = hue.card, tonalElevation = 0.dp) {
     val colors = NavigationBarItemDefaults.colors(selectedTextColor = hue.ink, unselectedTextColor = hue.muted, indicatorColor = hue.good)
-    tabs.forEach { (id, label, icon) ->
+    tabs.forEachIndexed { i, (id, label, icon) ->
+        // Nút gọi trợ lý nằm chính giữa, không phải một màn hình.
+        if (i == 2) NavigationBarItem(false, talk, { Ico("mic", if (talking) hue.err else hue.accent) }, label = { Text(if (talking) "Tắt" else "Trợ lý", style = type.labelSmall, maxLines = 1) }, colors = colors)
         val on = id == now
         NavigationBarItem(on, { go(id) }, { Ico(icon, if (on) hue.accent else hue.muted) }, label = { Text(label, style = type.labelSmall, maxLines = 1) }, colors = colors)
     }
