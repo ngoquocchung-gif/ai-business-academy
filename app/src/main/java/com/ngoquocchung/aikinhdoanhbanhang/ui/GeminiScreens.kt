@@ -60,12 +60,12 @@ fun KeyScreen(vm: MainViewModel, back: () -> Unit) {
     // Nối xong thì tự quay lại chỗ đang làm.
     LaunchedEffect(state.ok) { if (state.ok) { delay(1_200); back() } }
     Column(Modifier.fillMaxSize().background(hue.bg).imePadding()) {
-        TopLine("Nối Gemini", back)
+        TopLine("Khóa mở app", back)
         Column(Modifier.weight(1f).verticalScroll(scroll).padding(20.dp), Arrangement.spacedBy(14.dp)) {
             if (state.busy) Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) { CircularProgressIndicator(Modifier.size(22.dp)); T("Đang kiểm tra key với Google...") }
             if (state.message.isNotEmpty()) Card(color = if (state.ok) hue.good else hue.bad) { T(state.message); if (!state.ok) Trace(vm) }
-            if (key != null) Card(color = hue.good) { T("Gemini đã nối", style = type.titleMedium); T("Key ${Gemini.mask(key.orEmpty())} đang lưu trên máy này, đã mã hóa.") }
-            else T("Nối một lần, miễn phí. Sau đó AI nhìn được ảnh món hàng và viết ngay trong app.", color = hue.muted)
+            if (key != null) Card(color = hue.good) { T("Khóa đã mở", style = type.titleMedium); T("Key ${Gemini.mask(key.orEmpty())} đang lưu trên máy này, đã mã hóa.") }
+            else T("Lấy khóa một lần, miễn phí. Sau đó AI nhìn được ảnh món hàng và viết ngay trong app.", color = hue.muted)
             Step("1", "Mở trang lấy key của Google", "Đăng nhập Gmail cá nhân. Google yêu cầu từ 18 tuổi.") { Main("Lấy khóa mở app") { focus.clearFocus(); vm.box.vault.waiting = true; c.openUrl("https://aistudio.google.com/apikey") } }
             Step("2", "Bấm Create API key rồi bấm sao chép", "Đã có sẵn key thì sao chép luôn key đó.") { }
             Step("3", "Quay lại app là xong", "App tự nhận key vừa sao chép, kiểm tra, lưu và chạy luôn. Chưa thấy thì bấm nút dưới.") {

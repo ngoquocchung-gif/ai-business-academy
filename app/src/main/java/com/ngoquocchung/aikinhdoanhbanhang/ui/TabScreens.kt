@@ -283,7 +283,7 @@ fun ProfileScreen(u: Ui, vm: MainViewModel, go: Go, askNotify: (() -> Unit) -> U
                     H2("Cài đặt")
                     Group {
                         Toggle("Nhắc lịch đăng lúc 8:00", "Chỉ nhắc ngày có nội dung cần đăng", s.reminder) { on -> if (on) askNotify { vm.saveSettings(s.copy(reminder = true)) } else vm.saveSettings(s.copy(reminder = false)) }
-                        Line("Gemini trong app", if (hasKey) "Đã nối" else "Chưa nối", lead = "spark") { go("key") }
+                        Line("Khóa mở app", if (hasKey) "Đã có" else "Chưa có", lead = "spark") { go("key") }
                         Line("Ngành, sản phẩm, giá, ưu điểm", lead = "shop") { go("setup") }
                         Line("Giao diện", when (s.theme) { "light" -> "Sáng"; "dark" -> "Tối"; else -> "Theo máy" }, lead = "moon", last = true) { vm.saveSettings(s.copy(theme = when (s.theme) { "system" -> "light"; "light" -> "dark"; else -> "system" })) }
                     }

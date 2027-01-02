@@ -68,7 +68,7 @@ fun MakeScreen(u: Ui, vm: MainViewModel, go: Go) {
     LazyColumn(Modifier.fillMaxSize().imePadding()) {
         item { Head("Tạo nội dung bán hàng", "Đưa ảnh lên, bấm một kiểu là ra kết quả") { if (u.grant == null) ProPill(go) } }
         item { Box(Modifier.padding(horizontal = 20.dp)) { PhotoBox(vm, m.photo, u.fill("{san_pham}"), u.industry.id) } }
-        if (key == null) item { Box(Modifier.padding(20.dp, 12.dp, 20.dp, 0.dp)) { Banner("Nối Gemini miễn phí", "Để AI nhìn ảnh và viết riêng cho món của bạn", "spark") { go("key") } } }
+        if (key == null) item { Box(Modifier.padding(20.dp, 12.dp, 20.dp, 0.dp)) { Banner("Lấy khóa mở app", "Miễn phí, làm một lần. Để AI nhìn ảnh và viết riêng cho món của bạn", "spark") { go("key") } } }
         item {
             Column(Modifier.padding(20.dp, 18.dp, 20.dp, 6.dp), Arrangement.spacedBy(12.dp)) {
                 H2("Bạn muốn làm gì?")
@@ -178,15 +178,15 @@ fun ResultScreen(vm: MainViewModel, go: Go, back: () -> Unit) {
                     if (made.tip.isNotBlank()) T("Mẹo: ${made.tip}", style = type.bodySmall, color = hue.muted)
                 }
                 if (w.request.isEmpty() && w.kind != Kind.TEXT) Card(color = hue.tip) {
-                    T(if (key == null) "Đây là prompt dựng sẵn, AI chưa nhìn ảnh. Nối Gemini miễn phí để prompt tả đúng màu, chất liệu, chi tiết món của bạn." else if (w.photo == null) "Đây là prompt dựng sẵn vì chưa có ảnh. Chụp món hàng trước thì AI tả đúng món của bạn." else "Đây là prompt dựng sẵn, chưa dựa vào ảnh.")
-                    if (key == null) Second("Nối Gemini") { go("key") }
+                    T(if (key == null) "Đây là prompt dựng sẵn, AI chưa nhìn ảnh. Lấy khóa mở app, miễn phí, để prompt tả đúng màu, chất liệu, chi tiết món của bạn." else if (w.photo == null) "Đây là prompt dựng sẵn vì chưa có ảnh. Chụp món hàng trước thì AI tả đúng món của bạn." else "Đây là prompt dựng sẵn, chưa dựa vào ảnh.")
+                    if (key == null) Second("Lấy khóa mở app") { go("key") }
                 }
                 Card(color = hue.tip) {
                     T(if (w.kind == Kind.VIDEO) "Làm ra video" else if (w.kind == Kind.IMAGE) "Làm ra ảnh" else "Lấy kết quả", style = type.titleMedium)
                     T(when (w.kind) {
                         Kind.VIDEO -> "1. Bấm Chép và mở Google Flow, đăng nhập Gmail.\n2. Tạo dự án, chọn Video, thêm đúng ảnh món hàng.\n3. Chọn ${w.seconds} giây, khung ${w.ratio}, số bản là 1.\n4. Dán prompt, bấm tạo. Xong thì tải xuống trong Flow."
                         Kind.IMAGE -> "1. Bấm gửi, ${if (w.photo != null) "ảnh và prompt đi" else "prompt được chép"} sang ứng dụng bạn chọn.\n2. Chưa thấy chữ thì chạm giữ ô nhắn rồi bấm Dán, prompt đã chép sẵn.${if (w.photo == null) " Nhớ đính kèm ảnh món hàng." else ""}\n3. Gửi đi, chờ ảnh hiện ra rồi lưu về máy."
-                        Kind.TEXT -> "1. Bấm gửi sang ứng dụng bạn chọn.\n2. Chưa thấy chữ thì chạm giữ ô nhắn rồi bấm Dán.\n3. Nối Gemini trong app thì lần sau ra kết quả ngay tại đây."
+                        Kind.TEXT -> "1. Bấm gửi sang ứng dụng bạn chọn.\n2. Chưa thấy chữ thì chạm giữ ô nhắn rồi bấm Dán.\n3. Có khóa mở app thì lần sau ra kết quả ngay tại đây."
                     })
                     if (w.kind == Kind.VIDEO) T("Flow tặng 50 credit miễn phí mỗi ngày, bản Veo Lite tốn 10 credit một video, tối đa 8 giây. Video 10 giây cần chọn Omni Flash. Google có thể đổi, nên xem số credit trước khi bấm tạo.", style = type.bodySmall, color = hue.muted)
                     if (w.kind != Kind.TEXT) T("Khi đăng, nhớ bật nhãn nội dung do AI tạo.", style = type.bodySmall, color = hue.muted)

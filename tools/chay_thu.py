@@ -124,7 +124,7 @@ adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.slee
 find('Bạn kinh doanh ngành nào?', scroll=0)
 if os.environ.get('DUOI'): pro(); sys.exit()
 shot('chao_mung'); start()
-tap('Nền trắng đăng sàn', True); find('Gửi sang ChatGPT', True, 0); find('Nối Gemini', True); shot('ket_qua'); tap('Nối Gemini', True); find('Lấy khóa mở app', True); shot('noi_gemini')
+tap('Nền trắng đăng sàn', True); find('Gửi sang ChatGPT', True, 0); find('Lấy khóa mở app', True); shot('ket_qua'); tap('Lấy khóa mở app', True); find('Lấy khóa mở app', True); shot('noi_gemini')
 # Sao chép một key giả, sang Google rồi quay lại: app phải tự nhận key và báo key không dùng được.
 swipe(); box = [x for x in nodes() if 'EditText' in x[2]][-1][1]; adb('shell', 'input', 'tap', str(sum(box[::2]) // 2), str(sum(box[1::2]) // 2)); time.sleep(1)
 adb('shell', 'input', 'text', 'AIza' + 'KeyGia123' * 4); adb('shell', 'input', 'keycombination', '113', '29'); adb('shell', 'input', 'keycombination', '113', '31'); time.sleep(1); back()

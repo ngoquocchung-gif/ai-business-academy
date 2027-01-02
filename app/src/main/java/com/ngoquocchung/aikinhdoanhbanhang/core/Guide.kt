@@ -15,9 +15,9 @@ object Guide {
         Place("result", "Kết quả ảnh, video", "Câu lệnh đã viết xong. Làm ảnh thì bấm Gửi sang ChatGPT hoặc Gửi sang Gemini, rồi gửi đi trong ứng dụng đó. Làm video thì bấm Chép và mở Google Flow, thêm đúng ảnh món hàng, dán câu lệnh rồi bấm tạo. App không tự tạo ra ảnh hay video. Bấm Lưu lại để giữ."),
         Place("gemini", "Bài Gemini viết", "Bài viết nằm trên màn hình. Bấm Sao chép để đem đăng, Lưu lại để giữ, hoặc nhắn vào ô dưới cùng để sửa, ví dụ ngắn hơn, vui hơn."),
         Place("plan", "Lịch đăng", "Chọn một ngày rồi bấm Thêm nội dung để xếp lịch đăng bài. Kéo xuống dưới là các bài đã lưu."),
-        Place("me", "Cá nhân", "Bật nhắc lịch đăng, nối Gemini, sửa ngành và sản phẩm, đổi giao diện sáng tối, xem và hủy gói PRO."),
+        Place("me", "Cá nhân", "Bật nhắc lịch đăng, lấy khóa mở app, sửa ngành và sản phẩm, đổi giao diện sáng tối, xem và hủy gói PRO."),
         Place("setup", "Sản phẩm của tôi", "Ghi ngành, tên món, giá, khách hàng và ưu điểm. App dùng thông tin này cho mọi kết quả, nên ghi đúng thì bài mới đúng."),
-        Place("key", "Nối Gemini", "Bấm Lấy khóa mở app để sang trang của Google, đăng nhập Gmail, bấm Create API key, sao chép rồi quay lại app."),
+        Place("key", "Khóa mở app", "Bấm Lấy khóa mở app để sang trang của Google, đăng nhập Gmail, bấm Create API key, sao chép rồi quay lại app."),
         Place("pro", "Gói PRO", "Bảng giá và so sánh miễn phí với PRO. Người dùng tự quyết định có mua hay không."),
     )
     fun place(id: String) = places.firstOrNull { it.id == id } ?: Place(id, "khác", "")

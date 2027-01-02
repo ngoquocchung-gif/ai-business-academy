@@ -146,7 +146,7 @@ class MainActivity : ComponentActivity() {
         val talk: () -> Unit = {
             when {
                 guide.on -> vm.guide.stop()
-                box.vault.key.value == null -> { Toast.makeText(this, "Nối Gemini miễn phí trước, rồi bấm Trợ lý để nói chuyện", Toast.LENGTH_LONG).show(); go("key") }
+                box.vault.key.value == null -> { Toast.makeText(this, "Lấy khóa mở app trước, miễn phí, rồi bấm Trợ lý để nói chuyện", Toast.LENGTH_LONG).show(); go("key") }
                 checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED -> vm.startGuide()
                 else -> askMic = true
             }
