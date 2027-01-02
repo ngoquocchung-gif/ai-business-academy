@@ -13,6 +13,7 @@ import com.ngoquocchung.aikinhdoanhbanhang.core.AccessPolicy
 import com.ngoquocchung.aikinhdoanhbanhang.core.AiError
 import com.ngoquocchung.aikinhdoanhbanhang.core.AiException
 import com.ngoquocchung.aikinhdoanhbanhang.core.AiTools
+import com.ngoquocchung.aikinhdoanhbanhang.core.Blanks
 import com.ngoquocchung.aikinhdoanhbanhang.core.Cast
 import com.ngoquocchung.aikinhdoanhbanhang.core.ChatDraft
 import com.ngoquocchung.aikinhdoanhbanhang.core.Draft
@@ -21,6 +22,7 @@ import com.ngoquocchung.aikinhdoanhbanhang.core.Functions
 import com.ngoquocchung.aikinhdoanhbanhang.core.Gemini
 import com.ngoquocchung.aikinhdoanhbanhang.core.Grant
 import com.ngoquocchung.aikinhdoanhbanhang.core.Guide
+import com.ngoquocchung.aikinhdoanhbanhang.core.Hints
 import com.ngoquocchung.aikinhdoanhbanhang.core.Industry
 import com.ngoquocchung.aikinhdoanhbanhang.core.Kind
 import com.ngoquocchung.aikinhdoanhbanhang.core.LiveCall
@@ -65,6 +67,8 @@ data class Ui(
     val industry: Industry get() = industries.firstOrNull { it.id == profile.industry } ?: industries.last()
     val vars: Map<String, String> get() = PromptEngine.vars(profile, industry)
     val tools: List<PromptItem> get() = free.prompts + pro?.prompts.orEmpty()
+    /** Món của người dùng còn thiếu giá, khách hay ưu điểm. */
+    val missing: Boolean get() = listOf("gia", "khach", "uu_diem").any { vars[it].orEmpty().startsWith("[") }
     /** Tranh của một kiểu. Thời trang thì người mẫu mặc món hàng, ngành khác thì cầm. */
     fun scene(id: String): List<String> = (if (industry.id == "thoi_trang") null else scenes["$id+cam"]) ?: scenes[id].orEmpty()
     fun fill(s: String) = PromptEngine.fill(s, vars)
@@ -118,6 +122,23 @@ class MainViewModel(app: Application, private val saved: SavedStateHandle) : And
     }
 
     fun saveProfile(p: Profile) = viewModelScope.launch { box.prefs.saveProfile(p) }
+    /** Điền nốt chỗ trống trong câu lệnh đang xem và nhớ cho lần sau. */
+    fun fillInfo(price: String, customer: String, advantage: String) {
+        remember(price, customer, advantage)
+        val put = listOf(Hints.PRICE to price, Hints.CUSTOMER to customer, Hints.ADVANTAGE to advantage).filter { it.second.isNotEmpty() }
+        fun String.filled() = put.fold(this) { s, (k, v) -> s.replace("[$k]", v) }
+        _work.update { w -> w.copy(ready = w.ready.filled(), request = w.request.filled(), wish = w.wish.filled(), made = w.made?.let { it.copy(prompt = it.prompt.filled()) }) }
+    }
+    private fun remember(price: String, customer: String, advantage: String) {
+        val p = _ui.value.profile
+        val n = p.copy(price = p.price.ifBlank { price }, customer = p.customer.ifBlank { customer }, advantage = p.advantage.ifBlank { advantage })
+        if (n != p) saveProfile(n)
+    }
+    /** Ô giá, khách, ưu điểm điền ở một công cụ cũng được nhớ lại. */
+    fun rememberSlots(slots: List<Blanks.Slot>, values: List<String>) {
+        fun of(k: String) = slots.firstOrNull { it.name == k }?.let { values.getOrNull(it.at) }.orEmpty().trim()
+        remember(of(Hints.PRICE), of(Hints.CUSTOMER), of(Hints.ADVANTAGE))
+    }
     fun saveSettings(s: Settings) = viewModelScope.launch {
         val old = _ui.value.settings
         box.prefs.saveSettings(s)

@@ -16,6 +16,7 @@ object Guide {
         Place("gemini", "Bài Gemini viết", "Nơi hiện bài Gemini viết, mất vài giây tới cả phút. Chỉ khi trạng thái là ĐÃ XONG mới có bài: bấm Sao chép để đem đăng, Lưu lại để giữ, hoặc nhắn vào ô dưới cùng để sửa, ví dụ ngắn hơn, vui hơn."),
         Place("plan", "Lịch đăng", "Chọn một ngày rồi bấm Thêm nội dung để xếp lịch đăng bài. Kéo xuống dưới là các bài đã lưu."),
         Place("me", "Cá nhân", "Bật nhắc lịch đăng, lấy khóa dùng AI, sửa ngành và sản phẩm, đổi giao diện sáng tối, xem và hủy gói PRO."),
+        Place("info", "Thông tin món hàng", "Ghi tên món, giá bán cho khách, món này bán cho ai và món này có gì hay. Mỗi ô có lời giải thích và gợi ý để bấm. Bấm Lưu là xong."),
         Place("setup", "Sản phẩm của tôi", "Ghi ngành, tên món, giá, khách hàng và ưu điểm. App dùng thông tin này cho mọi kết quả, nên ghi đúng thì bài mới đúng."),
         Place("key", "Khóa dùng AI", "Bấm Lấy khóa để dùng AI để sang trang của Google, đăng nhập Gmail, bấm Create API key, sao chép rồi quay lại app."),
         Place("pro", "Gói PRO", "Bảng giá và so sánh miễn phí với PRO. Người dùng tự quyết định có mua hay không."),
@@ -23,7 +24,7 @@ object Guide {
     fun place(id: String) = places.firstOrNull { it.id == id } ?: Place(id, "khác", "")
 
     /** Những màn hình trợ lý được tự mở. */
-    val open = listOf("home", "tools", "plan", "me", "setup", "key", "pro")
+    val open = listOf("home", "tools", "plan", "me", "info", "setup", "key", "pro")
     val kinds = mapOf("anh" to Kind.IMAGE, "video" to Kind.VIDEO, "bai" to Kind.TEXT)
     val casts = mapOf("san_pham" to Cast.PRODUCT, "nguoi_mau" to Cast.MODEL, "ban_tay" to Cast.HANDS)
 
@@ -54,6 +55,8 @@ object Guide {
         - Câu bắt đầu bằng [APP] là app báo tin, không phải người dùng nói. Khi đó nói một câu ngắn gợi ý bước tiếp theo, đừng nhắc tới chữ APP.
         - Người dùng hỏi về bán hàng (trả lời khách, viết bài, đặt giá) thì trả lời ngắn gọn rồi chỉ công cụ hợp trong app.
         - Không bịa số liệu, công dụng hay giá. Không biết thì nói không biết. Không hứa doanh thu.
+        - Người dùng không biết ghi gì ở ô giá, bán cho ai, có gì hay, thì giải thích bằng lời thường và nêu hai ba ví dụ hợp với món của họ, dặn chỉ ghi điều đúng.
+        - Không nói tên hay phiên bản của mô hình AI đang dùng.
         - Không hỏi tên, số điện thoại, địa chỉ của khách. Không ép mua PRO, chỉ nhắc khi người dùng cần thứ đang khóa.
 
         NGƯỜI DÙNG: ngành $industry; món hàng ${vars["san_pham"]}; giá ${vars["gia"]}; gói ${if (pro) "PRO, mở hết" else "miễn phí, chỉ có vài kiểu và công cụ mẫu"}.

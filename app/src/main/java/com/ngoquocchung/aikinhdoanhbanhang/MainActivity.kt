@@ -62,6 +62,7 @@ import com.ngoquocchung.aikinhdoanhbanhang.ui.KeyScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.GuideAsk
 import com.ngoquocchung.aikinhdoanhbanhang.ui.GuideBar
 import com.ngoquocchung.aikinhdoanhbanhang.ui.Ico
+import com.ngoquocchung.aikinhdoanhbanhang.ui.InfoScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.JournalScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.LegalScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.MainViewModel
@@ -182,6 +183,7 @@ class MainActivity : ComponentActivity() {
                 composable("key") { KeyScreen(vm, back) }
                 composable("journal/{id}") { JournalScreen(u, it.arguments?.getString("id")?.toLongOrNull() ?: 0, vm, back) }
                 composable("setup") { SetupScreen(u, false, { vm.saveProfile(it); back() }, back) }
+                composable("info") { InfoScreen(u, { vm.saveProfile(it); back() }, back) }
                 composable("pro") { ProScreen(u, offers, state, { box.billing.buy(this@MainActivity, it) }, { box.billing.queryOffers() }, go, back) { box.billing.clearState() } }
                 composable("restore") { RestoreScreen(u, state, { box.billing.refresh(true) }, go) { box.billing.clearState(); back() } }
                 composable("legal/{kind}") { LegalScreen(it.arguments?.getString("kind").orEmpty(), back) }
