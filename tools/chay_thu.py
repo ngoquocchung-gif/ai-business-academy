@@ -24,7 +24,7 @@ def alive():
     log = adb('logcat', '-d', '-b', 'crash')
     if PKG in log: shot('vang'); print(log[-5000:]); sys.exit('APP BỊ VĂNG')
 def swipe(up=True): adb('shell', 'input', 'swipe', '500', '1500' if up else '700', '500', '700' if up else '1500', '400'); time.sleep(.7)
-def find(text, exact=False, scroll=5):
+def find(text, exact=False, scroll=9):
     for i in range(scroll + 1):
         # Máy ảo chậm đôi khi báo một app khác không phản hồi; bấm Wait rồi thử tiếp.
         for _ in range(6):
@@ -35,12 +35,12 @@ def find(text, exact=False, scroll=5):
         if hit: return hit[-1]
         if i < scroll: swipe()
     alive(); shot('khong_thay'); print([x[0] for x in nodes() if x[0]]); sys.exit(f'KHÔNG THẤY: {text}')
-def tap(text, exact=False, scroll=5):
+def tap(text, exact=False, scroll=9):
     b = find(text, exact, scroll)[1]
     adb('shell', 'input', 'tap', str((b[0] + b[2]) // 2), str((b[1] + b[3]) // 2)); time.sleep(1.2); alive()
 def back(n=1):
     for _ in range(n): adb('shell', 'input', 'keyevent', '4'); time.sleep(1.5)
-def top(): [swipe(False) for _ in range(6)]
+def top(): [swipe(False) for _ in range(9)]
 def start():
     tap('Mỹ phẩm', True); tap('Tiếp tục', True)
     # Xoay máy giữa lúc khai báo: ngành vừa chọn phải còn.

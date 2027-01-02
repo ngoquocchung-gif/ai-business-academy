@@ -6,6 +6,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.size
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
@@ -15,6 +16,7 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.graphics.drawscope.translate
 import androidx.compose.ui.graphics.vector.PathParser
@@ -74,11 +76,40 @@ fun ProductArt(id: String, label: String, modifier: Modifier = Modifier, back: C
     }
 }
 
+/** Một nét của tranh. [at] khác null là chỗ đặt món hàng: x, y, cỡ, góc xoay. */
+private class Stroke1(val path: Path?, val color: Color, val width: Float, val at: FloatArray?)
+private fun tint(hex: String) = Color((if (hex.length == 6) "FF$hex" else hex).toLong(16))
+private val scenes = HashMap<List<String>, List<Stroke1>>()
+private fun strokes(layers: List<String>) = scenes.getOrPut(layers) { layers.map { l ->
+    val p = l.split('|')
+    when (p[0]) {
+        "f" -> Stroke1(path(p[2]), tint(p[1]), 0f, null)
+        "s" -> Stroke1(path(p[3]), tint(p[1]), p[2].toFloat(), null)
+        else -> Stroke1(null, Color.Unspecified, 0f, FloatArray(4) { p[it + 1].toFloat() })
+    }
+} }
+
+/** Tranh minh họa một kiểu, với món hàng của ngành đang chọn đứng trong cảnh. Nét vẽ nằm ở noi-dung/canh.py, khung 120x90, tự phóng cho kín ô. */
+@Composable
+fun Scene(layers: List<String>, industry: String, modifier: Modifier = Modifier) = Canvas(modifier.clipToBounds()) {
+    val s = maxOf(size.width / 120f, size.height / 90f)
+    translate((size.width - 120f * s) / 2, (size.height - 90f * s) / 2) {
+        scale(s, s, Offset.Zero) {
+            for (k in strokes(layers)) {
+                val at = k.at
+                if (at != null) rotate(at[3], Offset(at[0], at[1])) { product(industry, at[2], Offset(at[0] - at[2] / 2, at[1] - at[2] / 2)) }
+                else if (k.width > 0) drawPath(k.path!!, k.color, style = Stroke(k.width, cap = StrokeCap.Round, join = StrokeJoin.Round))
+                else drawPath(k.path!!, k.color)
+            }
+        }
+    }
+}
+
 private val icons = mapOf(
     "mic" to "M9 6a3 3 0 0 1 6 0V12a3 3 0 0 1 -6 0ZM5 11a7 7 0 0 0 14 0M12 18V21M9 21H15", "micoff" to "M9 6a3 3 0 0 1 6 0V12a3 3 0 0 1 -6 0ZM5 11a7 7 0 0 0 14 0M12 18V21M9 21H15M4 4L20 20",
     "home" to "M4 11L12 4L20 11V20H15V14H9V20H4Z", "book" to "M12 6C10 4 7 4 4 4V18C7 18 10 18 12 20C14 18 17 18 20 18V4C17 4 14 4 12 6ZM12 6V20",
     "receipt" to "M5 3H19V21L15.5 19L12 21L8.500 19L5 21ZM9 8H15M9 12H15", "pen" to "M4 20L5 15L16 4L20 8L9 19ZM14 6L18 10", "person" to "M8 8a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M4 21C4 16.500 7.500 14 12 14S20 16.500 20 21",
-    "lock" to "M5 11H19V20H5ZM8 11V8a4 4 0 0 1 8 0V11", "next" to "M9 5L16 12L9 19", "back" to "M15 5L8 12L15 19", "close" to "M6 6L18 18M18 6L6 18", "tick" to "M4 12L10 18L20 6",
+    "play" to "M8 5L19 12L8 19Z", "lock" to "M5 11H19V20H5ZM8 11V8a4 4 0 0 1 8 0V11", "next" to "M9 5L16 12L9 19", "back" to "M15 5L8 12L15 19", "close" to "M6 6L18 18M18 6L6 18", "tick" to "M4 12L10 18L20 6",
     "heart" to "M12 20S4 15 4 9.500A4.300 4.300 0 0 1 12 7A4.300 4.300 0 0 1 20 9.500C20 15 12 20 12 20Z", "open" to "M13 4H20V11M20 4L11 13M18 14V20H4V6H10", "plus" to "M12 5V19M5 12H19", "search" to "M5 11a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M16 16L21 21",
     "flame" to "M12 3C13 7 18 8.500 18 14a6 6 0 0 1 -12 0C6 11.500 7.500 10 8.500 9C9 10.500 10 11 10.500 11C11 8 11 6 12 3Z", "shop" to "M4 10L6 4H18L20 10M5 10V20H19V10M4 10H20M10 20V14H14V20", "camera" to "M3 8H7L9 5H15L17 8H21V19H3ZM8.500 13a3.500 3.500 0 1 0 7 0a3.500 3.500 0 1 0 -7 0",
     "video" to "M4 6H15V18H4ZM15 11L20 8V16L15 13", "chat" to "M4 5H20V16H11L7 20V16H4Z", "star" to "M12 4L14.500 9.500L20.500 10L16 14L17.500 20L12 17L6.500 20L8 14L3.500 10L9.500 9.500Z", "calendar" to "M4 6H20V20H4ZM4 10H20M8 3V7M16 3V7", "spark" to "M12 3L14 10L21 12L14 14L12 21L10 14L3 12L10 10Z", "chart" to "M4 20H20M7 16V11M12 16V6M17 16V9",

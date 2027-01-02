@@ -15,6 +15,9 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -27,6 +30,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.foundation.verticalScroll
@@ -75,7 +79,7 @@ fun MakeScreen(u: Ui, vm: MainViewModel, go: Go) {
         item {
             Column(Modifier.padding(20.dp, 18.dp, 20.dp, 6.dp), Arrangement.spacedBy(12.dp)) {
                 H2("Bạn muốn làm gì?")
-                Chips(Kind.entries.map { it.label }, m.kind.ordinal) { vm.choose { copy(kind = Kind.entries[it]) } }
+                KindPick(m.kind) { vm.choose { copy(kind = it) } }
                 if (m.kind != Kind.TEXT) Choice("Trong hình có") { Chips(Cast.entries.map { it.label }, m.cast.ordinal) { vm.choose { copy(cast = Cast.entries[it]) } } }
                 Row(Modifier.fillMaxWidth().clip(R14).background(hue.card).border(1.dp, hue.line, R14).clickable(role = Role.Button) { more = !more }.padding(16.dp, 13.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
                     Column(Modifier.weight(1f)) { T("Tùy chọn thêm", style = type.labelMedium); T(when (m.kind) { Kind.IMAGE -> "Khung ${o.ratio}, bối cảnh ${o.backdrop.ifEmpty { "tự chọn" }.lowercase()}"; Kind.VIDEO -> "${o.seconds} giây, khung ${o.videoRatio}"; Kind.TEXT -> "Giọng ${o.tone.lowercase()}" }, style = type.bodySmall, color = hue.muted) }
@@ -95,12 +99,12 @@ fun MakeScreen(u: Ui, vm: MainViewModel, go: Go) {
                     }
                     Field("Ý muốn thêm (không bắt buộc)", o.note, "ví dụ: tông màu pastel, đang giảm 10%") { vm.choose { copy(options = o.copy(note = it)) } }
                 }
-                H2("Bấm một kiểu để ra kết quả")
+                Column(verticalArrangement = Arrangement.spacedBy(2.dp)) { H2("Bấm một kiểu để ra kết quả"); if (m.kind != Kind.TEXT) T("Tranh chỉ minh họa. Kết quả dùng đúng món của bạn.", style = type.bodySmall, color = hue.muted) }
             }
         }
         items(Functions.of(m.kind, m.cast).chunked(2), key = { it.first().id }) { pair ->
-            Row(Modifier.padding(horizontal = 20.dp, vertical = 5.dp), Arrangement.spacedBy(10.dp)) {
-                pair.forEach { f -> FnCard(f, AccessPolicy.canRun(f, u.grant), Modifier.weight(1f)) { go(vm.run(f)) } }
+            Row(Modifier.padding(horizontal = 20.dp, vertical = 7.dp).height(IntrinsicSize.Min), Arrangement.spacedBy(14.dp)) {
+                pair.forEach { f -> FnCard(f, u.scene(f.id), u.industry.id, AccessPolicy.canRun(f, u.grant), Modifier.weight(1f).fillMaxHeight()) { go(vm.run(f)) } }
                 if (pair.size == 1) Box(Modifier.weight(1f))
             }
         }
@@ -115,13 +119,39 @@ fun MakeScreen(u: Ui, vm: MainViewModel, go: Go) {
 @Composable
 private fun Choice(label: String, content: @Composable () -> Unit) = Column(verticalArrangement = Arrangement.spacedBy(6.dp)) { T(label, style = type.bodySmall, color = hue.muted); content() }
 
+/** Một kiểu trong tờ mẫu: nhìn tranh là biết kết quả sẽ ra sao. */
 @Composable
-private fun FnCard(f: Fn, open: Boolean, modifier: Modifier, onClick: () -> Unit) = Row(
-    modifier.heightIn(min = 76.dp).clip(R14).background(hue.card).border(1.dp, hue.line, R14).clickable(role = Role.Button, onClick = onClick).padding(12.dp),
-    Arrangement.spacedBy(10.dp), Alignment.CenterVertically,
-) {
-    Ico(when { !open -> "lock"; f.kind == Kind.VIDEO -> "video"; f.kind == Kind.IMAGE -> "camera"; else -> "pen" }, if (open) hue.accent else hue.muted, box = 20.dp)
-    T(f.name, Modifier.weight(1f), type.labelMedium)
+private fun FnCard(f: Fn, scene: List<String>, industry: String, open: Boolean, modifier: Modifier, onClick: () -> Unit) =
+    Column(modifier.clip(R20).background(hue.card).border(1.dp, hue.line, R20).clickable(role = Role.Button, onClick = onClick)) {
+        Box(Modifier.fillMaxWidth().aspectRatio(4f / 3f).background(hue.sunk)) {
+            if (scene.isNotEmpty()) Scene(scene, industry, Modifier.fillMaxSize())
+            if (f.kind == Kind.VIDEO) Box(Modifier.align(Alignment.BottomStart).padding(8.dp).size(28.dp).clip(Pill).background(Night), contentAlignment = Alignment.Center) { Ico("play", Color.White, box = 14.dp, filled = true) }
+            if (!open) Row(Modifier.align(Alignment.TopEnd).padding(8.dp).clip(Pill).background(Mango).padding(8.dp, 4.dp), Arrangement.spacedBy(4.dp), Alignment.CenterVertically) { Ico("lock", Night, box = 12.dp); T("PRO", style = type.labelSmall, color = Night) }
+        }
+        T(f.name, Modifier.padding(12.dp, 10.dp, 12.dp, 12.dp), type.labelMedium)
+    }
+
+/** Ba việc chính, mỗi việc một ô bằng nhau. */
+@Composable
+private fun KindPick(now: Kind, pick: (Kind) -> Unit) = Row(Modifier.fillMaxWidth().clip(R20).background(hue.sunk).padding(5.dp), Arrangement.spacedBy(5.dp)) {
+    Kind.entries.forEach { k ->
+        val on = k == now
+        Column(Modifier.weight(1f).clip(R14).background(if (on) hue.accent else Color.Transparent).selectable(on, role = Role.Tab) { pick(k) }.padding(4.dp, 11.dp), Arrangement.spacedBy(5.dp), Alignment.CenterHorizontally) {
+            Ico(when (k) { Kind.IMAGE -> "camera"; Kind.VIDEO -> "video"; Kind.TEXT -> "pen" }, if (on) hue.onAccent else hue.accent, box = 24.dp)
+            T(k.label, style = type.labelMedium, color = if (on) hue.onAccent else hue.ink)
+        }
+    }
+}
+
+/** Ảnh người bán đưa vào và kiểu sắp làm ra, đặt cạnh nhau. */
+@Composable
+private fun Showing(photo: Photo?, scene: List<String>, industry: String) {
+    if (photo == null && scene.isEmpty()) return
+    Row(Modifier.fillMaxWidth().height(if (photo != null && scene.isNotEmpty()) 150.dp else 190.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
+        if (photo != null) Image(photo.bitmap.asImageBitmap(), "Ảnh món hàng", Modifier.weight(1f).fillMaxHeight().clip(R20).background(Color.White), contentScale = ContentScale.Fit)
+        if (photo != null && scene.isNotEmpty()) Ico("next", hue.accent, box = 22.dp)
+        if (scene.isNotEmpty()) Scene(scene, industry, Modifier.weight(1f).fillMaxHeight().clip(R20))
+    }
 }
 
 /** Khung ảnh dùng chung cho màn hình Tạo và các công cụ cần ảnh. */
@@ -155,7 +185,7 @@ fun PhotoBox(vm: MainViewModel, photo: Photo?, product: String, industry: String
 }
 
 @Composable
-fun ResultScreen(vm: MainViewModel, go: Go, back: () -> Unit) {
+fun ResultScreen(u: Ui, vm: MainViewModel, go: Go, back: () -> Unit) {
     val c = LocalContext.current
     val w by vm.work.collectAsStateWithLifecycle()
     val key by vm.box.vault.key.collectAsStateWithLifecycle()
@@ -165,7 +195,7 @@ fun ResultScreen(vm: MainViewModel, go: Go, back: () -> Unit) {
     Column(Modifier.fillMaxSize().background(hue.bg)) {
         TopLine(w.name.ifEmpty { "Kết quả" }, back)
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(14.dp)) {
-            w.photo?.let { Image(it.bitmap.asImageBitmap(), "Ảnh món hàng", Modifier.fillMaxWidth().height(190.dp).clip(R20).background(Color.White), contentScale = ContentScale.Fit) }
+            Showing(w.photo, u.scene(w.scene), u.industry.id)
             if (w.id == 0L) T("Kết quả này đã đóng. Quay lại và bấm một kiểu để làm mới.", color = hue.muted)
             if (w.busy) Card { Wait("Đang phân tích ảnh và viết prompt...") }
             w.error?.let { e ->

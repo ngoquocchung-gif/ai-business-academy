@@ -22,8 +22,10 @@ import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.windowInsetsTopHeight
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
@@ -40,6 +42,8 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.dp
@@ -62,6 +66,9 @@ import com.ngoquocchung.aikinhdoanhbanhang.ui.JournalScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.LegalScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.MainViewModel
 import com.ngoquocchung.aikinhdoanhbanhang.ui.MakeScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.Mango
+import com.ngoquocchung.aikinhdoanhbanhang.ui.Night
+import com.ngoquocchung.aikinhdoanhbanhang.ui.Pink
 import com.ngoquocchung.aikinhdoanhbanhang.ui.PracticeScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.ProScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.ProfileScreen
@@ -162,7 +169,7 @@ class MainActivity : ComponentActivity() {
                 composable("home") { MakeScreen(u, vm, go) }
                 composable("tools") { ToolsScreen(u, vm, go) }
                 composable("tool/{id}") { ToolScreen(u, vm, it.arguments?.getString("id").orEmpty(), go, back) }
-                composable("result") { WithAds(u, back) { leave -> ResultScreen(vm, go, leave) } }
+                composable("result") { WithAds(u, back) { leave -> ResultScreen(u, vm, go, leave) } }
                 composable("gemini") { WithAds(u, back) { leave -> GeminiScreen(vm, go, leave) } }
                 composable("plan") { PracticeScreen(u, vm, go) }
                 composable("me") {
@@ -202,7 +209,7 @@ private fun Tabs(now: String, talking: Boolean, talk: () -> Unit, go: (String) -
     val colors = NavigationBarItemDefaults.colors(selectedTextColor = hue.ink, unselectedTextColor = hue.muted, indicatorColor = hue.good)
     tabs.forEachIndexed { i, (id, label, icon) ->
         // Nút gọi trợ lý nằm chính giữa, không phải một màn hình.
-        if (i == 2) NavigationBarItem(false, talk, { Ico("mic", if (talking) hue.err else hue.accent) }, label = { Text(if (talking) "Tắt" else "Trợ lý", style = type.labelSmall, maxLines = 1) }, colors = colors)
+        if (i == 2) NavigationBarItem(false, talk, { Box(Modifier.size(44.dp).clip(CircleShape).background(if (talking) Pink else Mango), contentAlignment = Alignment.Center) { Ico(if (talking) "close" else "mic", if (talking) Color.White else Night, box = 24.dp) } }, label = { Text(if (talking) "Tắt" else "Trợ lý", style = type.labelSmall, maxLines = 1) }, colors = colors)
         val on = id == now
         NavigationBarItem(on, { go(id) }, { Ico(icon, if (on) hue.accent else hue.muted) }, label = { Text(label, style = type.labelSmall, maxLines = 1) }, colors = colors)
     }
