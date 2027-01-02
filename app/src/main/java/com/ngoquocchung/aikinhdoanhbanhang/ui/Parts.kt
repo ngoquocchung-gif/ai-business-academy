@@ -146,12 +146,12 @@ fun TopLine(title: String, onBack: () -> Unit) = Row(Modifier.fillMaxWidth().sta
 }
 
 @Composable
-fun Banner(title: String, body: String, icon: String, onClick: () -> Unit) = Row(
-    Modifier.fillMaxWidth().clip(R20).background(hue.hero).clickable(role = Role.Button, onClick = onClick).padding(18.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically,
+fun Banner(title: String, body: String, icon: String, light: Boolean = false, onClick: () -> Unit) = Row(
+    Modifier.fillMaxWidth().clip(R20).background(if (light) hue.mark else hue.hero).clickable(role = Role.Button, onClick = onClick).padding(18.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically,
 ) {
     Tile(icon, Mango to Night)
-    Column(Modifier.weight(1f)) { T(title, style = type.titleMedium, color = Color.White); T(body, style = type.bodySmall, color = OnHero) }
-    Ico("next", Color.White, box = 20.dp)
+    Column(Modifier.weight(1f)) { T(title, style = type.titleMedium, color = if (light) hue.ink else Color.White); T(body, style = type.bodySmall, color = if (light) hue.ink else OnHero) }
+    Ico("next", if (light) hue.ink else Color.White, box = 20.dp)
 }
 
 @Composable
