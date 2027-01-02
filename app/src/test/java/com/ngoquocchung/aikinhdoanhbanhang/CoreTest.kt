@@ -53,6 +53,15 @@ class CoreTest {
             }
         }
     }
+    @Test fun `o nao cung co loi giai thich de hieu`() {
+        for (i in industries) { for (h in listOf(Hints.customer(i.id), Hints.advantage(i.id))) assertTrue(i.id, h.picks.size >= 5); assertTrue(Hints.price(i.id).example.isNotEmpty()) }
+        for (p in pack.prompts + pro) for (s in Blanks.slots(PromptEngine.fill(p.template, PromptEngine.vars(Profile(industry = industries.last().id, product = "Món lạ"), industries.last())))) {
+            val h = Hints.of(s.name, s.label, "khac"); assertTrue("${p.id} ${s.name}", h.help.length > 15 && h.example.isNotEmpty() && h.label.isNotEmpty())
+        }
+        assertEquals("Giá bán cho khách", Hints.of(Hints.PRICE, "x", "khac").label)
+        val one = Hints.toggle("", "vải mát"); assertEquals("vải mát, có size XL", Hints.toggle(one, "có size XL")); assertEquals("", Hints.toggle(one, "vải mát"))
+        assertEquals("gần trường, gần chợ, có sổ", Hints.toggle("gần trường, gần chợ", "có sổ")); assertEquals("có sổ", Hints.toggle("gần trường, gần chợ, có sổ", "gần trường, gần chợ"))
+    }
     @Test fun `kieu nao cung co tranh ve duoc`() {
         val s = json.decodeFromString<Map<String, List<String>>>(File(dir, "scenes.json").readText())
         for (f in Functions.all) { assertTrue(f.id, s.containsKey(f.id)); assertEquals(f.id, f.cast == Cast.MODEL, s.containsKey("${f.id}+cam")) }

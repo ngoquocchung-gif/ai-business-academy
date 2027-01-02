@@ -60,6 +60,7 @@ import com.ngoquocchung.aikinhdoanhbanhang.BuildConfig
 import com.ngoquocchung.aikinhdoanhbanhang.core.AiTools
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.ngoquocchung.aikinhdoanhbanhang.core.Blanks
+import com.ngoquocchung.aikinhdoanhbanhang.core.Hints
 import com.ngoquocchung.aikinhdoanhbanhang.core.Kind
 import com.ngoquocchung.aikinhdoanhbanhang.core.PromptLibrary
 import com.ngoquocchung.aikinhdoanhbanhang.data.JournalRow
@@ -147,15 +148,13 @@ fun ToolScreen(u: Ui, vm: MainViewModel, id: String, go: Go, back: () -> Unit) {
             }
             if (p.sample.isNotEmpty()) Card { T("Ví dụ kết quả của một shop áo", style = type.titleMedium); T(p.sample); T("Số liệu chỉ để minh họa.", style = type.bodySmall, color = hue.muted) }
             if (wantsPhoto) PhotoBox(vm, m.photo, u.fill("{san_pham}"), u.industry.id)
-            if ("{san_pham}" in p.template) Row(Modifier.fillMaxWidth().clip(R14).background(hue.good).clickable(role = Role.Button) { go("setup") }.padding(16.dp, 12.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-                Ico("shop", hue.accent, box = 20.dp); Column(Modifier.weight(1f)) { T(u.fill("{san_pham}"), style = type.labelMedium); T("Bấm để đổi món, giá, ưu điểm", style = type.bodySmall, color = hue.muted) }; Ico("pen", hue.muted, box = 18.dp)
-            }
+            if ("{san_pham}" in p.template) InfoRow(u, go)
             if (slots.isNotEmpty()) T("Điền vài ô cho đúng việc của bạn. Ô nào chưa có thì bỏ trống.", color = hue.muted)
-            slots.forEach { b -> Field(b.label, values[b.at], b.hint, lines = if (b.hint.startsWith("Dán")) 3 else 1) { v -> values = ArrayList(values).also { it[b.at] = v } } }
+            slots.forEach { b -> Box(Modifier.padding(top = 8.dp)) { Ask(Hints.of(b.name, b.label, u.industry.id), values[b.at], if (b.name.startsWith("DÁN")) 3 else 1) { v -> values = ArrayList(values).also { it[b.at] = v } } } }
             Quiet(if (peek) "Ẩn câu lệnh" else "Xem câu lệnh") { peek = !peek }
             if (peek) Card { T(Blanks.fill(text, values), style = type.bodySmall) }
         }
-        Foot { Main(if (kind == Kind.TEXT && key == null) "Tạo câu lệnh" else "Ra kết quả") { go(vm.run(p, Blanks.fill(text, values))) } }
+        Foot { Main(if (kind == Kind.TEXT && key == null) "Tạo câu lệnh" else "Ra kết quả") { val to = vm.run(p, Blanks.fill(text, values)); vm.rememberSlots(slots, values); go(to) } }
     }
 }
 

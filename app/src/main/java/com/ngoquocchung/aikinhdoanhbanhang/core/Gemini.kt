@@ -22,7 +22,7 @@ data class Turn(val mine: Boolean, val text: String)
 
 enum class AiError(val text: String) {
     KEY("API key không dùng được. Hãy kiểm tra hoặc dán key khác."),
-    QUOTA("Mọi bản Gemini miễn phí của key này đều hết lượt lúc này. Chờ một lát rồi thử lại. Nếu hết lượt trong ngày, Google cấp lại vào khoảng 2 đến 3 giờ chiều giờ Việt Nam."),
+    QUOTA("Khóa này đang hết lượt miễn phí. Chờ một lát rồi thử lại. Nếu hết lượt trong ngày, Google cấp lại vào khoảng 2 đến 3 giờ chiều giờ Việt Nam."),
     BUSY("Gemini đang quá tải. Chờ một phút rồi thử lại."),
     NETWORK("Không kết nối được tới Gemini. Kiểm tra mạng rồi thử lại."),
     BLOCKED("Gemini không trả lời nội dung này. Thử viết lại yêu cầu cho rõ và nhẹ hơn."),

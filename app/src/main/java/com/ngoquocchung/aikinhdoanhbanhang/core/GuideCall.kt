@@ -121,7 +121,7 @@ class GuideCall(private val scope: CoroutineScope, private val sound: Sound, pri
             e != AiError.QUOTA && (ready || handle.isNotEmpty() || greeted) && again < 3 -> { if (again > 0) handle = ""; again++ }
             e == AiError.NETWORK -> return stop(e.text)
             at < Live.models.lastIndex -> { at++; handle = ""; again = 0 }
-            else -> return stop(if (e == AiError.QUOTA) "Các bản trợ lý miễn phí của key này đều hết lượt. Chờ một lát rồi gọi lại. Nếu hết lượt trong ngày, Google cấp lại vào khoảng 2 đến 3 giờ chiều." else e.text, e.needsKey)
+            else -> return stop(if (e == AiError.QUOTA) "Khóa này đang hết lượt nói chuyện miễn phí. Chờ một lát rồi gọi lại. Nếu hết lượt trong ngày, Google cấp lại vào khoảng 2 đến 3 giờ chiều." else e.text, e.needsKey)
         }
         _ui.update { it.copy(state = CallState.CALLING) }; since = now()
         val me = line

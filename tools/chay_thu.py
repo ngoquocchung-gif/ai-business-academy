@@ -46,7 +46,7 @@ def start():
     # Xoay máy giữa lúc khai báo: ngành vừa chọn phải còn.
     adb('shell', 'settings', 'put', 'system', 'accelerometer_rotation', '0')
     for v in ('1', '0'): adb('shell', 'settings', 'put', 'system', 'user_rotation', v); time.sleep(3); alive()
-    tap('Son dưỡng', True); tap('Tiếp tục', True); shot('khai_bao'); tap('Bắt đầu', True); find('Chụp món hàng của bạn'); shot('tao'); swipe(); shot('tao_to_mau'); top()
+    tap('Son dưỡng', True); find('Giá bán cho khách', True); shot('khai_bao_giai_thich'); tap('Tiếp tục', True); shot('khai_bao'); tap('Bắt đầu', True); find('Chụp món hàng của bạn'); shot('tao'); swipe(); shot('tao_to_mau'); top()
 
 def rotate():
     adb('shell', 'settings', 'put', 'system', 'accelerometer_rotation', '0')
@@ -117,7 +117,7 @@ def pro():
     tap('Nắng sớm trên bàn gỗ', True); find('Gửi sang ChatGPT', True, 0); find('dùng đúng sản phẩm'); shot('pro_ket_qua_anh'); back()
     top(); tap('Có người mẫu', True); shot('pro_chon_kieu'); tap('Tùy chọn thêm', True); tap('9:16', True); find('Dạo phố', True); shot('tao_nguoi_mau'); tap('Dạo phố', True); find('Gửi sang ChatGPT', True, 0); find('tỷ lệ 9:16'); shot('pro_nguoi_mau'); back()
     top(); tap('Làm video', True); tap('Chỉ bàn tay', True); tap('10 giây', True); find('Vuốt chất liệu', True); shot('tao_video'); tap('Vuốt chất liệu', True); find('Chép và mở Google Flow', True, 0); find('dài 10 giây'); shot('pro_video'); back()
-    top(); tap('Viết bài', True); find('Khách chê đắt', True); shot('tao_bai'); tap('Khách chê đắt', True); find('Gửi sang ChatGPT', True, 0); shot('pro_viet_bai'); tap('Lưu lại', True); back()
+    top(); tap('Viết bài', True); find('Khách chê đắt', True); shot('tao_bai'); tap('Khách chê đắt', True); find('Gửi sang ChatGPT', True, 0); shot('pro_viet_bai'); find('Món này có gì hay?', True); tap('có số công bố sản phẩm', True); shot('dien_not'); tap('Điền vào câu lệnh', True); top(); find('có số công bố sản phẩm'); shot('da_dien'); find('Lưu lại', True); tap('Lưu lại', True); back()
     tap('Công cụ', True, 0); time.sleep(3); shot('pro_cong_cu')
     for nhom, viec in (('Trả lời khách', 'Khách nghi lừa đảo'), ('Giá bán, lời lỗ', 'Mức giảm giá tối đa'), ('Quản lý shop', 'Hàng dễ vỡ lên đường')):
         tap(nhom, True); find('Hay dùng', True, 0); find(viec, True); shot('pro_nhom'); back(); top()

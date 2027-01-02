@@ -80,6 +80,7 @@ fun MakeScreen(u: Ui, vm: MainViewModel, go: Go) {
             Column(Modifier.padding(20.dp, 14.dp, 20.dp, 6.dp), Arrangement.spacedBy(10.dp)) {
                 KindPick(m.kind) { vm.choose { copy(kind = it) } }
                 if (m.kind != Kind.TEXT) Chips(Cast.entries.map { it.label }, m.cast.ordinal) { vm.choose { copy(cast = Cast.entries[it]) } }
+                if (m.kind == Kind.TEXT) InfoRow(u, go)
                 Row(Modifier.fillMaxWidth().heightIn(min = 48.dp).clip(R14).clickable(role = Role.Button) { more = !more }.padding(horizontal = 4.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
                     T("Tùy chọn thêm", style = type.labelMedium); T(when (m.kind) { Kind.IMAGE -> "Khung ${o.ratio}, bối cảnh ${o.backdrop.ifEmpty { "tự chọn" }.lowercase()}"; Kind.VIDEO -> "${o.seconds} giây, khung ${o.videoRatio}"; Kind.TEXT -> "Giọng ${o.tone.lowercase()}" }, Modifier.weight(1f), type.bodySmall, hue.muted)
                     T(if (more) "Thu gọn" else "Đổi", style = type.labelMedium, color = hue.accent)
@@ -207,6 +208,7 @@ fun ResultScreen(u: Ui, vm: MainViewModel, go: Go, back: () -> Unit) {
             }
             if (made != null && !w.busy && w.error == null) {
                 if (made.meaning.isNotBlank()) Card(color = hue.good) { T("Kết quả sẽ là", style = type.titleMedium); T(made.meaning) }
+                FillCard(u.industry.id, made.prompt) { a, b, c2 -> vm.fillInfo(a, b, c2) }
                 Card {
                     T("Prompt của bạn", style = type.titleMedium)
                     SelectionContainer { T(made.prompt, style = type.bodyMedium) }

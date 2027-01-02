@@ -142,7 +142,7 @@ object Functions {
 object Blanks {
     private val hole = Regex("\\[([^\\]\\n]{1,80})\\]")
     /** Mỗi ô kèm vài chữ đứng trước để người dùng hiểu cần ghi gì. */
-    data class Slot(val at: Int, val label: String, val hint: String)
+    data class Slot(val at: Int, val label: String, val hint: String, val name: String = "")
 
     /** Chỗ "[điền giá bán]" lặp lại nhiều lần trong mẫu thì chỉ hỏi một lần. */
     private fun same(name: String) = name.takeIf { it.startsWith("điền ") }
@@ -151,7 +151,7 @@ object Blanks {
         val name = m.groupValues[1].lowercase().removePrefix("điền ").replaceFirstChar { it.uppercase() }
         val before = template.substring(0, m.range.first).substringAfterLast('\n').substringAfterLast(']').trim(' ', ',', ':', '.', ';', '(', '“').split(Regex("[.;:!?,] ")).last()
             .replace(Regex("[{}]"), "").trim().takeLast(46).let { s -> if (s.length == 46) s.substringAfter(' ') else s }
-        Slot(i, if (name in listOf("Ghi", "Dán", "Số", "Liệt kê", "Tả")) (before.ifEmpty { "Nội dung" }).replaceFirstChar { it.uppercase() } else name, if (name == "Dán") "Dán nội dung vào đây" else name)
+        Slot(i, if (name in listOf("Ghi", "Dán", "Số", "Liệt kê", "Tả")) (before.ifEmpty { "Nội dung" }).replaceFirstChar { it.uppercase() } else name, if (name == "Dán") "Dán nội dung vào đây" else name, m.groupValues[1])
     }
 
     /** Ô bỏ trống thì giữ nguyên ngoặc vuông, để AI biết mà hỏi lại. */
