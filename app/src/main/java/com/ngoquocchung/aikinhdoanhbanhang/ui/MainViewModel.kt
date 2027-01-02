@@ -325,7 +325,13 @@ class MainViewModel(app: Application, private val saved: SavedStateHandle) : And
         if (now == place && id == toolId) return
         place = now; toolId = id
         val mine = byGuide == "$now/$id"; byGuide = ""
-        if (mine) guide.forgetNote() else guide.note(Guide.moved(Guide.place(now), toolName()))
+        if (mine) guide.forgetNote() else guide.note { Guide.moved(Guide.place(place), toolName(), progress()) }
+    }
+    /** Việc Gemini đang làm ở màn hình này. Trống nếu màn hình này không có kết quả. */
+    private fun progress(): String = when (place) {
+        "result" -> _work.value.let { if (it.id == 0L) "" else Guide.progress(it.name, it.busy, it.error) }
+        "gemini" -> _chat.value.let { if (it.id == 0L) "" else Guide.progress(it.title, it.busy, it.error) }
+        else -> ""
     }
     private fun toolName() = if (place == "tool") _ui.value.tools.firstOrNull { it.id == toolId }?.title.orEmpty() else ""
     private fun go(route: String, now: String, id: String = ""): String {
@@ -337,11 +343,9 @@ class MainViewModel(app: Application, private val saved: SavedStateHandle) : And
         val u = _ui.value; val m = _making.value
         return when (c.name) {
             "xem_man_hinh" -> {
-                val p = Guide.place(place); val w = _work.value
-                "Đang ở màn hình ${p.name}${toolName().let { if (it.isEmpty()) "" else ": $it" }}. ${p.about} " +
-                    (if (m.photo == null) "Chưa có ảnh món hàng. " else "Đã có ảnh món hàng. ") + (if (place == "home") "Đang chọn ${m.kind.label}. " else "") +
-                    (if (place == "result") (if (w.busy) "Kết quả ${w.name} đang chờ Gemini viết." else if (w.error != null) "Bị lỗi: ${w.error.text}" else "Kết quả ${w.name} đã xong.") else "") +
-                    (if (place == "gemini") _chat.value.let { if (it.busy) "Bài đang được viết." else if (it.error != null) "Bị lỗi: ${it.error.text}" else "Bài đã viết xong." } else "")
+                val p = Guide.place(place)
+                (progress() + " Đang ở màn hình ${p.name}${toolName().let { if (it.isEmpty()) "" else ": $it" }}. ${p.about} " +
+                    (if (m.photo == null) "Chưa có ảnh món hàng. " else "Đã có ảnh món hàng. ") + (if (place == "home") "Đang chọn ${m.kind.label}." else "")).trim()
             }
             "mo_man_hinh" -> c.args["man_hinh"]?.takeIf { it in Guide.open }?.let { go(it, it) } ?: "Không có màn hình này."
             "tim_cong_cu" -> {
@@ -360,9 +364,9 @@ class MainViewModel(app: Application, private val saved: SavedStateHandle) : And
         }
     }
     init {
-        _making.map { it.photo != null }.distinctUntilChanged().drop(1).onEach { if (it) guide.note("[APP] Người dùng vừa đưa ảnh món hàng vào app xong.") }.launchIn(viewModelScope)
-        _work.map { it.id to it.busy }.distinctUntilChanged().drop(1).onEach { (id, busy) -> if (id != 0L && !busy && place == "result") guide.note("[APP] Kết quả ${_work.value.name} ${if (_work.value.error == null) "đã xong" else "bị lỗi: ${_work.value.error?.text}"}.") }.launchIn(viewModelScope)
-        _chat.map { it.id to it.busy }.distinctUntilChanged().drop(1).onEach { (id, busy) -> if (id != 0L && !busy && place == "gemini") guide.note("[APP] Gemini ${if (_chat.value.error == null) "đã viết xong bài" else "bị lỗi: ${_chat.value.error?.text}"}.") }.launchIn(viewModelScope)
+        _making.map { it.photo != null }.distinctUntilChanged().drop(1).onEach { if (it) guide.note { "[APP] Người dùng vừa đưa ảnh món hàng vào app xong." } }.launchIn(viewModelScope)
+        _work.map { it.id to it.busy }.distinctUntilChanged().drop(1).onEach { (id, _) -> if (id != 0L && place == "result") guide.note { Guide.news(progress()) } }.launchIn(viewModelScope)
+        _chat.map { it.id to it.busy }.distinctUntilChanged().drop(1).onEach { (id, _) -> if (id != 0L && place == "gemini") guide.note { Guide.news(progress()) } }.launchIn(viewModelScope)
     }
     override fun onCleared() { guide.stop() }
 

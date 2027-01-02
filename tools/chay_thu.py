@@ -89,6 +89,9 @@ def tro_ly():
         tap('Tắt micro', True, 0); find('Bật micro', True, 0); tap('Bật micro', True, 0)
         # Người dùng tự chuyển màn hình thì trợ lý được báo.
         back(); tap('Lịch đăng', True, 0); cho('Em thấy màn hình Lịch đăng'); shot('tro_ly_lich')
+        # Gemini còn đang viết thì trợ lý phải nói đang viết, viết xong mới nói xong.
+        tap('Tạo', True, 0); top(); tap('Làm ảnh', True); tap('Chỉ sản phẩm', True); tap('Nắng sớm trên bàn gỗ', True); cho('Đang viết, anh chị chờ chút'); find('Đang phân tích ảnh', scroll=0); shot('tro_ly_dang_viet')
+        cho('Viết xong rồi', 60); find('Prompt viết từ ảnh', True, 0); shot('tro_ly_viet_xong'); back()
         adb('shell', 'input', 'keyevent', '3'); time.sleep(3); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(4); alive(); find('Tắt trợ lý', True, 0)
         rotate(); find('Tắt trợ lý', True, 0)
         tap('Tắt trợ lý', True, 0); time.sleep(1); find('Trợ lý', True, 0)
