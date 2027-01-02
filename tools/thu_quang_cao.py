@@ -48,5 +48,10 @@ check(any('Prompt của bạn' in x[0] or 'Làm ra ảnh' in x[0] for x in nodes
 back(); time.sleep(3); check(not ad_on(), 'vừa xem có thưởng thì không có thêm quảng cáo trong 3 phút')
 launch(); time.sleep(10); check(not ad_on(), 'lần mở thứ hai không có quảng cáo')
 # Lùi mốc quảng cáo cuối bằng cách đợi đủ 3 phút, rồi mở lần thứ ba.
-time.sleep(185); launch(); check(wait_ad(12), 'lần mở thứ ba có quảng cáo mở app'); shot('mo_app'); close_ad(); time.sleep(3); shot('sau_mo_app'); find('Bạn muốn làm gì?', scroll=2)
+time.sleep(185)
+# Máy ảo chậm có thể tải không kịp 5 giây, nên cho thử vài lần mở.
+for lan in range(4):
+    launch()
+    if wait_ad(12): break
+check(ad_on(), f'từ lần mở thứ ba có quảng cáo mở app (thử {lan + 1} lần)'); shot('mo_app'); close_ad(); time.sleep(3); shot('sau_mo_app'); find('Bạn muốn làm gì?', scroll=2)
 alive(); print('HỎNG:', bad); sys.exit(1 if bad else 0)

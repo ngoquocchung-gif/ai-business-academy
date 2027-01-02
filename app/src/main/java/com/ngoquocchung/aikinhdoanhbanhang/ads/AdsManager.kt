@@ -112,7 +112,9 @@ class AdsManager(context: Context, val units: AdUnits) {
         _ready.value = true
         loadAll()
     }
-    private fun loadAll() { full.load(); reward.load(); open.load() }
+    /** Đang chờ quảng cáo mở app thì để nó tải một mình cho nhanh. */
+    private var opening = false
+    private fun loadAll() { open.load(); if (!opening) { full.load(); reward.load() } }
     fun showPrivacyOptions(activity: Activity) = UserMessagingPlatform.showPrivacyOptionsForm(activity) { begin() }
 
     private fun screen(after: () -> Unit) = object : FullScreenContentCallback() {
@@ -171,12 +173,14 @@ class AdsManager(context: Context, val units: AdUnits) {
         return AdRules.onLaunch(System.currentTimeMillis(), lastFull, launches)
     }
     /** Chờ quảng cáo mở app lúc màn hình chờ còn đó, tối đa [wait], rồi hiện. Không kịp thì thôi, để lần sau. */
-    suspend fun openFirst(activity: Activity, visible: () -> Boolean, wait: Long = 3_500) {
+    suspend fun openFirst(activity: Activity, visible: () -> Boolean, wait: Long = 5_000) {
+        opening = true; prepare(activity)
         val got = withTimeoutOrNull(wait) {
             _ready.first { it }
             if (open.peek() == null) { val n = open.done.value; open.load(); open.done.first { it > n || open.peek() != null } }
             open.peek()
         }
+        opening = false; loadAll()
         if (got == null || !visible()) return
         var over = false
         showOpen(activity) { over = true }
