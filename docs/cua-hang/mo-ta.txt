@@ -1,35 +1,48 @@
 AI Kinh Doanh Bán Hàng
 
-Chụp món hàng, bấm một kiểu, có ngay bài bán hàng và câu lệnh làm ảnh, video.
+Chụp món hàng, chọn kiểu: có bài bán hàng, kịch bản và câu lệnh làm ảnh, video
 
-Chụp hàng bằng điện thoại mà khách vẫn lướt qua? Đưa ảnh món hàng vào app, chọn kiểu bạn thích. AI nhìn ảnh rồi viết bài, hoặc soạn sẵn câu lệnh để ChatGPT, Gemini, Google Flow làm ra ảnh và video.
+Bạn bán hàng online mà mỗi ngày lại bí không biết đăng gì? Đưa ảnh món hàng vào app, chọn kiểu bạn thích. AI nhìn ảnh rồi viết bài bán hàng, hoặc soạn câu lệnh để bạn làm ảnh, video bằng ChatGPT, Gemini, Google Flow.
 
-CHỤP, BẤM, CÓ KẾT QUẢ
+BỐN VIỆC, BẤM LÀ LÀM
 
-• Làm ảnh: nền trắng đăng sàn, nền màu, người mẫu nữ, người mẫu nam, dạo phố, cầm trên tay, không khí Tết
-• Làm video: xoay sản phẩm, dạo phố, soi gương, mở hộp, vuốt chất liệu. Chọn 4, 6, 8 hoặc 10 giây
-• Viết bài: Facebook, caption, kịch bản TikTok, tên và mô tả đăng sàn, tin Zalo, trả lời khách chê đắt, lời livestream
-• Chọn khung ảnh, bối cảnh, giọng viết. Chưa ưng thì bấm viết bản khác
+• Làm ảnh: 30 kiểu như nền trắng đăng sàn, người mẫu, dạo phố, cầm trên tay, không khí Tết
+• Làm video: 22 kiểu như xoay sản phẩm, soi gương, mở hộp, vuốt chất liệu
+• Viết bài: Facebook, caption, mô tả đăng sàn, tin Zalo, trả lời khách chê đắt
+• Quay và live: kịch bản video ngắn theo từng cảnh, lời mở đầu và lời chốt đơn khi livestream
+
+ĐỌC KHI QUAY
+
+• Chữ to, tự chạy trên màn hình để bạn đọc khi quay hoặc live
+• Chỉnh được tốc độ và cỡ chữ, dừng lúc nào cũng được
+
+TRỢ LÝ GIỌNG NÓI
+
+• Bấm Trợ lý rồi hỏi bằng tiếng Việt, trợ lý trả lời bằng giọng nói
+• Nhờ trợ lý mở công cụ, điền giúp thông tin món hàng, chỉ bước tiếp theo
+• Micro chỉ bật khi bạn bấm Trợ lý. App không ghi âm, không lưu cuộc nói chuyện
 
 HƠN 2.000 CÔNG CỤ
 
-• Mỗi công cụ một việc: điền vài ô là xong
-• Có công cụ riêng cho thời trang, mỹ phẩm, quán ăn, cà phê, bất động sản, nội thất, nông sản và nhiều nghề khác
-• Lịch đăng bài, nhắc mỗi sáng, lưu lại bài đã làm
+• Mỗi công cụ một việc, điền vài ô là xong, ô nào cũng có gợi ý
+• Có công cụ cho thời trang, mỹ phẩm, quán ăn, cà phê, bất động sản, nội thất, nông sản và nhiều nghề khác
+• Lưu bài đã làm, lên lịch đăng bài và nhắc mỗi sáng
 
-PRO
+MIỄN PHÍ VÀ PRO
 
-• Mở hết các kiểu ảnh, video, bài viết và hơn 2.000 công cụ, không quảng cáo
+• Miễn phí: 9 kiểu và 13 công cụ
+• PRO mở hết các kiểu và công cụ, không quảng cáo
 • Có gói tháng, gói năm (tự gia hạn) và gói trọn đời (trả một lần). Giá hiện rõ trước khi mua, hủy gia hạn lúc nào cũng được trong Google Play
 
 DỮ LIỆU CỦA BẠN
 
 • Không cần tạo tài khoản
-• Thông tin shop, bài đã lưu và lịch đăng lưu trên điện thoại. Ảnh và nội dung chỉ gửi tới Google khi bạn bấm một kiểu và đã nối Gemini
+• Thông tin shop, bài đã lưu và lịch đăng nằm trên điện thoại
+• Ảnh, nội dung và giọng nói chỉ gửi tới Google khi bạn bấm dùng AI hoặc trợ lý
 
 CẦN BIẾT
 
-• Để AI nhìn ảnh và viết trong app, bạn dán API key Gemini của mình. Key miễn phí dùng được, có giới hạn lượt
-• App không tự tạo ảnh hay video. Ảnh, video do ChatGPT, Gemini, Google Flow làm ra từ câu lệnh, các công cụ này có thể thu phí riêng và không liên kết với app
+• Để AI viết và trò chuyện ngay trong app, bạn lấy khóa Gemini của riêng mình trên trang Google, app có nút mở sẵn. Khóa miễn phí dùng được, có giới hạn lượt
+• App không tự tạo ảnh hay video. ChatGPT, Gemini, Google Flow thuộc các công ty khác, có thể thu phí riêng và không liên kết với app
 • AI có thể sai, bạn cần kiểm tra trước khi đăng. App không cam kết doanh thu
 • Dành cho người từ 18 tuổi
