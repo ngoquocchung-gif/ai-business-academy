@@ -12,7 +12,16 @@ import java.io.ByteArrayOutputStream
 import java.io.File
 
 /** Ảnh người dùng chọn, đã thu nhỏ để gửi nhanh. [name] là tệp giữ tạm để dựng lại khi app bị tắt nền; trống là không giữ được. */
-class Photo(val bitmap: Bitmap, val jpeg: ByteArray, val name: String = "")
+class Photo(val bitmap: Bitmap, val jpeg: ByteArray, val name: String = "") {
+    /** Bản nhẹ để Gemini nhìn: vẫn đủ thấy chữ và logo, tải lên nhanh hơn trên mạng di động. */
+    val light: ByteArray by lazy {
+        val big = maxOf(bitmap.width, bitmap.height)
+        if (big <= 1024) jpeg else {
+            val s = Bitmap.createScaledBitmap(bitmap, maxOf(1, bitmap.width * 1024 / big), maxOf(1, bitmap.height * 1024 / big), true)
+            ByteArrayOutputStream().also { s.compress(Bitmap.CompressFormat.JPEG, 82, it) }.toByteArray().takeIf { it.size < jpeg.size } ?: jpeg
+        }
+    }
+}
 
 /** Ảnh của việc đang làm dở, nằm trong vùng riêng của app và không vào bản sao lưu. */
 class PhotoStore(context: Context) {

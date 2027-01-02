@@ -128,6 +128,13 @@ class CoreTest {
         assertEquals(Reply("Chào chị", false), g.ask("AIzaKHOA", listOf(Turn(true, "Viết \"bài\""), Turn(false, "Bài 1"), Turn(true, "ngắn hơn"))))
         assertTrue(seen[0], "POST /models/${Gemini.models[0]}:generateContent" in seen[0] && "x-goog-api-key: AIzaKHOA" in seen[0] && "\"role\":\"model\"" in seen[0] && "Viết \\\"bài\\\"" in seen[0])
     }
+    @Test fun `viet prompt thi khong bat AI nghi lau`() {
+        val made = ok("{\\\"prompt\\\":\\\"p\\\",\\\"meaning\\\":\\\"m\\\",\\\"tip\\\":\\\"t\\\"}")
+        fake(made) { g, seen -> assertEquals("p", g.make("k", ByteArray(9), "viết").prompt); assertTrue(seen[0], "\"thinkingLevel\":\"${Gemini.level(Gemini.models[0])}\"" in seen[0]) }
+        // Bản không nhận mức suy nghĩ thì vẫn ra kết quả, không nhảy sang bản khác.
+        fake(400 to "Thinking level is not supported", made) { g, seen -> g.make("k", ByteArray(9), "viết"); assertEquals(Gemini.models[0], g.used); assertFalse("thinkingLevel" in seen[1]) }
+        assertEquals("low", Gemini.level("gemini-3.8-flash")); assertEquals("low", Gemini.level("gemini-9-flash"))
+    }
     @Test fun `gemini het luot hoac bi go thi sang ban ke`() = fake(429 to "{}", 404 to "{}", ok("Xong", "MAX_TOKENS"), ok("Tiếp")) { g, seen ->
         assertEquals(Reply("Xong", true), g.ask("k", listOf(Turn(true, "a"))))
         // Lần sau dùng ngay bản vừa chạy được.

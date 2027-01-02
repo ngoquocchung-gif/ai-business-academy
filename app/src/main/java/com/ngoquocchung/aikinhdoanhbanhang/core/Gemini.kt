@@ -57,6 +57,12 @@ class Gemini(private val root: String = "https://generativelanguage.googleapis.c
             return (fresh + models.filter { it in seen }).ifEmpty { models }
         }
 
+        /**
+         * Mức suy nghĩ thấp nhất mỗi bản cho phép (đối chiếu tài liệu Google 02/01/2027). Viết prompt hay bài ngắn không cần nghĩ lâu,
+         * mà Helium và Hydrogen mặc định nghĩ ở mức cao nên người dùng phải chờ. Bản lạ dùng "low" vì bản nào cũng nhận.
+         */
+        fun level(model: String) = if (model in listOf("gemini-helium", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3-flash-preview")) "minimal" else "low"
+
         /** Nghỉ bản này bao lâu (mili giây) sau khi Google báo lỗi. Hết lượt trong ngày thì chờ tới nửa đêm giờ Thái Bình Dương, lúc Google cấp lượt mới. */
         fun restFor(code: Int, text: String, now: Long): Long = when {
             code == 404 || Regex("limit: 0\\b").containsMatchIn(text) -> 86_400_000L
@@ -65,6 +71,8 @@ class Gemini(private val root: String = "https://generativelanguage.googleapis.c
                 t.toLocalDate().plusDays(1).atStartOfDay(zone).toInstant().toEpochMilli() - now
             }
             code == 429 -> ((Regex("retry in ([0-9.]+)\\s*s|retryDelay\"\\s*:\\s*\"([0-9.]+)s").find(text)?.groupValues?.drop(1)?.firstOrNull { it.isNotEmpty() }?.toDoubleOrNull() ?: 60.0) * 1000).toLong().coerceIn(15_000, 600_000)
+            // Chờ mãi không trả lời: để lâu hơn mới thử lại, kẻo lần nào cũng phải chờ.
+            code == 0 -> 600_000L
             else -> 120_000L
         }
         private const val RULES = "Bạn giúp người bán hàng nhỏ ở Việt Nam. Trả lời bằng tiếng Việt trừ khi được yêu cầu ngôn ngữ khác. " +
@@ -78,7 +86,8 @@ class Gemini(private val root: String = "https://generativelanguage.googleapis.c
         fun mask(k: String) = k.take(4) + "…" + k.takeLast(4)
 
         /** [photo] là ảnh JPEG, gửi kèm lượt đầu tiên. */
-        fun body(turns: List<Turn>, photo: ByteArray? = null): String = buildJsonObject {
+        fun body(turns: List<Turn>, photo: ByteArray? = null, level: String = ""): String = buildJsonObject {
+            if (level.isNotEmpty()) putJsonObject("generationConfig") { putJsonObject("thinkingConfig") { put("thinkingLevel", level) } }
             put("systemInstruction", buildJsonObject { putJsonArray("parts") { addJsonObject { put("text", RULES) } } })
             putJsonArray("contents") {
                 turns.forEachIndexed { i, t ->
@@ -90,12 +99,13 @@ class Gemini(private val root: String = "https://generativelanguage.googleapis.c
             }
         }.toString()
 
-        fun madeBody(photo: ByteArray, request: String): String = buildJsonObject {
+        fun madeBody(photo: ByteArray, request: String, level: String = ""): String = buildJsonObject {
             putJsonArray("contents") { addJsonObject { put("role", "user"); putJsonArray("parts") {
                 addJsonObject { putJsonObject("inlineData") { put("mimeType", "image/jpeg"); put("data", b64(photo)) } }; addJsonObject { put("text", request) }
             } } }
             putJsonObject("generationConfig") {
                 put("responseMimeType", "application/json")
+                if (level.isNotEmpty()) putJsonObject("thinkingConfig") { put("thinkingLevel", level) }
                 putJsonObject("responseSchema") {
                     put("type", "OBJECT"); putJsonObject("properties") { listOf("prompt", "meaning", "tip").forEach { k -> putJsonObject(k) { put("type", "STRING") } } }
                     putJsonArray("required") { listOf("prompt", "meaning", "tip").forEach { add(JsonPrimitive(it)) } }
@@ -163,20 +173,25 @@ class Gemini(private val root: String = "https://generativelanguage.googleapis.c
         return list.filter { (rest[it] ?: 0) <= now }.ifEmpty { list }
     }
 
+    /** Hỏi trước Google xem có những bản nào, để lúc người dùng bấm thì không phải chờ thêm bước này. */
+    fun warm(apiKey: String) { candidates(apiKey) }
+
     /** Gọi trên luồng nền. Ném [AiException] khi mọi bản Gemini đều không trả lời. */
-    fun ask(apiKey: String, turns: List<Turn>, photo: ByteArray? = null): Reply = run(apiKey, body(turns, photo)) { read(it) }
+    fun ask(apiKey: String, turns: List<Turn>, photo: ByteArray? = null): Reply = run(apiKey, { body(turns, photo, it) }) { read(it) }
 
     /** Gemini nhìn ảnh rồi viết ra một prompt làm ảnh hoặc làm video. */
     fun make(apiKey: String, photo: ByteArray, request: String): Made =
-        run(apiKey, madeBody(photo, request)) { readMade(read(it, false).text) }
+        run(apiKey, { madeBody(photo, request, it) }) { readMade(read(it, false).text) }
 
     /** Thử lần lượt từng bản miễn phí. Một bản từ chối thì sang bản kế; chỉ dừng ngay khi lỗi nằm ở chính key, khu vực hoặc mạng. */
-    private fun <R> run(apiKey: String, body: String, order: (List<String>) -> List<String> = { it }, parse: (String) -> R): R {
+    private fun <R> run(apiKey: String, body: (String) -> String, order: (List<String>) -> List<String> = { it }, parse: (String) -> R): R {
         var last = AiError.OTHER; val log = mutableListOf<String>()
         for (m in order(candidates(apiKey))) {
             var code = 0; var text = ""
             val e = try {
-                call("$base/$m:generateContent", apiKey, body).let { code = it.first; text = it.second }
+                call("$base/$m:generateContent", apiKey, body(level(m))).let { code = it.first; text = it.second }
+                // Bản nào không nhận mức suy nghĩ này thì hỏi lại theo mặc định của nó.
+                if (code == 400 && "thinking" in text.lowercase()) call("$base/$m:generateContent", apiKey, body("")).let { code = it.first; text = it.second }
                 if (code == 200) { val r = parse(text); used = m; rest.remove(m); trace = ""; return r }
                 errorOf(code, text)
             } catch (x: AiException) { x.error } catch (x: IllegalArgumentException) { AiError.OTHER }
@@ -195,13 +210,13 @@ class Gemini(private val root: String = "https://generativelanguage.googleapis.c
 
     /** null là key dùng được. Hỏi thử một câu thật, vì xem được danh sách chưa chắc đã được dùng. Thử bản nhẹ trước để dành lượt của bản mới. */
     fun check(apiKey: String): AiError? = try {
-        run(apiKey, body(listOf(Turn(true, "Trả lời đúng một chữ: chào"))), { it.reversed() }) { }; null
+        run(apiKey, { body(listOf(Turn(true, "Trả lời đúng một chữ: chào")), level = it) }, { it.reversed() }) { }; null
     } catch (e: AiException) { e.error }
 
     private fun call(url: String, apiKey: String, body: String?): Pair<Int, String> {
         val c = try { URL(url).openConnection() as HttpURLConnection } catch (e: IOException) { throw AiException(AiError.NETWORK) }
         try {
-            c.connectTimeout = 15_000; c.readTimeout = 60_000
+            c.connectTimeout = 10_000; c.readTimeout = 30_000
             c.setRequestProperty("x-goog-api-key", apiKey)
             if (body != null) {
                 c.requestMethod = "POST"; c.doOutput = true; c.setRequestProperty("Content-Type", "application/json; charset=utf-8")
