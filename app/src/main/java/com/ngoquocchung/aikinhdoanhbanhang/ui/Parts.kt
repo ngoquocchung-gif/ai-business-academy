@@ -128,10 +128,45 @@ fun Steps(now: Int, all: Int, modifier: Modifier = Modifier) = Row(modifier.sema
     repeat(all) { Box(Modifier.weight(1f).height(6.dp).clip(Pill).background(if (it <= now) hue.accent else hue.line)) }
 }
 
+/** Bốn việc chính, mỗi việc một màu đi theo người dùng từ màn hình đầu tới lúc ra kết quả. */
+enum class Job(val label: String, val sub: String, val back: Color, val ink: Color, val scene: String, val route: String) {
+    IMAGE("Làm ảnh", "Ảnh đẹp để đăng bán", Mango, Night, "anh_dao_pho", "make/IMAGE"),
+    VIDEO("Làm video", "Video từ ảnh món hàng", Pink, Color.White, "video_xoay", "make/VIDEO"),
+    TEXT("Viết bài", "Bài đăng, tin nhắn, mô tả", Color(0xFF2560A8), Color.White, "bai_facebook", "make/TEXT"),
+    LIVE("Quay và live", "Lời nói sẵn để quay", Color(0xFF5A3E9B), Color.White, "bai_livestream", "live"),
+}
+
+/** Đầu trang của bốn mục chính: mái hiên cửa hàng chạy hết bề ngang. */
 @Composable
-fun Head(title: String, sub: String = "", side: @Composable () -> Unit = {}) = Row(Modifier.fillMaxWidth().statusBarsPadding().padding(20.dp, 20.dp, 20.dp, 16.dp), verticalAlignment = Alignment.CenterVertically) {
-    Column(Modifier.weight(1f), Arrangement.spacedBy(2.dp)) { T(title, Modifier.semantics { heading() }, type.displaySmall.copy(fontSize = 27.sp, lineHeight = 34.sp)); if (sub.isNotEmpty()) T(sub, color = hue.muted) }
-    side()
+fun Head(title: String, sub: String = "", back: (() -> Unit)? = null, side: @Composable () -> Unit = {}) = Column {
+    Column(Modifier.fillMaxWidth().clip(HeadShape).background(hue.hero).statusBarsPadding()) {
+        Awning(height = 20.dp)
+        Row(Modifier.fillMaxWidth().padding(if (back == null) 20.dp else 8.dp, 14.dp, 20.dp, 20.dp), verticalAlignment = Alignment.CenterVertically) {
+            if (back != null) IconBtn("back", "Về các nhóm việc", Color.White, onClick = back)
+            Column(Modifier.weight(1f), Arrangement.spacedBy(2.dp)) { T(title, Modifier.semantics { heading() }, type.headlineMedium, Color.White); if (sub.isNotEmpty()) T(sub, color = OnHero) }
+            side()
+        }
+    }
+    Box(Modifier.height(16.dp))
+}
+val HeadShape = RoundedCornerShape(bottomStart = 28.dp, bottomEnd = 28.dp)
+
+/** Đầu trang mang màu của việc đang làm. */
+@Composable
+fun ColorHead(title: String, sub: String, job: Job, back: () -> Unit, below: @Composable () -> Unit = {}) = Column(Modifier.fillMaxWidth().clip(HeadShape).background(job.back).statusBarsPadding().padding(bottom = 18.dp)) {
+    Row(Modifier.fillMaxWidth().padding(8.dp, 6.dp, 20.dp, 0.dp), verticalAlignment = Alignment.CenterVertically) {
+        IconBtn("back", "Quay lại", job.ink, onClick = back); T(title, Modifier.semantics { heading() }, type.headlineMedium, job.ink)
+    }
+    Column(Modifier.padding(horizontal = 20.dp)) { if (sub.isNotEmpty()) T(sub, color = job.ink); below() }
+}
+
+/** Các bước phải làm theo thứ tự. */
+@Composable
+fun Todo(steps: List<String>) = Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+    steps.forEachIndexed { i, s -> Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+        Box(Modifier.size(28.dp).clip(Pill).background(Mango), contentAlignment = Alignment.Center) { T("${i + 1}", style = type.labelMedium, color = Night) }
+        T(s, Modifier.weight(1f).padding(top = 3.dp))
+    } }
 }
 
 @Composable

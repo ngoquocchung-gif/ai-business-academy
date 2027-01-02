@@ -12,6 +12,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -75,12 +76,14 @@ fun ProPill(go: Go) = Row(Modifier.padding(start = 10.dp).heightIn(min = 48.dp).
     Ico("star", Night, box = 16.dp, filled = true); T("Mua PRO", style = type.labelMedium, color = Night)
 }
 
+private val groupArt = mapOf("khach" to "bai_tra_loi", "bai" to "bai_zalo", "anh" to "anh_don_nen", "video" to "bai_livestream", "tien" to "nhom_tien", "kehoach" to "nhom_ke_hoach", "san" to "bai_mo_ta_san", "shop" to "nhom_kho", "ai" to "nhom_ai")
+
 /** Kho công cụ. Mở ra chỉ thấy các nhóm việc; chọn nhóm rồi mới thấy từng việc, việc nào cũng ghi rõ nhận được gì. */
 @Composable
-fun ToolsScreen(u: Ui, vm: MainViewModel, go: Go) {
+fun ToolsScreen(u: Ui, vm: MainViewModel, go: Go, start: String = "", leave: () -> Unit = {}) {
     LaunchedEffect(u.grant) { vm.loadProPrompts() }
     val all = u.tools
-    var open by rememberSaveable { mutableStateOf("") }
+    var open by rememberSaveable { mutableStateOf(start) }
     var tab by rememberSaveable { mutableStateOf("") }
     var find by rememberSaveable { mutableStateOf("") }
     val need = Need.entries.firstOrNull { it.id == open }
@@ -91,19 +94,21 @@ fun ToolsScreen(u: Ui, vm: MainViewModel, go: Go) {
     }
     val list = rememberLazyListState()
     LaunchedEffect(open, t) { list.scrollToItem(0) }
-    BackHandler(need != null || find.isNotEmpty()) { if (find.isNotEmpty()) find = "" else open = "" }
+    val close: () -> Unit = { if (start.isNotEmpty()) leave() else open = "" }
+    BackHandler(need != null || find.isNotEmpty()) { if (find.isNotEmpty()) find = "" else close() }
     LazyColumn(Modifier.fillMaxSize(), list) {
         item {
-            if (need == null || find.isNotBlank()) Head(if (find.isBlank()) "Bạn đang cần gì?" else "Kết quả tìm", if (find.isBlank()) "Chọn một việc, app làm phần còn lại" else "${shown.size} việc khớp") { if (u.grant == null) ProPill(go) }
-            else Row(Modifier.statusBarsPadding().padding(8.dp, 16.dp, 20.dp, 12.dp), verticalAlignment = Alignment.CenterVertically) { IconBtn("back", "Về các nhóm việc") { open = "" }; Column(Modifier.weight(1f)) { H1(need.label); T(need.hint, color = hue.muted) } }
+            if (need == null || find.isNotBlank()) Head(if (find.isBlank()) "Bạn đang cần gì?" else "Kết quả tìm", if (find.isBlank()) "Chọn một việc, app làm phần còn lại" else "${shown.size} việc khớp", if (find.isBlank()) null else ({ find = "" })) { if (u.grant == null) ProPill(go) }
+            else Head(need.label, need.hint, close)
         }
         item { Box(Modifier.padding(20.dp, 0.dp, 20.dp, 12.dp)) { Field("Tìm việc cần làm", find, "ví dụ: khách chê đắt, đổi nền", icon = "search") { find = it } } }
         if (need == null && find.isBlank()) {
             items(Need.entries.chunked(2), key = { it.first().id }) { pair ->
-                Row(Modifier.padding(horizontal = 20.dp, vertical = 5.dp).height(IntrinsicSize.Min), Arrangement.spacedBy(10.dp)) {
+                Row(Modifier.padding(horizontal = 20.dp, vertical = 7.dp).height(IntrinsicSize.Min), Arrangement.spacedBy(14.dp)) {
                     pair.forEach { n ->
-                        Column(Modifier.weight(1f).fillMaxHeight().heightIn(min = 124.dp).clip(R20).background(hue.tones[n.ordinal % hue.tones.size].first).clickable(role = Role.Button) { tab = ""; open = n.id }.padding(16.dp), Arrangement.spacedBy(6.dp)) {
-                            Ico(n.icon, hue.tones[n.ordinal % hue.tones.size].second, box = 34.dp); T(n.label, Modifier.padding(top = 4.dp), type.titleMedium); T(n.hint, style = type.bodySmall)
+                        Column(Modifier.weight(1f).fillMaxHeight().clip(R20).background(hue.tones[n.ordinal % hue.tones.size].first).clickable(role = Role.Button) { if (n.id == "video") go("live") else { tab = ""; open = n.id } }) {
+                            Scene(u.scene(groupArt[n.id].orEmpty()), u.industry.id, Modifier.fillMaxWidth().aspectRatio(1.7f))
+                            Column(Modifier.padding(14.dp, 11.dp, 12.dp, 14.dp), Arrangement.spacedBy(3.dp)) { T(n.label, style = type.titleMedium); T(n.hint, style = type.bodySmall) }
                         }
                     }
                     if (pair.size == 1) Box(Modifier.weight(1f))
@@ -233,7 +238,7 @@ private fun ScheduleDialog(row: ScheduleRow, close: () -> Unit, save: (ScheduleR
 }
 
 @Composable
-fun JournalScreen(u: Ui, id: Long, vm: MainViewModel, back: () -> Unit) {
+fun JournalScreen(u: Ui, id: Long, vm: MainViewModel, go: Go, back: () -> Unit) {
     // Android vừa dựng lại app thì nhật ký đọc xong sau màn hình này một chút. Chưa đọc xong mà mở thì sẽ thấy ô trống.
     if (id != 0L && !u.journalReady) { Box(Modifier.fillMaxSize().background(hue.bg), contentAlignment = Alignment.Center) { CircularProgressIndicator() }; return }
     val old = remember(id) { u.journal.firstOrNull { it.id == id } }
@@ -251,7 +256,7 @@ fun JournalScreen(u: Ui, id: Long, vm: MainViewModel, back: () -> Unit) {
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(12.dp)) {
             Field("Tên", title, "ví dụ: Bài Facebook số 2") { title = it }
             Field("Nội dung và ghi chú", text, "Dán hoặc gõ nội dung", lines = 8) { text = it }
-            if (old != null) { Second("Sao chép nội dung") { c.copy(text) }; Quiet("Xóa bài này") { sure = true } }
+            if (old != null) { Main("Đọc khi quay", gold = true) { vm.read(text); go("read") }; Second("Sao chép nội dung") { c.copy(text) }; Quiet("Xóa bài này") { sure = true } }
         }
         Foot { Main("Lưu", enabled = text.isNotBlank()) { vm.saveJournal(JournalRow(old?.id ?: 0, "", title.trim().ifEmpty { "Bài ngày ${dayText(u.today)}" }, text.trim(), old?.createdAt ?: System.currentTimeMillis())); back() } }
     }
@@ -269,10 +274,7 @@ fun ProfileScreen(u: Ui, vm: MainViewModel, go: Go, askNotify: (() -> Unit) -> U
     )
     LazyColumn(Modifier.fillMaxSize()) {
         item {
-            Row(Modifier.statusBarsPadding().padding(20.dp), Arrangement.spacedBy(16.dp), Alignment.CenterVertically) {
-                ProductArt(u.industry.id, u.industry.name, Modifier.size(68.dp).clip(R20))
-                Column(Modifier.weight(1f)) { H1(u.fill("{san_pham}")); T(u.industry.name, color = hue.muted) }
-            }
+            Head(u.fill("{san_pham}"), u.industry.name) { ProductArt(u.industry.id, u.industry.name, Modifier.size(64.dp).clip(R20)) }
         }
         item {
             Column(Modifier.padding(horizontal = 20.dp), Arrangement.spacedBy(28.dp)) {

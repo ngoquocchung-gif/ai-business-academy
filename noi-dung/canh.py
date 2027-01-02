@@ -143,6 +143,12 @@ cv['bai_quang_cao'] = [B('DCF0F2'), R(18, 10, 84, 72, WHITE, 4), R(18, 10, 84, 4
 cv['bai_cham_anh'] = [B('E8EDEA'), R(28, 8, 64, 52, WHITE, 2), R(32, 12, 56, 44, SKY), *P(60, 35, 38, 0, False), *[star(30 + i * 15, 74, 7, MANGO if i < 4 else 'C7D2CC') for i in range(5)]]
 cv['bai_khach_hop'] = [B('FFF0C9')] + sum([[C(x, 36, 9, SKIN), F(f'M{x-9} 34Q{x-9} 24 {x} 24Q{x+9} 24 {x+9} 34Q{x} 28 {x-9} 34Z', h), F(f'M{x-14} 74Q{x-14} 48 {x} 48Q{x+14} 48 {x+14} 74Z', c)] for x, c, h in [(24, PINK, HAIR), (96, '28568F', HAIR), (60, LEAF, 'A7A29C')]], []) + P(60, 66, 22, 0, False)
 
+# Nhóm công cụ
+cv['nhom_tien'] = [B('FFF0C9'), R(30, 12, 42, 66, NIGHT, 6), R(35, 18, 32, 14, MINT, 2), *[R(35 + c * 11, 38 + r * 12, 9, 9, PINK if (r, c) == (2, 2) else WHITE, 2) for r in range(3) for c in range(3)], *[E(92, 74 - i * 7, 15, 5, MANGO if i % 2 else 'E5A91F') for i in range(6)]]
+cv['nhom_ke_hoach'] = [B('E1F3E9'), R(24, 16, 72, 62, WHITE, 5), R(24, 16, 72, 15, PINK, 5), R(24, 25, 72, 6, PINK), S('M40 11v10M80 11v10', NIGHT, 3), *[R(31 + c * 13, 37 + r * 13, 9, 9, MANGO if (r, c) in ((0, 2), (1, 4), (2, 1)) else 'E4E9E6', 2) for r in range(3) for c in range(5)]]
+cv['nhom_kho'] = [B('E3ECF8'), R(10, 76, 100, 4, WOOD2), *box(40, 52, 38, 24), *box(82, 52, 34, 24), *box(58, 27, 34, 23)]
+cv['nhom_ai'] = [B('E8DDF5'), *bubble(20, 16, 62, 34, WHITE), *lines(28, 25, 44, 3), *bubble(50, 56, 52, 18, '5A3E9B', False), star(96, 24, 11), star(108, 42, 6), star(16, 66, 6)]
+
 if __name__ == '__main__':
     out = os.path.join(os.path.dirname(__file__), '../app/src/main/assets/content/scenes.json')
     json.dump(cv, open(out, 'w'), ensure_ascii=False, separators=(',', ':')); print(len(cv), 'tranh', os.path.getsize(out) // 1024, 'KB')

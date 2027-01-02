@@ -62,6 +62,15 @@ class CoreTest {
         val one = Hints.toggle("", "vải mát"); assertEquals("vải mát, có size XL", Hints.toggle(one, "có size XL")); assertEquals("", Hints.toggle(one, "vải mát"))
         assertEquals("gần trường, gần chợ, có sổ", Hints.toggle("gần trường, gần chợ", "có sổ")); assertEquals("có sổ", Hints.toggle("gần trường, gần chợ, có sổ", "gần trường, gần chợ"))
     }
+    @Test fun `quay va live du viec cho tung buoc`() {
+        val all = (pack.prompts + pro).distinctBy { it.id }
+        for ((isLive, steps) in listOf(true to Studio.live, false to Studio.video)) {
+            for (s in steps) for (id in s.ids) assertTrue("${s.name} $id", all.any { it.id == id && it.need == "video" })
+            for (i in industries) for (s in steps) { val t = Studio.tools(s, all, i.id, isLive); assertTrue(t.size >= 3); assertEquals(t.size, t.distinctBy { it.id }.size) }
+            assertNotNull(Studio.first(all, isLive)); assertNotNull(Studio.first(pack.prompts, isLive))
+        }
+        assertEquals("Cảnh 1\nChào cả nhà!\n0-3 giây. Cầm son lên", Studio.spoken("## Cảnh 1\n- **Chào cả nhà!**\n|---|---|\n| 0-3 giây | Cầm son lên |"))
+    }
     @Test fun `kieu nao cung co tranh ve duoc`() {
         val s = json.decodeFromString<Map<String, List<String>>>(File(dir, "scenes.json").readText())
         for (f in Functions.all) { assertTrue(f.id, s.containsKey(f.id)); assertEquals(f.id, f.cast == Cast.MODEL, s.containsKey("${f.id}+cam")) }

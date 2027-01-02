@@ -70,10 +70,7 @@ fun SetupScreen(u: Ui, first: Boolean, save: (Profile) -> Unit, close: () -> Uni
     BackHandler(n > 0) { n-- }
     val ind = u.industries.firstOrNull { it.id == p.industry } ?: u.industries.last()
     Column(Modifier.fillMaxSize().background(hue.bg).imePadding()) {
-        if (n == 0 && first) Row(Modifier.fillMaxWidth().statusBarsPadding().padding(20.dp, 16.dp, 20.dp, 8.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
-            Column(Modifier.size(44.dp).clip(R12).background(Leaf)) { Awning(height = 14.dp); Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { Ico("spark", Mango, box = 20.dp) } }
-            Column(Modifier.weight(1f)) { T("AI Kinh Doanh Bán Hàng", style = type.titleMedium); T("Dùng được với ChatGPT, Claude, Gemini và các AI khác", style = type.bodySmall, color = hue.muted) }
-        }
+        if (n == 0 && first) Head("Chào bạn!", "Chụp món hàng, app lo ảnh, video và bài bán") { Ico("spark", Mango, box = 34.dp) }
         else Row(Modifier.fillMaxWidth().statusBarsPadding().padding(8.dp, 8.dp, 20.dp, 0.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
             IconBtn("back", "Quay lại") { if (n > 0) n-- else close() }
             Steps(n, 3, Modifier.weight(1f))
