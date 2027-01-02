@@ -1,6 +1,7 @@
 package com.ngoquocchung.aikinhdoanhbanhang
 
 import android.app.Application
+import com.ngoquocchung.aikinhdoanhbanhang.ads.AdUnits
 import com.ngoquocchung.aikinhdoanhbanhang.ads.AdsManager
 import com.ngoquocchung.aikinhdoanhbanhang.billing.BillingManager
 import com.ngoquocchung.aikinhdoanhbanhang.core.Gemini
@@ -26,7 +27,7 @@ class Box(app: Application) {
     val guide = GuideCall(scope, PhoneSound(app), BuildConfig.GEMINI_ROOT)
     val photos = PhotoStore(app)
     val billing = BillingManager(app, prefs, PurchaseCheck(BuildConfig.PLAY_LICENSE_KEY), BuildConfig.OPEN_PRO, scope)
-    val ads by lazy { AdsManager(app, BuildConfig.AD_INTERSTITIAL_ID) }
+    val ads by lazy { AdsManager(app, AdUnits(BuildConfig.AD_INTERSTITIAL_ID, BuildConfig.AD_REWARD_ID, BuildConfig.AD_BANNER_ID, BuildConfig.AD_OPEN_ID)) }
 }
 
 class AcademyApp : Application() {

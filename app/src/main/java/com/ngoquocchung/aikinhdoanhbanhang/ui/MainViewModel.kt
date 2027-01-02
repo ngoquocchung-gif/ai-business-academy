@@ -95,6 +95,9 @@ data class GeminiChat(
 )
 data class KeyState(val busy: Boolean = false, val ok: Boolean = false, val message: String = "")
 
+/** Không mở màn hình nào, ở lại chỗ cũ. */
+const val STAY = "o-lai"
+
 class MainViewModel(app: Application, private val saved: SavedStateHandle) : AndroidViewModel(app) {
     val box = (app as AcademyApp).box
     private val _ui = MutableStateFlow(Ui())
@@ -176,10 +179,15 @@ class MainViewModel(app: Application, private val saved: SavedStateHandle) : And
         if (p == null) Toast.makeText(getApplication(), "Không mở được ảnh này, hãy chọn ảnh khác", Toast.LENGTH_LONG).show() else _making.update { it.copy(photo = p) }
     }
 
-    /** Trả về màn hình cần mở. */
-    fun run(f: Fn): String {
+    /** Kiểu PRO người dùng miễn phí vừa bấm, đang hỏi có xem quảng cáo để dùng một lần không. */
+    private val _locked = MutableStateFlow<Fn?>(null)
+    val locked: StateFlow<Fn?> = _locked
+    fun closeLocked() { _locked.value = null }
+
+    /** Trả về màn hình cần mở. [earned] là đã xem hết quảng cáo để dùng kiểu này một lần. */
+    fun run(f: Fn, earned: Boolean = false): String {
         val u = _ui.value; val m = _making.value
-        if (!AccessPolicy.canRun(f, u.grant)) return "pro"
+        if (!earned && !AccessPolicy.canRun(f, u.grant)) { if (!box.ads.canReward) return "pro"; _locked.value = f; return STAY }
         val o = m.options; val key = box.vault.key.value
         if (f.kind == Kind.TEXT && key != null) return chat(f.name, Functions.writeRequest(f, o, u.vars, m.photo != null), m.photo)
         return start(f.name, f.kind, Functions.ready(f, o, u.vars), if (f.kind == Kind.TEXT) Functions.writeRequest(f, o, u.vars, m.photo != null) else Functions.promptRequest(f, o, u.vars.getValue("san_pham")), f.id)

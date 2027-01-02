@@ -45,6 +45,9 @@ class BillingManager(
     private val _state = MutableStateFlow(BuyState.IDLE)
     val offers: StateFlow<List<PlanOffer>> = _offers
     val grant: StateFlow<Grant?> = _grant
+    private val _known = MutableStateFlow(false)
+    /** Đã đọc xong quyền PRO lưu trên máy. Trước đó [grant] trống chưa có nghĩa là người dùng miễn phí. */
+    val known: StateFlow<Boolean> = _known
     val state: StateFlow<BuyState> = _state
     private val lock = Mutex()
     /** Thuê bao đang chạy, cần khi đổi sang gói khác của cùng thuê bao. */
@@ -61,6 +64,7 @@ class BillingManager(
         scope.launch {
             // Đọc lần xác nhận cũ trước, rồi mới hỏi Google Play, để câu trả lời mới luôn thắng.
             _grant.value = if (open) Grant(System.currentTimeMillis(), true) else AccessPolicy.remembered(prefs.grant.first(), System.currentTimeMillis())
+            _known.value = true
             if (open) return@launch
             client.startConnection(object : BillingClientStateListener {
                 override fun onBillingSetupFinished(result: BillingResult) {

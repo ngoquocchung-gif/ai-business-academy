@@ -19,7 +19,20 @@ Nên làm thêm: Play Console > Kiếm tiền > Thiết lập kiếm tiền, ch�
 Không cần máy chủ, Cloudflare hay service account.
 
 ## 3. AdMob
-Khi tài khoản được duyệt, điền `academy.admobAppId` và `academy.admobInterstitialId`. Bản debug luôn dùng mã thử nghiệm của Google. Tạo thông báo đồng ý trong AdMob > Quyền riêng tư và thông báo.
+Đã điền trong `gradle.properties`: mã app và bốn đơn vị quảng cáo. Tài khoản AdMob vào bằng Gmail ngoquocchung01. Loại nào để trống mã thì loại đó tắt.
+
+| Loại | Hiện khi nào |
+|---|---|
+| Có thưởng | Người dùng miễn phí bấm một kiểu PRO và tự chọn xem quảng cáo để dùng một lần, tối đa 10 lần một ngày |
+| Toàn màn hình | Rời màn hình kết quả, trừ kết quả đầu tiên |
+| Khi mở app | Từ lần mở thứ ba, và khi quay lại sau ít nhất 10 phút |
+| Biểu ngữ | Cuối các tab Tạo, Công cụ, Lịch đăng |
+
+Hai quảng cáo che màn hình cách nhau ít nhất 3 phút. Muốn chỉnh thì sửa `core/AdRules.kt`. Người dùng PRO không thấy quảng cáo.
+
+Bản debug luôn dùng mã mẫu của Google. Bản dùng thử thường mở sẵn PRO nên không có quảng cáo; muốn xem quảng cáo thì lấy tệp `ai-kinh-doanh-ban-hang-xem-quang-cao` trong Actions. **Không tự bấm quảng cáo thật**, AdMob có thể khóa tài khoản.
+
+Sau khi app phát hành công khai: vào AdMob, thêm cửa hàng cho app để được duyệt. Trước bước đó Google hạn chế lượng quảng cáo.
 
 ## 4. Google Play
 Cần trang chính sách quyền riêng tư công khai (nội dung có trong app, mục Cá nhân), ảnh chụp màn hình, phần An toàn dữ liệu, khai báo có quảng cáo, và đợt thử nghiệm kín nếu tài khoản của bạn bị yêu cầu.

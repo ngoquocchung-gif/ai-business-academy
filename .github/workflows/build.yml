@@ -24,6 +24,10 @@ jobs:
         run: mkdir -p dist && cp app/build/outputs/apk/debug/app-debug.apk dist/ai-kinh-doanh-ban-hang.apk
       - uses: actions/upload-artifact@v4
         with: { name: ai-kinh-doanh-ban-hang-apk, path: dist/ai-kinh-doanh-ban-hang.apk }
+      - name: Bản khóa PRO để xem quảng cáo mẫu
+        run: ./gradlew --no-daemon assembleDebug -Pacademy.openPro=false && mkdir -p dist-ads && cp app/build/outputs/apk/debug/app-debug.apk dist-ads/ai-kinh-doanh-ban-hang-xem-quang-cao.apk
+      - uses: actions/upload-artifact@v4
+        with: { name: ai-kinh-doanh-ban-hang-xem-quang-cao, path: dist-ads/ai-kinh-doanh-ban-hang-xem-quang-cao.apk }
       - name: Build AAB đã ký
         if: github.event_name != 'pull_request'
         env:

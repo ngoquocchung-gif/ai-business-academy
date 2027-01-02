@@ -8,7 +8,7 @@ Kotlin, Jetpack Compose, Material 3, MVVM, một module `app`. Không có máy c
 | `core/` | Logic thuần Kotlin, có kiểm thử: các kiểu ảnh, video, bài viết; ghép prompt; gọi Gemini; phân quyền |
 | `data/` | Room (bài đã lưu, lịch, công cụ ghim), DataStore (hồ sơ, cài đặt), nội dung |
 | `billing/` | Google Play Billing, giá lấy từ Google Play |
-| `ads/` | AdMob và màn hình đồng ý |
+| `ads/` | AdMob, biểu ngữ, màn hình đồng ý. Lịch hiện ở `core/AdRules.kt` |
 | `work/` | Nhắc lịch đăng bằng WorkManager |
 | `ui/` | Giao diện |
 | `assets/content/` | Ngành và hơn 2.000 mẫu prompt |

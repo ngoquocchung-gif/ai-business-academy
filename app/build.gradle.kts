@@ -11,7 +11,12 @@ val keystore: String? = System.getenv("KEYSTORE_FILE")
 
 // Mã AdMob thử nghiệm công khai của Google, dùng cho bản debug.
 val testAppId = "ca-app-pub-3940256099942544~3347511713"
-val testInterstitial = "ca-app-pub-3940256099942544/1033173712"
+val adUnits = listOf(
+    Triple("AD_INTERSTITIAL_ID", "admobInterstitialId", "ca-app-pub-3940256099942544/1033173712"),
+    Triple("AD_REWARD_ID", "admobRewardId", "ca-app-pub-3940256099942544/5224354917"),
+    Triple("AD_BANNER_ID", "admobBannerId", "ca-app-pub-3940256099942544/9214589741"),
+    Triple("AD_OPEN_ID", "admobOpenId", "ca-app-pub-3940256099942544/9257395921"),
+)
 
 android {
     namespace = "com.ngoquocchung.aikinhdoanhbanhang"
@@ -41,8 +46,9 @@ android {
         debug {
             applicationIdSuffix = ".debug"
             // APK tải về để dùng thử mở sẵn PRO. Bản đưa lên Google Play là bản release, vẫn khóa PRO.
-            buildConfigField("boolean", "OPEN_PRO", "true")
-            buildConfigField("String", "AD_INTERSTITIAL_ID", "\"$testInterstitial\"")
+            // Thêm -Pacademy.openPro=false để có bản dùng thử khóa PRO, xem được quảng cáo mẫu của Google.
+            buildConfigField("boolean", "OPEN_PRO", "${conf("openPro") != "false"}")
+            adUnits.forEach { (field, _, test) -> buildConfigField("String", field, "\"$test\"") }
             manifestPlaceholders["admobAppId"] = testAppId
         }
         release {
@@ -50,7 +56,7 @@ android {
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             // Chưa có mã thật thì tắt quảng cáo, không dùng mã thử trong bản phát hành.
-            buildConfigField("String", "AD_INTERSTITIAL_ID", "\"${conf("admobInterstitialId")}\"")
+            adUnits.forEach { (field, name, _) -> buildConfigField("String", field, "\"${conf(name)}\"") }
             manifestPlaceholders["admobAppId"] = conf("admobAppId").ifEmpty { testAppId }
             if (keystore != null) signingConfig = signingConfigs.getByName("release")
         }

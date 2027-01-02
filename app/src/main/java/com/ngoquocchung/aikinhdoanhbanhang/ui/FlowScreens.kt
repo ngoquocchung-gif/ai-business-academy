@@ -154,7 +154,7 @@ fun ProScreen(u: Ui, offers: List<PlanOffer>, state: BuyState, buy: (PlanOffer) 
                     Group {
                         Compare("", "Miễn phí", "PRO", true)
                         listOf(Kind.IMAGE to "Kiểu ảnh", Kind.VIDEO to "Kiểu video", Kind.TEXT to "Kiểu bài viết").forEach { (k, t) -> val a = Functions.all.filter { it.kind == k }; Compare(t, "${a.count { it.free }}", "${a.size}") }
-                        Compare("Công cụ có sẵn", "${u.free.prompts.size}", "Hơn 2.000"); Compare("Lịch đăng, lưu bài", "Có", "Có"); Compare("Quảng cáo", "Có thể có", "Không", last = true)
+                        Compare("Công cụ có sẵn", "${u.free.prompts.size}", "Hơn 2.000"); Compare("Lịch đăng, lưu bài", "Có", "Có"); Compare("Quảng cáo", "Có", "Không", last = true)
                     }
                     T("Mọi kiểu đều hiện tên ở màn hình Tạo. Xem trước rồi hãy quyết định.", style = type.bodySmall, color = hue.muted)
                 }
@@ -245,7 +245,7 @@ val privacy = listOf(
     "Không thu số liệu" to "App không có máy chủ riêng, không yêu cầu đăng nhập và không ghi lại việc bạn làm gì để gửi đi nơi khác.",
     "Sao lưu của Android" to "Nếu bạn bật sao lưu của Google trên máy, bài đã lưu và lịch đăng có thể được lưu vào tài khoản Google của chính bạn để dùng khi đổi máy.",
     "Mua PRO" to "Google Play xử lý thanh toán. App không thấy số thẻ, chỉ hỏi Google Play trên máy xem gói còn hiệu lực không.",
-    "Quảng cáo" to "Người dùng miễn phí có thể thấy quảng cáo Google AdMob sau khi xem kết quả. AdMob có thể dùng mã quảng cáo của máy theo lựa chọn của bạn. Người dùng PRO không thấy quảng cáo.",
+    "Quảng cáo" to "Người dùng miễn phí có thể thấy quảng cáo Google AdMob: biểu ngữ ở cuối vài màn hình, quảng cáo che màn hình khi mở app hoặc sau khi xem kết quả, và quảng cáo bạn tự chọn xem để dùng một kiểu PRO một lần. AdMob có thể dùng mã quảng cáo của máy theo lựa chọn của bạn. Người dùng PRO không thấy quảng cáo.",
     "Công cụ AI bên ngoài" to "Khi bạn gửi ảnh, prompt sang hoặc dán vào ChatGPT, Claude hay công cụ khác, chính sách của công cụ đó sẽ áp dụng. Đừng dán tên, số điện thoại hoặc địa chỉ của khách.",
 )
 val terms = listOf(

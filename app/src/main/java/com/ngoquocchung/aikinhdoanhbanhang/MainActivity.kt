@@ -49,13 +49,17 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.dp
 import androidx.core.view.WindowCompat
+import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import kotlinx.coroutines.flow.first
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
+import com.ngoquocchung.aikinhdoanhbanhang.ads.AdBanner
+import com.ngoquocchung.aikinhdoanhbanhang.ads.RewardAsk
 import com.ngoquocchung.aikinhdoanhbanhang.core.AccessPolicy
 import com.ngoquocchung.aikinhdoanhbanhang.ui.AcademyTheme
 import com.ngoquocchung.aikinhdoanhbanhang.ui.GeminiScreen
@@ -82,6 +86,7 @@ import com.ngoquocchung.aikinhdoanhbanhang.ui.ProfileScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.RestoreScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.ResultScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.Rule
+import com.ngoquocchung.aikinhdoanhbanhang.ui.STAY
 import com.ngoquocchung.aikinhdoanhbanhang.ui.SetupScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.ToolScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.ToolsScreen
@@ -93,23 +98,43 @@ import com.ngoquocchung.aikinhdoanhbanhang.work.Reminder
 
 class MainActivity : ComponentActivity() {
     private val vm: MainViewModel by viewModels()
+    /** Còn giữ màn hình chờ để hiện quảng cáo mở app. */
+    private var waiting by mutableStateOf(false)
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+        // Chỉ khi mở app mới hoàn toàn, không phải lúc xoay máy hay Android dựng lại màn hình cũ.
+        if (savedInstanceState == null && vm.box.ads.launched()) waiting = true
         setContent {
             val u by vm.ui.collectAsStateWithLifecycle()
             AcademyTheme(u.settings.theme) {
                 when {
                     !u.ready -> Box(Modifier.fillMaxSize().background(hue.bg), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
                     !u.profile.onboarded -> { BarIcons(light = true); SetupScreen(u, true, { vm.saveProfile(it.copy(onboarded = true)) }, {}) }
+                    waiting -> {
+                        Box(Modifier.fillMaxSize().background(hue.bg), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
+                        LaunchedEffect(Unit) {
+                            vm.box.billing.known.first { it }
+                            if (AccessPolicy.showAds(vm.box.billing.grant.value)) {
+                                vm.box.ads.prepare(this@MainActivity)
+                                vm.box.ads.openFirst(this@MainActivity, { lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED) })
+                            }
+                            waiting = false
+                        }
+                    }
                     else -> Shell(u)
                 }
             }
         }
     }
-    override fun onStart() { super.onStart(); vm.guide.away(false) }
-    override fun onStop() { vm.guide.away(true); super.onStop() }
+    override fun onStart() {
+        super.onStart(); vm.guide.away(false)
+        // Đang nói với trợ lý, chờ Gemini viết hoặc vừa đi lấy khóa về thì không ngắt bằng quảng cáo.
+        val free = vm.box.billing.known.value && AccessPolicy.showAds(vm.box.billing.grant.value)
+        vm.box.ads.returned(this, free && !waiting && !vm.guide.ui.value.on && !vm.work.value.busy && !vm.chat.value.busy && !vm.box.vault.waiting)
+    }
+    override fun onStop() { vm.guide.away(true); vm.box.ads.left(); super.onStop() }
     override fun onResume() { super.onResume(); vm.resumed() }
     /** Vừa đi lấy key về: đợi cửa sổ được chọn rồi mới đọc, vì Android chặn đọc bộ nhớ tạm sớm hơn. */
     override fun onWindowFocusChanged(hasFocus: Boolean) {
@@ -125,11 +150,10 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    /** Người dùng miễn phí rời màn hình kết quả thì có thể thấy quảng cáo, cách nhau ít nhất 10 phút. */
+    /** Người dùng miễn phí rời màn hình kết quả thì có thể thấy quảng cáo. Lịch hiện nằm ở AdRules. */
     @Composable
     private fun WithAds(u: Ui, back: () -> Unit, content: @Composable (() -> Unit) -> Unit) {
         val ads = AccessPolicy.showAds(u.grant)
-        LaunchedEffect(ads) { if (ads) vm.box.ads.prepare(this@MainActivity) }
         val leave = { vm.box.ads.afterResult(this@MainActivity, AccessPolicy.showAds(vm.box.billing.grant.value), back) }
         BackHandler(ads) { leave() }
         content(leave)
@@ -139,7 +163,7 @@ class MainActivity : ComponentActivity() {
     private fun Shell(u: Ui) {
         val nav = rememberNavController()
         // "lay-khoa" không phải màn hình: sang thẳng trang lấy khóa của Google, quay lại là app tự nhận.
-        val go: (String) -> Unit = { if (it == "lay-khoa") vm.fetchKey() else nav.open(it) }
+        val go: (String) -> Unit = { if (it == "lay-khoa") vm.fetchKey() else if (it != STAY) nav.open(it) }
         val back: () -> Unit = { if (!nav.popBackStack()) nav.open("home") }
         val box = vm.box
         val offers by box.billing.offers.collectAsStateWithLifecycle()
@@ -157,6 +181,14 @@ class MainActivity : ComponentActivity() {
             if (ok) vm.startGuide() else Toast.makeText(this, "Trợ lý cần micro để nghe bạn nói. Bật micro cho app trong Cài đặt máy.", Toast.LENGTH_LONG).show()
         }
         LaunchedEffect(nav) { vm.open.collect { go(it) } }
+        val known by box.billing.known.collectAsStateWithLifecycle()
+        val adsOn = known && AccessPolicy.showAds(u.grant)
+        LaunchedEffect(adsOn) { if (adsOn) box.ads.prepare(this@MainActivity) }
+        val adsReady by box.ads.ready.collectAsStateWithLifecycle()
+        val locked by vm.locked.collectAsStateWithLifecycle()
+        locked?.let { f ->
+            RewardAsk(f.name, box.ads, { box.ads.showReward(this@MainActivity) { ok -> vm.closeLocked(); if (ok) go(vm.run(f, earned = true)) } }, { vm.closeLocked(); go("pro") }, { vm.closeLocked() })
+        }
         LaunchedEffect(entry) { if (route != null) vm.seen(route, entry.arguments?.getString(if (route.startsWith("make/")) "kind" else "id").orEmpty().takeIf { route.startsWith("tool/") || route.startsWith("make/") }.orEmpty()) }
         val talk: () -> Unit = {
             when {
@@ -202,6 +234,8 @@ class MainActivity : ComponentActivity() {
             val top = when { bar -> null; route == "live" -> Job.LIVE.back; route == "make/{kind}" -> Job.entries.firstOrNull { it.name == entry?.arguments?.getString("kind") }?.back; route == "group/{id}" || route in tabs.map { it.first } -> hue.hero; else -> null }
             if (top != null) Box(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(top))
             }
+            // Trang Cá nhân và các màn hình đang làm việc không có biểu ngữ.
+            if (adsOn && adsReady && box.ads.units.banner.isNotBlank()) AdBanner(box.ads.units.banner, route in listOf("home", "tools", "plan"))
             if (route == null || route in tabs.map { it.first }) {
                 val d = LocalDensity.current
                 CompositionLocalProvider(LocalDensity provides Density(d.density, minOf(d.fontScale, 1f))) { Tabs(route ?: "home", guide.on, talk, go) }
