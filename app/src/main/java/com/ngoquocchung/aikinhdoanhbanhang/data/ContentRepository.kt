@@ -7,6 +7,8 @@ import com.ngoquocchung.aikinhdoanhbanhang.core.PromptPack
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.builtins.ListSerializer
+import kotlinx.serialization.builtins.MapSerializer
+import kotlinx.serialization.builtins.serializer
 import kotlinx.serialization.json.Json
 
 class LockedException : Exception("Phần này cần gói PRO")
@@ -19,6 +21,9 @@ class ContentRepository(private val context: Context) {
 
     suspend fun industries(): List<Industry> = withContext(Dispatchers.IO) { json.decodeFromString(ListSerializer(Industry.serializer()), asset("industries.json")) }
     suspend fun freePrompts(): PromptPack = withContext(Dispatchers.IO) { json.decodeFromString(PromptPack.serializer(), asset("prompts_free.json")) }
+
+    /** Tranh nhỏ cho từng kiểu, theo mã kiểu. */
+    suspend fun scenes(): Map<String, List<String>> = withContext(Dispatchers.IO) { json.decodeFromString(MapSerializer(String.serializer(), ListSerializer(String.serializer())), asset("scenes.json")) }
 
     suspend fun proPrompts(grant: Grant?): PromptPack = withContext(Dispatchers.IO) {
         if (grant == null) throw LockedException()

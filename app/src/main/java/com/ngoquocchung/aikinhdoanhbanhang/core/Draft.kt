@@ -25,7 +25,7 @@ data class Draft(
 @Serializable
 data class WorkDraft(
     val id: Long = 0, val name: String = "", val kind: Kind = Kind.IMAGE, val photo: String = "", val ready: String = "", val request: String = "", val wish: String = "",
-    val seconds: Int = 8, val ratio: String = "", val busy: Boolean = false, val error: AiError? = null, val made: Made? = null,
+    val seconds: Int = 8, val ratio: String = "", val busy: Boolean = false, val error: AiError? = null, val made: Made? = null, val scene: String = "",
 )
 
 @Serializable

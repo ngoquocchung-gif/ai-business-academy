@@ -53,6 +53,11 @@ class CoreTest {
             }
         }
     }
+    @Test fun `kieu nao cung co tranh ve duoc`() {
+        val s = json.decodeFromString<Map<String, List<String>>>(File(dir, "scenes.json").readText())
+        for (f in Functions.all) { assertTrue(f.id, s.containsKey(f.id)); assertEquals(f.id, f.cast == Cast.MODEL, s.containsKey("${f.id}+cam")) }
+        for ((id, l) in s) for (x in l) assertTrue("$id $x", Regex("f\\|([0-9A-F]{6}|[0-9A-F]{8})\\|M[^|]+|s\\|([0-9A-F]{6}|[0-9A-F]{8})\\|[0-9.]+\\|M[^|]+|p(\\|-?[0-9.]+){4}").matches(x))
+    }
     @Test fun `kieu mien phi dung duoc, kieu PRO phai mua`() {
         val g = Grant(9, true)
         assertTrue(Functions.all.filter { it.free }.all { AccessPolicy.canRun(it, null) }); assertTrue(Functions.all.filter { !it.free }.none { AccessPolicy.canRun(it, null) })

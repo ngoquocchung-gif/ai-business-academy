@@ -4,6 +4,7 @@ Kotlin, Jetpack Compose, Material 3, MVVM, một module `app`. Không có máy c
 
 | Thư mục | Việc |
 |---|---|
+| `noi-dung/canh.py` | Vẽ tranh nhỏ cho từng kiểu ở màn hình Tạo, ra `assets/content/scenes.json`. Thêm kiểu mới thì thêm một cảnh ở đây |
 | `core/` | Logic thuần Kotlin, có kiểm thử: các kiểu ảnh, video, bài viết; ghép prompt; gọi Gemini; phân quyền |
 | `data/` | Room (bài đã lưu, lịch, công cụ ghim), DataStore (hồ sơ, cài đặt), nội dung |
 | `billing/` | Google Play Billing, giá lấy từ Google Play |

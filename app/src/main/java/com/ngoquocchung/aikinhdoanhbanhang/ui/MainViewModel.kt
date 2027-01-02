@@ -59,12 +59,14 @@ import kotlinx.coroutines.withContext
 data class Ui(
     val ready: Boolean = false, val profile: Profile = Profile(), val industries: List<Industry> = emptyList(),
     val free: PromptPack = PromptPack(emptyList()), val pro: PromptPack? = null,
-    val journal: List<JournalRow> = emptyList(), val journalReady: Boolean = false, val schedule: List<ScheduleRow> = emptyList(), val favorites: Set<String> = emptySet(),
+    val journal: List<JournalRow> = emptyList(), val journalReady: Boolean = false, val schedule: List<ScheduleRow> = emptyList(), val favorites: Set<String> = emptySet(), val scenes: Map<String, List<String>> = emptyMap(),
     val settings: Settings = Settings(), val grant: Grant? = null, val today: Long = LocalDate.now().toEpochDay(),
 ) {
     val industry: Industry get() = industries.firstOrNull { it.id == profile.industry } ?: industries.last()
     val vars: Map<String, String> get() = PromptEngine.vars(profile, industry)
     val tools: List<PromptItem> get() = free.prompts + pro?.prompts.orEmpty()
+    /** Tranh của một kiểu. Thời trang thì người mẫu mặc món hàng, ngành khác thì cầm. */
+    fun scene(id: String): List<String> = (if (industry.id == "thoi_trang") null else scenes["$id+cam"]) ?: scenes[id].orEmpty()
     fun fill(s: String) = PromptEngine.fill(s, vars)
 }
 
@@ -77,6 +79,8 @@ data class Work(
     /** Việc sẽ giao cho Gemini ngay khi người dùng nối xong key. */
     val wish: String = "",
     val seconds: Int = 8, val ratio: String = "", val busy: Boolean = false, val error: AiError? = null, val made: Made? = null,
+    /** Mã kiểu đã bấm, để hiện lại đúng tranh. */
+    val scene: String = "",
 )
 
 /** Cuộc trò chuyện với Gemini. Chỉ giữ trong lúc app mở; muốn giữ lâu thì lưu lại. */
@@ -93,8 +97,8 @@ class MainViewModel(app: Application, private val saved: SavedStateHandle) : And
 
     init {
         viewModelScope.launch {
-            val ind = box.content.industries(); val free = box.content.freePrompts()
-            _ui.update { it.copy(industries = ind, free = free) }
+            val ind = box.content.industries(); val free = box.content.freePrompts(); val scenes = box.content.scenes()
+            _ui.update { it.copy(industries = ind, free = free, scenes = scenes) }
             // Chờ hồ sơ đọc xong mới hiện màn hình đầu, tránh nháy sang phần chào mừng.
             keep(box.prefs.profile) { copy(profile = it, ready = true) }
             keep(box.prefs.settings) { copy(settings = it) }
@@ -155,7 +159,7 @@ class MainViewModel(app: Application, private val saved: SavedStateHandle) : And
         if (!AccessPolicy.canRun(f, u.grant)) return "pro"
         val o = m.options; val key = box.vault.key.value
         if (f.kind == Kind.TEXT && key != null) return chat(f.name, Functions.writeRequest(f, o, u.vars, m.photo != null), m.photo)
-        return start(f.name, f.kind, Functions.ready(f, o, u.vars), if (f.kind == Kind.TEXT) Functions.writeRequest(f, o, u.vars, m.photo != null) else Functions.promptRequest(f, o, u.vars.getValue("san_pham")))
+        return start(f.name, f.kind, Functions.ready(f, o, u.vars), if (f.kind == Kind.TEXT) Functions.writeRequest(f, o, u.vars, m.photo != null) else Functions.promptRequest(f, o, u.vars.getValue("san_pham")), f.id)
     }
 
     /** Công cụ lấy từ kho mẫu. [text] là mẫu đã điền xong. */
@@ -170,12 +174,12 @@ class MainViewModel(app: Application, private val saved: SavedStateHandle) : And
         return start(p.title, kind, text, Functions.promptRequest(kind, p.title, text, m.options, _ui.value.vars.getValue("san_pham")))
     }
 
-    private fun start(name: String, kind: Kind, ready: String, request: String): String {
+    private fun start(name: String, kind: Kind, ready: String, request: String, scene: String = ""): String {
         val m = _making.value; val smart = kind != Kind.TEXT && request.isNotEmpty() && m.photo != null && box.vault.key.value != null
         working?.cancel()
         _work.value = Work(
             System.nanoTime(), name, kind, m.photo, ready, if (smart) request else "", if (smart) "" else request, m.options.seconds, if (kind == Kind.VIDEO) m.options.videoRatio else m.options.ratio,
-            made = if (smart) null else Made(ready, "", ""),
+            made = if (smart) null else Made(ready, "", ""), scene = scene,
         )
         if (smart) again()
         return "result"
@@ -278,7 +282,7 @@ class MainViewModel(app: Application, private val saved: SavedStateHandle) : And
         val m = _making.value; val w = _work.value; val c = _chat.value
         return Draft(
             m.photo?.name.orEmpty(), m.kind, m.cast, m.options,
-            WorkDraft(w.id, w.name, w.kind, w.photo?.name.orEmpty(), w.ready, w.request, w.wish, w.seconds, w.ratio, w.busy, w.error, w.made),
+            WorkDraft(w.id, w.name, w.kind, w.photo?.name.orEmpty(), w.ready, w.request, w.wish, w.seconds, w.ratio, w.busy, w.error, w.made, w.scene),
             ChatDraft(c.id, c.title, c.photo?.name.orEmpty(), c.turns, c.busy, c.error, c.cut, c.model),
         )
     }
@@ -287,7 +291,7 @@ class MainViewModel(app: Application, private val saved: SavedStateHandle) : And
         val w = old.work; val c = old.chat
         // Chữ hiện lại ngay; ảnh đọc từ tệp nên vào sau một chút.
         _making.value = Making(null, old.kind, old.cast, old.options)
-        _work.value = Work(w.id, w.name, w.kind, null, w.ready, w.request, w.wish, w.seconds, w.ratio, w.busy, w.error, w.made)
+        _work.value = Work(w.id, w.name, w.kind, null, w.ready, w.request, w.wish, w.seconds, w.ratio, w.busy, w.error, w.made, w.scene)
         _chat.value = GeminiChat(c.id, c.title, null, c.turns, c.busy, c.error, c.cut, c.model)
         restoring = viewModelScope.launch {
             val got = withContext(Dispatchers.IO) { old.photos.associateWith { box.photos.load(it) } }

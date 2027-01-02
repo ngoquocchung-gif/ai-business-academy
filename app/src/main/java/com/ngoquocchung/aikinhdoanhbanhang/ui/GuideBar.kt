@@ -29,7 +29,7 @@ fun GuideBar(g: GuideUi, mute: (Boolean) -> Unit, stop: () -> Unit, key: () -> U
     Row(Modifier.fillMaxWidth().padding(16.dp, 6.dp, 6.dp, 0.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
         Tile(if (g.muted) "micoff" else "mic", if (g.state == CallState.SPEAKING) Mango to Night else hue.good to hue.accent, 38.dp)
         T(
-            when { !g.on -> "Trợ lý đã tắt"; g.state == CallState.CALLING -> "Đang nối..."; g.state == CallState.SPEAKING -> "Trợ lý đang nói"; g.muted -> "Micro đang tắt"; else -> "Đang nghe bạn nói" },
+            when { !g.on -> "Trợ lý đã tắt"; g.state == CallState.CALLING -> "Đang nối..."; g.state == CallState.SPEAKING -> "Trợ lý đang nói"; g.muted -> "Micro đang tắt"; else -> "Đang nghe" },
             Modifier.weight(1f), type.titleMedium,
         )
         if (g.on) {

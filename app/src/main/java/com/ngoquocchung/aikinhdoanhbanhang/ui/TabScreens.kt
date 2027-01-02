@@ -101,8 +101,8 @@ fun ToolsScreen(u: Ui, vm: MainViewModel, go: Go) {
             items(Need.entries.chunked(2), key = { it.first().id }) { pair ->
                 Row(Modifier.padding(horizontal = 20.dp, vertical = 5.dp).height(IntrinsicSize.Min), Arrangement.spacedBy(10.dp)) {
                     pair.forEach { n ->
-                        Column(Modifier.weight(1f).fillMaxHeight().heightIn(min = 124.dp).clip(R20).background(hue.card).border(1.dp, hue.line, R20).clickable(role = Role.Button) { tab = ""; open = n.id }.padding(16.dp), Arrangement.spacedBy(6.dp)) {
-                            Tile(n.icon, hue.tones[n.ordinal % hue.tones.size], 42.dp); T(n.label, style = type.titleMedium); T(n.hint, style = type.bodySmall, color = hue.muted)
+                        Column(Modifier.weight(1f).fillMaxHeight().heightIn(min = 124.dp).clip(R20).background(hue.tones[n.ordinal % hue.tones.size].first).clickable(role = Role.Button) { tab = ""; open = n.id }.padding(16.dp), Arrangement.spacedBy(6.dp)) {
+                            Ico(n.icon, hue.tones[n.ordinal % hue.tones.size].second, box = 34.dp); T(n.label, Modifier.padding(top = 4.dp), type.titleMedium); T(n.hint, style = type.bodySmall)
                         }
                     }
                     if (pair.size == 1) Box(Modifier.weight(1f))
