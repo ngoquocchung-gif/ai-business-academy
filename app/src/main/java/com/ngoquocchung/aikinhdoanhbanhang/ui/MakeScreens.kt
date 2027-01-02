@@ -87,10 +87,7 @@ fun HomeScreen(u: Ui, vm: MainViewModel, go: Go) {
                 PhotoBox(vm, m.photo, u.fill("{san_pham}"), u.industry.id, bare = true)
             }
         }
-        if (key == null) item { Box(Modifier.padding(20.dp, 14.dp, 20.dp, 0.dp)) { Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            Banner("Lấy khóa để dùng AI", "Miễn phí. Sao chép khóa xong quay lại là dùng được", "spark", light = true) { go("lay-khoa") }
-            T("Nội dung bạn gửi sẽ tới Google. Đừng gửi thông tin riêng của khách.", style = type.bodySmall, color = hue.muted)
-        } } }
+        if (key == null) item { Box(Modifier.padding(20.dp, 14.dp, 20.dp, 0.dp)) { Banner("Lấy khóa để dùng AI", "Miễn phí, làm một lần. Nội dung bạn gửi sẽ tới Google", "spark", light = true) { go("lay-khoa") } } }
         item { H2("Bạn muốn làm gì?", Modifier.padding(20.dp, 20.dp, 20.dp, 6.dp)) }
         items(Job.entries.chunked(2), key = { it.first().name }) { pair ->
             Row(Modifier.padding(horizontal = 20.dp, vertical = 7.dp).height(IntrinsicSize.Min), Arrangement.spacedBy(14.dp)) {
@@ -134,7 +131,7 @@ fun MakeScreen(u: Ui, vm: MainViewModel, kind: Kind, go: Go, back: () -> Unit) {
         }
         item {
             Column(Modifier.padding(20.dp, 16.dp, 20.dp, 6.dp), Arrangement.spacedBy(10.dp)) {
-                if (kind != Kind.TEXT) Chips(Cast.entries.map { it.label }, m.cast.ordinal) { vm.choose { copy(cast = Cast.entries[it]) } }
+                if (kind != Kind.TEXT) Even(Cast.entries.map { it.label }, m.cast.ordinal) { vm.choose { copy(cast = Cast.entries[it]) } }
                 if (kind == Kind.TEXT) InfoRow(u, go)
                 Row(Modifier.fillMaxWidth().heightIn(min = 48.dp).clip(R14).clickable(role = Role.Button) { more = !more }.padding(horizontal = 4.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
                     T("Tùy chọn thêm", style = type.labelMedium); T(when (kind) { Kind.IMAGE -> "Khung ${o.ratio}, bối cảnh ${o.backdrop.ifEmpty { "tự chọn" }.lowercase()}"; Kind.VIDEO -> "${o.seconds} giây, khung ${o.videoRatio}"; Kind.TEXT -> "Giọng ${o.tone.lowercase()}" }, Modifier.weight(1f), type.bodySmall, hue.muted)

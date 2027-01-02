@@ -22,6 +22,7 @@ import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.windowInsetsTopHeight
@@ -63,6 +64,7 @@ import com.ngoquocchung.aikinhdoanhbanhang.ui.GuideAsk
 import com.ngoquocchung.aikinhdoanhbanhang.ui.GuideBar
 import com.ngoquocchung.aikinhdoanhbanhang.ui.Ico
 import com.ngoquocchung.aikinhdoanhbanhang.ui.InfoScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.Job
 import com.ngoquocchung.aikinhdoanhbanhang.ui.JournalScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.LegalScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.MainViewModel
@@ -197,7 +199,8 @@ class MainActivity : ComponentActivity() {
                 composable("legal/{kind}") { LegalScreen(it.arguments?.getString("kind").orEmpty(), back) }
             }
             // Nội dung cuộn không chui xuống dưới giờ và pin.
-            if (!bar && route in tabs.map { it.first }) Box(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(hue.hero))
+            val top = when { bar -> null; route == "live" -> Job.LIVE.back; route == "make/{kind}" -> Job.entries.firstOrNull { it.name == entry?.arguments?.getString("kind") }?.back; route == "group/{id}" || route in tabs.map { it.first } -> hue.hero; else -> null }
+            if (top != null) Box(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(top))
             }
             if (route == null || route in tabs.map { it.first }) {
                 val d = LocalDensity.current
@@ -219,7 +222,7 @@ private fun Tabs(now: String, talking: Boolean, talk: () -> Unit, go: (String) -
     val colors = NavigationBarItemDefaults.colors(selectedTextColor = hue.ink, unselectedTextColor = hue.muted, indicatorColor = hue.good)
     tabs.forEachIndexed { i, (id, label, icon) ->
         // Nút gọi trợ lý nằm chính giữa, không phải một màn hình.
-        if (i == 2) NavigationBarItem(false, talk, { Box(Modifier.size(56.dp, 32.dp).clip(CircleShape).background(if (talking) Pink else Mango), contentAlignment = Alignment.Center) { Ico(if (talking) "close" else "mic", if (talking) Color.White else Night, box = 22.dp) } }, label = { Text(if (talking) "Tắt" else "Trợ lý", style = type.labelSmall, maxLines = 1) }, colors = colors)
+        if (i == 2) NavigationBarItem(false, talk, { Box(Modifier.size(24.dp), contentAlignment = Alignment.Center) { Box(Modifier.requiredSize(56.dp, 32.dp).clip(CircleShape).background(if (talking) Pink else Mango), contentAlignment = Alignment.Center) { Ico(if (talking) "close" else "mic", if (talking) Color.White else Night, box = 22.dp) } } }, label = { Text(if (talking) "Tắt" else "Trợ lý", style = type.labelSmall, maxLines = 1) }, colors = colors)
         val on = id == now
         NavigationBarItem(on, { go(id) }, { Ico(icon, if (on) hue.accent else hue.muted) }, label = { Text(label, style = type.labelSmall, maxLines = 1) }, colors = colors)
     }

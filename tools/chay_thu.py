@@ -116,7 +116,7 @@ def pro():
     top(); find('Ảnh đang dùng', True, 0); shot('chon_kieu_anh')
     tap('Nắng sớm trên bàn gỗ', True); find('Gửi sang ChatGPT', True, 0); find('dùng đúng sản phẩm'); shot('pro_ket_qua_anh'); back()
     top(); tap('Có người mẫu', True); shot('pro_chon_kieu'); tap('Tùy chọn thêm', True); tap('9:16', True); find('Dạo phố', True); shot('tao_nguoi_mau'); tap('Dạo phố', True); find('Gửi sang ChatGPT', True, 0); find('tỷ lệ 9:16'); shot('pro_nguoi_mau'); back(2)
-    top(); tap('Làm video', True); tap('Chỉ bàn tay', True); tap('10 giây', True); find('Vuốt chất liệu', True); shot('tao_video'); tap('Vuốt chất liệu', True); find('Chép và mở Google Flow', True, 0); find('dài 10 giây'); shot('pro_video'); back(2)
+    top(); tap('Làm video', True); tap('Chỉ bàn tay', True); tap('Tùy chọn thêm', True); tap('10 giây', True); find('Vuốt chất liệu', True); shot('tao_video'); tap('Vuốt chất liệu', True); find('Chép và mở Google Flow', True, 0); find('dài 10 giây'); shot('pro_video'); back(2)
     top(); tap('Viết bài', True); find('Khách chê đắt', True); shot('tao_bai'); tap('Khách chê đắt', True); find('Gửi sang ChatGPT', True, 0); shot('pro_viet_bai'); find('Món này có gì hay?', True); tap('có số công bố sản phẩm', True); shot('dien_not'); tap('Điền vào câu lệnh', True); top(); find('có số công bố sản phẩm'); shot('da_dien'); find('Lưu lại', True); tap('Lưu lại', True); back(2)
     # Khu quay và live: đi theo bước, mở đúng việc.
     top(); tap('Quay và live', True); find('Viết kịch bản', True); shot('quay_video'); tap('Live bán hàng', True); shot('quay_live'); tap('Gặp chuyện khó', True); tap('Hết hàng giữa buổi live', True); find('Bạn sẽ nhận được', True, 0); back()

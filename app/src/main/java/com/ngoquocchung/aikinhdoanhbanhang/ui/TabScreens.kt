@@ -181,8 +181,7 @@ fun PracticeScreen(u: Ui, vm: MainViewModel, go: Go) {
             Head("Lịch đăng và bài đã lưu", "Xếp ngày đăng, lấy lại bài đã làm")
         }
         item {
-            Column(Modifier.padding(20.dp), Arrangement.spacedBy(12.dp)) {
-                H2("Lịch đăng nội dung")
+            Column(Modifier.padding(horizontal = 20.dp), Arrangement.spacedBy(12.dp)) {
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                     IconBtn("back", "Tuần trước") { turn(-1) }
                     T(when (shift) { 0 -> "Tuần này"; 1 -> "Tuần sau"; -1 -> "Tuần trước"; else -> "${dayText(shown)} đến ${dayText(shown + 6)}" }, Modifier.weight(1f), type.labelMedium.copy(textAlign = TextAlign.Center))
@@ -209,7 +208,7 @@ fun PracticeScreen(u: Ui, vm: MainViewModel, go: Go) {
                 Second("Thêm nội dung ngày ${dayText(day)}") { edit = ScheduleRow(day = day, time = "20:00", channel = "Facebook", title = "") }
             }
         }
-        item { Column(Modifier.padding(20.dp, 24.dp, 20.dp, 6.dp)) { H2("Bài đã lưu"); if (u.journal.isEmpty()) T("Bấm Lưu lại ở một kết quả thì bài nằm ở đây.", color = hue.muted); Second("Ghi tay một bài") { go("journal/0") } } }
+        item { Column(Modifier.padding(20.dp, 28.dp, 20.dp, 6.dp), Arrangement.spacedBy(10.dp)) { H2("Bài đã lưu"); if (u.journal.isEmpty()) T("Bấm Lưu lại ở một kết quả thì bài nằm ở đây.", color = hue.muted); Second("Ghi tay một bài") { go("journal/0") } } }
         items(u.journal, key = { it.id }) { j -> Card(Modifier.padding(horizontal = 20.dp, vertical = 5.dp).clip(R20).clickable(role = Role.Button) { go("journal/${j.id}") }) { T(j.title, style = type.labelMedium); T(j.content.take(110), style = type.bodySmall, color = hue.muted) } }
         item { Box(Modifier.height(24.dp)) }
     }
@@ -278,7 +277,7 @@ fun ProfileScreen(u: Ui, vm: MainViewModel, go: Go, askNotify: (() -> Unit) -> U
         }
         item {
             Column(Modifier.padding(horizontal = 20.dp), Arrangement.spacedBy(28.dp)) {
-                if (u.grant == null) Banner("Nâng cấp PRO", "Bạn đang dùng gói miễn phí. Xem bảng giá", "star") { go("pro") }
+                if (u.grant == null) Banner("Nâng cấp PRO", "Bạn đang dùng gói miễn phí. Xem bảng giá", "star", light = true) { go("pro") }
                 else Card(color = hue.good) { T("PRO đang mở", style = type.titleMedium); T(if (u.grant.forever && u.grant.renews) "Gói trọn đời đã mở, nhưng thuê bao cũ vẫn tự gia hạn. Hãy hủy ở mục Quản lý hoặc hủy thuê bao bên dưới." else if (u.grant.forever) "Gói trọn đời, không cần gia hạn." else if (u.grant.renews) "Google Play tự gia hạn cho đến khi bạn hủy." else "Bạn đã hủy gia hạn. PRO vẫn mở đến hết kỳ đã trả."); if (!u.grant.forever) Second("Đổi sang gói dài hơn") { go("pro") } }
                 Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                     H2("Cài đặt")
