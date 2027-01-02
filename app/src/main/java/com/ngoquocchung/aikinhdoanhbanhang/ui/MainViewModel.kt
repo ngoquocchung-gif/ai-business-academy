@@ -171,6 +171,7 @@ class MainViewModel(app: Application, private val saved: SavedStateHandle) : And
         restoring?.join()
         val used = draft().photos
         val p = withContext(Dispatchers.IO) { box.photos.clean(used); runCatching { box.photos.keep(Media.photo(getApplication(), uri)) }.getOrNull() }
+        box.vault.key.value?.let { k -> viewModelScope.launch(Dispatchers.IO) { p?.light; runCatching { box.gemini.warm(k) } } }
         if (p == null) Toast.makeText(getApplication(), "Không mở được ảnh này, hãy chọn ảnh khác", Toast.LENGTH_LONG).show() else _making.update { it.copy(photo = p) }
     }
 
@@ -210,7 +211,7 @@ class MainViewModel(app: Application, private val saved: SavedStateHandle) : And
         if (key == null || photo == null || w.request.isEmpty() || w.busy) return
         working?.cancel(); _work.update { it.copy(busy = true, error = null) }
         working = viewModelScope.launch {
-            val r = withContext(Dispatchers.IO) { runCatching { box.gemini.make(key, photo.jpeg, w.request) } }
+            val r = withContext(Dispatchers.IO) { runCatching { box.gemini.make(key, photo.light, w.request) } }
             _work.update { now ->
                 if (now.id != w.id) now
                 else r.fold({ now.copy(busy = false, made = it) }, { now.copy(busy = false, error = (it as? AiException)?.error ?: AiError.OTHER) })
@@ -246,7 +247,7 @@ class MainViewModel(app: Application, private val saved: SavedStateHandle) : And
         val now = _chat.value
         asking?.cancel(); _chat.update { it.copy(busy = true, error = null, cut = false) }
         asking = viewModelScope.launch {
-            val r = withContext(Dispatchers.IO) { runCatching { box.gemini.ask(key, now.turns, now.photo?.jpeg) } }
+            val r = withContext(Dispatchers.IO) { runCatching { box.gemini.ask(key, now.turns, now.photo?.light) } }
             _chat.update { c ->
                 if (c.id != now.id) c
                 else r.fold({ c.copy(turns = c.turns + Turn(false, it.text), busy = false, cut = it.cut, model = box.gemini.used) }, { c.copy(busy = false, error = (it as? AiException)?.error ?: AiError.OTHER) })
