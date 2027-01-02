@@ -117,7 +117,6 @@ class MainActivity : ComponentActivity() {
                         LaunchedEffect(Unit) {
                             vm.box.billing.known.first { it }
                             if (AccessPolicy.showAds(vm.box.billing.grant.value)) {
-                                vm.box.ads.prepare(this@MainActivity)
                                 vm.box.ads.openFirst(this@MainActivity, { lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED) })
                             }
                             waiting = false
