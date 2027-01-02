@@ -73,9 +73,15 @@ def tro_ly():
     """Trợ lý giọng nói với máy chủ Gemini giả: Live 1 hết lượt thì lùi bản, nghe micro, nói, tự mở công cụ."""
     may = subprocess.Popen([sys.executable, 'tools/may_chu_gia.py'], stdout=open('may_chu_gia.log', 'w'), stderr=subprocess.STDOUT); time.sleep(2)
     try:
-        tap('Tạo', True, 0); top(); tap('Trợ lý', True, 0); time.sleep(3); find('Lấy khóa mở app', True, 0); shot('noi_khoa')
-        type_in('AIza' + 'KeyGia123' * 4); tap('Kiểm tra và lưu', True); time.sleep(6); alive()
-        tap('Tạo', True, 0); tap('Trợ lý', True, 0); find('bằng key của bạn', scroll=0); shot('tro_ly_hoi_quyen'); tap('Đồng ý, bật micro', True, 0); time.sleep(2)
+        # Chép sẵn một khóa, bấm nút lấy khóa ở màn hình Tạo: sang thẳng trang Google, quay lại là app tự nhận.
+        tap('Cá nhân', True, 0); tap('Khóa dùng AI', True); [swipe() for _ in range(2)]
+        box = [x for x in nodes() if 'EditText' in x[2]][-1][1]; adb('shell', 'input', 'tap', str(sum(box[::2]) // 2), str(sum(box[1::2]) // 2)); time.sleep(1)
+        adb('shell', 'input', 'text', 'AIza' + 'KeyGia123' * 4); adb('shell', 'input', 'keycombination', '113', '29'); adb('shell', 'input', 'keycombination', '113', '31'); time.sleep(1); back(2)
+        tap('Tạo', True, 0); top(); find('Lấy khóa để dùng AI', True); shot('nut_lay_khoa'); tap('Lấy khóa để dùng AI', True, 0); time.sleep(5)
+        if [x for x in nodes() if x[0] == 'Khóa dùng AI']: sys.exit('CÒN DỪNG Ở TRANG HƯỚNG DẪN')
+        adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(8); alive(); find('Trợ lý', True, 0)
+        if [x for x in nodes() if x[0] == 'Lấy khóa để dùng AI']: shot('khong_nhan_khoa'); sys.exit('APP KHÔNG TỰ NHẬN KHÓA')
+        shot('da_nhan_khoa'); tap('Trợ lý', True, 0); find('bằng key của bạn', scroll=0); shot('tro_ly_hoi_quyen'); tap('Đồng ý, bật micro', True, 0); time.sleep(2)
         b = [x for x in nodes() if x[0].upper() == 'WHILE USING THE APP'][0][1]; adb('shell', 'input', 'tap', str(sum(b[::2]) // 2), str(sum(b[1::2]) // 2))
         cho('Chào anh chị'); shot('tro_ly_chao')
         # Máy chủ giả nghe đủ tiếng từ micro thì nhờ app tìm và mở một công cụ.
@@ -124,12 +130,12 @@ adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.slee
 find('Bạn kinh doanh ngành nào?', scroll=0)
 if os.environ.get('DUOI'): pro(); sys.exit()
 shot('chao_mung'); start()
-tap('Nền trắng đăng sàn', True); find('Gửi sang ChatGPT', True, 0); find('Lấy khóa mở app', True); shot('ket_qua'); tap('Lấy khóa mở app', True); find('Lấy khóa mở app', True); shot('noi_gemini')
+tap('Nền trắng đăng sàn', True); find('Gửi sang ChatGPT', True, 0); find('Lấy khóa để dùng AI', True); shot('ket_qua'); back(); tap('Cá nhân', True, 0); tap('Khóa dùng AI', True); find('Lấy khóa để dùng AI', True); shot('noi_gemini')
 # Sao chép một key giả, sang Google rồi quay lại: app phải tự nhận key và báo key không dùng được.
 swipe(); box = [x for x in nodes() if 'EditText' in x[2]][-1][1]; adb('shell', 'input', 'tap', str(sum(box[::2]) // 2), str(sum(box[1::2]) // 2)); time.sleep(1)
 adb('shell', 'input', 'text', 'AIza' + 'KeyGia123' * 4); adb('shell', 'input', 'keycombination', '113', '29'); adb('shell', 'input', 'keycombination', '113', '31'); time.sleep(1); back()
-[swipe(False) for _ in range(3)]; tap('Lấy khóa mở app', True, 0); time.sleep(6); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(8); alive()
-find('API key không dùng được', scroll=0); shot('tu_nhan_key'); back(2)
+[swipe(False) for _ in range(3)]; tap('Lấy khóa để dùng AI', True, 0); time.sleep(6); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(8); alive()
+find('API key không dùng được', scroll=0); shot('tu_nhan_key'); back(); tap('Tạo', True, 0); top()
 find('Quảng cáo nền màu', True); tap('Quảng cáo nền màu', True); find('Mở hết công cụ', scroll=0); find('199.000đ', scroll=0); find('1.990.000đ', scroll=0); shot('khoa_pro'); back()
 adb('shell', 'am', 'force-stop', PKG); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(4); alive(); find('Chụp món hàng của bạn', scroll=0)
 tap('Chọn từ máy', True, 0); time.sleep(3); alive(); shot('chon_anh'); back()

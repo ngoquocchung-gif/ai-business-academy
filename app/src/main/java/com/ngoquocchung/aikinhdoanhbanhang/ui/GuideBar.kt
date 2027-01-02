@@ -40,7 +40,7 @@ fun GuideBar(g: GuideUi, mute: (Boolean) -> Unit, stop: () -> Unit, key: () -> U
     }
     val line = when { !g.on -> g.notice; g.said.isNotBlank() -> g.said.trim(); g.heard.isNotBlank() -> "Bạn: ${g.heard.trim()}"; g.state == CallState.CALLING -> "Chờ một chút nhé."; else -> "Cứ nói bình thường, ví dụ: tôi muốn làm video." }
     Text(line, Modifier.padding(16.dp, 2.dp, 16.dp, 10.dp), color = hue.muted, style = type.bodySmall, maxLines = 4, overflow = TextOverflow.Ellipsis)
-    if (!g.on && g.needsKey) Quiet("Mở phần API key", Modifier.padding(start = 6.dp), key)
+    if (!g.on && g.needsKey) Quiet("Mở phần khóa dùng AI", Modifier.padding(start = 6.dp), key)
     Rule()
 }
 

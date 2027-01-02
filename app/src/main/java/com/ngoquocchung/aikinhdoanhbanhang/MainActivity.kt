@@ -124,7 +124,8 @@ class MainActivity : ComponentActivity() {
     @Composable
     private fun Shell(u: Ui) {
         val nav = rememberNavController()
-        val go: (String) -> Unit = { nav.open(it) }
+        // "lay-khoa" không phải màn hình: sang thẳng trang lấy khóa của Google, quay lại là app tự nhận.
+        val go: (String) -> Unit = { if (it == "lay-khoa") vm.fetchKey() else nav.open(it) }
         val back: () -> Unit = { if (!nav.popBackStack()) nav.open("home") }
         val box = vm.box
         val offers by box.billing.offers.collectAsStateWithLifecycle()
@@ -146,7 +147,7 @@ class MainActivity : ComponentActivity() {
         val talk: () -> Unit = {
             when {
                 guide.on -> vm.guide.stop()
-                box.vault.key.value == null -> { Toast.makeText(this, "Lấy khóa mở app trước, miễn phí, rồi bấm Trợ lý để nói chuyện", Toast.LENGTH_LONG).show(); go("key") }
+                box.vault.key.value == null -> vm.fetchKey()
                 checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED -> vm.startGuide()
                 else -> askMic = true
             }
