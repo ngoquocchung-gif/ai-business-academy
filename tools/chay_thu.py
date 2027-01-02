@@ -147,7 +147,7 @@ swipe(); box = [x for x in nodes() if 'EditText' in x[2]][-1][1]; adb('shell', '
 adb('shell', 'input', 'text', 'AIza' + 'KeyGia123' * 4); adb('shell', 'input', 'keycombination', '113', '29'); adb('shell', 'input', 'keycombination', '113', '31'); time.sleep(1); back()
 [swipe(False) for _ in range(3)]; tap('Lấy khóa để dùng AI', True, 0); time.sleep(6); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(8); alive()
 find('API key không dùng được', scroll=0); shot('tu_nhan_key'); back(); tap('Tạo', True, 0); top(); tap('Làm ảnh', True)
-find('Quảng cáo nền màu', True); tap('Quảng cáo nền màu', True); find('Mở hết công cụ', scroll=0); find('199.000đ', scroll=0); find('1.990.000đ', scroll=0); shot('khoa_pro'); back(2)
+find('Quảng cáo nền màu', True); tap('Quảng cáo nền màu', True); find('Xem quảng cáo, dùng 1 lần', scroll=0); tap('Mở PRO, không quảng cáo', True, 0); find('Mở hết công cụ', scroll=0); find('199.000đ', scroll=0); find('1.990.000đ', scroll=0); shot('khoa_pro'); back(2)
 adb('shell', 'am', 'force-stop', PKG); adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(4); alive(); find('Chụp món hàng của bạn', scroll=0)
 tap('Chọn từ máy', True, 0); time.sleep(3); alive(); shot('chon_anh'); back()
 if not [x for x in nodes() if x[0] == 'Công cụ']: back()
