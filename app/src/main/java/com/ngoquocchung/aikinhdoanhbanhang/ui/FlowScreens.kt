@@ -71,8 +71,8 @@ fun SetupScreen(u: Ui, first: Boolean, save: (Profile) -> Unit, close: () -> Uni
     val ind = u.industries.firstOrNull { it.id == p.industry } ?: u.industries.last()
     Column(Modifier.fillMaxSize().background(hue.bg).imePadding()) {
         if (n == 0 && first) Head("Chào bạn!", "Chụp món hàng, app lo ảnh, video và bài bán") { Ico("spark", Mango, box = 34.dp) }
-        else Row(Modifier.fillMaxWidth().statusBarsPadding().padding(8.dp, 8.dp, 20.dp, 0.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
-            IconBtn("back", "Quay lại") { if (n > 0) n-- else close() }
+        else Row(Modifier.fillMaxWidth().background(hue.hero).statusBarsPadding().padding(8.dp, 6.dp, 20.dp, 6.dp), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
+            IconBtn("back", "Quay lại", Color.White) { if (n > 0) n-- else close() }
             Steps(n, 3, Modifier.weight(1f))
         }
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(20.dp), Arrangement.spacedBy(12.dp)) {

@@ -125,14 +125,14 @@ fun Bar(part: Float, modifier: Modifier = Modifier, track: Color = hue.sunk, fil
 /** Mỗi bước của bài là một đoạn. */
 @Composable
 fun Steps(now: Int, all: Int, modifier: Modifier = Modifier) = Row(modifier.semantics { contentDescription = "Bước ${now + 1} trên $all" }, Arrangement.spacedBy(4.dp)) {
-    repeat(all) { Box(Modifier.weight(1f).height(6.dp).clip(Pill).background(if (it <= now) hue.accent else hue.line)) }
+    repeat(all) { Box(Modifier.weight(1f).height(6.dp).clip(Pill).background(if (it <= now) Mango else HeroLine)) }
 }
 
 /** Bốn việc chính, mỗi việc một màu đi theo người dùng từ màn hình đầu tới lúc ra kết quả. */
 enum class Job(val label: String, val sub: String, val back: Color, val ink: Color, val scene: String, val route: String) {
     IMAGE("Làm ảnh", "Ảnh đẹp để đăng bán", Mango, Night, "anh_dao_pho", "make/IMAGE"),
     VIDEO("Làm video", "Video từ ảnh món hàng", Pink, Color.White, "video_xoay", "make/VIDEO"),
-    TEXT("Viết bài", "Bài đăng, tin nhắn, mô tả", Color(0xFF2560A8), Color.White, "bai_facebook", "make/TEXT"),
+    TEXT("Viết bài", "Bài đăng, tin nhắn", Color(0xFF2560A8), Color.White, "bai_facebook", "make/TEXT"),
     LIVE("Quay và live", "Lời nói sẵn để quay", Color(0xFF5A3E9B), Color.White, "bai_livestream", "live"),
 }
 
@@ -218,6 +218,15 @@ fun Chips(items: List<String>, picked: Int, modifier: Modifier = Modifier, onPic
         Box(Modifier.heightIn(min = 48.dp).clip(shape).background(if (on) hue.accent else hue.card).border(1.dp, if (on) hue.accent else hue.line, shape).selectable(on, role = Role.Tab) { onPick(i) }.padding(horizontal = 16.dp), contentAlignment = Alignment.Center) {
             T(s, style = type.labelMedium, color = if (on) hue.onAccent else hue.ink)
         }
+    }
+}
+
+/** Vài lựa chọn ngắn nằm vừa một hàng, không phải kéo ngang. */
+@Composable
+fun Even(items: List<String>, picked: Int, onPick: (Int) -> Unit) = Row(Modifier.fillMaxWidth().clip(R14).background(hue.sunk).padding(4.dp), Arrangement.spacedBy(4.dp)) {
+    items.forEachIndexed { i, s ->
+        val on = i == picked
+        Box(Modifier.weight(1f).heightIn(min = 48.dp).clip(R12).background(if (on) hue.accent else Color.Transparent).selectable(on, role = Role.Tab) { onPick(i) }.padding(horizontal = 4.dp, vertical = 6.dp), contentAlignment = Alignment.Center) { Text(s, color = if (on) hue.onAccent else hue.ink, style = type.labelMedium, textAlign = TextAlign.Center) }
     }
 }
 
