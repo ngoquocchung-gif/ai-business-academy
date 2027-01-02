@@ -1,5 +1,5 @@
 """Máy chủ Gemini giả để thử app trên máy ảo: trả lời kiểm tra key và đóng vai Gemini Live. Chỉ bản .thu gọi tới đây."""
-import base64, hashlib, json, math, re, socketserver, struct
+import base64, hashlib, json, math, re, socketserver, struct, time
 
 def say(*a): print(*a, flush=True)
 TONE = b''.join(struct.pack('<h', int(6000 * math.sin(i * 2 * math.pi * 440 / 24000))) for i in range(24000))
@@ -9,8 +9,12 @@ class H(socketserver.StreamRequestHandler):
         line = self.rfile.readline().decode(); head = {}
         while (h := self.rfile.readline().decode().strip()): k, v = h.split(':', 1); head[k.lower()] = v.strip()
         if head.get('upgrade', '').lower() == 'websocket': return self.live(head['sec-websocket-key'])
-        self.rfile.read(int(head.get('content-length', 0)))
+        ask = self.rfile.read(int(head.get('content-length', 0)))
         body = {'models': [{'name': 'models/gemini-3.8-flash'}]} if line.startswith('GET') else {'candidates': [{'content': {'parts': [{'text': 'chào'}]}, 'finishReason': 'STOP'}]}
+        if b'inlineData' in ask:
+            # Việc nhìn ảnh viết prompt: cố ý làm chậm để xem trợ lý có báo đúng là đang viết không.
+            say('BẮT ĐẦU VIẾT'); time.sleep(25); say('VIẾT XONG')
+            body['candidates'][0]['content']['parts'][0]['text'] = json.dumps({'prompt': 'Prompt viết từ ảnh', 'meaning': 'Một ảnh đẹp', 'tip': 'Chụp đủ sáng'})
         out = json.dumps(body).encode(); say('HTTP', line.split('?')[0].strip())
         self.wfile.write(b'HTTP/1.1 200 OK\r\nContent-Type: application/json\r\nConnection: close\r\nContent-Length: %d\r\n\r\n' % len(out) + out)
 
@@ -47,7 +51,7 @@ class H(socketserver.StreamRequestHandler):
                 r = m.get('realtimeInput', {})
                 if 'text' in r:
                     say('TIN', r['text'][:90]); at = re.search(r'vừa mở màn hình ([^.:]+)', r['text'])
-                    self.talk(f'Em thấy màn hình {at[1]} rồi.' if at else 'Chào anh chị, mình làm gì hôm nay?')
+                    self.talk('Đang viết, anh chị chờ chút.' if 'CHƯA XONG' in r['text'] else 'Viết xong rồi ạ.' if 'TRẠNG THÁI: ĐÃ XONG' in r['text'] else f'Em thấy màn hình {at[1]} rồi.' if at else 'Chào anh chị, mình làm gì hôm nay?')
                 elif 'audio' in r:
                     heard += len(base64.b64decode(r['audio']['data']))
                     # Nghe chừng 12 giây tiếng từ micro rồi giả như người dùng vừa nhờ việc.

@@ -68,7 +68,7 @@ class GuideTest {
         // Tắt micro hoặc sang app khác thì không tiếng nào được gửi đi.
         on { it.mute(true) }; assertTrue("audioStreamEnd" in a.nextText().toString()); a.got.clear(); sound.mic!!(ByteArray(1280)); Thread.sleep(200); assertTrue(a.got.isEmpty())
         on { it.mute(false) }; on { it.away(true) }; until("ngừng nghe") { a.got.any { "audioStreamEnd" in it } }; a.got.clear(); sound.mic!!(ByteArray(1280)); Thread.sleep(200); assertTrue(a.got.isEmpty())
-        on { it.away(false) }; on { it.note("tin mới") }; assertEquals("tin mới", a.nextText()["realtimeInput"]!!.jsonObject["text"]!!.jsonPrimitive.content)
+        on { it.away(false) }; on { it.note { "tin mới" } }; assertEquals("tin mới", a.nextText()["realtimeInput"]!!.jsonObject["text"]!!.jsonPrimitive.content)
         on { it.stop() }; until("đã tắt") { !g.ui.value.on && sound.stopped == 1 }
     } }
     @Test fun `het luot thi lui ban, dut thi noi lai dung cuoc`() { val a = Peer(); val b = Peer(); val c = Peer(); call(a, b, c) { g, _, on ->
@@ -86,6 +86,16 @@ class GuideTest {
         val b = Peer(); call(b, sound = FakeSound(false)) { g, _, on -> on { it.begin() }; b.next(); b.send("""{"setupComplete":{}}"""); until("báo micro") { g.ui.value.notice == GuideCall.NO_MIC } }
         val all = Array(Live.models.size) { Peer() }
         call(*all) { g, _, on -> on { it.begin() }; all.forEach { it.next(); it.ws!!.close(1011, "quota") }; until("báo hết lượt") { !g.ui.value.on && "hết lượt" in g.ui.value.notice } }
+    }
+    @Test fun `tin gui cho tro ly la trang thai luc gui, khong phai luc xep hang`() { val a = Peer(); var busy = true; call(a) { g, _, on ->
+        on { it.begin() }; a.next(); a.send("""{"setupComplete":{}}"""); a.nextText(); until("nghe") { g.ui.value.state == CallState.LISTENING }
+        on { it.note { Guide.news(Guide.progress("Nắng sớm", busy, null)) } }; assertTrue("CHƯA XONG" in a.nextText().toString())
+        on { it.note { Guide.news(Guide.progress("Nắng sớm", busy, null)) }; busy = false }; val m = a.nextText().toString(); assertTrue(m, "ĐÃ XONG" in m && "CHƯA XONG" !in m)
+    } }
+    @Test fun `ta man hinh khong duoc noi truoc la da xong`() {
+        for (p in Guide.places) assertFalse(p.id, Regex("đã (viết )?xong").containsMatchIn(p.about))
+        assertTrue("BỊ LỖI" in Guide.progress("x", false, AiError.QUOTA)); assertTrue("ĐANG VIẾT" in Guide.progress("x", true, AiError.QUOTA))
+        assertTrue("CHƯA XONG" in Guide.moved(Guide.place("result"), "", Guide.progress("x", true, null)))
     }
     @Test fun `khong ai noi thi tu tat`() { var t = 1_000_000L; val a = Peer(); call(a, clock = { t }) { g, _, on ->
         on { it.begin() }; a.next(); a.send("""{"setupComplete":{}}"""); until("nghe") { g.ui.value.state == CallState.LISTENING }

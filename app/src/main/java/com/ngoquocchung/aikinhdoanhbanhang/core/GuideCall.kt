@@ -51,14 +51,14 @@ class GuideCall(private val scope: CoroutineScope, private val sound: Sound, pri
     private var line = 0
     private var at = 0; private var handle = ""; private var again = 0; private var since = 0L
     private var greeted = false; private var heardOn = false; private var turnOver = true; private var fresh = true; private var leaving = false
-    private var note = ""; private var noteAt = 0L; private var lastVoice = 0L; private var awayAt = 0L
+    private var note: (() -> String)? = null; private var noteAt = 0L; private var lastVoice = 0L; private var awayAt = 0L
     private var clock: Job? = null
     @Volatile private var mic: WebSocket? = null
 
     fun start(key: String, system: String, hello: String, answer: (LiveCall) -> String) {
         if (_ui.value.on) return
         this.key = key; this.system = system; this.hello = hello; this.answer = answer
-        at = 0; handle = ""; again = 0; greeted = false; heardOn = false; turnOver = true; fresh = true; note = ""; awayAt = 0; lastVoice = now()
+        at = 0; handle = ""; again = 0; greeted = false; heardOn = false; turnOver = true; fresh = true; note = null; awayAt = 0; lastVoice = now()
         _ui.value = GuideUi(CallState.CALLING)
         connect()
         clock = scope.launch { while (true) { delay(200); tick() } }
@@ -82,9 +82,9 @@ class GuideCall(private val scope: CoroutineScope, private val sound: Sound, pri
         gate()
     }
 
-    /** App báo cho trợ lý biết có chuyện mới. Chỉ giữ tin mới nhất và chờ lúc không ai đang nói mới gửi. */
-    fun note(text: String) { if (_ui.value.on) { note = text; noteAt = now() } }
-    fun forgetNote() { note = "" }
+    /** App báo cho trợ lý biết có chuyện mới. Chỉ giữ tin mới nhất và chờ lúc không ai đang nói mới gửi. [text] được tính đúng lúc gửi, nên luôn là chuyện đang xảy ra, không phải chuyện lúc trước. */
+    fun note(text: () -> String) { if (_ui.value.on) { note = text; noteAt = now() } }
+    fun forgetNote() { note = null }
 
     /** Mở hoặc đóng đường micro theo trạng thái hiện tại. */
     private fun gate() {
@@ -160,6 +160,6 @@ class GuideCall(private val scope: CoroutineScope, private val sound: Sound, pri
         if (s == CallState.SPEAKING && turnOver) _ui.update { it.copy(state = CallState.LISTENING) }
         if (awayAt > 0) { if (t - awayAt > AWAY_MS) stop(); return }
         if (t - lastVoice > IDLE_MS) return stop(IDLE)
-        if (note.isNotEmpty() && turnOver && t - noteAt > 1_200 && t - lastVoice > 1_200) { ws?.send(Live.text(note)); note = ""; turnOver = true }
+        note?.let { if (turnOver && t - noteAt > 1_200 && t - lastVoice > 1_200) { note = null; ws?.send(Live.text(it())) } }
     }
 }

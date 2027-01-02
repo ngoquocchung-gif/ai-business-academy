@@ -12,8 +12,8 @@ object Guide {
         Place("home", "Tạo", "Trên cùng có nút Chụp ảnh và Chọn từ máy để đưa ảnh món hàng vào. Bên dưới chọn Làm ảnh, Làm video hoặc Viết bài; với ảnh và video chọn thêm Chỉ sản phẩm, Có người mẫu hoặc Chỉ bàn tay. Tùy chọn thêm để đổi khung, bối cảnh, thời lượng, giọng văn. Cuối cùng bấm một kiểu trong danh sách là ra kết quả. Kiểu có hình ổ khóa là của gói PRO."),
         Place("tools", "Công cụ", "Kho công cụ chia theo nhóm việc: trả lời khách, viết bài, làm ảnh, làm video và live, giá bán và lời lỗ, kế hoạch, bán trên sàn, quản lý shop, mẹo dùng AI. Trên cùng có ô tìm. Bấm hình trái tim để ghim việc hay dùng."),
         Place("tool", "Chi tiết một công cụ", "Đọc mục Bạn sẽ nhận được, điền vài ô nếu có, ô nào chưa biết thì bỏ trống, rồi bấm nút dưới cùng để ra kết quả."),
-        Place("result", "Kết quả ảnh, video", "Câu lệnh đã viết xong. Làm ảnh thì bấm Gửi sang ChatGPT hoặc Gửi sang Gemini, rồi gửi đi trong ứng dụng đó. Làm video thì bấm Chép và mở Google Flow, thêm đúng ảnh món hàng, dán câu lệnh rồi bấm tạo. App không tự tạo ra ảnh hay video. Bấm Lưu lại để giữ."),
-        Place("gemini", "Bài Gemini viết", "Bài viết nằm trên màn hình. Bấm Sao chép để đem đăng, Lưu lại để giữ, hoặc nhắn vào ô dưới cùng để sửa, ví dụ ngắn hơn, vui hơn."),
+        Place("result", "Kết quả ảnh, video", "Nơi hiện câu lệnh Gemini viết từ ảnh, mất vài giây tới cả phút. Chỉ khi trạng thái là ĐÃ XONG mới có nút để bấm: làm ảnh thì bấm Gửi sang ChatGPT hoặc Gửi sang Gemini, rồi gửi đi trong ứng dụng đó. Làm video thì bấm Chép và mở Google Flow, thêm đúng ảnh món hàng, dán câu lệnh rồi bấm tạo. App không tự tạo ra ảnh hay video. Bấm Lưu lại để giữ."),
+        Place("gemini", "Bài Gemini viết", "Nơi hiện bài Gemini viết, mất vài giây tới cả phút. Chỉ khi trạng thái là ĐÃ XONG mới có bài: bấm Sao chép để đem đăng, Lưu lại để giữ, hoặc nhắn vào ô dưới cùng để sửa, ví dụ ngắn hơn, vui hơn."),
         Place("plan", "Lịch đăng", "Chọn một ngày rồi bấm Thêm nội dung để xếp lịch đăng bài. Kéo xuống dưới là các bài đã lưu."),
         Place("me", "Cá nhân", "Bật nhắc lịch đăng, lấy khóa dùng AI, sửa ngành và sản phẩm, đổi giao diện sáng tối, xem và hủy gói PRO."),
         Place("setup", "Sản phẩm của tôi", "Ghi ngành, tên món, giá, khách hàng và ưu điểm. App dùng thông tin này cho mọi kết quả, nên ghi đúng thì bài mới đúng."),
@@ -28,7 +28,7 @@ object Guide {
     val casts = mapOf("san_pham" to Cast.PRODUCT, "nguoi_mau" to Cast.MODEL, "ban_tay" to Cast.HANDS)
 
     val jobs = listOf(
-        Job("xem_man_hinh", "Xem người dùng đang ở màn hình nào, đã có ảnh món hàng chưa, kết quả ra chưa. Gọi trước khi chỉ bước tiếp theo."),
+        Job("xem_man_hinh", "Xem người dùng đang ở màn hình nào, đã có ảnh món hàng chưa, và trạng thái thật lúc này của kết quả: đang viết, đã xong hay bị lỗi. Gọi trước khi chỉ bước tiếp theo và mỗi khi người dùng hỏi xong chưa."),
         Job("mo_man_hinh", "Mở một màn hình của app cho người dùng.", listOf(Need("man_hinh", places.filter { it.id in open }.joinToString("; ") { "${it.id}: ${it.name}" }, open))),
         Job("tim_cong_cu", "Tìm công cụ hợp với việc người dùng cần trong kho công cụ. Trả về mã và tên.", listOf(Need("viec", "Vài từ tả việc cần làm, tiếng Việt, ví dụ: khách chê đắt"))),
         Job("mo_cong_cu", "Mở một công cụ theo mã lấy từ tim_cong_cu.", listOf(Need("ma", "Mã công cụ"))),
@@ -47,6 +47,8 @@ object Guide {
 
         CÁCH GIÚP
         - Người dùng tự bấm chuyển màn hình nên hãy gọi xem_man_hinh trước khi chỉ bước.
+        - Gemini viết kết quả mất một lúc. Chỉ được nói là xong khi tin [APP] mới nhất hoặc xem_man_hinh vừa gọi ghi ĐÃ XONG. Ghi ĐANG VIẾT thì nói là đang viết, nhờ chờ một chút, và chưa chỉ bước tiếp theo.
+        - Người dùng hỏi xong chưa, tới đâu rồi, thì lần nào cũng gọi lại xem_man_hinh rồi mới trả lời, không trả lời theo trí nhớ.
         - Làm hộ được thì làm: mở màn hình, tìm và mở công cụ, chọn sẵn loại nội dung. Mở xong mới nói là đã mở.
         - Bạn không chụp ảnh, không bấm gửi, không mua gói, không đăng bài hộ. Những việc đó chỉ cho người dùng tự bấm.
         - Câu bắt đầu bằng [APP] là app báo tin, không phải người dùng nói. Khi đó nói một câu ngắn gợi ý bước tiếp theo, đừng nhắc tới chữ APP.
@@ -59,8 +61,15 @@ object Guide {
         CÁC MÀN HÌNH
     """.trimIndent() + "\n" + places.joinToString("\n") { "- ${it.name}: ${it.about}" }
 
+    /** Trạng thái thật của việc Gemini đang làm, tính ngay lúc nói cho trợ lý biết. */
+    fun progress(what: String, busy: Boolean, error: AiError?): String = when {
+        busy -> "TRẠNG THÁI: ĐANG VIẾT, CHƯA XONG. Gemini đang làm \"$what\". Bảo người dùng chờ một chút, đừng nói là đã xong."
+        error != null -> "TRẠNG THÁI: BỊ LỖI, chưa có kết quả \"$what\". ${error.text}"
+        else -> "TRẠNG THÁI: ĐÃ XONG. Kết quả \"$what\" đã hiện trên màn hình."
+    }
+    fun news(progress: String) = "[APP] $progress"
     fun hello(at: Place) = "[APP] Người dùng vừa bật trợ lý, đang ở màn hình ${at.name}. Chào một câu thật ngắn rồi hỏi họ muốn làm gì hôm nay."
-    fun moved(at: Place, title: String = "") = "[APP] Người dùng vừa mở màn hình ${at.name}${if (title.isEmpty()) "" else ": $title"}. ${at.about}"
+    fun moved(at: Place, title: String = "", progress: String = "") = "[APP] Người dùng vừa mở màn hình ${at.name}${if (title.isEmpty()) "" else ": $title"}. ${if (progress.isEmpty()) "" else "$progress "}${at.about}"
 
     private val small = setOf("toi", "em", "anh", "chi", "muon", "can", "cho", "cai", "mot", "la", "thi", "va", "de", "cach", "viec", "cong", "cu", "giup", "lam", "sao")
     /** Người nói không dùng đúng từ trong tên công cụ, nên xếp theo số từ trùng thay vì đòi trùng hết. */
