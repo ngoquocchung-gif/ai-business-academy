@@ -66,6 +66,10 @@ import com.ngoquocchung.aikinhdoanhbanhang.ui.InfoScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.JournalScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.LegalScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.MainViewModel
+import com.ngoquocchung.aikinhdoanhbanhang.core.Kind
+import com.ngoquocchung.aikinhdoanhbanhang.ui.HomeScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.ReadScreen
+import com.ngoquocchung.aikinhdoanhbanhang.ui.StudioScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.MakeScreen
 import com.ngoquocchung.aikinhdoanhbanhang.ui.Mango
 import com.ngoquocchung.aikinhdoanhbanhang.ui.Night
@@ -96,7 +100,7 @@ class MainActivity : ComponentActivity() {
             AcademyTheme(u.settings.theme) {
                 when {
                     !u.ready -> Box(Modifier.fillMaxSize().background(hue.bg), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
-                    !u.profile.onboarded -> { BarIcons(light = hue.dark); SetupScreen(u, true, { vm.saveProfile(it.copy(onboarded = true)) }, {}) }
+                    !u.profile.onboarded -> { BarIcons(light = true); SetupScreen(u, true, { vm.saveProfile(it.copy(onboarded = true)) }, {}) }
                     else -> Shell(u)
                 }
             }
@@ -151,7 +155,7 @@ class MainActivity : ComponentActivity() {
             if (ok) vm.startGuide() else Toast.makeText(this, "Trợ lý cần micro để nghe bạn nói. Bật micro cho app trong Cài đặt máy.", Toast.LENGTH_LONG).show()
         }
         LaunchedEffect(nav) { vm.open.collect { go(it) } }
-        LaunchedEffect(entry) { if (route != null) vm.seen(route, entry.arguments?.getString("id").orEmpty().takeIf { route.startsWith("tool/") }.orEmpty()) }
+        LaunchedEffect(entry) { if (route != null) vm.seen(route, entry.arguments?.getString(if (route.startsWith("make/")) "kind" else "id").orEmpty().takeIf { route.startsWith("tool/") || route.startsWith("make/") }.orEmpty()) }
         val talk: () -> Unit = {
             when {
                 guide.on -> vm.guide.stop()
@@ -162,12 +166,16 @@ class MainActivity : ComponentActivity() {
         }
         if (askMic) GuideAsk({ askMic = false }) { askMic = false; mic.launch(Manifest.permission.RECORD_AUDIO) }
         // Đầu trang màu đậm thì biểu tượng giờ, pin phải sáng.
-        BarIcons(light = hue.dark || (route == "pro" && u.grant == null && !bar))
+        BarIcons(light = hue.dark && !(route == "make/{kind}" && entry.arguments?.getString("kind") == "IMAGE" && !bar) || (!bar && (route == "pro" && u.grant == null || route == null || route == "live" || route == "read" || route == "group/{id}" || route in tabs.map { it.first } || (route == "make/{kind}" && entry.arguments?.getString("kind") != "IMAGE"))))
         Column(Modifier.fillMaxSize().background(hue.bg)) {
             if (bar) GuideBar(guide, { vm.guide.mute(it) }, { if (guide.on) vm.guide.stop() else vm.guide.dismiss() }) { vm.guide.dismiss(); go("key") }
             Box(Modifier.weight(1f).then(if (bar) Modifier.consumeWindowInsets(WindowInsets.statusBars) else Modifier)) {
             NavHost(nav, "home", Modifier.fillMaxSize(), enterTransition = { fadeIn(tween(180)) }, exitTransition = { fadeOut(tween(120)) }) {
-                composable("home") { MakeScreen(u, vm, go) }
+                composable("home") { HomeScreen(u, vm, go) }
+                composable("make/{kind}") { MakeScreen(u, vm, Kind.entries.firstOrNull { k -> k.name == it.arguments?.getString("kind") } ?: Kind.IMAGE, go, back) }
+                composable("live") { StudioScreen(u, vm, go, back) }
+                composable("group/{id}") { ToolsScreen(u, vm, go, it.arguments?.getString("id").orEmpty(), back) }
+                composable("read") { ReadScreen(vm, back) }
                 composable("tools") { ToolsScreen(u, vm, go) }
                 composable("tool/{id}") { ToolScreen(u, vm, it.arguments?.getString("id").orEmpty(), go, back) }
                 composable("result") { WithAds(u, back) { leave -> ResultScreen(u, vm, go, leave) } }
@@ -181,7 +189,7 @@ class MainActivity : ComponentActivity() {
                     }, if (box.ads.privacyOptionsNeeded) ({ box.ads.showPrivacyOptions(this@MainActivity) }) else null, box.billing::unlockForReview)
                 }
                 composable("key") { KeyScreen(vm, back) }
-                composable("journal/{id}") { JournalScreen(u, it.arguments?.getString("id")?.toLongOrNull() ?: 0, vm, back) }
+                composable("journal/{id}") { JournalScreen(u, it.arguments?.getString("id")?.toLongOrNull() ?: 0, vm, go, back) }
                 composable("setup") { SetupScreen(u, false, { vm.saveProfile(it); back() }, back) }
                 composable("info") { InfoScreen(u, { vm.saveProfile(it); back() }, back) }
                 composable("pro") { ProScreen(u, offers, state, { box.billing.buy(this@MainActivity, it) }, { box.billing.queryOffers() }, go, back) { box.billing.clearState() } }
@@ -189,7 +197,7 @@ class MainActivity : ComponentActivity() {
                 composable("legal/{kind}") { LegalScreen(it.arguments?.getString("kind").orEmpty(), back) }
             }
             // Nội dung cuộn không chui xuống dưới giờ và pin.
-            if (!bar && route in tabs.map { it.first }) Box(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(hue.bg))
+            if (!bar && route in tabs.map { it.first }) Box(Modifier.fillMaxWidth().windowInsetsTopHeight(WindowInsets.statusBars).background(hue.hero))
             }
             if (route == null || route in tabs.map { it.first }) {
                 val d = LocalDensity.current

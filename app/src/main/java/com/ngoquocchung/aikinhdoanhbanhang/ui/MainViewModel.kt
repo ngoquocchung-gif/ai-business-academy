@@ -25,6 +25,7 @@ import com.ngoquocchung.aikinhdoanhbanhang.core.Guide
 import com.ngoquocchung.aikinhdoanhbanhang.core.Hints
 import com.ngoquocchung.aikinhdoanhbanhang.core.Industry
 import com.ngoquocchung.aikinhdoanhbanhang.core.Kind
+import com.ngoquocchung.aikinhdoanhbanhang.core.Studio
 import com.ngoquocchung.aikinhdoanhbanhang.core.LiveCall
 import com.ngoquocchung.aikinhdoanhbanhang.core.Made
 import com.ngoquocchung.aikinhdoanhbanhang.core.Options
@@ -326,6 +327,10 @@ class MainViewModel(app: Application, private val saved: SavedStateHandle) : And
         }
     }
 
+    /** Lời đang đưa lên máy nhắc chữ. */
+    val reading = MutableStateFlow("")
+    fun read(text: String) { reading.value = Studio.spoken(text) }
+
     // ---- Trợ lý giọng nói ----
     val guide = box.guide
     private val _open = MutableSharedFlow<String>(extraBufferCapacity = 4)
@@ -367,7 +372,7 @@ class MainViewModel(app: Application, private val saved: SavedStateHandle) : And
             "xem_man_hinh" -> {
                 val p = Guide.place(place)
                 (progress() + " Đang ở màn hình ${p.name}${toolName().let { if (it.isEmpty()) "" else ": $it" }}. ${p.about} " +
-                    (if (m.photo == null) "Chưa có ảnh món hàng. " else "Đã có ảnh món hàng. ") + (if (place == "home") "Đang chọn ${m.kind.label}." else "")).trim()
+                    (if (m.photo == null) "Chưa có ảnh món hàng. " else "Đã có ảnh món hàng. ") + (if (place == "make") "Đang chọn ${m.kind.label}." else "")).trim()
             }
             "mo_man_hinh" -> c.args["man_hinh"]?.takeIf { it in Guide.open }?.let { go(it, it) } ?: "Không có màn hình này."
             "tim_cong_cu" -> {
@@ -380,7 +385,7 @@ class MainViewModel(app: Application, private val saved: SavedStateHandle) : And
                 val kind = Guide.kinds[c.args["loai"]] ?: return "Chưa rõ loại nội dung."
                 choose { copy(kind = kind, cast = Guide.casts[c.args["trong_hinh"]] ?: cast) }
                 val now = _making.value
-                "Đã chọn ${kind.label}. " + go("home", "home") + " Các kiểu có sẵn: " + Functions.of(kind, now.cast).joinToString(", ") { it.name + if (AccessPolicy.canRun(it, u.grant)) "" else " (PRO)" } + (if (now.photo == null) ". Chưa có ảnh món hàng." else ". Đã có ảnh món hàng.")
+                "Đã chọn ${kind.label}. " + go("make/${kind.name}", "make", kind.name) + " Các kiểu có sẵn: " + Functions.of(kind, now.cast).joinToString(", ") { it.name + if (AccessPolicy.canRun(it, u.grant)) "" else " (PRO)" } + (if (now.photo == null) ". Chưa có ảnh món hàng." else ". Đã có ảnh món hàng.")
             }
             else -> "App không làm được việc này."
         }

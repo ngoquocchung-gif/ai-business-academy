@@ -121,6 +121,7 @@ fun GeminiScreen(vm: MainViewModel, go: Go, back: () -> Unit) {
                             Main("Sao chép", Modifier.weight(1f)) { c.copy(t.text) }
                             Second(if (saved == i) "Đã lưu" else "Lưu lại", Modifier.weight(1f)) { if (saved != i) { saved = i; vm.saveResult(chat.title.ifEmpty { "Bài viết" }, t.text) } }
                         }
+                        Second("Đọc khi quay") { vm.read(t.text); go("read") }
                         Row { Quiet("Chia sẻ") { c.shareText(t.text) }; Quiet("Báo nội dung xấu") { report = t.text } }
                     }
                 }

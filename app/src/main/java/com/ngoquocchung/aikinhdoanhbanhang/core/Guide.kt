@@ -9,7 +9,10 @@ object Guide {
     data class Job(val name: String, val about: String, val needs: List<Need> = emptyList())
 
     val places = listOf(
-        Place("home", "Tạo", "Trên cùng có nút Chụp ảnh và Chọn từ máy để đưa ảnh món hàng vào. Bên dưới chọn Làm ảnh, Làm video hoặc Viết bài; với ảnh và video chọn thêm Chỉ sản phẩm, Có người mẫu hoặc Chỉ bàn tay. Tùy chọn thêm để đổi khung, bối cảnh, thời lượng, giọng văn. Cuối cùng bấm một kiểu trong danh sách là ra kết quả. Kiểu có hình ổ khóa là của gói PRO."),
+        Place("home", "Tạo", "Trên cùng có nút Chụp ảnh và Chọn từ máy để đưa ảnh món hàng vào. Bên dưới là bốn ô lớn: Làm ảnh, Làm video, Viết bài, Quay và live. Chụp ảnh xong thì bấm một ô. Mục Làm nhanh bấm một cái là ra kết quả."),
+        Place("make", "Chọn kiểu", "Chọn Chỉ sản phẩm, Có người mẫu hoặc Chỉ bàn tay nếu làm ảnh, video. Tùy chọn thêm để đổi khung, bối cảnh, thời lượng, giọng văn. Rồi bấm một kiểu có tranh là ra kết quả. Kiểu có hình ổ khóa là của gói PRO."),
+        Place("live", "Quay và live", "Chọn Quay video ngắn hoặc Live bán hàng. Bên dưới là năm bước theo thứ tự, bấm một bước để thấy các việc trong bước đó. Có bài rồi thì bấm Đọc khi quay để chữ to chạy trên màn hình."),
+        Place("read", "Đọc khi quay", "Chữ to tự chạy để nhìn mà nói. Bấm Chạy chữ để bắt đầu, chạm vào chữ để dừng, chọn Chậm, Vừa, Nhanh."),
         Place("tools", "Công cụ", "Kho công cụ chia theo nhóm việc: trả lời khách, viết bài, làm ảnh, làm video và live, giá bán và lời lỗ, kế hoạch, bán trên sàn, quản lý shop, mẹo dùng AI. Trên cùng có ô tìm. Bấm hình trái tim để ghim việc hay dùng."),
         Place("tool", "Chi tiết một công cụ", "Đọc mục Bạn sẽ nhận được, điền vài ô nếu có, ô nào chưa biết thì bỏ trống, rồi bấm nút dưới cùng để ra kết quả."),
         Place("result", "Kết quả ảnh, video", "Nơi hiện câu lệnh Gemini viết từ ảnh, mất vài giây tới cả phút. Chỉ khi trạng thái là ĐÃ XONG mới có nút để bấm: làm ảnh thì bấm Gửi sang ChatGPT hoặc Gửi sang Gemini, rồi gửi đi trong ứng dụng đó. Làm video thì bấm Chép và mở Google Flow, thêm đúng ảnh món hàng, dán câu lệnh rồi bấm tạo. App không tự tạo ra ảnh hay video. Bấm Lưu lại để giữ."),
@@ -24,7 +27,7 @@ object Guide {
     fun place(id: String) = places.firstOrNull { it.id == id } ?: Place(id, "khác", "")
 
     /** Những màn hình trợ lý được tự mở. */
-    val open = listOf("home", "tools", "plan", "me", "info", "setup", "key", "pro")
+    val open = listOf("home", "live", "tools", "plan", "me", "info", "setup", "key", "pro")
     val kinds = mapOf("anh" to Kind.IMAGE, "video" to Kind.VIDEO, "bai" to Kind.TEXT)
     val casts = mapOf("san_pham" to Cast.PRODUCT, "nguoi_mau" to Cast.MODEL, "ban_tay" to Cast.HANDS)
 
@@ -33,7 +36,7 @@ object Guide {
         Job("mo_man_hinh", "Mở một màn hình của app cho người dùng.", listOf(Need("man_hinh", places.filter { it.id in open }.joinToString("; ") { "${it.id}: ${it.name}" }, open))),
         Job("tim_cong_cu", "Tìm công cụ hợp với việc người dùng cần trong kho công cụ. Trả về mã và tên.", listOf(Need("viec", "Vài từ tả việc cần làm, tiếng Việt, ví dụ: khách chê đắt"))),
         Job("mo_cong_cu", "Mở một công cụ theo mã lấy từ tim_cong_cu.", listOf(Need("ma", "Mã công cụ"))),
-        Job("chon_viec", "Về màn hình Tạo và chọn sẵn loại nội dung. Người dùng tự bấm kiểu mình thích.", listOf(
+        Job("chon_viec", "Mở màn hình chọn kiểu cho loại nội dung người dùng cần. Người dùng tự bấm kiểu mình thích.", listOf(
             Need("loai", "anh: làm ảnh; video: làm video; bai: viết bài", kinds.keys.toList()), Need("trong_hinh", "Chỉ cho ảnh và video: san_pham, nguoi_mau hoặc ban_tay", casts.keys.toList(), false),
         )),
     )
