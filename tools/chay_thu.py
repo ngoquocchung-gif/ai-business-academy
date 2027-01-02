@@ -22,14 +22,18 @@ def shot(name):
     open(f"{OUT}/{'b' if os.environ.get('DUOI') else 'a'}{n:02d}_{name}.png", 'wb').write(adb('exec-out', 'screencap', '-p', raw=True))
 def alive():
     log = adb('logcat', '-d', '-b', 'crash')
+    # Hộp báo treo bị tắt để app khác không che màn hình, nên app mình mà treo thì phải tự soi nhật ký.
+    if f'ANR in {PKG}' in adb('logcat', '-d', '-b', 'system', '-s', 'ActivityManager'): shot('treo'); sys.exit('APP BỊ TREO')
     if PKG in log: shot('vang'); print(log[-5000:]); sys.exit('APP BỊ VĂNG')
 def swipe(up=True): adb('shell', 'input', 'swipe', '500', '1500' if up else '700', '500', '700' if up else '1500', '400'); time.sleep(.7)
 def find(text, exact=False, scroll=9):
     for i in range(scroll + 1):
         # Máy ảo chậm đôi khi báo một app khác không phản hồi; bấm Wait rồi thử tiếp.
         for _ in range(6):
-            w = [x for x in nodes() if x[0] == 'Wait']
+            ns = nodes(); w = [x for x in ns if x[0] == 'Wait']
             if not w: break
+            # Trình khởi chạy của máy ảo bị treo thì đóng nó đi, chờ cũng không hết.
+            if any('Launcher' in x[0] for x in ns): w = [x for x in ns if x[0] == 'Close app'] or w
             adb('shell', 'input', 'tap', str(sum(w[0][1][::2]) // 2), str(sum(w[0][1][1::2]) // 2)); time.sleep(8)
         hit = [x for x in nodes() if (x[0] == text if exact else text in x[0])]
         if hit: return hit[-1]
@@ -132,6 +136,7 @@ def pro():
     print('ĐẠT PRO', n, 'ảnh')
 
 adb('logcat', '-c', '-b', 'all')
+adb('shell', 'settings', 'put', 'global', 'hide_error_dialogs', '1')
 adb('shell', 'am', 'start', '-W', '-n', f'{PKG}/{BASE}.MainActivity'); time.sleep(6); alive()
 find('Bạn kinh doanh ngành nào?', scroll=0)
 if os.environ.get('DUOI'): pro(); sys.exit()
