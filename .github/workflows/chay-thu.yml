@@ -48,7 +48,7 @@ jobs:
           import glob, io, base64
           from PIL import Image
           for f in sorted(glob.glob('anh/*')):
-              if not any(k in f for k in ('_tao','chon_kieu','cong_cu','ket_qua','video','viet_bai','da_nhan','chao','khong','vang','ca_nhan')): continue
+              if not any(k in f for k in ('_tao','chon_kieu','cong_cu','ket_qua','video','viet_bai','da_nhan','chao','dang_viet','viet_xong','dien','giai_thich','o_dien','khong','vang','ca_nhan')): continue
               im = Image.open(f).convert('RGB'); im.thumbnail((420, 900)); b = io.BytesIO(); im.save(b, 'JPEG', quality=60)
               t = base64.b64encode(b.getvalue()).decode(); n = f.split('/')[-1]
               for i in range(0, len(t), 4000): print('ANHNHO', n, t[i:i+4000])
