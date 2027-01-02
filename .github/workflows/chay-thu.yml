@@ -40,3 +40,16 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: anh-chay-thu, path: anh, retention-days: 7 }
+      - name: In ảnh nhỏ
+        if: always()
+        run: |
+          pip install -q pillow --break-system-packages || pip install -q pillow
+          python3 - <<'PY'
+          import glob, io, base64
+          from PIL import Image
+          for f in sorted(glob.glob('anh/b*')):
+              if not any(k in f for k in ('nut_lay','da_nhan','tro_ly','khong')): continue
+              im = Image.open(f).convert('RGB'); im.thumbnail((420, 900)); b = io.BytesIO(); im.save(b, 'JPEG', quality=60)
+              t = base64.b64encode(b.getvalue()).decode(); n = f.split('/')[-1]
+              for i in range(0, len(t), 4000): print('ANHNHO', n, t[i:i+4000])
+          PY
