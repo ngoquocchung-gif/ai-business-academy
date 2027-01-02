@@ -209,7 +209,7 @@ private fun Tabs(now: String, talking: Boolean, talk: () -> Unit, go: (String) -
     val colors = NavigationBarItemDefaults.colors(selectedTextColor = hue.ink, unselectedTextColor = hue.muted, indicatorColor = hue.good)
     tabs.forEachIndexed { i, (id, label, icon) ->
         // Nút gọi trợ lý nằm chính giữa, không phải một màn hình.
-        if (i == 2) NavigationBarItem(false, talk, { Box(Modifier.size(44.dp).clip(CircleShape).background(if (talking) Pink else Mango), contentAlignment = Alignment.Center) { Ico(if (talking) "close" else "mic", if (talking) Color.White else Night, box = 24.dp) } }, label = { Text(if (talking) "Tắt" else "Trợ lý", style = type.labelSmall, maxLines = 1) }, colors = colors)
+        if (i == 2) NavigationBarItem(false, talk, { Box(Modifier.size(56.dp, 32.dp).clip(CircleShape).background(if (talking) Pink else Mango), contentAlignment = Alignment.Center) { Ico(if (talking) "close" else "mic", if (talking) Color.White else Night, box = 22.dp) } }, label = { Text(if (talking) "Tắt" else "Trợ lý", style = type.labelSmall, maxLines = 1) }, colors = colors)
         val on = id == now
         NavigationBarItem(on, { go(id) }, { Ico(icon, if (on) hue.accent else hue.muted) }, label = { Text(label, style = type.labelSmall, maxLines = 1) }, colors = colors)
     }

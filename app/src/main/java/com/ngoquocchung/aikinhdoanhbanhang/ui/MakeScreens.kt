@@ -70,19 +70,18 @@ fun MakeScreen(u: Ui, vm: MainViewModel, go: Go) {
     val o = m.options
     var more by rememberSaveable { mutableStateOf(false) }
     LazyColumn(Modifier.fillMaxSize().imePadding()) {
-        item { Head("Tạo nội dung bán hàng", "Đưa ảnh lên, bấm một kiểu là ra kết quả") { if (u.grant == null) ProPill(go) } }
+        item { Head("Tạo nội dung", "Đưa ảnh, bấm một kiểu là ra") { if (u.grant == null) ProPill(go) } }
         item { Box(Modifier.padding(horizontal = 20.dp)) { PhotoBox(vm, m.photo, u.fill("{san_pham}"), u.industry.id) } }
         if (key == null) item { Box(Modifier.padding(20.dp, 12.dp, 20.dp, 0.dp)) { Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            Banner("Lấy khóa để dùng AI", "Miễn phí, làm một lần. Sao chép khóa xong quay lại là dùng được", "spark") { go("lay-khoa") }
-            T("Ảnh và chữ bạn bấm gửi sẽ tới Google để AI xử lý. Đừng gửi thông tin riêng của khách.", style = type.bodySmall, color = hue.muted)
+            Banner("Lấy khóa để dùng AI", "Miễn phí. Sao chép khóa xong quay lại là dùng được", "spark", light = true) { go("lay-khoa") }
+            T("Nội dung bạn gửi sẽ tới Google. Đừng gửi thông tin riêng của khách.", style = type.bodySmall, color = hue.muted)
         } } }
         item {
-            Column(Modifier.padding(20.dp, 18.dp, 20.dp, 6.dp), Arrangement.spacedBy(12.dp)) {
-                H2("Bạn muốn làm gì?")
+            Column(Modifier.padding(20.dp, 14.dp, 20.dp, 6.dp), Arrangement.spacedBy(10.dp)) {
                 KindPick(m.kind) { vm.choose { copy(kind = it) } }
-                if (m.kind != Kind.TEXT) Choice("Trong hình có") { Chips(Cast.entries.map { it.label }, m.cast.ordinal) { vm.choose { copy(cast = Cast.entries[it]) } } }
-                Row(Modifier.fillMaxWidth().clip(R14).background(hue.card).border(1.dp, hue.line, R14).clickable(role = Role.Button) { more = !more }.padding(16.dp, 13.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
-                    Column(Modifier.weight(1f)) { T("Tùy chọn thêm", style = type.labelMedium); T(when (m.kind) { Kind.IMAGE -> "Khung ${o.ratio}, bối cảnh ${o.backdrop.ifEmpty { "tự chọn" }.lowercase()}"; Kind.VIDEO -> "${o.seconds} giây, khung ${o.videoRatio}"; Kind.TEXT -> "Giọng ${o.tone.lowercase()}" }, style = type.bodySmall, color = hue.muted) }
+                if (m.kind != Kind.TEXT) Chips(Cast.entries.map { it.label }, m.cast.ordinal) { vm.choose { copy(cast = Cast.entries[it]) } }
+                Row(Modifier.fillMaxWidth().heightIn(min = 48.dp).clip(R14).clickable(role = Role.Button) { more = !more }.padding(horizontal = 4.dp), Arrangement.spacedBy(10.dp), Alignment.CenterVertically) {
+                    T("Tùy chọn thêm", style = type.labelMedium); T(when (m.kind) { Kind.IMAGE -> "Khung ${o.ratio}, bối cảnh ${o.backdrop.ifEmpty { "tự chọn" }.lowercase()}"; Kind.VIDEO -> "${o.seconds} giây, khung ${o.videoRatio}"; Kind.TEXT -> "Giọng ${o.tone.lowercase()}" }, Modifier.weight(1f), type.bodySmall, hue.muted)
                     T(if (more) "Thu gọn" else "Đổi", style = type.labelMedium, color = hue.accent)
                 }
                 if (more) {
@@ -170,15 +169,18 @@ fun PhotoBox(vm: MainViewModel, photo: Photo?, product: String, industry: String
     fun choose() = pick.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
     Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(8.dp, 8.dp, 24.dp, 24.dp)).background(hue.hero)) {
         Awning(height = 24.dp)
-        Column(Modifier.padding(18.dp), Arrangement.spacedBy(14.dp)) {
-            if (photo != null) Image(photo.bitmap.asImageBitmap(), "Ảnh món hàng đã chọn", Modifier.fillMaxWidth().height(230.dp).clip(R14).background(Color.White), contentScale = ContentScale.Fit)
-            else Row(horizontalArrangement = Arrangement.spacedBy(14.dp), verticalAlignment = Alignment.CenterVertically) {
-                Column(Modifier.weight(1f), Arrangement.spacedBy(4.dp)) { T("Chụp món hàng của bạn", style = type.headlineMedium, color = Color.White); T("Một món, đủ sáng, thấy rõ. Đừng chụp mặt khách.", color = OnHero) }
-                ProductArt(industry, product, Modifier.size(84.dp).clip(R20))
+        if (photo != null) Row(Modifier.padding(14.dp), Arrangement.spacedBy(14.dp), Alignment.CenterVertically) {
+            Image(photo.bitmap.asImageBitmap(), "Ảnh món hàng đã chọn", Modifier.weight(1f).height(128.dp).clip(R14).background(Color.White), contentScale = ContentScale.Fit)
+            Column(Modifier.weight(1f), Arrangement.spacedBy(10.dp)) { Main("Chụp lại", gold = true) { snap() }; Second("Đổi ảnh") { choose() } }
+        }
+        else Column(Modifier.padding(16.dp, 14.dp), Arrangement.spacedBy(12.dp)) {
+            Row(horizontalArrangement = Arrangement.spacedBy(14.dp), verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f), Arrangement.spacedBy(4.dp)) { T("Chụp món hàng của bạn", style = type.titleLarge, color = Color.White); T("Một món, đủ sáng, thấy rõ. Đừng chụp mặt khách.", color = OnHero) }
+                ProductArt(industry, product, Modifier.size(68.dp).clip(R20))
             }
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                Main(if (photo == null) "Chụp ảnh" else "Chụp lại", Modifier.weight(1f), gold = true) { snap() }
-                Second(if (photo == null) "Chọn từ máy" else "Đổi ảnh", Modifier.weight(1f)) { choose() }
+                Main("Chụp ảnh", Modifier.weight(1f), gold = true) { snap() }
+                Second("Chọn từ máy", Modifier.weight(1f)) { choose() }
             }
         }
     }
