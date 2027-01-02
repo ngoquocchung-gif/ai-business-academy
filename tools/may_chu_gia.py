@@ -15,6 +15,10 @@ class H(socketserver.StreamRequestHandler):
             # Việc nhìn ảnh viết prompt: cố ý làm chậm để xem trợ lý có báo đúng là đang viết không.
             say('BẮT ĐẦU VIẾT'); time.sleep(25); say('VIẾT XONG')
             body['candidates'][0]['content']['parts'][0]['text'] = json.dumps({'prompt': 'Prompt viết từ ảnh', 'meaning': 'Một ảnh đẹp', 'tip': 'Chụp đủ sáng'})
+        elif b'contents' in ask and len(ask) > 900:
+            live = 'livestream' in ask.decode('utf-8', 'replace')
+            body['candidates'][0]['content']['parts'][0]['text'] = ('Chào cả nhà, ai vừa vào cho em xin một tim nha!\n\nHôm nay em mặc thử áo sơ mi linen, vải thoáng mát, đi làm cả ngày vẫn dễ chịu.\n\nÁo có đủ size từ S đến XL. Chị nào chưa biết mặc size gì thì để lại chiều cao, cân nặng ở bình luận, em tư vấn ngay.' if live else
+              'Trời nóng mà vẫn phải mặc sơ mi đi làm, chị em có thấy bí không?\n\nChiếc áo sơ mi linen này vải thoáng mát, mặc cả ngày ở văn phòng vẫn dễ chịu. Phối cùng quần ống rộng hay chân váy đều gọn gàng.\n\nCó đủ size S đến XL.\n\nNhắn cho shop chiều cao và cân nặng, mình tư vấn size vừa cho bạn nhé!')
         out = json.dumps(body).encode(); say('HTTP', line.split('?')[0].strip())
         self.wfile.write(b'HTTP/1.1 200 OK\r\nContent-Type: application/json\r\nConnection: close\r\nContent-Length: %d\r\n\r\n' % len(out) + out)
 

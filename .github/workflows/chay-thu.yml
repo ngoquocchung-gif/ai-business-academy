@@ -18,7 +18,7 @@ jobs:
       - name: Build bản phát hành để thử
         run: |
           keytool -genkeypair -keystore $RUNNER_TEMP/thu.jks -storepass thu123 -keypass thu123 -alias thu -keyalg RSA -validity 2 -dname CN=thu
-          KEYSTORE_FILE=$RUNNER_TEMP/thu.jks KEYSTORE_PASSWORD=thu123 KEY_ALIAS=thu KEY_PASSWORD=thu123 ./gradlew --no-daemon assembleRelease assembleThu
+          KEYSTORE_FILE=$RUNNER_TEMP/thu.jks KEYSTORE_PASSWORD=thu123 KEY_ALIAS=thu KEY_PASSWORD=thu123 ./gradlew --no-daemon assembleThu
       - name: Bật KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
@@ -33,23 +33,22 @@ jobs:
           ram-size: 2048M
           disable-animations: true
           script: |
-            adb install app/build/outputs/apk/release/app-release.apk
-            python3 tools/chay_thu.py
             adb install app/build/outputs/apk/thu/app-thu.apk
-            DUOI=.thu python3 tools/chay_thu.py
+            python3 tools/chup_cua_hang.py
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: anh-chay-thu, path: anh, retention-days: 7 }
       - name: In ảnh nhỏ
         if: always()
         run: |
+          cat may_chu_gia.log || true
           pip install -q pillow --break-system-packages || pip install -q pillow
           python3 - <<'PY'
           import glob, io, base64
           from PIL import Image
           for f in sorted(glob.glob('anh/*')):
-              if not any(k in f for k in ('_tao','quay','may_nhac','chao_mung','lich','nhom','chu_to','khoa_pro','chon_kieu_anh','chon_kieu','cong_cu','ket_qua','video','viet_bai','da_nhan','chao','dang_viet','viet_xong','dien','giai_thich','o_dien','khong','vang','ca_nhan')): continue
-              im = Image.open(f).convert('RGB'); im.thumbnail((420, 900)); b = io.BytesIO(); im.save(b, 'JPEG', quality=60)
+              if 'ch_' not in f and 'khong' not in f and 'vang' not in f: continue
+              b = io.BytesIO(); Image.open(f).convert('RGB').save(b, 'JPEG', quality=92)
               t = base64.b64encode(b.getvalue()).decode(); n = f.split('/')[-1]
               for i in range(0, len(t), 4000): print('ANHNHO', n, t[i:i+4000])
           PY
